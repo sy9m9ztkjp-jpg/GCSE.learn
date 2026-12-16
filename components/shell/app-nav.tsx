@@ -27,8 +27,8 @@ function isActive(pathname: string, href: string) {
 export function Sidebar() {
   const pathname = usePathname();
   return (
-    <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col gap-6 border-r-2 border-line bg-surface px-4 py-6 lg:flex">
-      <Link href="/" className="px-3 font-display text-xl font-extrabold">
+    <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col gap-6 border-r border-line bg-surface px-4 py-6 lg:flex">
+      <Link href="/" className="px-3 font-display text-2xl leading-none">
         GCSE<span className="text-primary">.</span>Learn
       </Link>
       <nav aria-label="Main" className="flex flex-1 flex-col gap-1">
@@ -40,7 +40,7 @@ export function Sidebar() {
               href={href}
               aria-current={on ? "page" : undefined}
               className={cn(
-                "flex h-12 items-center gap-3 rounded-full border-2 px-4 font-display font-semibold transition-colors",
+                "flex h-12 items-center gap-3 rounded-full border px-4 font-sans font-semibold transition-colors",
                 on ? "border-line bg-ink text-paper shadow-press-sm" : "border-transparent text-ink-soft hover:bg-surface-2 hover:text-ink",
               )}
             >
@@ -54,7 +54,7 @@ export function Sidebar() {
         href="/settings"
         aria-current={isActive(pathname, "/settings") ? "page" : undefined}
         className={cn(
-          "flex h-12 items-center gap-3 rounded-full border-2 px-4 font-display font-semibold",
+          "flex h-12 items-center gap-3 rounded-full border px-4 font-sans font-semibold",
           isActive(pathname, "/settings") ? "border-line bg-ink text-paper" : "border-transparent text-ink-soft hover:bg-surface-2 hover:text-ink",
         )}
       >
@@ -68,8 +68,8 @@ export function Sidebar() {
 /** Top bar on phones and tablets: logo and settings. */
 export function MobileHeader() {
   return (
-    <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b-2 border-line bg-paper/95 px-4 backdrop-blur lg:hidden">
-      <Link href="/" className="font-display text-lg font-extrabold">
+    <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b border-line bg-paper px-4 lg:hidden">
+      <Link href="/" className="font-display text-xl leading-none">
         GCSE<span className="text-primary">.</span>Learn
       </Link>
       <Link
@@ -89,7 +89,7 @@ export function BottomTabs() {
   return (
     <nav
       aria-label="Main"
-      className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
       <ul className="mx-auto grid max-w-lg grid-cols-5 gap-1 px-2 py-2">
         {NAV.map(({ href, label, icon: Icon }) => {

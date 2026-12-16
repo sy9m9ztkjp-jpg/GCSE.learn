@@ -1,0 +1,32 @@
+[
+  {
+    "id": "phy-at-1",
+    "front": "Alpha particle",
+    "back": "2 protons and 2 neutrons. Stopped by paper. Most ionising."
+  },
+  {
+    "id": "phy-at-2",
+    "front": "Beta particle",
+    "back": "A fast electron from the nucleus. Stopped by a few mm of aluminium."
+  },
+  {
+    "id": "phy-at-3",
+    "front": "Gamma ray",
+    "back": "An electromagnetic wave. Reduced by thick lead or concrete. Least ionising."
+  },
+  {
+    "id": "phy-at-4",
+    "front": "Half-life",
+    "back": "The time for half the radioactive nuclei in a sample to decay."
+  },
+  {
+    "id": "phy-at-5",
+    "front": "Irradiation vs contamination",
+    "back": "Irradiation: exposed to radiation from outside. Contamination: radioactive atoms get on or in something."
+  },
+  {
+    "id": "phy-at-6",
+    "front": "Unit of activity",
+    "back": "Becquerel (Bq): one decay per second."
+  }
+]

@@ -1,17 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Gabarito, Atkinson_Hyperlegible, Lexend } from "next/font/google";
+import { Bowlby_One, Figtree, Lexend } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import "./globals.css";
 
 /*
- * Fonts (Frontend Design skill): Gabarito is the one expressive display face —
- * chunky and confident without being cartoonish. Atkinson Hyperlegible was
- * designed by the Braille Institute for legibility, which suits long notes.
- * Lexend is offered as the dyslexia-friendly option in Settings.
- * next/font self-hosts all three, so there is no layout shift or extra request.
+ * Fonts follow the Slush style: a heavy display face for headlines only
+ * (Bowlby One, a listed fallback for Lateral) and a clean grotesk for
+ * everything else (Figtree, standing in for Aeonik Pro). Lexend is the
+ * dyslexia-friendly option. next/font self-hosts them, so there is no layout shift.
  */
-const gabarito = Gabarito({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-gabarito", display: "swap" });
-const atkinson = Atkinson_Hyperlegible({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-atkinson", display: "swap" });
+const bowlby = Bowlby_One({ subsets: ["latin"], weight: "400", variable: "--font-bowlby", display: "swap" });
+const figtree = Figtree({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-figtree", display: "swap" });
 const lexend = Lexend({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-lexend", display: "swap" });
 
 export const metadata: Metadata = {
@@ -23,8 +22,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f6fb" },
-    { media: "(prefers-color-scheme: dark)", color: "#121024" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b0b0b" },
   ],
 };
 
@@ -36,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en-GB"
       suppressHydrationWarning
-      className={`${gabarito.variable} ${atkinson.variable} ${lexend.variable}`}
+      className={`${bowlby.variable} ${figtree.variable} ${lexend.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: fontScript }} />

@@ -25,7 +25,7 @@ export function PracticeTabs(props: {
   };
   return (
     <Tabs.Root value={tab} onValueChange={change} className="flex flex-col gap-6">
-      <Tabs.List aria-label="Practice" className="flex gap-1 border-b-2 border-hair">
+      <Tabs.List aria-label="Practice" className="flex gap-1 border-b border-hair">
         {[
           ["questions", "Question bank", ListChecks],
           ["papers", "Past papers", FileText],
@@ -35,7 +35,7 @@ export function PracticeTabs(props: {
             <Tabs.Trigger
               key={id as string}
               value={id as string}
-              className="-mb-0.5 inline-flex h-12 cursor-pointer items-center gap-2 border-b-[3px] border-transparent px-3 font-display font-semibold text-ink-soft hover:text-ink data-[state=active]:border-ink data-[state=active]:text-ink"
+              className="-mb-0.5 inline-flex h-12 cursor-pointer items-center gap-2 border-b-[3px] border-transparent px-3 font-sans font-semibold text-ink-soft hover:text-ink data-[state=active]:border-ink data-[state=active]:text-ink"
             >
               <I className="size-4" aria-hidden="true" />
               {label as string}

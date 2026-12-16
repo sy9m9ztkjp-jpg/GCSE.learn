@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bio-inh-1",
+    "front": "What does meiosis produce?",
+    "back": "Four genetically different gametes, each with half the number of chromosomes."
+  },
+  {
+    "id": "bio-inh-2",
+    "front": "What is a gene?",
+    "back": "A small section of DNA that codes for a particular protein."
+  },
+  {
+    "id": "bio-inh-3",
+    "front": "What is the genome?",
+    "back": "All of the genetic material of an organism."
+  },
+  {
+    "id": "bio-inh-4",
+    "front": "Genotype vs phenotype",
+    "back": "Genotype: the alleles you have (e.g. Bb). Phenotype: the characteristic you can see."
+  },
+  {
+    "id": "bio-inh-5",
+    "front": "Sex chromosomes in females and males",
+    "back": "Females XX, males XY."
+  },
+  {
+    "id": "bio-inh-6",
+    "front": "Cystic fibrosis vs polydactyly",
+    "back": "Cystic fibrosis is caused by a recessive allele. Polydactyly is caused by a dominant allele."
+  },
+  {
+    "id": "bio-inh-7",
+    "front": "Natural selection in three steps",
+    "back": "Variation exists; the best-adapted individuals survive and breed; they pass on their alleles."
+  },
+  {
+    "id": "bio-inh-8",
+    "front": "The three domains (Carl Woese)",
+    "back": "Archaea, bacteria and eukaryota."
+  }
+]

@@ -68,7 +68,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
           aria-valuenow={step + 1}
         >
           {STEPS.map((s, i) => (
-            <span key={s} className={`h-2.5 rounded-full border-2 border-line ${i <= step ? "bg-primary" : "bg-surface"}`} />
+            <span key={s} className={`h-2.5 rounded-full border border-line ${i <= step ? "bg-primary" : "bg-surface"}`} />
           ))}
         </div>
       </div>
@@ -88,7 +88,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
               onChange={(e) => setName(e.target.value)}
               maxLength={30}
               autoComplete="given-name"
-              className="h-12 rounded-input border-2 border-line bg-surface px-4 text-base font-normal"
+              className="h-12 rounded-input border border-line bg-surface px-4 text-base font-normal"
             />
           </label>
         </section>
@@ -117,7 +117,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
         </section>
       )}
 
-      <div className="sticky bottom-0 -mx-4 flex items-center justify-between gap-3 border-t-2 border-line bg-paper px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:static sm:mx-0 sm:border-0 sm:bg-transparent sm:px-0">
+      <div className="sticky bottom-0 -mx-4 flex items-center justify-between gap-3 border-t border-line bg-paper px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:static sm:mx-0 sm:border-0 sm:bg-transparent sm:px-0">
         {step > 0 ? (
           <Button variant="ghost" onClick={() => setStep(step - 1)}>
             <ArrowLeft /> Back

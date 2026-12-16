@@ -2,9 +2,8 @@
  * GCSE.Learn design tokens.
  *
  * Decisions and where they came from:
- *  - Chunky outlines, pressed offset shadows, 16–24px radii: UI/UX Pro Max
- *    recommended "Claymorphism" for education products. We keep its shape
- *    language but use flat fills (no inner shadows) so it reads teen, not toddler.
+ *  - Chunky outlines, pressed offset shadows, 16–24px radii: the Slush style the client chose
+ *    (styles.refero.design): 1px black outlines, no shadows, colour bands.
  *  - UI/UX Pro Max asked to avoid dark mode; the brief requires it, so every
  *    colour below has a dark value checked for 4.5:1 text contrast.
  *  - Palette and fonts: Frontend Design skill — one memorable accent (volt) used
@@ -18,68 +17,79 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 :root {
-  --paper: #f6f6fb;
+  /* Slush palette (styles.refero.design): carbon, paper white, sky wash,
+     concrete gray, soft mist, plus the sticker colours. */
+  --paper: #ffffff;
   --surface: #ffffff;
-  --surface-2: #eeedf7;
-  --ink: #17142e;
-  --ink-soft: #4b4766;
-  --line: #17142e;
-  --hair: #dedcec;
-  --primary: #5b4bff;
+  --surface-2: #e9e9e9;
+  --band-sky: #dceeff;
+  --band-concrete: #cccccc;
+  --band-lavender: #e9ccff;
+  --ink: #000000;
+  --ink-soft: #3b3b3b;
+  --line: #000000;
+  --hair: #d6d6d6;
+  /* Filled CTAs are black; violet is the secondary CTA. Blue is never a CTA or link. */
+  --primary: #000000;
   --primary-ink: #ffffff;
-  --volt: #d4f53c;
-  --volt-ink: #17142e;
-  --rag-red: #e5484d;
-  --rag-amber: #f5a524;
-  --rag-green: #2fb36b;
-  --ring: #5b4bff;
-  --press: #17142e;
-  /* Text on subject / RAG fills: always dark, because those fills stay bright in both themes. */
-  --on-subject: #17142e;
+  --violet: #5c4ade;
+  --violet-ink: #ffffff;
+  --volt: #ffd731;
+  --volt-ink: #000000;
+  /* Red/amber/green confidence ratings only. Success elsewhere uses violet, never green. */
+  --rag-red: #fb4903;
+  --rag-amber: #ffd731;
+  --rag-green: #55db9c;
+  --ring: #5c4ade;
+  --press: transparent;
+  --on-subject: #000000;
 
-  /* Subject signature colours. Always paired with ink text, never white. */
-  --subject-maths: #3d7bff;
-  --subject-english-language: #ff7a1a;
-  --subject-english-literature: #a65bff;
-  --subject-combined-science: #12b8a6;
-  --subject-biology: #2fc46b;
-  --subject-chemistry: #f5c518;
-  --subject-physics: #ff4fa3;
-  --subject-history: #d98a3d;
-  --subject-geography: #1fb5e8;
-  --subject-computer-science: #7c79ff;
-  --subject-religious-studies: #e05acf;
-  --subject-french: #ff5a5f;
-  --subject-spanish: #ffb020;
-  --subject-german: #9ccc3c;
-  --subject-business: #3cc4a0;
-  --subject-psychology: #c39bff;
-  --subject-sociology: #ff8fb1;
-  --subject-art-design: #ff6b3d;
-  --subject-design-technology: #5fa8ff;
-  --subject-physical-education: #45d483;
-  --subject-music: #b78bff;
-  --subject-drama: #ff7ad9;
-  --subject-media-studies: #ffcf4d;
-  --subject-statistics: #4fc3f7;
-  --subject-food-nutrition: #ffa94d;
+  /* Subject colours, drawn from the sticker palette so every screen feels like one set. */
+  --subject-maths: #4da2ff;
+  --subject-english-language: #fb4903;
+  --subject-english-literature: #e9ccff;
+  --subject-combined-science: #55db9c;
+  --subject-biology: #55db9c;
+  --subject-chemistry: #ffd731;
+  --subject-physics: #c3b8ff;
+  --subject-history: #ffb37a;
+  --subject-geography: #9fd8ff;
+  --subject-computer-science: #b6a8ff;
+  --subject-religious-studies: #f3c4ff;
+  --subject-french: #ff8a65;
+  --subject-spanish: #ffe27a;
+  --subject-german: #b9ef8a;
+  --subject-business: #8ee6c0;
+  --subject-psychology: #e9ccff;
+  --subject-sociology: #ffc2d4;
+  --subject-art-design: #ff9b6b;
+  --subject-design-technology: #8fc4ff;
+  --subject-physical-education: #7fe3ad;
+  --subject-music: #d2c2ff;
+  --subject-drama: #ffb0e0;
+  --subject-media-studies: #ffe066;
+  --subject-statistics: #a6dcff;
+  --subject-food-nutrition: #ffc58a;
 
-  /* Default for components rendered outside a subject context. */
-  --subject: var(--primary);
+  --subject: var(--band-sky);
 }
 
 [data-theme="dark"] {
-  --paper: #121024;
-  --surface: #1c1936;
-  --surface-2: #26224a;
-  --ink: #f3f2ff;
-  --ink-soft: #b9b5d9;
-  --line: #4a4480;
-  --hair: #2e2a55;
-  --primary: #8c80ff;
-  --primary-ink: #0e0b26;
-  --ring: #b3abff;
-  --press: #07061a;
+  --paper: #0b0b0b;
+  --surface: #161616;
+  --surface-2: #232323;
+  --band-sky: #10233a;
+  --band-concrete: #1d1d1d;
+  --band-lavender: #261a3a;
+  --ink: #ffffff;
+  --ink-soft: #c9c9c9;
+  --line: #f2f2f2;
+  --hair: #333333;
+  --primary: #ffffff;
+  --primary-ink: #000000;
+  --violet: #8c7dff;
+  --violet-ink: #000000;
+  --ring: #b3a8ff;
 }
 
 @theme inline {
@@ -92,6 +102,11 @@
   --color-hair: var(--hair);
   --color-primary: var(--primary);
   --color-primary-ink: var(--primary-ink);
+  --color-violet: var(--violet);
+  --color-violet-ink: var(--violet-ink);
+  --color-band-sky: var(--band-sky);
+  --color-band-concrete: var(--band-concrete);
+  --color-band-lavender: var(--band-lavender);
   --color-volt: var(--volt);
   --color-volt-ink: var(--volt-ink);
   --color-rag-red: var(--rag-red);
@@ -101,7 +116,7 @@
   --color-subject: var(--subject);
   --color-on-subject: var(--on-subject);
 
-  --font-display: var(--font-gabarito), "Trebuchet MS", system-ui, sans-serif;
+  --font-display: var(--font-bowlby), "Arial Black", Impact, sans-serif;
   --font-sans: var(--body-font), system-ui, sans-serif;
 
   /* Type scale (px): 14 16 18 22 28 36 48 64 */
@@ -114,17 +129,19 @@
   --text-3xl: 3rem;
   --text-4xl: 4rem;
 
-  --radius-input: 0.5rem;
-  --radius-card: 1rem;
-  --radius-hero: 1.5rem;
+  /* Slush radii: cards 20, body bands 30, elevated cards 40, pills fully round. */
+  --radius-input: 0.875rem;
+  --radius-card: 1.25rem;
+  --radius-band: 1.875rem;
+  --radius-hero: 2.5rem;
 
-  --shadow-press: 0 4px 0 var(--press);
-  --shadow-press-sm: 0 2px 0 var(--press);
-  --shadow-float: 0 16px 40px rgb(23 20 46 / 0.12);
+  /* Slush prohibits shadows: elevation comes from colour bands and 1px outlines. */
+  --shadow-press: none;
+  --shadow-press-sm: none;
 }
 
 :root {
-  --body-font: var(--font-atkinson);
+  --body-font: var(--font-figtree);
 }
 [data-font="dyslexic"] {
   --body-font: var(--font-lexend);
@@ -144,18 +161,27 @@
     @apply bg-paper text-ink font-sans antialiased;
     font-size: 1rem;
     line-height: 1.55;
+    letter-spacing: -0.01em;
+    font-feature-settings: "tnum";
   }
   [data-font="dyslexic"] body {
     letter-spacing: 0.02em;
     word-spacing: 0.08em;
     line-height: 1.7;
   }
-  h1,
+  h1 {
+    @apply font-display text-ink;
+    font-weight: 400;
+    line-height: 0.85;
+    text-wrap: balance;
+  }
   h2,
   h3,
   h4 {
-    @apply font-display text-ink;
+    @apply font-sans text-ink;
+    font-weight: 700;
     line-height: 1.1;
+    letter-spacing: -0.01em;
     text-wrap: balance;
   }
   p {
@@ -169,6 +195,13 @@
   ::selection {
     background: var(--volt);
     color: var(--volt-ink);
+  }
+}
+
+/* Black marquee band (Slush): uppercase, tracked, looping. */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
   }
 }
 

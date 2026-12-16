@@ -35,7 +35,7 @@ export function SubjectPicker({
         if (!list.length) return null;
         return (
           <fieldset key={g.id} className="flex flex-col gap-3">
-            <legend className="mb-3 font-display text-base font-bold text-ink-soft">{g.label}</legend>
+            <legend className="mb-3 font-sans text-base font-bold text-ink-soft">{g.label}</legend>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {list.map((s) => {
                 const on = selected.includes(s.id);
@@ -44,7 +44,7 @@ export function SubjectPicker({
                     key={s.id}
                     style={subjectStyle(s.id)}
                     className={cn(
-                      "flex min-h-14 cursor-pointer items-center gap-3 rounded-card border-2 border-line px-4 py-3 font-semibold transition-[transform,box-shadow,background-color] duration-150",
+                      "flex min-h-14 cursor-pointer items-center gap-3 rounded-card border border-line px-4 py-3 font-semibold transition-[transform,box-shadow,background-color] duration-150",
                       "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring has-[:focus-visible]:outline-offset-2",
                       on ? "bg-subject text-on-subject shadow-press-sm" : "bg-surface hover:bg-surface-2",
                     )}
@@ -52,7 +52,7 @@ export function SubjectPicker({
                     <input type="checkbox" className="sr-only" checked={on} onChange={() => onToggle(s.id)} />
                     <span
                       className={cn(
-                        "grid size-9 shrink-0 place-items-center rounded-full border-2 border-line",
+                        "grid size-9 shrink-0 place-items-center rounded-full border border-line",
                         on ? "bg-surface text-ink" : "bg-subject text-on-subject",
                       )}
                     >
@@ -62,7 +62,7 @@ export function SubjectPicker({
                     <span
                       aria-hidden="true"
                       className={cn(
-                        "grid size-6 place-items-center rounded-md border-2 border-line",
+                        "grid size-6 place-items-center rounded-md border border-line",
                         on ? "bg-ink text-paper" : "bg-surface",
                       )}
                     >
@@ -95,11 +95,11 @@ export function BoardPicker({
         const s = subjects.find((x) => x.id === c.id);
         if (!s) return null;
         return (
-          <li key={c.id} style={subjectStyle(s.id)} className="rounded-card border-2 border-line bg-surface p-4 shadow-press-sm">
+          <li key={c.id} style={subjectStyle(s.id)} className="rounded-card border border-line bg-surface p-4 shadow-press-sm">
             <fieldset className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <legend className="sr-only">Exam board for {s.name}</legend>
-              <span aria-hidden="true" className="flex items-center gap-3 font-display font-bold">
-                <span className="grid size-9 place-items-center rounded-full border-2 border-line bg-subject text-on-subject">
+              <span aria-hidden="true" className="flex items-center gap-3 font-sans font-bold">
+                <span className="grid size-9 place-items-center rounded-full border border-line bg-subject text-on-subject">
                   <SubjectIcon name={s.icon} className="size-5" />
                 </span>
                 {s.name}
@@ -111,7 +111,7 @@ export function BoardPicker({
                     <label
                       key={b}
                       className={cn(
-                        "inline-flex h-11 cursor-pointer items-center rounded-full border-2 border-line px-4 text-sm font-semibold",
+                        "inline-flex h-11 cursor-pointer items-center rounded-full border border-line px-4 text-sm font-semibold",
                         "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring has-[:focus-visible]:outline-offset-2",
                         on ? "bg-ink text-paper" : "bg-surface hover:bg-surface-2",
                       )}

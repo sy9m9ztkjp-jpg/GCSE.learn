@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bio-eco-1",
+    "front": "Define a community.",
+    "back": "All the populations of different species living in a habitat."
+  },
+  {
+    "id": "bio-eco-2",
+    "front": "Abiotic vs biotic factors",
+    "back": "Abiotic: non-living (light, temperature, water). Biotic: living (food, predators, pathogens)."
+  },
+  {
+    "id": "bio-eco-3",
+    "front": "What starts every food chain?",
+    "back": "A producer, which makes its own food by photosynthesis."
+  },
+  {
+    "id": "bio-eco-4",
+    "front": "Three ways carbon is returned to the air",
+    "back": "Respiration, combustion and decomposition."
+  },
+  {
+    "id": "bio-eco-5",
+    "front": "How is carbon removed from the air?",
+    "back": "Photosynthesis."
+  },
+  {
+    "id": "bio-eco-6",
+    "front": "What is biodiversity?",
+    "back": "The variety of all the different species of organisms on Earth or in an ecosystem."
+  },
+  {
+    "id": "bio-eco-7",
+    "front": "How do you estimate a population with quadrats?",
+    "back": "Place quadrats randomly, find the mean number per quadrat, then scale up to the total area."
+  }
+]

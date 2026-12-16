@@ -99,7 +99,7 @@ export function PaperList({
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-5 rounded-card border-2 border-line bg-surface p-5">
+      <div className="flex flex-col gap-5 rounded-card border border-line bg-surface p-5">
         {!lockSubject && (
           <ChipGroup label="Subject" value={subject} onChange={setSubject} options={available.map((s) => ({ value: s.id, label: s.name }))} />
         )}
@@ -125,7 +125,7 @@ export function PaperList({
             <select
               value={year}
               onChange={(e) => setYear(e.target.value)}
-              className="h-10 rounded-input border-2 border-line bg-surface px-3 text-base font-normal text-ink"
+              className="h-10 rounded-input border border-line bg-surface px-3 text-base font-normal text-ink"
             >
               <option value="all">All years</option>
               {years.map((y) => (
@@ -147,12 +147,12 @@ export function PaperList({
           <h3 id={`y-${y}`} className="text-lg font-bold">
             June {y}
           </h3>
-          <ul className="overflow-hidden rounded-card border-2 border-line bg-surface shadow-press-sm">
+          <ul className="overflow-hidden rounded-card border border-line bg-surface shadow-press-sm">
             {list.map((p) => {
               const r = results[p.key];
               const max = r?.max ?? p.maxMarks;
               return (
-                <li key={p.key} className="flex flex-wrap items-center gap-x-4 gap-y-3 border-t-2 border-hair px-4 py-3 first:border-t-0 sm:flex-nowrap sm:px-5">
+                <li key={p.key} className="flex flex-wrap items-center gap-x-4 gap-y-3 border-t border-hair px-4 py-3 first:border-t-0 sm:flex-nowrap sm:px-5">
                   <label className="flex min-h-11 flex-1 cursor-pointer items-center gap-3 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring">
                     <input
                       type="checkbox"
@@ -163,14 +163,14 @@ export function PaperList({
                     <span
                       aria-hidden="true"
                       className={cn(
-                        "grid size-7 shrink-0 place-items-center rounded-md border-2 border-line transition-colors",
+                        "grid size-7 shrink-0 place-items-center rounded-md border border-line transition-colors",
                         r?.done ? "bg-rag-green text-on-subject" : "bg-surface",
                       )}
                     >
                       {r?.done && <Check className="size-4" strokeWidth={3} />}
                     </span>
                     <span className="flex flex-col">
-                      <span className="font-display font-bold">{p.name}</span>
+                      <span className="font-sans font-bold">{p.name}</span>
                       <span className="text-sm text-ink-soft">
                         {p.tier ? `${p.tier} · ` : ""}
                         {BOARDS[p.board as BoardId].short} June {p.year}
@@ -191,7 +191,7 @@ export function PaperList({
                         const v = e.target.value === "" ? undefined : Math.max(0, Number(e.target.value));
                         update(p.key, { score: v, done: v !== undefined ? true : r?.done ?? false });
                       }}
-                      className="h-11 w-20 rounded-input border-2 border-line bg-surface px-2 text-base"
+                      className="h-11 w-20 rounded-input border border-line bg-surface px-2 text-base"
                     />
                     {max ? (
                       <span className="text-ink-soft">/ {max}</span>
@@ -204,7 +204,7 @@ export function PaperList({
                         aria-label="Total marks"
                         value={r?.max ?? ""}
                         onChange={(e) => update(p.key, { max: e.target.value === "" ? undefined : Number(e.target.value) })}
-                        className="h-11 w-20 rounded-input border-2 border-line bg-surface px-2 text-base"
+                        className="h-11 w-20 rounded-input border border-line bg-surface px-2 text-base"
                       />
                     )}
                   </label>

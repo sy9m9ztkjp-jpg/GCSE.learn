@@ -1,0 +1,22 @@
+[
+  {
+    "id": "chem-res-1",
+    "front": "What is potable water?",
+    "back": "Water that is safe to drink."
+  },
+  {
+    "id": "chem-res-2",
+    "front": "Three ways to sterilise water",
+    "back": "Chlorine, ozone or ultraviolet light."
+  },
+  {
+    "id": "chem-res-3",
+    "front": "What is desalination?",
+    "back": "Removing salt from sea water, e.g. by distillation or reverse osmosis."
+  },
+  {
+    "id": "chem-res-4",
+    "front": "What is a life cycle assessment?",
+    "back": "An assessment of a product's environmental impact from raw materials to disposal."
+  }
+]

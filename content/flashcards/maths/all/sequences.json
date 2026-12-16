@@ -1,0 +1,17 @@
+[
+  {
+    "id": "m-seq-1",
+    "front": "nth term of a linear sequence",
+    "back": "(common difference) × n + (first term − difference)."
+  },
+  {
+    "id": "m-seq-2",
+    "front": "Quadratic sequence: n² coefficient",
+    "back": "Half the second difference."
+  },
+  {
+    "id": "m-seq-3",
+    "front": "Fibonacci-type sequence",
+    "back": "Each term is the sum of the two before it."
+  }
+]

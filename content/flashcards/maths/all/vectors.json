@@ -1,0 +1,17 @@
+[
+  {
+    "id": "m-vec-1",
+    "front": "Adding column vectors",
+    "back": "Add the top numbers and add the bottom numbers."
+  },
+  {
+    "id": "m-vec-2",
+    "front": "Parallel vectors",
+    "back": "One is a multiple of the other."
+  },
+  {
+    "id": "m-vec-3",
+    "front": "Vector from A to B",
+    "back": "AB = −a + b, if OA = a and OB = b."
+  }
+]

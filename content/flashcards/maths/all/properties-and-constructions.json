@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m-pc-1",
+    "front": "Interior angles of a polygon",
+    "back": "(n − 2) × 180°."
+  },
+  {
+    "id": "m-pc-2",
+    "front": "Exterior angles of any polygon",
+    "back": "Add up to 360°."
+  },
+  {
+    "id": "m-pc-3",
+    "front": "Alternate angles",
+    "back": "Equal (Z shape)."
+  },
+  {
+    "id": "m-pc-4",
+    "front": "Corresponding angles",
+    "back": "Equal (F shape)."
+  },
+  {
+    "id": "m-pc-5",
+    "front": "Co-interior angles",
+    "back": "Add up to 180° (C shape)."
+  },
+  {
+    "id": "m-pc-6",
+    "front": "Angle at the centre (circle theorem)",
+    "back": "Twice the angle at the circumference."
+  }
+]

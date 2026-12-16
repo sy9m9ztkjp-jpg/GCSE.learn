@@ -28,14 +28,14 @@ export function TableOfContents({ headings }: { headings: Heading[] }) {
   if (headings.length < 2) return null;
 
   const list = (
-    <ol className="flex flex-col border-l-2 border-hair">
+    <ol className="flex flex-col border-l border-hair">
       {headings.map((h) => (
         <li key={h.id}>
           <a
             href={`#${h.id}`}
             aria-current={active === h.id ? "location" : undefined}
             className={cn(
-              "-ml-0.5 block border-l-2 py-1.5 pl-4 text-sm transition-colors",
+              "-ml-0.5 block border-l py-1.5 pl-4 text-sm transition-colors",
               active === h.id ? "border-ink font-semibold text-ink" : "border-transparent text-ink-soft hover:text-ink",
             )}
           >
@@ -48,12 +48,12 @@ export function TableOfContents({ headings }: { headings: Heading[] }) {
 
   return (
     <>
-      <details className="rounded-card border-2 border-line bg-surface p-4 lg:hidden">
-        <summary className="cursor-pointer font-display font-bold">On this page</summary>
+      <details className="rounded-card border border-line bg-surface p-4 lg:hidden">
+        <summary className="cursor-pointer font-sans font-bold">On this page</summary>
         <div className="mt-3">{list}</div>
       </details>
       <nav aria-label="On this page" className="sticky top-10 hidden flex-col gap-3 lg:flex">
-        <p className="font-display text-sm font-bold">On this page</p>
+        <p className="font-sans text-sm font-bold">On this page</p>
         {list}
       </nav>
     </>

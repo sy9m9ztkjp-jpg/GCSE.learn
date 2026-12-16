@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bio-hom-1",
+    "front": "Define homeostasis.",
+    "back": "Regulating the internal conditions of a cell or organism to keep them at the best level for enzymes and cells."
+  },
+  {
+    "id": "bio-hom-2",
+    "front": "Order of a reflex arc",
+    "back": "Stimulus → receptor → sensory neurone → relay neurone → motor neurone → effector."
+  },
+  {
+    "id": "bio-hom-3",
+    "front": "What happens at a synapse?",
+    "back": "A chemical is released and diffuses across the gap to the next neurone."
+  },
+  {
+    "id": "bio-hom-4",
+    "front": "What does insulin do?",
+    "back": "Lowers blood glucose: glucose moves into cells, and the liver and muscles store it as glycogen."
+  },
+  {
+    "id": "bio-hom-5",
+    "front": "What does glucagon do?",
+    "back": "Raises blood glucose by causing glycogen to be converted back into glucose."
+  },
+  {
+    "id": "bio-hom-6",
+    "front": "Type 1 vs type 2 diabetes",
+    "back": "Type 1: the pancreas makes too little insulin. Type 2: body cells stop responding to insulin."
+  },
+  {
+    "id": "bio-hom-7",
+    "front": "What does adrenaline do?",
+    "back": "Increases heart rate and gets the body ready for 'fight or flight'. Made by the adrenal glands."
+  },
+  {
+    "id": "bio-hom-8",
+    "front": "Which hormone causes ovulation?",
+    "back": "LH (luteinising hormone)."
+  }
+]

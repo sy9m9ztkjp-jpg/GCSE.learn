@@ -1,0 +1,27 @@
+[
+  {
+    "id": "m-fdp-1",
+    "front": "Multiplier for a 15% increase",
+    "back": "1.15."
+  },
+  {
+    "id": "m-fdp-2",
+    "front": "Multiplier for a 15% decrease",
+    "back": "0.85."
+  },
+  {
+    "id": "m-fdp-3",
+    "front": "Reverse percentage method",
+    "back": "Divide the new value by the multiplier."
+  },
+  {
+    "id": "m-fdp-4",
+    "front": "Compound interest formula",
+    "back": "Amount = P × (1 + r/100)ⁿ."
+  },
+  {
+    "id": "m-fdp-5",
+    "front": "Dividing fractions",
+    "back": "Keep the first fraction, flip the second, then multiply."
+  }
+]

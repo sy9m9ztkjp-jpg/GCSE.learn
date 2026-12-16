@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chem-cc-1",
+    "front": "OIL RIG",
+    "back": "Oxidation Is Loss of electrons, Reduction Is Gain of electrons."
+  },
+  {
+    "id": "chem-cc-2",
+    "front": "Acid + metal →",
+    "back": "Salt + hydrogen."
+  },
+  {
+    "id": "chem-cc-3",
+    "front": "Acid + metal carbonate →",
+    "back": "Salt + water + carbon dioxide."
+  },
+  {
+    "id": "chem-cc-4",
+    "front": "Neutralisation ionic equation",
+    "back": "H⁺ + OH⁻ → H₂O."
+  },
+  {
+    "id": "chem-cc-5",
+    "front": "pH of acids, neutral and alkalis",
+    "back": "Below 7 acidic, 7 neutral, above 7 alkaline."
+  },
+  {
+    "id": "chem-cc-6",
+    "front": "In electrolysis, where do positive ions go?",
+    "back": "To the negative electrode (cathode)."
+  },
+  {
+    "id": "chem-cc-7",
+    "front": "Why is aluminium extracted by electrolysis?",
+    "back": "It is more reactive than carbon, so carbon can't reduce aluminium oxide."
+  },
+  {
+    "id": "chem-cc-8",
+    "front": "How are metals less reactive than carbon extracted?",
+    "back": "Reduction with carbon."
+  }
+]

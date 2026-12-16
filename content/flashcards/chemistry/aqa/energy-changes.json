@@ -1,0 +1,22 @@
+[
+  {
+    "id": "chem-en-1",
+    "front": "Exothermic reaction",
+    "back": "Transfers energy to the surroundings, so the temperature rises. E.g. combustion, neutralisation."
+  },
+  {
+    "id": "chem-en-2",
+    "front": "Endothermic reaction",
+    "back": "Takes in energy from the surroundings, so the temperature falls. E.g. thermal decomposition."
+  },
+  {
+    "id": "chem-en-3",
+    "front": "Activation energy",
+    "back": "The minimum energy particles need to react."
+  },
+  {
+    "id": "chem-en-4",
+    "front": "Bond breaking vs bond making (Higher)",
+    "back": "Breaking bonds takes in energy (endothermic). Making bonds releases energy (exothermic)."
+  }
+]

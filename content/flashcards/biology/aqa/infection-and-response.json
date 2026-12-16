@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bio-inf-1",
+    "front": "Four types of pathogen",
+    "back": "Bacteria, viruses, fungi and protists."
+  },
+  {
+    "id": "bio-inf-2",
+    "front": "Measles: pathogen and spread",
+    "back": "A virus, spread by droplets from sneezes and coughs."
+  },
+  {
+    "id": "bio-inf-3",
+    "front": "Malaria: pathogen and spread",
+    "back": "A protist, spread by mosquitoes."
+  },
+  {
+    "id": "bio-inf-4",
+    "front": "Rose black spot: pathogen",
+    "back": "A fungus. Spores spread in water and wind."
+  },
+  {
+    "id": "bio-inf-5",
+    "front": "Three ways white blood cells defend the body",
+    "back": "Phagocytosis, producing antibodies and producing antitoxins."
+  },
+  {
+    "id": "bio-inf-6",
+    "front": "How does a vaccine work?",
+    "back": "A dead or inactive pathogen triggers antibodies and memory cells, so the body responds quickly if infected later."
+  },
+  {
+    "id": "bio-inf-7",
+    "front": "Why can't antibiotics treat a cold?",
+    "back": "Colds are caused by viruses. Antibiotics only kill bacteria."
+  },
+  {
+    "id": "bio-inf-8",
+    "front": "What is a double-blind trial?",
+    "back": "Neither the patients nor the doctors know who gets the drug and who gets the placebo."
+  }
+]

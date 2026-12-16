@@ -1,0 +1,42 @@
+[
+  {
+    "id": "phy-f-1",
+    "front": "Scalar vs vector",
+    "back": "A scalar has size only (e.g. speed). A vector has size and direction (e.g. velocity, force)."
+  },
+  {
+    "id": "phy-f-2",
+    "front": "Weight",
+    "back": "W = mg."
+  },
+  {
+    "id": "phy-f-3",
+    "front": "Work done",
+    "back": "W = Fs."
+  },
+  {
+    "id": "phy-f-4",
+    "front": "Hooke's law",
+    "back": "F = ke."
+  },
+  {
+    "id": "phy-f-5",
+    "front": "Newton's second law",
+    "back": "F = ma."
+  },
+  {
+    "id": "phy-f-6",
+    "front": "Acceleration equation",
+    "back": "a = Δv ÷ t."
+  },
+  {
+    "id": "phy-f-7",
+    "front": "Stopping distance",
+    "back": "Thinking distance + braking distance."
+  },
+  {
+    "id": "phy-f-8",
+    "front": "Momentum (Higher)",
+    "back": "p = mv."
+  }
+]

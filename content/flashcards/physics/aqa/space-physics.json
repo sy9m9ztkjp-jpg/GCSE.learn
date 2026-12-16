@@ -1,0 +1,22 @@
+[
+  {
+    "id": "phy-sp-1",
+    "front": "Life cycle of a Sun-sized star",
+    "back": "Nebula → protostar → main sequence → red giant → white dwarf → black dwarf."
+  },
+  {
+    "id": "phy-sp-2",
+    "front": "Life cycle of a much bigger star",
+    "back": "… main sequence → red supergiant → supernova → neutron star or black hole."
+  },
+  {
+    "id": "phy-sp-3",
+    "front": "What keeps a star stable on the main sequence?",
+    "back": "The outward pressure from fusion balances the inward pull of gravity."
+  },
+  {
+    "id": "phy-sp-4",
+    "front": "What does red-shift show?",
+    "back": "Distant galaxies are moving away from us, so the universe is expanding, which supports the Big Bang theory."
+  }
+]

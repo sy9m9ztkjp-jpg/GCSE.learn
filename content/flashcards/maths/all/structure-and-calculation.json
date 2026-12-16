@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m-sc-1",
+    "front": "HCF using prime factors",
+    "back": "Multiply the primes both numbers share, using the lowest powers."
+  },
+  {
+    "id": "m-sc-2",
+    "front": "LCM using prime factors",
+    "back": "Multiply every prime that appears, using the highest powers."
+  },
+  {
+    "id": "m-sc-3",
+    "front": "Standard form",
+    "back": "A × 10ⁿ, where 1 ≤ A < 10."
+  },
+  {
+    "id": "m-sc-4",
+    "front": "Index law: aᵐ × aⁿ",
+    "back": "aᵐ⁺ⁿ."
+  },
+  {
+    "id": "m-sc-5",
+    "front": "Index law: (aᵐ)ⁿ",
+    "back": "aᵐⁿ."
+  },
+  {
+    "id": "m-sc-6",
+    "front": "a⁰ and a⁻ⁿ",
+    "back": "a⁰ = 1 and a⁻ⁿ = 1 ÷ aⁿ."
+  }
+]

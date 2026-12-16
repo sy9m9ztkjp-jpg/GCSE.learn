@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chem-org-1",
+    "front": "What is crude oil?",
+    "back": "A mixture of hydrocarbons, mostly alkanes, formed from ancient plankton."
+  },
+  {
+    "id": "chem-org-2",
+    "front": "General formula of alkanes",
+    "back": "CₙH₂ₙ₊₂."
+  },
+  {
+    "id": "chem-org-3",
+    "front": "First four alkanes",
+    "back": "Methane, ethane, propane, butane."
+  },
+  {
+    "id": "chem-org-4",
+    "front": "As hydrocarbon chains get longer…",
+    "back": "Boiling point and viscosity increase; flammability decreases."
+  },
+  {
+    "id": "chem-org-5",
+    "front": "What is cracking?",
+    "back": "Breaking long hydrocarbons into shorter, more useful ones and alkenes."
+  },
+  {
+    "id": "chem-org-6",
+    "front": "Test for alkenes",
+    "back": "They turn bromine water from orange to colourless."
+  }
+]

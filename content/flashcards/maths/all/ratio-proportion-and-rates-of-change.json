@@ -1,0 +1,27 @@
+[
+  {
+    "id": "m-rp-1",
+    "front": "Sharing in a ratio",
+    "back": "Add the parts, divide the total by that, then multiply by each part."
+  },
+  {
+    "id": "m-rp-2",
+    "front": "Direct proportion",
+    "back": "y = kx."
+  },
+  {
+    "id": "m-rp-3",
+    "front": "Inverse proportion",
+    "back": "y = k ÷ x."
+  },
+  {
+    "id": "m-rp-4",
+    "front": "Density",
+    "back": "Density = mass ÷ volume."
+  },
+  {
+    "id": "m-rp-5",
+    "front": "Pressure",
+    "back": "Pressure = force ÷ area."
+  }
+]

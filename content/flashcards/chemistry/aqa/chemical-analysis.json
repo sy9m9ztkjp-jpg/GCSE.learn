@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chem-ana-1",
+    "front": "Rf value",
+    "back": "Distance moved by the substance ÷ distance moved by the solvent."
+  },
+  {
+    "id": "chem-ana-2",
+    "front": "Test for hydrogen",
+    "back": "A lit splint gives a squeaky pop."
+  },
+  {
+    "id": "chem-ana-3",
+    "front": "Test for oxygen",
+    "back": "It relights a glowing splint."
+  },
+  {
+    "id": "chem-ana-4",
+    "front": "Test for carbon dioxide",
+    "back": "It turns limewater milky (cloudy)."
+  },
+  {
+    "id": "chem-ana-5",
+    "front": "Test for chlorine",
+    "back": "It bleaches damp litmus paper white."
+  },
+  {
+    "id": "chem-ana-6",
+    "front": "What is a formulation?",
+    "back": "A mixture designed as a useful product, e.g. paint or medicine."
+  }
+]

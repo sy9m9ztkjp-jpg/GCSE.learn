@@ -1,0 +1,27 @@
+[
+  {
+    "id": "m-st-1",
+    "front": "Mean",
+    "back": "Total of the values ÷ number of values."
+  },
+  {
+    "id": "m-st-2",
+    "front": "Median",
+    "back": "The middle value when the data is in order."
+  },
+  {
+    "id": "m-st-3",
+    "front": "Mode",
+    "back": "The most common value."
+  },
+  {
+    "id": "m-st-4",
+    "front": "Range",
+    "back": "Largest value − smallest value."
+  },
+  {
+    "id": "m-st-5",
+    "front": "Mean from a frequency table",
+    "back": "Σ(value × frequency) ÷ total frequency."
+  }
+]

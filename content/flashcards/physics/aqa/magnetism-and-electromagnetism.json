@@ -1,0 +1,27 @@
+[
+  {
+    "id": "phy-mag-1",
+    "front": "Direction of magnetic field lines",
+    "back": "From the north pole to the south pole."
+  },
+  {
+    "id": "phy-mag-2",
+    "front": "What is an induced magnet?",
+    "back": "A material that becomes magnetic when placed in a magnetic field."
+  },
+  {
+    "id": "phy-mag-3",
+    "front": "How do you make an electromagnet stronger?",
+    "back": "More turns on the coil, a bigger current, or an iron core."
+  },
+  {
+    "id": "phy-mag-4",
+    "front": "Force on a wire (motor effect)",
+    "back": "F = BIl."
+  },
+  {
+    "id": "phy-mag-5",
+    "front": "Fleming's left-hand rule",
+    "back": "First finger: field. Second finger: current. Thumb: motion (force)."
+  }
+]

@@ -27,7 +27,7 @@ export function ThemeSwitch() {
             aria-checked={on}
             onClick={() => setTheme(id)}
             className={cn(
-              "inline-flex h-11 items-center gap-2 rounded-full border-2 border-line px-4 text-sm font-semibold cursor-pointer",
+              "inline-flex h-11 items-center gap-2 rounded-full border border-line px-4 text-sm font-semibold cursor-pointer",
               on ? "bg-ink text-paper" : "bg-surface text-ink hover:bg-surface-2",
             )}
           >
@@ -53,14 +53,14 @@ export function FontSwitch() {
       role="switch"
       aria-checked={on}
       onClick={() => setPref(on ? "default" : "dyslexic")}
-      className="inline-flex h-11 items-center gap-3 rounded-full border-2 border-line bg-surface px-4 text-sm font-semibold cursor-pointer hover:bg-surface-2"
+      className="inline-flex h-11 items-center gap-3 rounded-full border border-line bg-surface px-4 text-sm font-semibold cursor-pointer hover:bg-surface-2"
     >
       <Type className="size-4" aria-hidden="true" />
       Dyslexia-friendly font
       <span
         aria-hidden="true"
         className={cn(
-          "relative h-6 w-10 rounded-full border-2 border-line transition-colors",
+          "relative h-6 w-10 rounded-full border border-line transition-colors",
           on ? "bg-rag-green" : "bg-surface-2",
         )}
       >

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bio-org-1",
+    "front": "What is an enzyme?",
+    "back": "A biological catalyst: a protein that speeds up reactions without being used up."
+  },
+  {
+    "id": "bio-org-2",
+    "front": "What does 'denatured' mean for an enzyme?",
+    "back": "The active site changes shape (e.g. at high temperature or extreme pH), so the substrate no longer fits."
+  },
+  {
+    "id": "bio-org-3",
+    "front": "What does amylase break down?",
+    "back": "Starch into sugars."
+  },
+  {
+    "id": "bio-org-4",
+    "front": "Two jobs of bile",
+    "back": "Neutralises stomach acid and emulsifies fats. It is made in the liver and stored in the gall bladder."
+  },
+  {
+    "id": "bio-org-5",
+    "front": "Why is the human circulatory system called 'double'?",
+    "back": "The heart pumps blood to the lungs, then back to the heart, then to the rest of the body."
+  },
+  {
+    "id": "bio-org-6",
+    "front": "Arteries, veins, capillaries: one feature each",
+    "back": "Arteries: thick, elastic, muscular walls. Veins: valves. Capillaries: walls one cell thick."
+  },
+  {
+    "id": "bio-org-7",
+    "front": "What is coronary heart disease?",
+    "back": "Fatty material builds up in the coronary arteries, narrowing them and reducing blood flow to the heart muscle."
+  },
+  {
+    "id": "bio-org-8",
+    "front": "What do xylem and phloem carry?",
+    "back": "Xylem: water and mineral ions from the roots. Phloem: dissolved sugars (translocation)."
+  },
+  {
+    "id": "bio-org-9",
+    "front": "Four factors that increase the rate of transpiration",
+    "back": "Higher temperature, lower humidity, more air flow, brighter light."
+  }
+]

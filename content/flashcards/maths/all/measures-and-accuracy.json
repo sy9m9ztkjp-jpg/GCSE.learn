@@ -1,0 +1,22 @@
+[
+  {
+    "id": "m-ma-1",
+    "front": "Bounds of 7.4 to 1 decimal place",
+    "back": "Lower bound 7.35, upper bound 7.45."
+  },
+  {
+    "id": "m-ma-2",
+    "front": "Upper bound of a ÷ b",
+    "back": "Upper bound of a ÷ lower bound of b."
+  },
+  {
+    "id": "m-ma-3",
+    "front": "1 m³ in cm³",
+    "back": "1 000 000 cm³."
+  },
+  {
+    "id": "m-ma-4",
+    "front": "Speed, distance, time",
+    "back": "Speed = distance ÷ time."
+  }
+]

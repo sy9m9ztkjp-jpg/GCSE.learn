@@ -1,0 +1,22 @@
+[
+  {
+    "id": "m-nvm-1",
+    "front": "Difference of two squares",
+    "back": "a² − b² = (a + b)(a − b)."
+  },
+  {
+    "id": "m-nvm-2",
+    "front": "Expression vs equation vs identity",
+    "back": "Expression: no equals sign. Equation: true for some values. Identity (≡): true for all values."
+  },
+  {
+    "id": "m-nvm-3",
+    "front": "To make x the subject…",
+    "back": "Do the inverse operations to both sides until x is on its own."
+  },
+  {
+    "id": "m-nvm-4",
+    "front": "Factorising x² + bx + c",
+    "back": "Find two numbers that multiply to c and add to b."
+  }
+]

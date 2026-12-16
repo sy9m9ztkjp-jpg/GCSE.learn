@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chem-bond-1",
+    "front": "Ionic bonding happens between…",
+    "back": "A metal and a non-metal. Electrons are transferred."
+  },
+  {
+    "id": "chem-bond-2",
+    "front": "Covalent bonding happens between…",
+    "back": "Non-metals. Pairs of electrons are shared."
+  },
+  {
+    "id": "chem-bond-3",
+    "front": "Describe metallic bonding.",
+    "back": "Positive metal ions in a sea of delocalised electrons."
+  },
+  {
+    "id": "chem-bond-4",
+    "front": "Why do ionic compounds have high melting points?",
+    "back": "Strong electrostatic forces between oppositely charged ions in a giant lattice need lots of energy to overcome."
+  },
+  {
+    "id": "chem-bond-5",
+    "front": "Why do simple molecules have low boiling points?",
+    "back": "The intermolecular forces are weak, so little energy is needed to separate the molecules."
+  },
+  {
+    "id": "chem-bond-6",
+    "front": "Why does graphite conduct electricity?",
+    "back": "Each carbon makes three bonds, leaving one delocalised electron free to move."
+  },
+  {
+    "id": "chem-bond-7",
+    "front": "Why are alloys harder than pure metals?",
+    "back": "Different-sized atoms distort the layers, so they can't slide over each other easily."
+  },
+  {
+    "id": "chem-bond-8",
+    "front": "Size range of nanoparticles",
+    "back": "1 to 100 nanometres."
+  }
+]

@@ -5,10 +5,15 @@ import Link from "next/link";
 import * as Tabs from "@radix-ui/react-tabs";
 import { ChevronRight, ExternalLink, FileText, Layers, ListChecks, TrendingUp, BookOpenCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/shell/page-header";
+import { StickerCluster } from "@/components/ui/stickers";
 import { Badge } from "@/components/ui/badge";
 import { EmptyState } from "@/components/ui/states";
 import { PaperList } from "@/components/practice/paper-list";
 import type { PaperEntry } from "@/lib/practice-types";
+import type { Deck, QuizResult } from "@/lib/study-types";
+import type { CardState } from "@/lib/srs";
+import { useStored } from "@/lib/use-stored";
+import { todayISO } from "@/lib/utils";
 import { SubjectIcon } from "@/lib/icons";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
@@ -37,6 +42,7 @@ export function SubjectHub({
   summaries,
   boardLinks,
   questionCount,
+  decks,
 }: {
   subject: Subject;
   noteKeys: string[];
@@ -44,6 +50,7 @@ export function SubjectHub({
   summaries: SubjectSummary[];
   boardLinks: Record<string, string>;
   questionCount: number;
+  decks: Deck[];
 }) {
   const hydrated = useHydrated();
   const [profile] = useProfile();
@@ -54,6 +61,11 @@ export function SubjectHub({
   const [picked, setPicked] = useState<BoardId | null>(null);
   const board = picked ?? (hydrated && myBoard && boards.includes(myBoard) ? myBoard : fallback);
   const spec = subject.boards[board]!;
+
+  const [cardStates] = useStored<Record<string, CardState>>("cards", {});
+  const [quizResults] = useStored<Record<string, QuizResult>>("quiz", {});
+  const boardDecks = decks.filter((d) => d.board === board || d.board === "all");
+  const today = todayISO();
 
   const [tab, setTab] = useState<TabId>("topics");
   useEffect(() => {
@@ -67,14 +79,22 @@ export function SubjectHub({
 
   return (
     <div style={subjectStyle(subject.id)} className="flex flex-col gap-8">
-      <header className="-mx-4 -mt-6 flex flex-col gap-5 border-b-2 border-line bg-subject px-4 pb-6 pt-6 text-on-subject sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border-2 lg:p-8 lg:shadow-press">
+      <header className="relative -mx-4 -mt-6 flex flex-col gap-6 overflow-hidden border-b border-line bg-subject px-4 pb-8 pt-6 text-on-subject sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border lg:p-10">
         <Breadcrumbs crumbs={[{ label: "Home", href: "/" }, { label: "Subjects", href: "/subjects" }, { label: subject.name }]} />
-        <div className="flex items-center gap-4">
-          <span className="grid size-14 shrink-0 place-items-center rounded-full border-2 border-line bg-surface text-ink">
-            <SubjectIcon name={subject.icon} className="size-7" />
-          </span>
-          <h1 className="text-2xl font-extrabold text-on-subject sm:text-4xl">{subject.name}</h1>
+        <div className="flex items-end gap-4">
+          <h1 className="text-[clamp(3rem,10vw,7.5rem)] lowercase text-on-subject">{subject.name}</h1>
+          <StickerCluster
+            className="hidden md:flex"
+            stickers={[
+              ["book", "white"],
+              ["star", "sun"],
+              ["pencil", "violet"],
+            ]}
+          />
         </div>
+        <span className="sr-only">
+          <SubjectIcon name={subject.icon} />
+        </span>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <div role="radiogroup" aria-label="Exam board" className="flex flex-wrap gap-2">
             {boards.map((b) => (
@@ -84,7 +104,7 @@ export function SubjectHub({
                 aria-checked={b === board}
                 onClick={() => setPicked(b)}
                 className={cn(
-                  "h-11 cursor-pointer rounded-full border-2 border-line px-4 text-sm font-semibold",
+                  "h-11 cursor-pointer rounded-full border border-line px-4 text-sm font-semibold",
                   b === board ? "bg-ink text-paper" : "bg-surface/70 text-ink hover:bg-surface",
                 )}
               >
@@ -114,13 +134,13 @@ export function SubjectHub({
       <Tabs.Root value={tab} onValueChange={changeTab} className="flex flex-col gap-6">
         <Tabs.List
           aria-label={`${subject.name} sections`}
-          className="-mx-4 flex gap-1 overflow-x-auto border-b-2 border-hair px-4 sm:mx-0 sm:px-0"
+          className="-mx-4 flex gap-1 overflow-x-auto border-b border-hair px-4 sm:mx-0 sm:px-0"
         >
           {TABS.map(({ id, label, icon: Icon }) => (
             <Tabs.Trigger
               key={id}
               value={id}
-              className="-mb-0.5 inline-flex h-12 shrink-0 cursor-pointer items-center gap-2 border-b-[3px] border-transparent px-3 font-display font-semibold text-ink-soft hover:text-ink data-[state=active]:border-ink data-[state=active]:text-ink"
+              className="-mb-0.5 inline-flex h-12 shrink-0 cursor-pointer items-center gap-2 border-b-[3px] border-transparent px-3 font-sans font-semibold text-ink-soft hover:text-ink data-[state=active]:border-ink data-[state=active]:text-ink"
             >
               <Icon className="size-4" aria-hidden="true" />
               {label}
@@ -149,11 +169,11 @@ export function SubjectHub({
                 <h2 id={`p-${paper.id}`} className="text-lg font-bold">
                   {paper.name}
                 </h2>
-                <ol className="overflow-hidden rounded-card border-2 border-line bg-surface shadow-press-sm">
+                <ol className="overflow-hidden rounded-card border border-line bg-surface shadow-press-sm">
                   {paper.topics.map((t) => {
                     const hasNotes = noteKeys.includes(`${subject.id}/${board}/${t.id}`);
                     return (
-                      <li key={t.id} className="border-t-2 border-hair first:border-t-0">
+                      <li key={t.id} className="border-t border-hair first:border-t-0">
                         <Link
                           href={`/subjects/${subject.id}/${board}/${t.id}`}
                           className="flex min-h-16 items-center gap-4 px-4 py-3 transition-colors hover:bg-surface-2 focus-visible:-outline-offset-4 sm:px-5"
@@ -162,7 +182,7 @@ export function SubjectHub({
                             <span className="w-10 shrink-0 text-sm font-semibold text-ink-soft">{t.specRef}</span>
                           )}
                           <span className="flex min-w-0 flex-1 flex-col">
-                            <span className="font-display font-bold">{t.title}</span>
+                            <span className="font-sans font-bold">{t.title}</span>
                             {t.subtopics && <span className="text-sm text-ink-soft">{t.subtopics.length} parts</span>}
                           </span>
                           {hasNotes && <Badge tone="subject">Notes</Badge>}
@@ -181,7 +201,7 @@ export function SubjectHub({
           {questionCount > 0 && (
             <Link
               href={`/practice?subject=${subject.id}`}
-              className="flex items-center justify-between gap-4 rounded-card border-2 border-line bg-surface-2 px-5 py-4 font-display font-bold hover:bg-surface"
+              className="flex items-center justify-between gap-4 rounded-card border border-line bg-surface-2 px-5 py-4 font-sans font-bold hover:bg-surface"
             >
               <span>
                 Practise {questionCount} exam-style {subject.name} questions
@@ -193,10 +213,67 @@ export function SubjectHub({
           <PaperList papers={papers} subjects={summaries} boardLinks={boardLinks} lockSubject={subject.id} />
         </Tabs.Content>
 
+        <Tabs.Content value="flashcards" className="focus-visible:outline-none">
+          {boardDecks.length === 0 ? (
+            <EmptyState icon={<Layers />} title="Flashcards coming soon" body={`Decks for ${subject.name} are being written.`} />
+          ) : (
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {boardDecks.map((d) => {
+                const dueN = hydrated ? d.cards.filter((c) => cardStates[c.id] && cardStates[c.id].due <= today).length : 0;
+                const seenN = hydrated ? d.cards.filter((c) => cardStates[c.id]).length : 0;
+                return (
+                  <li key={d.key}>
+                    <Link
+                      href={`/review?deck=${encodeURIComponent(d.key)}`}
+                      className="flex h-full items-center justify-between gap-4 rounded-card border border-line bg-surface px-5 py-4 hover:bg-surface-2"
+                    >
+                      <span className="flex flex-col">
+                        <span className="font-bold">{d.topicTitle}</span>
+                        <span className="text-sm text-ink-soft">
+                          {d.cards.length} cards · {seenN ? `${seenN} started` : "not started"}
+                        </span>
+                      </span>
+                      {dueN > 0 ? <Badge tone="amber">{dueN} due</Badge> : <ChevronRight className="size-5 shrink-0" aria-hidden="true" />}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </Tabs.Content>
+
+        <Tabs.Content value="quizzes" className="focus-visible:outline-none">
+          {boardDecks.filter((d) => d.cards.length >= 4).length === 0 ? (
+            <EmptyState icon={<ListChecks />} title="Quizzes coming soon" body={`Quizzes for ${subject.name} are being written.`} />
+          ) : (
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {boardDecks
+                .filter((d) => d.cards.length >= 4)
+                .map((d) => {
+                  const r = hydrated ? quizResults[d.key] : undefined;
+                  return (
+                    <li key={d.key}>
+                      <Link
+                        href={`/quiz?deck=${encodeURIComponent(d.key)}`}
+                        className="flex h-full items-center justify-between gap-4 rounded-card border border-line bg-surface px-5 py-4 hover:bg-surface-2"
+                      >
+                        <span className="flex flex-col">
+                          <span className="font-bold">{d.topicTitle}</span>
+                          <span className="text-sm text-ink-soft">
+                            {Math.min(10, d.cards.length)} questions{r ? ` · best ${r.best}/${r.total}` : ""}
+                          </span>
+                        </span>
+                        <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
+                      </Link>
+                    </li>
+                  );
+                })}
+            </ul>
+          )}
+        </Tabs.Content>
+
         {(
           [
-            ["flashcards", Layers, "Flashcard decks", "A deck for every topic, scheduled so you review cards just before you'd forget them."],
-            ["quizzes", ListChecks, "Topic quizzes", "Quick multiple-choice quizzes with an explanation for every answer."],
             ["progress", TrendingUp, "Your progress", "Rate each topic red, amber or green and see your weakest topics first."],
           ] as const
         ).map(([id, Icon, title, body]) => (

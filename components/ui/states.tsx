@@ -23,7 +23,7 @@ export function EmptyState({
   return (
     <div
       className={cn(
-        "flex flex-col items-center gap-3 rounded-card border-2 border-dashed border-hair px-6 py-10 text-center",
+        "flex flex-col items-center gap-3 rounded-card border border-dashed border-hair px-6 py-10 text-center",
         className,
       )}
     >
@@ -38,7 +38,7 @@ export function EmptyState({
 /** Errors say what went wrong and how to fix it. No apologies, no vagueness. */
 export function ErrorState({ title, body, action }: { title: string; body: string; action?: React.ReactNode }) {
   return (
-    <div role="alert" className="flex flex-col items-start gap-3 rounded-card border-2 border-rag-red bg-surface p-6">
+    <div role="alert" className="flex flex-col items-start gap-3 rounded-card border border-rag-red bg-surface p-6">
       <h3 className="text-lg font-bold">{title}</h3>
       <p className="text-ink-soft">{body}</p>
       {action}

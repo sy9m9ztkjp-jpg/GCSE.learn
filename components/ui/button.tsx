@@ -4,23 +4,23 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 /**
- * The "pressed" button: a 2px outline sitting on a 4px offset shadow that
- * collapses to 0 when pressed, so taps feel physical. Minimum 44px tall
- * (UI/UX Pro Max, Touch & Interaction).
+ * Slush buttons: fully round pills with a 1px black outline and no shadow.
+ * The filled CTA is black (never blue); violet is the secondary CTA. A small
+ * scale on press gives feedback. Minimum 44px tall (UI/UX Pro Max).
  */
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-display font-semibold select-none " +
-    "border-2 border-line transition-[transform,box-shadow,background-color] duration-150 ease-out " +
-    "shadow-press active:translate-y-1 active:shadow-none " +
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-sans font-bold tracking-[0.03em] select-none " +
+    "border border-line transition-[transform,background-color,color] duration-150 ease-out active:scale-[0.97] " +
     "disabled:cursor-not-allowed disabled:opacity-50 disabled:shadow-none disabled:active:translate-y-0 [&_svg]:size-5 [&_svg]:shrink-0 cursor-pointer",
   {
     variants: {
       variant: {
-        primary: "bg-primary text-primary-ink hover:brightness-110",
+        primary: "bg-primary text-primary-ink hover:bg-primary/85",
         secondary: "bg-surface text-ink hover:bg-surface-2",
+        violet: "bg-violet text-violet-ink hover:bg-violet/90",
         subject: "bg-subject text-on-subject hover:brightness-105",
         volt: "bg-volt text-volt-ink hover:brightness-105",
-        ghost: "border-transparent shadow-none bg-transparent text-ink hover:bg-surface-2 active:translate-y-0",
+        ghost: "border-transparent bg-transparent text-ink hover:bg-surface-2 active:scale-100",
       },
       size: {
         sm: "h-11 px-4 text-sm rounded-full",

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "m-pr-1",
+    "front": "P(not A)",
+    "back": "1 − P(A)."
+  },
+  {
+    "id": "m-pr-2",
+    "front": "Independent events: P(A and B)",
+    "back": "P(A) × P(B)."
+  },
+  {
+    "id": "m-pr-3",
+    "front": "Mutually exclusive: P(A or B)",
+    "back": "P(A) + P(B)."
+  },
+  {
+    "id": "m-pr-4",
+    "front": "Expected frequency",
+    "back": "Probability × number of trials."
+  },
+  {
+    "id": "m-pr-5",
+    "front": "Relative frequency",
+    "back": "Number of times it happened ÷ number of trials."
+  }
+]

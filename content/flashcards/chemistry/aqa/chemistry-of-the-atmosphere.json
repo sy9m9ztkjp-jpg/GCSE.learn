@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chem-atm-1",
+    "front": "Composition of today's atmosphere",
+    "back": "About 80% nitrogen, 20% oxygen, small amounts of other gases such as carbon dioxide."
+  },
+  {
+    "id": "chem-atm-2",
+    "front": "Where did the early atmosphere come from?",
+    "back": "Volcanoes. It was mostly carbon dioxide."
+  },
+  {
+    "id": "chem-atm-3",
+    "front": "Where did atmospheric oxygen come from?",
+    "back": "Photosynthesis by algae and plants."
+  },
+  {
+    "id": "chem-atm-4",
+    "front": "Three greenhouse gases",
+    "back": "Carbon dioxide, methane and water vapour."
+  },
+  {
+    "id": "chem-atm-5",
+    "front": "Why is carbon monoxide dangerous?",
+    "back": "It is toxic: it stops blood carrying oxygen."
+  },
+  {
+    "id": "chem-atm-6",
+    "front": "Effect of sulfur dioxide and nitrogen oxides",
+    "back": "Acid rain and breathing problems."
+  }
+]

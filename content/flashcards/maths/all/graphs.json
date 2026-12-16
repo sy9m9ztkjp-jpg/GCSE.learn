@@ -1,0 +1,27 @@
+[
+  {
+    "id": "m-gr-1",
+    "front": "Equation of a straight line",
+    "back": "y = mx + c: m is the gradient, c is the y-intercept."
+  },
+  {
+    "id": "m-gr-2",
+    "front": "Gradient between two points",
+    "back": "Change in y ÷ change in x."
+  },
+  {
+    "id": "m-gr-3",
+    "front": "Parallel lines",
+    "back": "Have the same gradient."
+  },
+  {
+    "id": "m-gr-4",
+    "front": "Perpendicular gradients (Higher)",
+    "back": "Multiply to −1."
+  },
+  {
+    "id": "m-gr-5",
+    "front": "Shape of y = x²",
+    "back": "A U-shaped parabola, symmetrical about the y-axis."
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "phy-el-1",
+    "front": "Charge, current and time",
+    "back": "Q = It."
+  },
+  {
+    "id": "phy-el-2",
+    "front": "Potential difference, current and resistance",
+    "back": "V = IR."
+  },
+  {
+    "id": "phy-el-3",
+    "front": "Two power equations",
+    "back": "P = IV and P = I²R."
+  },
+  {
+    "id": "phy-el-4",
+    "front": "Energy transferred by an appliance",
+    "back": "E = Pt, or E = QV."
+  },
+  {
+    "id": "phy-el-5",
+    "front": "Series circuit rules",
+    "back": "Same current everywhere; potential difference is shared; total resistance is the sum."
+  },
+  {
+    "id": "phy-el-6",
+    "front": "Parallel circuit rules",
+    "back": "Same potential difference across each branch; the current splits."
+  },
+  {
+    "id": "phy-el-7",
+    "front": "How does a thermistor's resistance change?",
+    "back": "It decreases as temperature increases."
+  },
+  {
+    "id": "phy-el-8",
+    "front": "UK mains supply",
+    "back": "230 V, 50 Hz alternating current."
+  },
+  {
+    "id": "phy-el-9",
+    "front": "Wire colours in a plug",
+    "back": "Live: brown. Neutral: blue. Earth: green and yellow."
+  }
+]

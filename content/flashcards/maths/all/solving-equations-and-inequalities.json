@@ -1,0 +1,22 @@
+[
+  {
+    "id": "m-sei-1",
+    "front": "Quadratic formula",
+    "back": "x = (−b ± √(b² − 4ac)) ÷ 2a."
+  },
+  {
+    "id": "m-sei-2",
+    "front": "Discriminant b² − 4ac",
+    "back": "Positive: two roots. Zero: one root. Negative: no real roots."
+  },
+  {
+    "id": "m-sei-3",
+    "front": "Inequalities: when do you flip the sign?",
+    "back": "When you multiply or divide both sides by a negative number."
+  },
+  {
+    "id": "m-sei-4",
+    "front": "Open vs filled circle on a number line",
+    "back": "Open: < or >. Filled: ≤ or ≥."
+  }
+]

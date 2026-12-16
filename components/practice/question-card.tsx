@@ -39,8 +39,8 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
   const scoreTone = !saved ? undefined : pct >= 0.8 ? "green" : pct >= 0.5 ? "amber" : "red";
 
   return (
-    <article aria-labelledby={`q-${q.id}`} className="rounded-card border-2 border-line bg-surface shadow-press-sm">
-      <header className="flex flex-wrap items-center gap-2 border-b-2 border-hair px-5 py-3">
+    <article aria-labelledby={`q-${q.id}`} className="rounded-card border border-line bg-surface shadow-press-sm">
+      <header className="flex flex-wrap items-center gap-2 border-b border-hair px-5 py-3">
         <h3 id={`q-${q.id}`} className="mr-auto text-base font-bold">
           Question {number}
           {showTopic && <span className="font-normal text-ink-soft"> · {q.topicTitle}</span>}
@@ -61,13 +61,13 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
       <div className="flex flex-col gap-5 px-5 py-5">
         {q.parts.map((p, i) => (
           <div key={i} className="flex gap-3">
-            {p.label && <span className="font-display font-bold">({p.label})</span>}
+            {p.label && <span className="font-sans font-bold">({p.label})</span>}
             <div className="flex flex-1 flex-col gap-3">
               <p className="text-base">{p.text}</p>
               {/* Dotted answer lines, as on a real paper. Decorative only. */}
-              <div aria-hidden="true" className="h-6 border-b-2 border-dotted border-hair" />
+              <div aria-hidden="true" className="h-6 border-b border-dotted border-hair" />
             </div>
-            <span className="shrink-0 self-end font-display font-bold" aria-label={`${p.marks} marks`}>
+            <span className="shrink-0 self-end font-sans font-bold" aria-label={`${p.marks} marks`}>
               [{p.marks}]
             </span>
           </div>
@@ -75,7 +75,7 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
         <p className="text-right text-sm font-semibold text-ink-soft">Total: {max} marks</p>
       </div>
 
-      <div className="border-t-2 border-hair px-5 py-4">
+      <div className="border-t border-hair px-5 py-4">
         {!open ? (
           <Button variant="secondary" size="sm" onClick={() => setOpen(true)}>
             Show mark scheme
@@ -86,7 +86,7 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
               <div key={i} className="flex flex-col gap-2">
                 <p>
                   <span className="font-semibold">{p.label ? `(${p.label}) ` : ""}Answer: </span>
-                  <span className="font-display font-bold">{p.answer}</span>
+                  <span className="font-sans font-bold">{p.answer}</span>
                 </p>
                 <fieldset className="flex flex-col gap-2">
                   <legend className="mb-2 text-sm text-ink-soft">Tick each mark you earned.</legend>
@@ -97,7 +97,7 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
                       <label
                         key={k}
                         className={cn(
-                          "flex min-h-11 cursor-pointer items-start gap-3 rounded-input border-2 px-3 py-2",
+                          "flex min-h-11 cursor-pointer items-start gap-3 rounded-input border px-3 py-2",
                           "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring",
                           on ? "border-line bg-surface-2" : "border-hair",
                         )}
@@ -106,7 +106,7 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
                         <span
                           aria-hidden="true"
                           className={cn(
-                            "mt-0.5 grid size-6 shrink-0 place-items-center rounded-md border-2 border-line",
+                            "mt-0.5 grid size-6 shrink-0 place-items-center rounded-md border border-line",
                             on ? "bg-rag-green text-on-subject" : "bg-surface",
                           )}
                         >

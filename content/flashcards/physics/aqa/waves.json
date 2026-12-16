@@ -1,0 +1,32 @@
+[
+  {
+    "id": "phy-w-1",
+    "front": "Transverse vs longitudinal",
+    "back": "Transverse: vibrations at right angles to travel (light). Longitudinal: parallel to travel (sound)."
+  },
+  {
+    "id": "phy-w-2",
+    "front": "Wave speed equation",
+    "back": "v = fλ."
+  },
+  {
+    "id": "phy-w-3",
+    "front": "EM spectrum, long to short wavelength",
+    "back": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma."
+  },
+  {
+    "id": "phy-w-4",
+    "front": "A use of microwaves",
+    "back": "Satellite communications or cooking."
+  },
+  {
+    "id": "phy-w-5",
+    "front": "A use of infrared",
+    "back": "Heaters, cooking, infrared cameras."
+  },
+  {
+    "id": "phy-w-6",
+    "front": "Danger of ultraviolet",
+    "back": "Skin ages prematurely and the risk of skin cancer increases."
+  }
+]

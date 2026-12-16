@@ -23,11 +23,11 @@ export function SubjectGrid({ subjects }: { subjects: SubjectSummary[] }) {
       <li key={s.id} style={subjectStyle(s.id)}>
         <Link href={`/subjects/${s.id}`} className="block h-full rounded-card">
           <Card interactive className="flex h-full items-center gap-4">
-            <span className="grid size-12 shrink-0 place-items-center rounded-full border-2 border-line bg-subject text-on-subject">
+            <span className="grid size-12 shrink-0 place-items-center rounded-full border border-line bg-subject text-on-subject">
               <SubjectIcon name={s.icon} className="size-6" />
             </span>
             <span className="flex min-w-0 flex-col gap-1">
-              <span className="font-display text-base font-bold">{s.name}</span>
+              <span className="font-sans text-base font-bold">{s.name}</span>
               {board ? (
                 <Badge className="self-start">{BOARDS[board].short}</Badge>
               ) : (

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "phy-en-1",
+    "front": "Kinetic energy",
+    "back": "Eₖ = ½mv²."
+  },
+  {
+    "id": "phy-en-2",
+    "front": "Gravitational potential energy",
+    "back": "Eₚ = mgh."
+  },
+  {
+    "id": "phy-en-3",
+    "front": "Elastic potential energy",
+    "back": "Eₑ = ½ke²."
+  },
+  {
+    "id": "phy-en-4",
+    "front": "Specific heat capacity equation",
+    "back": "ΔE = mcΔθ."
+  },
+  {
+    "id": "phy-en-5",
+    "front": "Power",
+    "back": "P = E ÷ t, or P = W ÷ t. Measured in watts."
+  },
+  {
+    "id": "phy-en-6",
+    "front": "Efficiency",
+    "back": "Useful output energy ÷ total input energy."
+  },
+  {
+    "id": "phy-en-7",
+    "front": "Three renewable energy resources",
+    "back": "E.g. solar, wind, hydroelectric (also tidal, wave, geothermal, bio-fuel)."
+  }
+]

@@ -7,10 +7,13 @@ import { Breadcrumbs } from "@/components/shell/page-header";
 import { TableOfContents } from "@/components/notes/toc";
 import { mdxComponents } from "@/components/notes/mdx-components";
 import { Badge } from "@/components/ui/badge";
+import { StickerCluster } from "@/components/ui/stickers";
 import { EmptyState } from "@/components/ui/states";
 import { getSubject, getSubjects } from "@/lib/content";
 import { getNote } from "@/lib/notes";
 import { getTopicQuestions } from "@/lib/practice";
+import { getTopicDeck } from "@/lib/study";
+import { Button } from "@/components/ui/button";
 import { QuestionCard } from "@/components/practice/question-card";
 import { BOARDS, type BoardId } from "@/lib/types";
 import { subjectStyle } from "@/lib/utils";
@@ -50,10 +53,11 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const note = getNote(subject.id, board, topic.id);
   const base = `/subjects/${subject.id}/${board}`;
   const questions = getTopicQuestions(subject.id, board, topic.id);
+  const deck = getTopicDeck(subject.id, board, topic.id);
 
   return (
     <div style={subjectStyle(subject.id)} className="flex flex-col gap-8">
-      <header className="-mx-4 -mt-6 flex flex-col gap-4 border-b-2 border-line bg-subject px-4 py-6 text-on-subject sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border-2 lg:p-8 lg:shadow-press">
+      <header className="-mx-4 -mt-6 flex flex-col gap-5 border-b border-line bg-subject px-4 py-8 text-on-subject sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border lg:p-10">
         <Breadcrumbs
           crumbs={[
             { label: "Subjects", href: "/subjects" },
@@ -61,7 +65,10 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             { label: topic.title },
           ]}
         />
-        <h1 className="text-2xl font-extrabold text-on-subject sm:text-4xl">{topic.title}</h1>
+        <div className="flex items-end gap-4">
+          <h1 className="text-[clamp(2.5rem,8vw,6rem)] lowercase text-on-subject">{topic.title}</h1>
+          <StickerCluster className="hidden md:flex" stickers={[["bulb", "sun"], ["check", "white"], ["bolt", "violet"]]} />
+        </div>
         {note?.summary && <p className="max-w-2xl text-base">{note.summary}</p>}
         <div className="flex flex-wrap gap-2">
           <Badge className="bg-surface">{BOARDS[board].short}</Badge>
@@ -81,7 +88,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         </div>
       ) : (
         <section aria-labelledby="todo" className="flex max-w-[68ch] flex-col gap-5">
-          <div className="flex items-start gap-3 rounded-card border-2 border-dashed border-line bg-surface-2 p-5">
+          <div className="flex items-start gap-3 rounded-card border border-dashed border-line bg-surface-2 p-5">
             <PenLine className="mt-0.5 size-6 shrink-0" aria-hidden="true" />
             <div>
               <h2 id="todo" className="text-lg font-bold">Notes for this topic are being written</h2>
@@ -93,7 +100,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
           {topic.subtopics && (
             <ul className="flex flex-col gap-2">
               {topic.subtopics.map((s) => (
-                <li key={s.id} className="rounded-card border-2 border-line bg-surface px-4 py-3 font-semibold">
+                <li key={s.id} className="rounded-card border border-line bg-surface px-4 py-3 font-semibold">
                   {s.title}
                 </li>
               ))}
@@ -107,11 +114,33 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         </section>
       )}
 
-      <section aria-labelledby="practise" className="flex flex-col gap-4 border-t-2 border-hair pt-8">
+      <section aria-labelledby="practise" className="flex flex-col gap-4 border-t border-hair pt-8">
         <h2 id="practise" className="text-xl font-bold">Practise this topic</h2>
         <div className="grid gap-4 md:grid-cols-3">
-          <EmptyState icon={<Layers />} title="Flashcards" body="A deck for this topic is coming in the next update." />
-          <EmptyState icon={<ListChecks />} title="Quiz" body="Ten quick questions with explanations, coming soon." />
+          {deck ? (
+            <div className="flex flex-col items-start gap-3 rounded-card border border-line bg-band-lavender p-5">
+              <Layers className="size-8" aria-hidden="true" />
+              <h3 className="text-lg">Flashcards</h3>
+              <p className="text-ink-soft">{deck.cards.length} cards, scheduled with spaced repetition.</p>
+              <Button asChild size="sm">
+                <Link href={`/review?deck=${encodeURIComponent(deck.key)}`}>Study the deck</Link>
+              </Button>
+            </div>
+          ) : (
+            <EmptyState icon={<Layers />} title="Flashcards" body="A deck for this topic is being written." />
+          )}
+          {deck && deck.cards.length >= 4 ? (
+            <div className="flex flex-col items-start gap-3 rounded-card border border-line bg-volt p-5 text-volt-ink">
+              <ListChecks className="size-8" aria-hidden="true" />
+              <h3 className="text-lg text-volt-ink">Quick quiz</h3>
+              <p>{Math.min(10, deck.cards.length)} multiple-choice questions with instant feedback.</p>
+              <Button asChild size="sm">
+                <Link href={`/quiz?deck=${encodeURIComponent(deck.key)}`}>Start the quiz</Link>
+              </Button>
+            </div>
+          ) : (
+            <EmptyState icon={<ListChecks />} title="Quiz" body="A quiz for this topic is being written." />
+          )}
           <EmptyState icon={<FileText />} title="Past papers" body="Full papers for your board are in Practice." />
         </div>
         {questions.length > 0 && (

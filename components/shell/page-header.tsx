@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { StickerCluster, type StickerKind } from "@/components/ui/stickers";
 
 export interface Crumb {
   label: string;
@@ -36,18 +37,28 @@ export function PageHeader({
   crumbs = [],
   description,
   action,
+  stickers = [
+    ["star", "sun"],
+    ["bolt", "blue"],
+    ["check", "lavender"],
+  ],
 }: {
   title: string;
   crumbs?: Crumb[];
   description?: string;
   action?: React.ReactNode;
+  /** Slush pairs every display headline with a sticker cluster. */
+  stickers?: [StickerKind, "blue" | "mint" | "lavender" | "ember" | "sun" | "violet" | "white"][];
 }) {
   return (
     <div className="mb-8 flex flex-col gap-3">
       {crumbs.length > 0 && <Breadcrumbs crumbs={crumbs} />}
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="flex flex-col gap-2">
-          <h1 className="text-2xl font-extrabold sm:text-3xl">{title}</h1>
+        <div className="flex flex-col gap-3">
+          <div className="flex items-start gap-3">
+            <h1 className="text-[clamp(2.75rem,8vw,5.5rem)] lowercase">{title}</h1>
+            <StickerCluster stickers={stickers} className="hidden sm:flex" />
+          </div>
           {description && <p className="max-w-2xl text-ink-soft">{description}</p>}
         </div>
         {action}

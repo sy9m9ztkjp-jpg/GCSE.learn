@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bio-cb-1",
+    "front": "What happens in the mitochondria?",
+    "back": "Aerobic respiration, which releases energy for the cell."
+  },
+  {
+    "id": "bio-cb-2",
+    "front": "What do ribosomes do?",
+    "back": "Make proteins (protein synthesis)."
+  },
+  {
+    "id": "bio-cb-3",
+    "front": "Which three parts do plant cells have that animal cells don't?",
+    "back": "Chloroplasts, a permanent vacuole and a cellulose cell wall."
+  },
+  {
+    "id": "bio-cb-4",
+    "front": "How is DNA stored in a prokaryotic (bacterial) cell?",
+    "back": "As a single loop in the cytoplasm, plus small rings called plasmids. There is no nucleus."
+  },
+  {
+    "id": "bio-cb-5",
+    "front": "Magnification formula",
+    "back": "Magnification = image size ÷ real size."
+  },
+  {
+    "id": "bio-cb-6",
+    "front": "Define osmosis.",
+    "back": "The diffusion of water from a dilute solution to a more concentrated solution through a partially permeable membrane."
+  },
+  {
+    "id": "bio-cb-7",
+    "front": "Define active transport.",
+    "back": "Moving substances from a lower to a higher concentration (against the gradient), using energy from respiration."
+  },
+  {
+    "id": "bio-cb-8",
+    "front": "What is a stem cell?",
+    "back": "An undifferentiated cell that can divide and become many other types of cell."
+  },
+  {
+    "id": "bio-cb-9",
+    "front": "What happens in mitosis?",
+    "back": "One set of chromosomes is pulled to each end of the cell and the nucleus divides, making two identical cells."
+  }
+]

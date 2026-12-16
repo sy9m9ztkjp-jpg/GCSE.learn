@@ -1,0 +1,47 @@
+[
+  {
+    "id": "chem-as-1",
+    "front": "Atomic number",
+    "back": "The number of protons in an atom."
+  },
+  {
+    "id": "chem-as-2",
+    "front": "Mass number",
+    "back": "The number of protons plus neutrons."
+  },
+  {
+    "id": "chem-as-3",
+    "front": "What are isotopes?",
+    "back": "Atoms of the same element with different numbers of neutrons."
+  },
+  {
+    "id": "chem-as-4",
+    "front": "Relative charge of a proton, neutron and electron",
+    "back": "+1, 0, −1."
+  },
+  {
+    "id": "chem-as-5",
+    "front": "Electronic structure of sodium",
+    "back": "2,8,1."
+  },
+  {
+    "id": "chem-as-6",
+    "front": "Why do group 1 metals get more reactive down the group?",
+    "back": "The outer electron is further from the nucleus, so it is lost more easily."
+  },
+  {
+    "id": "chem-as-7",
+    "front": "Why do halogens get less reactive down group 7?",
+    "back": "The outer shell is further from the nucleus, so it is harder to gain an electron."
+  },
+  {
+    "id": "chem-as-8",
+    "front": "Why are noble gases unreactive?",
+    "back": "They have full outer shells."
+  },
+  {
+    "id": "chem-as-9",
+    "front": "What did the alpha scattering experiment show?",
+    "back": "Most of the mass of an atom is in a small, positive nucleus."
+  }
+]

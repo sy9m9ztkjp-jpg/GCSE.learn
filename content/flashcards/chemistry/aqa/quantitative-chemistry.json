@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chem-quant-1",
+    "front": "Law of conservation of mass",
+    "back": "No atoms are lost or made, so the total mass of products equals the total mass of reactants."
+  },
+  {
+    "id": "chem-quant-2",
+    "front": "What is Mr?",
+    "back": "Relative formula mass: the sum of the relative atomic masses of all the atoms in the formula."
+  },
+  {
+    "id": "chem-quant-3",
+    "front": "Moles formula (Higher)",
+    "back": "Moles = mass ÷ Mr."
+  },
+  {
+    "id": "chem-quant-4",
+    "front": "Avogadro constant",
+    "back": "6.02 × 10²³ particles in one mole."
+  },
+  {
+    "id": "chem-quant-5",
+    "front": "Concentration in g/dm³",
+    "back": "Mass of solute ÷ volume of solution in dm³."
+  },
+  {
+    "id": "chem-quant-6",
+    "front": "What is the limiting reactant?",
+    "back": "The reactant that is used up first, which limits the amount of product."
+  }
+]

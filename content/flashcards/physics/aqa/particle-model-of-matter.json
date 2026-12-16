@@ -1,0 +1,22 @@
+[
+  {
+    "id": "phy-pm-1",
+    "front": "Density",
+    "back": "ρ = m ÷ V."
+  },
+  {
+    "id": "phy-pm-2",
+    "front": "Specific latent heat",
+    "back": "E = mL. The energy to change the state of 1 kg with no change in temperature."
+  },
+  {
+    "id": "phy-pm-3",
+    "front": "What is internal energy?",
+    "back": "The total kinetic and potential energy of all the particles in a system."
+  },
+  {
+    "id": "phy-pm-4",
+    "front": "Why does gas pressure rise when heated in a fixed volume?",
+    "back": "Particles move faster, so they hit the walls more often and harder."
+  }
+]

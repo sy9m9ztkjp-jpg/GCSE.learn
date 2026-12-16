@@ -54,7 +54,7 @@ export function QuestionBank({ questions, subjects }: { questions: BankQuestion[
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="flex flex-col gap-5 rounded-card border-2 border-line bg-surface p-5">
+      <div className="flex flex-col gap-5 rounded-card border border-line bg-surface p-5">
         <ChipGroup
           label="Subject"
           value={subject}
@@ -69,7 +69,7 @@ export function QuestionBank({ questions, subjects }: { questions: BankQuestion[
           <select
             value={topic}
             onChange={(e) => setTopic(e.target.value)}
-            className="h-11 rounded-input border-2 border-line bg-surface px-3 text-base font-normal text-ink"
+            className="h-11 rounded-input border border-line bg-surface px-3 text-base font-normal text-ink"
           >
             <option value="all">All topics ({inSubject.length})</option>
             {topics.map(([id, title]) => (

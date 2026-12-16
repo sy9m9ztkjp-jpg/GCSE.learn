@@ -29,7 +29,7 @@ export default function DesignPreview() {
   return (
     <main id="main" className="mx-auto flex max-w-5xl flex-col gap-12 px-4 py-10 sm:px-6">
       <header className="flex flex-col gap-4">
-        <p className="font-display text-lg font-bold text-primary">GCSE.Learn</p>
+        <p className="font-sans text-lg font-bold text-primary">GCSE.Learn</p>
         <h1 className="text-3xl sm:text-4xl font-extrabold">Revise like you mean it.</h1>
         <p className="max-w-xl text-base text-ink-soft">
           Design system preview. Every colour, font and component the site is built from.
@@ -69,7 +69,7 @@ export default function DesignPreview() {
         <h2 id="cards" className="sr-only">Cards and states</h2>
         <Card tone="volt" className="flex flex-col gap-2">
           <Flame aria-hidden="true" className="size-8" />
-          <p className="font-display text-3xl font-extrabold">12 days</p>
+          <p className="font-sans text-3xl font-extrabold">12 days</p>
           <p>Your revision streak. Keep it going today.</p>
         </Card>
         <Card className="flex flex-col gap-3">

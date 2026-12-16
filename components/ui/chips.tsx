@@ -29,7 +29,7 @@ export function ChipGroup<T extends string>({
             <label
               key={o.value}
               className={cn(
-                "inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border-2 px-3.5 text-sm font-semibold transition-colors",
+                "inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border px-3.5 text-sm font-semibold transition-colors",
                 "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring has-[:focus-visible]:outline-offset-2",
                 on ? "border-line bg-ink text-paper" : "border-hair bg-surface hover:border-line",
               )}

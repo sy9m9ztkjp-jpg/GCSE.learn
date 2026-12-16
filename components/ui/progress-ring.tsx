@@ -45,7 +45,7 @@ export function ProgressRing({
           className="transition-[stroke-dashoffset] duration-300 ease-out"
         />
       </svg>
-      <span className="absolute font-display text-sm font-bold">{pct}%</span>
+      <span className="absolute font-sans text-sm font-bold">{pct}%</span>
     </div>
   );
 }

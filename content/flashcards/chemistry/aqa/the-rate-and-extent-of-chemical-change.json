@@ -1,0 +1,27 @@
+[
+  {
+    "id": "chem-rate-1",
+    "front": "Four factors that increase rate",
+    "back": "Temperature, concentration (or pressure), surface area and a catalyst."
+  },
+  {
+    "id": "chem-rate-2",
+    "front": "Collision theory",
+    "back": "Particles must collide with at least the activation energy to react."
+  },
+  {
+    "id": "chem-rate-3",
+    "front": "How does a catalyst work?",
+    "back": "It provides a route with a lower activation energy and isn't used up."
+  },
+  {
+    "id": "chem-rate-4",
+    "front": "Mean rate of reaction",
+    "back": "Quantity of product formed ÷ time taken."
+  },
+  {
+    "id": "chem-rate-5",
+    "front": "What is dynamic equilibrium?",
+    "back": "In a closed system, the forward and reverse reactions happen at the same rate."
+  }
+]

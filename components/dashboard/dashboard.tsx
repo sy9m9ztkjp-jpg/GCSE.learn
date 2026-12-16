@@ -33,7 +33,7 @@ export function Dashboard({ subjects }: { subjects: SubjectSummary[] }) {
 
   if (!profile.onboarded) {
     return (
-      <section className="flex flex-col items-start gap-6 rounded-hero border-2 border-line bg-primary p-6 text-primary-ink shadow-press sm:p-10">
+      <section className="flex flex-col items-start gap-6 rounded-hero border border-line bg-primary p-6 text-primary-ink shadow-press sm:p-10">
         <h1 className="text-3xl font-extrabold text-primary-ink sm:text-4xl">Your GCSEs, sorted.</h1>
         <p className="max-w-xl text-base">
           Notes, flashcards, quizzes and past papers for your subjects and exam boards, plus a planner that tells you
@@ -69,7 +69,7 @@ export function Dashboard({ subjects }: { subjects: SubjectSummary[] }) {
           <Link key={href} href={href} className="rounded-card">
             <Card interactive className="flex items-center gap-3 py-4">
               <Icon className="size-6 text-primary" aria-hidden="true" />
-              <span className="font-display text-base font-bold">{label}</span>
+              <span className="font-sans text-base font-bold">{label}</span>
             </Card>
           </Link>
         ))}
@@ -87,11 +87,11 @@ export function Dashboard({ subjects }: { subjects: SubjectSummary[] }) {
             <li key={s.id} style={subjectStyle(s.id)}>
               <Link href={`/subjects/${s.id}`} className="block rounded-card">
                 <Card interactive className="flex items-center gap-4">
-                  <span className="grid size-12 shrink-0 place-items-center rounded-full border-2 border-line bg-subject text-on-subject">
+                  <span className="grid size-12 shrink-0 place-items-center rounded-full border border-line bg-subject text-on-subject">
                     <SubjectIcon name={s.icon} className="size-6" />
                   </span>
                   <span className="flex min-w-0 flex-1 flex-col gap-1">
-                    <span className="truncate font-display text-base font-bold">{s.name}</span>
+                    <span className="truncate font-sans text-base font-bold">{s.name}</span>
                     <Badge className="self-start">{BOARDS[board].short}</Badge>
                   </span>
                   {/* Real progress arrives with the progress tracker (phase 7). */}

@@ -12,20 +12,20 @@ export function Card({
   interactive = false,
   ...props
 }: React.HTMLAttributes<HTMLDivElement> & {
-  tone?: "surface" | "muted" | "subject" | "volt";
+  tone?: "surface" | "muted" | "subject" | "volt" | "sky" | "lavender";
   interactive?: boolean;
 }) {
   return (
     <div
       className={cn(
-        "rounded-card border-2 border-line p-5 sm:p-6",
+        "rounded-card border border-line p-5 sm:p-6",
         tone === "surface" && "bg-surface",
         tone === "muted" && "bg-surface-2",
         tone === "subject" && "bg-subject text-on-subject",
         tone === "volt" && "bg-volt text-volt-ink",
-        interactive
-          ? "shadow-press transition-[transform,box-shadow] duration-150 hover:-translate-y-0.5 hover:shadow-[0_6px_0_var(--press)] active:translate-y-1 active:shadow-none"
-          : "shadow-press-sm",
+        tone === "sky" && "bg-band-sky",
+        tone === "lavender" && "bg-band-lavender",
+        interactive && "transition-[transform,background-color] duration-150 hover:-translate-y-0.5 active:scale-[0.99]",
         className,
       )}
       {...props}

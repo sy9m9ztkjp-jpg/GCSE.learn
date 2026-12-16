@@ -1,0 +1,42 @@
+[
+  {
+    "id": "m-mc-1",
+    "front": "Area of a circle",
+    "back": "πr²."
+  },
+  {
+    "id": "m-mc-2",
+    "front": "Circumference",
+    "back": "πd or 2πr."
+  },
+  {
+    "id": "m-mc-3",
+    "front": "Area of a trapezium",
+    "back": "½(a + b)h."
+  },
+  {
+    "id": "m-mc-4",
+    "front": "Pythagoras' theorem",
+    "back": "a² + b² = c²."
+  },
+  {
+    "id": "m-mc-5",
+    "front": "SOH CAH TOA",
+    "back": "sin = opp ÷ hyp, cos = adj ÷ hyp, tan = opp ÷ adj."
+  },
+  {
+    "id": "m-mc-6",
+    "front": "Volume of a prism",
+    "back": "Area of cross-section × length."
+  },
+  {
+    "id": "m-mc-7",
+    "front": "Sine rule (Higher)",
+    "back": "a ÷ sin A = b ÷ sin B."
+  },
+  {
+    "id": "m-mc-8",
+    "front": "Cosine rule (Higher)",
+    "back": "a² = b² + c² − 2bc cos A."
+  }
+]
