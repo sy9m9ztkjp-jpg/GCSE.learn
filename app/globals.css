@@ -1,0 +1,183 @@
+/*
+ * GCSE.Learn design tokens.
+ *
+ * Decisions and where they came from:
+ *  - Chunky outlines, pressed offset shadows, 16–24px radii: UI/UX Pro Max
+ *    recommended "Claymorphism" for education products. We keep its shape
+ *    language but use flat fills (no inner shadows) so it reads teen, not toddler.
+ *  - UI/UX Pro Max asked to avoid dark mode; the brief requires it, so every
+ *    colour below has a dark value checked for 4.5:1 text contrast.
+ *  - Palette and fonts: Frontend Design skill — one memorable accent (volt) used
+ *    only for celebration, everything else disciplined.
+ *
+ * Tailwind v4 reads the @theme block, so `bg-paper`, `text-ink`, `shadow-press`,
+ * `rounded-card` etc. are all generated from these variables.
+ */
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --paper: #f6f6fb;
+  --surface: #ffffff;
+  --surface-2: #eeedf7;
+  --ink: #17142e;
+  --ink-soft: #4b4766;
+  --line: #17142e;
+  --hair: #dedcec;
+  --primary: #5b4bff;
+  --primary-ink: #ffffff;
+  --volt: #d4f53c;
+  --volt-ink: #17142e;
+  --rag-red: #e5484d;
+  --rag-amber: #f5a524;
+  --rag-green: #2fb36b;
+  --ring: #5b4bff;
+  --press: #17142e;
+  /* Text on subject / RAG fills: always dark, because those fills stay bright in both themes. */
+  --on-subject: #17142e;
+
+  /* Subject signature colours. Always paired with ink text, never white. */
+  --subject-maths: #3d7bff;
+  --subject-english-language: #ff7a1a;
+  --subject-english-literature: #a65bff;
+  --subject-combined-science: #12b8a6;
+  --subject-biology: #2fc46b;
+  --subject-chemistry: #f5c518;
+  --subject-physics: #ff4fa3;
+  --subject-history: #d98a3d;
+  --subject-geography: #1fb5e8;
+  --subject-computer-science: #7c79ff;
+  --subject-religious-studies: #e05acf;
+  --subject-french: #ff5a5f;
+  --subject-spanish: #ffb020;
+  --subject-german: #9ccc3c;
+  --subject-business: #3cc4a0;
+  --subject-psychology: #c39bff;
+  --subject-sociology: #ff8fb1;
+  --subject-art-design: #ff6b3d;
+  --subject-design-technology: #5fa8ff;
+  --subject-physical-education: #45d483;
+  --subject-music: #b78bff;
+  --subject-drama: #ff7ad9;
+  --subject-media-studies: #ffcf4d;
+  --subject-statistics: #4fc3f7;
+  --subject-food-nutrition: #ffa94d;
+
+  /* Default for components rendered outside a subject context. */
+  --subject: var(--primary);
+}
+
+[data-theme="dark"] {
+  --paper: #121024;
+  --surface: #1c1936;
+  --surface-2: #26224a;
+  --ink: #f3f2ff;
+  --ink-soft: #b9b5d9;
+  --line: #4a4480;
+  --hair: #2e2a55;
+  --primary: #8c80ff;
+  --primary-ink: #0e0b26;
+  --ring: #b3abff;
+  --press: #07061a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-hair: var(--hair);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-volt: var(--volt);
+  --color-volt-ink: var(--volt-ink);
+  --color-rag-red: var(--rag-red);
+  --color-rag-amber: var(--rag-amber);
+  --color-rag-green: var(--rag-green);
+  --color-ring: var(--ring);
+  --color-subject: var(--subject);
+  --color-on-subject: var(--on-subject);
+
+  --font-display: var(--font-gabarito), "Trebuchet MS", system-ui, sans-serif;
+  --font-sans: var(--body-font), system-ui, sans-serif;
+
+  /* Type scale (px): 14 16 18 22 28 36 48 64 */
+  --text-xs: 0.875rem;
+  --text-sm: 1rem;
+  --text-base: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+  --text-4xl: 4rem;
+
+  --radius-input: 0.5rem;
+  --radius-card: 1rem;
+  --radius-hero: 1.5rem;
+
+  --shadow-press: 0 4px 0 var(--press);
+  --shadow-press-sm: 0 2px 0 var(--press);
+  --shadow-float: 0 16px 40px rgb(23 20 46 / 0.12);
+}
+
+:root {
+  --body-font: var(--font-atkinson);
+}
+[data-font="dyslexic"] {
+  --body-font: var(--font-lexend);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+  html[data-theme="dark"] {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  [data-font="dyslexic"] body {
+    letter-spacing: 0.02em;
+    word-spacing: 0.08em;
+    line-height: 1.7;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--volt);
+    color: var(--volt-ink);
+  }
+}
+
+/* Motion is opt-out: anything that animates must still land in its final state. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
