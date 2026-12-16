@@ -75,7 +75,7 @@ export function PaperList({
     : null;
 
   const update = (key: string, patch: Partial<PaperResult>) =>
-    setResults((r) => ({ ...r, [key]: { done: false, ...r[key], ...patch } }));
+    setResults((r) => ({ ...r, [key]: { ...r[key], ...patch, done: patch.done ?? r[key]?.done ?? false } }));
 
   if (!hydrated || (!subject && available.length)) return <Skeleton className="h-96" />;
 
