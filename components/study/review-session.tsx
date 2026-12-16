@@ -180,7 +180,7 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
                 flipped ? "bg-surface" : "bg-subject text-on-subject",
               )}
             >
-              <span className="text-xs font-bold uppercase tracking-[0.032em] opacity-70">{flipped ? "Answer" : "Question"}</span>
+              <span className="text-sm font-bold opacity-70">{flipped ? "Answer" : "Question"}</span>
               <p className={cn("max-w-prose text-balance", flipped ? "text-lg" : "text-2xl font-bold")}>
                 {flipped ? current.back : current.front}
               </p>

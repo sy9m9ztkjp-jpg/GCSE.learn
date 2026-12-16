@@ -333,7 +333,7 @@ function SessionCard({
           <GripVertical className="size-4" aria-hidden="true" />
         </button>
         <span className="flex min-w-0 flex-1 flex-col">
-          <span className="text-xs font-bold uppercase tracking-[0.032em]">{name}</span>
+          <span className="text-xs font-bold">{name}</span>
           {s.href ? (
             <Link href={s.href} className={cn("font-bold leading-tight underline-offset-2 hover:underline", s.done && "line-through")}>
               {s.title}

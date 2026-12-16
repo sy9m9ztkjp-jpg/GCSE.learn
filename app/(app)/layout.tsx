@@ -1,4 +1,6 @@
 import { Sidebar, MobileHeader, BottomTabs } from "@/components/shell/app-nav";
+import { SearchPalette } from "@/components/search/search-palette";
+import { getSearchIndex } from "@/lib/search-index";
 
 /** Shell for every main page: sidebar on desktop, header + bottom tabs on mobile. */
 export default function AppLayout({ children }: { children: React.ReactNode }) {
@@ -12,6 +14,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         </main>
       </div>
       <BottomTabs />
+      <SearchPalette items={getSearchIndex()} />
     </div>
   );
 }

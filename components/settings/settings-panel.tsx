@@ -49,7 +49,9 @@ export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
   const reset = () => {
     // Clears progress through the storage interface (works for any backend).
     const s = getStorage();
-    ["profile", "font-pref"].forEach((k) => s.remove(k));
+    ["profile", "font-pref", "cards", "quiz", "qbank", "papers", "rag", "recent", "activity", "plan-sessions", "plan-settings", "custom-exams"].forEach((k) =>
+      s.remove(k),
+    );
     delete document.documentElement.dataset.font;
     setDraft(EMPTY_PROFILE);
     setConfirmReset(false);
@@ -93,17 +95,19 @@ export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
       <section aria-labelledby="exams-h" className="flex flex-col gap-3">
         <h2 id="exams-h" className="text-xl font-bold">Exam dates</h2>
         <p className="text-ink-soft">
-          Your exam dates come from the official summer timetable. They'll appear in the{" "}
+          Your exam dates come from the summer timetable and are shown in the{" "}
           <Link href="/planner" className="font-semibold text-ink underline underline-offset-4">
             planner
-          </Link>{" "}
-          once it's ready.
+          </Link>
+          , where you can also add any that are missing.
         </p>
       </section>
 
       <section aria-labelledby="reset-h" className="flex flex-col gap-3">
         <h2 id="reset-h" className="text-xl font-bold">Start again</h2>
-        <p className="text-ink-soft">Removes your subjects and saved settings from this device. This can't be undone.</p>
+        <p className="text-ink-soft">
+          Removes your subjects, flashcard schedules, scores, ratings and plans from this device. This can't be undone.
+        </p>
         <div className="flex flex-wrap gap-3">
           {confirmReset ? (
             <>

@@ -5,6 +5,8 @@
  */
 export function Marquee({ items }: { items: string[] }) {
   const row = items.join("  ✦  ") + "  ✦  ";
+  // The Slush marquee is carbon black in both themes, and uppercase by design.
+  // 21st-review-disable-next-line design-hardcoded-color -- fixed brand band, same in light and dark
   return (
     <div className="overflow-hidden border-y border-line bg-[#000] py-2.5 text-white">
       <p className="sr-only">{items.join(". ")}</p>

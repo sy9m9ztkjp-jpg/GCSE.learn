@@ -75,7 +75,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
 
       {step === 0 && (
         <section className="flex flex-col gap-4">
-          <h1 className="text-2xl font-extrabold sm:text-3xl">Let's set up your revision.</h1>
+          <h1 className="text-[clamp(2.5rem,8vw,5rem)] lowercase">Let's set up your revision.</h1>
           <p className="text-ink-soft">
             Tell us your subjects and exam boards, and everything on GCSE.Learn will match your exams. It takes about a
             minute, and you can change it later in Settings.
@@ -96,7 +96,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
 
       {step === 1 && (
         <section className="flex flex-col gap-4">
-          <h1 className="text-2xl font-extrabold sm:text-3xl">Which subjects are you taking?</h1>
+          <h1 className="text-[clamp(2.5rem,8vw,5rem)] lowercase">Which subjects are you taking?</h1>
           <p className="text-ink-soft">Tick every GCSE you're studying. {choices.length} chosen.</p>
           {error && (
             <p role="alert" className="font-semibold text-rag-red">
@@ -109,7 +109,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
 
       {step === 2 && (
         <section className="flex flex-col gap-4">
-          <h1 className="text-2xl font-extrabold sm:text-3xl">Which exam board for each?</h1>
+          <h1 className="text-[clamp(2.5rem,8vw,5rem)] lowercase">Which exam board for each?</h1>
           <p className="text-ink-soft">
             Not sure? Check the front of a past paper or ask your teacher. You can change this any time.
           </p>

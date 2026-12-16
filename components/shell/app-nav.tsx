@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { House, LibraryBig, Layers, CalendarDays, PenLine, Settings, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { SearchButton } from "@/components/search/search-palette";
 
 /*
  * Navigation. Structure from 21st.dev references "Mobile Navigation Tabs"
@@ -31,6 +32,7 @@ export function Sidebar() {
       <Link href="/" className="px-3 font-display text-2xl leading-none">
         GCSE<span className="text-primary">.</span>Learn
       </Link>
+      <SearchButton />
       <nav aria-label="Main" className="flex flex-1 flex-col gap-1">
         {NAV.map(({ href, label, icon: Icon }) => {
           const on = isActive(pathname, href);
@@ -72,13 +74,12 @@ export function MobileHeader() {
       <Link href="/" className="font-display text-xl leading-none">
         GCSE<span className="text-primary">.</span>Learn
       </Link>
-      <Link
-        href="/settings"
-        aria-label="Settings"
-        className="grid size-11 place-items-center rounded-full hover:bg-surface-2"
-      >
-        <Settings className="size-5" aria-hidden="true" />
-      </Link>
+      <div className="flex items-center gap-2">
+        <SearchButton compact />
+        <Link href="/settings" aria-label="Settings" className="grid size-11 place-items-center rounded-full border border-line hover:bg-surface-2">
+          <Settings className="size-5" aria-hidden="true" />
+        </Link>
+      </div>
     </header>
   );
 }
