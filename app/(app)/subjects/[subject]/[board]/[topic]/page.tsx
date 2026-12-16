@@ -8,6 +8,8 @@ import { TableOfContents } from "@/components/notes/toc";
 import { mdxComponents } from "@/components/notes/mdx-components";
 import { Badge } from "@/components/ui/badge";
 import { StickerCluster } from "@/components/ui/stickers";
+import { RagRater } from "@/components/progress/rag-rater";
+import { TopicVisit } from "@/components/progress/topic-visit";
 import { EmptyState } from "@/components/ui/states";
 import { getSubject, getSubjects } from "@/lib/content";
 import { getNote } from "@/lib/notes";
@@ -78,6 +80,8 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
           <Badge className="bg-surface">{paper.name}</Badge>
           {topic.specRef && <Badge className="bg-surface">Spec {topic.specRef}</Badge>}
         </div>
+        <RagRater topicKey={`${subject.id}/${board}/${topic.id}`} label="How confident are you with this topic?" />
+        <TopicVisit topicKey={`${subject.id}/${board}/${topic.id}`} title={topic.title} subject={subject.id} href={`${base}/${topic.id}`} />
       </header>
 
       {note ? (

@@ -1,15 +1,23 @@
-import { CalendarDays } from "lucide-react";
 import { PageHeader } from "@/components/shell/page-header";
-import { EmptyState } from "@/components/ui/states";
+import { Planner } from "@/components/planner/planner";
+import { getSubjectSummaries, getTopicIndex } from "@/lib/content";
 
 export const metadata = { title: "Planner" };
 
-// Placeholder until this feature's phase is built.
-export default function Page() {
+export default function PlannerPage() {
   return (
     <>
-      <PageHeader title="Planner" crumbs={[{ label: "Home", href: "/" }, { label: "Planner" }]} />
-      <EmptyState icon={<CalendarDays />} title="Your revision planner" body="Exam countdowns and a drag-and-drop weekly timetable will live here." />
+      <PageHeader
+        title="Planner"
+        crumbs={[{ label: "Home", href: "/" }, { label: "Planner" }]}
+        description="Count down to every exam and plan your week around your weakest topics."
+        stickers={[
+          ["clock", "sun"],
+          ["pencil", "blue"],
+          ["check", "mint"],
+        ]}
+      />
+      <Planner subjects={getSubjectSummaries()} topics={getTopicIndex()} />
     </>
   );
 }

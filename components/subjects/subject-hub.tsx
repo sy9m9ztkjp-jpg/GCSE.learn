@@ -13,6 +13,9 @@ import type { PaperEntry } from "@/lib/practice-types";
 import type { Deck, QuizResult } from "@/lib/study-types";
 import type { CardState } from "@/lib/srs";
 import { useStored } from "@/lib/use-stored";
+import { useRag, progressPct } from "@/lib/progress";
+import { RagRater } from "@/components/progress/rag-rater";
+import { ProgressRing } from "@/components/ui/progress-ring";
 import { todayISO } from "@/lib/utils";
 import { SubjectIcon } from "@/lib/icons";
 import { useProfile } from "@/lib/profile";
@@ -65,6 +68,11 @@ export function SubjectHub({
   const [cardStates] = useStored<Record<string, CardState>>("cards", {});
   const [quizResults] = useStored<Record<string, QuizResult>>("quiz", {});
   const boardDecks = decks.filter((d) => d.board === board || d.board === "all");
+  const [rag] = useRag();
+  const topicKeys = spec.papers.flatMap((p) => p.topics.map((t) => `${subject.id}/${board}/${t.id}`));
+  const pct = hydrated ? progressPct(topicKeys, rag) : 0;
+  const counts = { red: 0, amber: 0, green: 0, none: 0 };
+  if (hydrated) topicKeys.forEach((k) => (rag[k] ? counts[rag[k]]++ : counts.none++));
   const today = todayISO();
 
   const [tab, setTab] = useState<TabId>("topics");
@@ -272,15 +280,38 @@ export function SubjectHub({
           )}
         </Tabs.Content>
 
-        {(
-          [
-            ["progress", TrendingUp, "Your progress", "Rate each topic red, amber or green and see your weakest topics first."],
-          ] as const
-        ).map(([id, Icon, title, body]) => (
-          <Tabs.Content key={id} value={id} className="focus-visible:outline-none">
-            <EmptyState icon={<Icon />} title={title} body={`${body} Coming in the next update.`} />
-          </Tabs.Content>
-        ))}
+        <Tabs.Content value="progress" className="flex flex-col gap-6 focus-visible:outline-none">
+          {topicKeys.length === 0 ? (
+            <EmptyState icon={<TrendingUp />} title="Nothing to track yet" body="This board's topic list is coming soon." />
+          ) : (
+            <>
+              <div className="flex flex-wrap items-center gap-6 rounded-card border border-line bg-band-sky p-5">
+                <ProgressRing value={pct} size={96} stroke={10} label={`${subject.name} progress`} />
+                <div className="flex flex-col gap-1">
+                  <p className="text-2xl font-bold">{pct}% confident</p>
+                  <p className="text-ink-soft">
+                    {counts.green} got it · {counts.amber} getting there · {counts.red} not yet · {counts.none} not rated
+                  </p>
+                </div>
+              </div>
+              {spec.papers.map((paper) => (
+                <section key={paper.id} aria-labelledby={`rag-${paper.id}`} className="flex flex-col gap-3">
+                  <h2 id={`rag-${paper.id}`} className="text-lg">{paper.name}</h2>
+                  <ul className="overflow-hidden rounded-card border border-line bg-surface">
+                    {paper.topics.map((t) => (
+                      <li key={t.id} className="flex flex-wrap items-center justify-between gap-3 border-t border-hair px-4 py-3 first:border-t-0 sm:px-5">
+                        <Link href={`/subjects/${subject.id}/${board}/${t.id}`} className="font-bold underline-offset-4 hover:underline">
+                          {t.title}
+                        </Link>
+                        <RagRater compact topicKey={`${subject.id}/${board}/${t.id}`} label={`Confidence in ${t.title}`} />
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ))}
+            </>
+          )}
+        </Tabs.Content>
       </Tabs.Root>
     </div>
   );

@@ -2,6 +2,8 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 import type { BoardId, Subject, SubjectSummary } from "@/lib/types";
+import type { TopicIndexItem } from "@/lib/content-types";
+export type { TopicIndexItem };
 
 /*
  * Content loader. Runs at build time on the server: it reads the JSON files in
@@ -36,4 +38,23 @@ export function getSubjectSummaries(): SubjectSummary[] {
     order,
     boards: Object.keys(boards) as BoardId[],
   }));
+}
+
+
+/** A flat list of every topic on every board, for the dashboard, planner and search. */
+export function getTopicIndex(): TopicIndexItem[] {
+  return getSubjects().flatMap((s) =>
+    (Object.entries(s.boards) as [BoardId, NonNullable<Subject["boards"][BoardId]>][]).flatMap(([board, spec]) =>
+      spec.papers.flatMap((p) =>
+        p.topics.map((t) => ({
+          key: `${s.id}/${board}/${t.id}`,
+          subject: s.id,
+          board,
+          topic: t.id,
+          title: t.title,
+          href: `/subjects/${s.id}/${board}/${t.id}`,
+        })),
+      ),
+    ),
+  );
 }
