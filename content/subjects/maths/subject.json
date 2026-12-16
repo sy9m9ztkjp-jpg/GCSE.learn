@@ -6,16 +6,453 @@
   "order": 0,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8300",
+      "specUrl": "https://www.aqa.org.uk/8300",
+      "examNote": "Three papers of 1 hour 30 minutes: Paper 1 is non-calculator, Papers 2 and 3 allow a calculator. Any topic can come up on any paper. Foundation and Higher tiers.",
+      "papers": [
+        {
+          "id": "number",
+          "name": "Number",
+          "topics": [
+            {
+              "id": "structure-and-calculation",
+              "title": "Structure and calculation"
+            },
+            {
+              "id": "fractions-decimals-and-percentages",
+              "title": "Fractions, decimals and percentages"
+            },
+            {
+              "id": "measures-and-accuracy",
+              "title": "Measures and accuracy"
+            }
+          ]
+        },
+        {
+          "id": "algebra",
+          "name": "Algebra",
+          "topics": [
+            {
+              "id": "notation-vocabulary-and-manipulation",
+              "title": "Notation, vocabulary and manipulation"
+            },
+            {
+              "id": "graphs",
+              "title": "Graphs"
+            },
+            {
+              "id": "solving-equations-and-inequalities",
+              "title": "Solving equations and inequalities",
+              "subtopics": [
+                {
+                  "id": "linear-equations",
+                  "title": "Linear equations"
+                },
+                {
+                  "id": "quadratic-equations",
+                  "title": "Quadratic equations"
+                },
+                {
+                  "id": "simultaneous-equations",
+                  "title": "Simultaneous equations"
+                },
+                {
+                  "id": "inequalities",
+                  "title": "Inequalities"
+                }
+              ]
+            },
+            {
+              "id": "sequences",
+              "title": "Sequences"
+            }
+          ]
+        },
+        {
+          "id": "ratio",
+          "name": "Ratio, proportion and rates of change",
+          "topics": [
+            {
+              "id": "ratio-proportion-and-rates-of-change",
+              "title": "Ratio, proportion and rates of change"
+            }
+          ]
+        },
+        {
+          "id": "geometry",
+          "name": "Geometry and measures",
+          "topics": [
+            {
+              "id": "properties-and-constructions",
+              "title": "Properties and constructions"
+            },
+            {
+              "id": "mensuration-and-calculation",
+              "title": "Mensuration and calculation"
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors"
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "topics": [
+            {
+              "id": "probability",
+              "title": "Probability"
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistics",
+              "title": "Statistics"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1MA1",
+      "examNote": "Three papers of 1 hour 30 minutes: Paper 1 is non-calculator, Papers 2 and 3 allow a calculator. Any topic can come up on any paper. Foundation and Higher tiers.",
+      "papers": [
+        {
+          "id": "number",
+          "name": "Number",
+          "topics": [
+            {
+              "id": "structure-and-calculation",
+              "title": "Structure and calculation"
+            },
+            {
+              "id": "fractions-decimals-and-percentages",
+              "title": "Fractions, decimals and percentages"
+            },
+            {
+              "id": "measures-and-accuracy",
+              "title": "Measures and accuracy"
+            }
+          ]
+        },
+        {
+          "id": "algebra",
+          "name": "Algebra",
+          "topics": [
+            {
+              "id": "notation-vocabulary-and-manipulation",
+              "title": "Notation, vocabulary and manipulation"
+            },
+            {
+              "id": "graphs",
+              "title": "Graphs"
+            },
+            {
+              "id": "solving-equations-and-inequalities",
+              "title": "Solving equations and inequalities",
+              "subtopics": [
+                {
+                  "id": "linear-equations",
+                  "title": "Linear equations"
+                },
+                {
+                  "id": "quadratic-equations",
+                  "title": "Quadratic equations"
+                },
+                {
+                  "id": "simultaneous-equations",
+                  "title": "Simultaneous equations"
+                },
+                {
+                  "id": "inequalities",
+                  "title": "Inequalities"
+                }
+              ]
+            },
+            {
+              "id": "sequences",
+              "title": "Sequences"
+            }
+          ]
+        },
+        {
+          "id": "ratio",
+          "name": "Ratio, proportion and rates of change",
+          "topics": [
+            {
+              "id": "ratio-proportion-and-rates-of-change",
+              "title": "Ratio, proportion and rates of change"
+            }
+          ]
+        },
+        {
+          "id": "geometry",
+          "name": "Geometry and measures",
+          "topics": [
+            {
+              "id": "properties-and-constructions",
+              "title": "Properties and constructions"
+            },
+            {
+              "id": "mensuration-and-calculation",
+              "title": "Mensuration and calculation"
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors"
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "topics": [
+            {
+              "id": "probability",
+              "title": "Probability"
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistics",
+              "title": "Statistics"
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J560",
+      "examNote": "Three papers at your tier, and any topic can come up on any of them. Check with your teacher which papers are non-calculator.",
+      "papers": [
+        {
+          "id": "number",
+          "name": "Number",
+          "topics": [
+            {
+              "id": "structure-and-calculation",
+              "title": "Structure and calculation"
+            },
+            {
+              "id": "fractions-decimals-and-percentages",
+              "title": "Fractions, decimals and percentages"
+            },
+            {
+              "id": "measures-and-accuracy",
+              "title": "Measures and accuracy"
+            }
+          ]
+        },
+        {
+          "id": "algebra",
+          "name": "Algebra",
+          "topics": [
+            {
+              "id": "notation-vocabulary-and-manipulation",
+              "title": "Notation, vocabulary and manipulation"
+            },
+            {
+              "id": "graphs",
+              "title": "Graphs"
+            },
+            {
+              "id": "solving-equations-and-inequalities",
+              "title": "Solving equations and inequalities",
+              "subtopics": [
+                {
+                  "id": "linear-equations",
+                  "title": "Linear equations"
+                },
+                {
+                  "id": "quadratic-equations",
+                  "title": "Quadratic equations"
+                },
+                {
+                  "id": "simultaneous-equations",
+                  "title": "Simultaneous equations"
+                },
+                {
+                  "id": "inequalities",
+                  "title": "Inequalities"
+                }
+              ]
+            },
+            {
+              "id": "sequences",
+              "title": "Sequences"
+            }
+          ]
+        },
+        {
+          "id": "ratio",
+          "name": "Ratio, proportion and rates of change",
+          "topics": [
+            {
+              "id": "ratio-proportion-and-rates-of-change",
+              "title": "Ratio, proportion and rates of change"
+            }
+          ]
+        },
+        {
+          "id": "geometry",
+          "name": "Geometry and measures",
+          "topics": [
+            {
+              "id": "properties-and-constructions",
+              "title": "Properties and constructions"
+            },
+            {
+              "id": "mensuration-and-calculation",
+              "title": "Mensuration and calculation"
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors"
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "topics": [
+            {
+              "id": "probability",
+              "title": "Probability"
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistics",
+              "title": "Statistics"
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C300",
+      "examNote": "Two components: Component 1 is non-calculator and Component 2 allows a calculator. Foundation and Higher tiers.",
+      "papers": [
+        {
+          "id": "number",
+          "name": "Number",
+          "topics": [
+            {
+              "id": "structure-and-calculation",
+              "title": "Structure and calculation"
+            },
+            {
+              "id": "fractions-decimals-and-percentages",
+              "title": "Fractions, decimals and percentages"
+            },
+            {
+              "id": "measures-and-accuracy",
+              "title": "Measures and accuracy"
+            }
+          ]
+        },
+        {
+          "id": "algebra",
+          "name": "Algebra",
+          "topics": [
+            {
+              "id": "notation-vocabulary-and-manipulation",
+              "title": "Notation, vocabulary and manipulation"
+            },
+            {
+              "id": "graphs",
+              "title": "Graphs"
+            },
+            {
+              "id": "solving-equations-and-inequalities",
+              "title": "Solving equations and inequalities",
+              "subtopics": [
+                {
+                  "id": "linear-equations",
+                  "title": "Linear equations"
+                },
+                {
+                  "id": "quadratic-equations",
+                  "title": "Quadratic equations"
+                },
+                {
+                  "id": "simultaneous-equations",
+                  "title": "Simultaneous equations"
+                },
+                {
+                  "id": "inequalities",
+                  "title": "Inequalities"
+                }
+              ]
+            },
+            {
+              "id": "sequences",
+              "title": "Sequences"
+            }
+          ]
+        },
+        {
+          "id": "ratio",
+          "name": "Ratio, proportion and rates of change",
+          "topics": [
+            {
+              "id": "ratio-proportion-and-rates-of-change",
+              "title": "Ratio, proportion and rates of change"
+            }
+          ]
+        },
+        {
+          "id": "geometry",
+          "name": "Geometry and measures",
+          "topics": [
+            {
+              "id": "properties-and-constructions",
+              "title": "Properties and constructions"
+            },
+            {
+              "id": "mensuration-and-calculation",
+              "title": "Mensuration and calculation"
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors"
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "topics": [
+            {
+              "id": "probability",
+              "title": "Probability"
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistics",
+              "title": "Statistics"
+            }
+          ]
+        }
+      ]
     }
   }
 }

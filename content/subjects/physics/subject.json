@@ -6,7 +6,199 @@
   "order": 6,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8463",
+      "specUrl": "https://www.aqa.org.uk/8463",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%. Foundation and Higher tiers. Some subtopics are only in the separate science, not Combined Science.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "energy",
+              "title": "Energy",
+              "specRef": "4.1",
+              "subtopics": [
+                {
+                  "id": "energy-changes-in-a-system",
+                  "title": "Energy changes in a system"
+                },
+                {
+                  "id": "conservation-and-dissipation-of-energy",
+                  "title": "Conservation and dissipation of energy"
+                },
+                {
+                  "id": "national-and-global-energy-resources",
+                  "title": "National and global energy resources"
+                }
+              ]
+            },
+            {
+              "id": "electricity",
+              "title": "Electricity",
+              "specRef": "4.2",
+              "subtopics": [
+                {
+                  "id": "current-potential-difference-and-resistance",
+                  "title": "Current, potential difference and resistance"
+                },
+                {
+                  "id": "series-and-parallel-circuits",
+                  "title": "Series and parallel circuits"
+                },
+                {
+                  "id": "domestic-uses-and-safety",
+                  "title": "Domestic uses and safety"
+                },
+                {
+                  "id": "energy-transfers",
+                  "title": "Energy transfers"
+                },
+                {
+                  "id": "static-electricity",
+                  "title": "Static electricity"
+                }
+              ]
+            },
+            {
+              "id": "particle-model-of-matter",
+              "title": "Particle model of matter",
+              "specRef": "4.3",
+              "subtopics": [
+                {
+                  "id": "changes-of-state-and-the-particle-model",
+                  "title": "Changes of state and the particle model"
+                },
+                {
+                  "id": "internal-energy-and-energy-transfers",
+                  "title": "Internal energy and energy transfers"
+                },
+                {
+                  "id": "particle-model-and-pressure",
+                  "title": "Particle model and pressure"
+                }
+              ]
+            },
+            {
+              "id": "atomic-structure",
+              "title": "Atomic structure",
+              "specRef": "4.4",
+              "subtopics": [
+                {
+                  "id": "atoms-and-isotopes",
+                  "title": "Atoms and isotopes"
+                },
+                {
+                  "id": "atoms-and-nuclear-radiation",
+                  "title": "Atoms and nuclear radiation"
+                },
+                {
+                  "id": "hazards-and-uses-of-radioactive-emissions",
+                  "title": "Hazards and uses of radioactive emissions"
+                },
+                {
+                  "id": "nuclear-fission-and-fusion",
+                  "title": "Nuclear fission and fusion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "forces",
+              "title": "Forces",
+              "specRef": "4.5",
+              "subtopics": [
+                {
+                  "id": "forces-and-their-interactions",
+                  "title": "Forces and their interactions"
+                },
+                {
+                  "id": "work-done-and-energy-transfer",
+                  "title": "Work done and energy transfer"
+                },
+                {
+                  "id": "forces-and-elasticity",
+                  "title": "Forces and elasticity"
+                },
+                {
+                  "id": "moments-levers-and-gears",
+                  "title": "Moments, levers and gears"
+                },
+                {
+                  "id": "pressure-and-pressure-differences-in-fluids",
+                  "title": "Pressure and pressure differences in fluids"
+                },
+                {
+                  "id": "forces-and-motion",
+                  "title": "Forces and motion"
+                },
+                {
+                  "id": "momentum",
+                  "title": "Momentum"
+                }
+              ]
+            },
+            {
+              "id": "waves",
+              "title": "Waves",
+              "specRef": "4.6",
+              "subtopics": [
+                {
+                  "id": "waves-in-air-fluids-and-solids",
+                  "title": "Waves in air, fluids and solids"
+                },
+                {
+                  "id": "electromagnetic-waves",
+                  "title": "Electromagnetic waves"
+                },
+                {
+                  "id": "black-body-radiation",
+                  "title": "Black body radiation"
+                }
+              ]
+            },
+            {
+              "id": "magnetism-and-electromagnetism",
+              "title": "Magnetism and electromagnetism",
+              "specRef": "4.7",
+              "subtopics": [
+                {
+                  "id": "permanent-and-induced-magnetism-magnetic-forces-and-fields",
+                  "title": "Permanent and induced magnetism, magnetic forces and fields"
+                },
+                {
+                  "id": "the-motor-effect",
+                  "title": "The motor effect"
+                },
+                {
+                  "id": "induced-potential-transformers-and-the-national-grid",
+                  "title": "Induced potential, transformers and the National Grid"
+                }
+              ]
+            },
+            {
+              "id": "space-physics",
+              "title": "Space physics",
+              "specRef": "4.8",
+              "subtopics": [
+                {
+                  "id": "solar-system-stability-of-orbital-motions-satellites",
+                  "title": "Solar system, stability of orbital motions, satellites"
+                },
+                {
+                  "id": "red-shift",
+                  "title": "Red-shift"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

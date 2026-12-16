@@ -6,7 +6,63 @@
   "order": 1,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8700",
+      "specUrl": "https://www.aqa.org.uk/8700",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%. Section A is reading, Section B is writing.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Explorations in creative reading and writing",
+          "topics": [
+            {
+              "id": "question-1-listing-information",
+              "title": "Question 1: Listing information"
+            },
+            {
+              "id": "question-2-language-analysis",
+              "title": "Question 2: Language analysis"
+            },
+            {
+              "id": "question-3-structure",
+              "title": "Question 3: Structure"
+            },
+            {
+              "id": "question-4-evaluating-a-statement",
+              "title": "Question 4: Evaluating a statement"
+            },
+            {
+              "id": "question-5-descriptive-or-narrative-writing",
+              "title": "Question 5: Descriptive or narrative writing"
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: Writers' viewpoints and perspectives",
+          "topics": [
+            {
+              "id": "question-1-true-or-false-statements",
+              "title": "Question 1: True or false statements"
+            },
+            {
+              "id": "question-2-summarising-differences",
+              "title": "Question 2: Summarising differences"
+            },
+            {
+              "id": "question-3-language-analysis-non-fiction",
+              "title": "Question 3: Language analysis (non-fiction)"
+            },
+            {
+              "id": "question-4-comparing-perspectives",
+              "title": "Question 4: Comparing perspectives"
+            },
+            {
+              "id": "question-5-writing-to-present-a-viewpoint",
+              "title": "Question 5: Writing to present a viewpoint"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

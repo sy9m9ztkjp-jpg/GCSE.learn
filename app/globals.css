@@ -134,6 +134,8 @@
   html {
     color-scheme: light;
     -webkit-text-size-adjust: 100%;
+    /* Anchor links (e.g. "On this page") glide; reduced-motion turns this off below. */
+    scroll-behavior: smooth;
   }
   html[data-theme="dark"] {
     color-scheme: dark;

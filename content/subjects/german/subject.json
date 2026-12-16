@@ -6,7 +6,9 @@
   "order": 13,
   "boards": {
     "aqa": {
-      "papers": []
+      "papers": [],
+      "specCode": "8662",
+      "specUrl": "https://www.aqa.org.uk/8662"
     },
     "edexcel": {
       "papers": []

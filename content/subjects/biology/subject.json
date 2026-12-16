@@ -6,7 +6,168 @@
   "order": 4,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8461",
+      "specUrl": "https://www.aqa.org.uk/8461",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%. Foundation and Higher tiers. Some subtopics are only in the separate science, not Combined Science.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "cell-biology",
+              "title": "Cell biology",
+              "specRef": "4.1",
+              "subtopics": [
+                {
+                  "id": "cell-structure",
+                  "title": "Cell structure"
+                },
+                {
+                  "id": "cell-division",
+                  "title": "Cell division"
+                },
+                {
+                  "id": "transport-in-cells",
+                  "title": "Transport in cells"
+                }
+              ]
+            },
+            {
+              "id": "organisation",
+              "title": "Organisation",
+              "specRef": "4.2",
+              "subtopics": [
+                {
+                  "id": "principles-of-organisation",
+                  "title": "Principles of organisation"
+                },
+                {
+                  "id": "animal-tissues-organs-and-organ-systems",
+                  "title": "Animal tissues, organs and organ systems"
+                },
+                {
+                  "id": "plant-tissues-organs-and-systems",
+                  "title": "Plant tissues, organs and systems"
+                }
+              ]
+            },
+            {
+              "id": "infection-and-response",
+              "title": "Infection and response",
+              "specRef": "4.3",
+              "subtopics": [
+                {
+                  "id": "communicable-diseases",
+                  "title": "Communicable diseases"
+                },
+                {
+                  "id": "monoclonal-antibodies",
+                  "title": "Monoclonal antibodies"
+                },
+                {
+                  "id": "plant-disease",
+                  "title": "Plant disease"
+                }
+              ]
+            },
+            {
+              "id": "bioenergetics",
+              "title": "Bioenergetics",
+              "specRef": "4.4",
+              "subtopics": [
+                {
+                  "id": "photosynthesis",
+                  "title": "Photosynthesis"
+                },
+                {
+                  "id": "respiration",
+                  "title": "Respiration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "homeostasis-and-response",
+              "title": "Homeostasis and response",
+              "specRef": "4.5",
+              "subtopics": [
+                {
+                  "id": "homeostasis",
+                  "title": "Homeostasis"
+                },
+                {
+                  "id": "the-human-nervous-system",
+                  "title": "The human nervous system"
+                },
+                {
+                  "id": "hormonal-coordination-in-humans",
+                  "title": "Hormonal coordination in humans"
+                },
+                {
+                  "id": "plant-hormones",
+                  "title": "Plant hormones"
+                }
+              ]
+            },
+            {
+              "id": "inheritance-variation-and-evolution",
+              "title": "Inheritance, variation and evolution",
+              "specRef": "4.6",
+              "subtopics": [
+                {
+                  "id": "reproduction",
+                  "title": "Reproduction"
+                },
+                {
+                  "id": "variation-and-evolution",
+                  "title": "Variation and evolution"
+                },
+                {
+                  "id": "the-development-of-understanding-of-genetics-and-evolution",
+                  "title": "The development of understanding of genetics and evolution"
+                },
+                {
+                  "id": "classification-of-living-organisms",
+                  "title": "Classification of living organisms"
+                }
+              ]
+            },
+            {
+              "id": "ecology",
+              "title": "Ecology",
+              "specRef": "4.7",
+              "subtopics": [
+                {
+                  "id": "adaptations-interdependence-and-competition",
+                  "title": "Adaptations, interdependence and competition"
+                },
+                {
+                  "id": "organisation-of-an-ecosystem",
+                  "title": "Organisation of an ecosystem"
+                },
+                {
+                  "id": "biodiversity-and-the-effect-of-human-interaction-on-ecosystems",
+                  "title": "Biodiversity and the effect of human interaction on ecosystems"
+                },
+                {
+                  "id": "trophic-levels-in-an-ecosystem",
+                  "title": "Trophic levels in an ecosystem"
+                },
+                {
+                  "id": "food-production",
+                  "title": "Food production"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

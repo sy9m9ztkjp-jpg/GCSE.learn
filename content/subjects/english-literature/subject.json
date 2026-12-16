@@ -6,7 +6,59 @@
   "order": 2,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8702",
+      "specUrl": "https://www.aqa.org.uk/8702",
+      "examNote": "Paper 1 (1 hour 45 minutes, 40%): Shakespeare and the 19th-century novel. Paper 2 (2 hours 15 minutes, 60%): modern texts and poetry. Your school chooses the set texts.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Shakespeare and the 19th-century novel",
+          "topics": [
+            {
+              "id": "macbeth",
+              "title": "Macbeth"
+            },
+            {
+              "id": "romeo-and-juliet",
+              "title": "Romeo and Juliet"
+            },
+            {
+              "id": "a-christmas-carol",
+              "title": "A Christmas Carol"
+            },
+            {
+              "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+              "title": "The Strange Case of Dr Jekyll and Mr Hyde"
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: Modern texts and poetry",
+          "topics": [
+            {
+              "id": "an-inspector-calls",
+              "title": "An Inspector Calls"
+            },
+            {
+              "id": "blood-brothers",
+              "title": "Blood Brothers"
+            },
+            {
+              "id": "power-and-conflict-poetry",
+              "title": "Power and conflict poetry"
+            },
+            {
+              "id": "love-and-relationships-poetry",
+              "title": "Love and relationships poetry"
+            },
+            {
+              "id": "unseen-poetry",
+              "title": "Unseen poetry"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

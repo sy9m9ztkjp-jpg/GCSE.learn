@@ -6,7 +6,221 @@
   "order": 5,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8462",
+      "specUrl": "https://www.aqa.org.uk/8462",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%. Foundation and Higher tiers. Some subtopics are only in the separate science, not Combined Science.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "atomic-structure-and-the-periodic-table",
+              "title": "Atomic structure and the periodic table",
+              "specRef": "4.1",
+              "subtopics": [
+                {
+                  "id": "a-simple-model-of-the-atom",
+                  "title": "A simple model of the atom"
+                },
+                {
+                  "id": "the-periodic-table",
+                  "title": "The periodic table"
+                },
+                {
+                  "id": "properties-of-transition-metals",
+                  "title": "Properties of transition metals"
+                }
+              ]
+            },
+            {
+              "id": "bonding-structure-and-the-properties-of-matter",
+              "title": "Bonding, structure and the properties of matter",
+              "specRef": "4.2",
+              "subtopics": [
+                {
+                  "id": "chemical-bonds",
+                  "title": "Chemical bonds"
+                },
+                {
+                  "id": "how-bonding-and-structure-are-related-to-properties",
+                  "title": "How bonding and structure are related to properties"
+                },
+                {
+                  "id": "structure-and-bonding-of-carbon",
+                  "title": "Structure and bonding of carbon"
+                },
+                {
+                  "id": "bulk-and-surface-properties-of-matter-including-nanoparticles",
+                  "title": "Bulk and surface properties of matter including nanoparticles"
+                }
+              ]
+            },
+            {
+              "id": "quantitative-chemistry",
+              "title": "Quantitative chemistry",
+              "specRef": "4.3",
+              "subtopics": [
+                {
+                  "id": "conservation-of-mass-and-balanced-equations",
+                  "title": "Conservation of mass and balanced equations"
+                },
+                {
+                  "id": "use-of-amount-of-substance",
+                  "title": "Use of amount of substance"
+                },
+                {
+                  "id": "yield-and-atom-economy",
+                  "title": "Yield and atom economy"
+                },
+                {
+                  "id": "using-concentrations-of-solutions",
+                  "title": "Using concentrations of solutions"
+                },
+                {
+                  "id": "use-of-amount-of-substance-in-relation-to-volumes-of-gases",
+                  "title": "Use of amount of substance in relation to volumes of gases"
+                }
+              ]
+            },
+            {
+              "id": "chemical-changes",
+              "title": "Chemical changes",
+              "specRef": "4.4",
+              "subtopics": [
+                {
+                  "id": "reactivity-of-metals",
+                  "title": "Reactivity of metals"
+                },
+                {
+                  "id": "reactions-of-acids",
+                  "title": "Reactions of acids"
+                },
+                {
+                  "id": "electrolysis",
+                  "title": "Electrolysis"
+                }
+              ]
+            },
+            {
+              "id": "energy-changes",
+              "title": "Energy changes",
+              "specRef": "4.5",
+              "subtopics": [
+                {
+                  "id": "exothermic-and-endothermic-reactions",
+                  "title": "Exothermic and endothermic reactions"
+                },
+                {
+                  "id": "chemical-cells-and-fuel-cells",
+                  "title": "Chemical cells and fuel cells"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "the-rate-and-extent-of-chemical-change",
+              "title": "The rate and extent of chemical change",
+              "specRef": "4.6",
+              "subtopics": [
+                {
+                  "id": "rate-of-reaction",
+                  "title": "Rate of reaction"
+                },
+                {
+                  "id": "reversible-reactions-and-dynamic-equilibrium",
+                  "title": "Reversible reactions and dynamic equilibrium"
+                }
+              ]
+            },
+            {
+              "id": "organic-chemistry",
+              "title": "Organic chemistry",
+              "specRef": "4.7",
+              "subtopics": [
+                {
+                  "id": "carbon-compounds-as-fuels-and-feedstock",
+                  "title": "Carbon compounds as fuels and feedstock"
+                },
+                {
+                  "id": "reactions-of-alkenes-and-alcohols",
+                  "title": "Reactions of alkenes and alcohols"
+                },
+                {
+                  "id": "synthetic-and-naturally-occurring-polymers",
+                  "title": "Synthetic and naturally occurring polymers"
+                }
+              ]
+            },
+            {
+              "id": "chemical-analysis",
+              "title": "Chemical analysis",
+              "specRef": "4.8",
+              "subtopics": [
+                {
+                  "id": "purity-formulations-and-chromatography",
+                  "title": "Purity, formulations and chromatography"
+                },
+                {
+                  "id": "identification-of-common-gases",
+                  "title": "Identification of common gases"
+                },
+                {
+                  "id": "identification-of-ions-by-chemical-and-spectroscopic-means",
+                  "title": "Identification of ions by chemical and spectroscopic means"
+                }
+              ]
+            },
+            {
+              "id": "chemistry-of-the-atmosphere",
+              "title": "Chemistry of the atmosphere",
+              "specRef": "4.9",
+              "subtopics": [
+                {
+                  "id": "the-composition-and-evolution-of-the-earth-s-atmosphere",
+                  "title": "The composition and evolution of the Earth's atmosphere"
+                },
+                {
+                  "id": "carbon-dioxide-and-methane-as-greenhouse-gases",
+                  "title": "Carbon dioxide and methane as greenhouse gases"
+                },
+                {
+                  "id": "common-atmospheric-pollutants-and-their-sources",
+                  "title": "Common atmospheric pollutants and their sources"
+                }
+              ]
+            },
+            {
+              "id": "using-resources",
+              "title": "Using resources",
+              "specRef": "4.10",
+              "subtopics": [
+                {
+                  "id": "using-the-earth-s-resources-and-obtaining-potable-water",
+                  "title": "Using the Earth's resources and obtaining potable water"
+                },
+                {
+                  "id": "life-cycle-assessment-and-recycling",
+                  "title": "Life cycle assessment and recycling"
+                },
+                {
+                  "id": "using-materials",
+                  "title": "Using materials"
+                },
+                {
+                  "id": "the-haber-process-and-the-use-of-npk-fertilisers",
+                  "title": "The Haber process and the use of NPK fertilisers"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

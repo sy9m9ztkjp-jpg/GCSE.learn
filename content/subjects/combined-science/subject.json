@@ -6,7 +6,167 @@
   "order": 3,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8464",
+      "specUrl": "https://www.aqa.org.uk/8464",
+      "examNote": "Six papers of 1 hour 15 minutes: two each for biology, chemistry and physics. Worth two GCSEs. Foundation and Higher tiers.",
+      "papers": [
+        {
+          "id": "biology-1",
+          "name": "Biology paper 1",
+          "topics": [
+            {
+              "id": "bio-cell-biology",
+              "title": "Cell biology",
+              "specRef": "4.1"
+            },
+            {
+              "id": "bio-organisation",
+              "title": "Organisation",
+              "specRef": "4.2"
+            },
+            {
+              "id": "bio-infection-and-response",
+              "title": "Infection and response",
+              "specRef": "4.3"
+            },
+            {
+              "id": "bio-bioenergetics",
+              "title": "Bioenergetics",
+              "specRef": "4.4"
+            }
+          ]
+        },
+        {
+          "id": "biology-2",
+          "name": "Biology paper 2",
+          "topics": [
+            {
+              "id": "bio-homeostasis-and-response",
+              "title": "Homeostasis and response",
+              "specRef": "4.5"
+            },
+            {
+              "id": "bio-inheritance-variation-and-evolution",
+              "title": "Inheritance, variation and evolution",
+              "specRef": "4.6"
+            },
+            {
+              "id": "bio-ecology",
+              "title": "Ecology",
+              "specRef": "4.7"
+            }
+          ]
+        },
+        {
+          "id": "chemistry-1",
+          "name": "Chemistry paper 1",
+          "topics": [
+            {
+              "id": "chem-atomic-structure-and-the-periodic-table",
+              "title": "Atomic structure and the periodic table",
+              "specRef": "4.1"
+            },
+            {
+              "id": "chem-bonding-structure-and-the-properties-of-matter",
+              "title": "Bonding, structure and the properties of matter",
+              "specRef": "4.2"
+            },
+            {
+              "id": "chem-quantitative-chemistry",
+              "title": "Quantitative chemistry",
+              "specRef": "4.3"
+            },
+            {
+              "id": "chem-chemical-changes",
+              "title": "Chemical changes",
+              "specRef": "4.4"
+            },
+            {
+              "id": "chem-energy-changes",
+              "title": "Energy changes",
+              "specRef": "4.5"
+            }
+          ]
+        },
+        {
+          "id": "chemistry-2",
+          "name": "Chemistry paper 2",
+          "topics": [
+            {
+              "id": "chem-the-rate-and-extent-of-chemical-change",
+              "title": "The rate and extent of chemical change",
+              "specRef": "4.6"
+            },
+            {
+              "id": "chem-organic-chemistry",
+              "title": "Organic chemistry",
+              "specRef": "4.7"
+            },
+            {
+              "id": "chem-chemical-analysis",
+              "title": "Chemical analysis",
+              "specRef": "4.8"
+            },
+            {
+              "id": "chem-chemistry-of-the-atmosphere",
+              "title": "Chemistry of the atmosphere",
+              "specRef": "4.9"
+            },
+            {
+              "id": "chem-using-resources",
+              "title": "Using resources",
+              "specRef": "4.10"
+            }
+          ]
+        },
+        {
+          "id": "physics-1",
+          "name": "Physics paper 1",
+          "topics": [
+            {
+              "id": "phys-energy",
+              "title": "Energy",
+              "specRef": "4.1"
+            },
+            {
+              "id": "phys-electricity",
+              "title": "Electricity",
+              "specRef": "4.2"
+            },
+            {
+              "id": "phys-particle-model-of-matter",
+              "title": "Particle model of matter",
+              "specRef": "4.3"
+            },
+            {
+              "id": "phys-atomic-structure",
+              "title": "Atomic structure",
+              "specRef": "4.4"
+            }
+          ]
+        },
+        {
+          "id": "physics-2",
+          "name": "Physics paper 2",
+          "topics": [
+            {
+              "id": "phys-forces",
+              "title": "Forces",
+              "specRef": "4.5"
+            },
+            {
+              "id": "phys-waves",
+              "title": "Waves",
+              "specRef": "4.6"
+            },
+            {
+              "id": "phys-magnetism-and-electromagnetism",
+              "title": "Magnetism and electromagnetism",
+              "specRef": "4.7"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

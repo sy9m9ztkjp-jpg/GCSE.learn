@@ -35,6 +35,8 @@ export interface BoardSpec {
   specCode?: string;
   /** Link to the official specification page. */
   specUrl?: string;
+  /** One or two sentences on how the exams are structured for this board. */
+  examNote?: string;
   papers: Paper[];
 }
 
