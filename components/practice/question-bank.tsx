@@ -10,11 +10,26 @@ import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
 import type { BankQuestion, QuestionResult } from "@/lib/practice-types";
 import type { SubjectSummary } from "@/lib/types";
+import { generateMathsBank } from "@/lib/generators/maths";
+import { Button } from "@/components/ui/button";
 
 type Status = "all" | "new" | "retry" | "done";
 
 /** Topic-by-topic exam-style questions with filters, like a printed question bank. */
-export function QuestionBank({ questions, subjects }: { questions: BankQuestion[]; subjects: SubjectSummary[] }) {
+const PAGE = 15;
+
+export function QuestionBank({
+  questions: written,
+  subjects,
+  mathsTopicTitles,
+}: {
+  questions: BankQuestion[];
+  subjects: SubjectSummary[];
+  mathsTopicTitles: Record<string, string>;
+}) {
+  // Hand-written questions plus 1,000+ generated maths questions.
+  const questions = useMemo(() => [...written, ...generateMathsBank(mathsTopicTitles)], [written, mathsTopicTitles]);
+  const [visible, setVisible] = useState(PAGE);
   const hydrated = useHydrated();
   const [profile] = useProfile();
   const [results] = useStored<Record<string, QuestionResult>>("qbank", {});
@@ -28,7 +43,9 @@ export function QuestionBank({ questions, subjects }: { questions: BankQuestion[
   // Start on ?subject=… if given, else the student's first subject that has questions.
   useEffect(() => {
     if (!hydrated || subject) return;
-    const fromUrl = new URLSearchParams(window.location.search).get("subject");
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get("subject");
+    if (params.get("topic")) setTopic(params.get("topic")!);
     const mine = profile.subjects.map((s) => s.id).find((id) => withQuestions.some((s) => s.id === id));
     setSubject(fromUrl && withQuestions.some((s) => s.id === fromUrl) ? fromUrl : mine ?? withQuestions[0]?.id ?? "");
   }, [hydrated, subject, profile.subjects, withQuestions]);
@@ -47,6 +64,9 @@ export function QuestionBank({ questions, subjects }: { questions: BankQuestion[
       (tier === "all" || q.tier === "both" || q.tier === tier) &&
       (status === "all" || statusOf(q) === status),
   );
+
+  // Start from the first page whenever a filter changes.
+  useEffect(() => setVisible(PAGE), [subject, topic, tier, status]);
 
   if (!hydrated || !subject) return <Skeleton className="h-96" />;
   if (withQuestions.length === 0)
@@ -115,15 +135,21 @@ export function QuestionBank({ questions, subjects }: { questions: BankQuestion[
         />
       ) : (
         <ol className="flex flex-col gap-5">
-          {shown.map((q, i) => (
+          {shown.slice(0, visible).map((q, i) => (
             <li key={q.id}>
               <QuestionCard q={q} number={i + 1} showTopic={topic === "all"} />
             </li>
           ))}
         </ol>
       )}
+      {shown.length > visible && (
+        <Button variant="secondary" className="self-center" onClick={() => setVisible((v) => v + PAGE)}>
+          Show {Math.min(PAGE, shown.length - visible)} more of {shown.length - visible}
+        </Button>
+      )}
       <p className="text-sm text-ink-soft">
-        These are original exam-style questions written for GCSE.Learn. For real exam questions, use the past papers tab.
+        These are original exam-style questions written for GCSE.Learn. Maths questions are generated with fresh numbers, and
+        every answer and mark scheme is worked out by the computer. For real exam questions, use the past papers tab.
       </p>
     </div>
   );

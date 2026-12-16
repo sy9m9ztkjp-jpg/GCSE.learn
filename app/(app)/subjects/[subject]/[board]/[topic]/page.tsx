@@ -13,6 +13,7 @@ import { getSubject, getSubjects } from "@/lib/content";
 import { getNote } from "@/lib/notes";
 import { getTopicQuestions } from "@/lib/practice";
 import { getTopicDeck } from "@/lib/study";
+import { generateMathsBank } from "@/lib/generators/maths";
 import { Button } from "@/components/ui/button";
 import { QuestionCard } from "@/components/practice/question-card";
 import { BOARDS, type BoardId } from "@/lib/types";
@@ -52,7 +53,9 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const { subject, spec, board, paper, topic, prev, next } = found;
   const note = getNote(subject.id, board, topic.id);
   const base = `/subjects/${subject.id}/${board}`;
-  const questions = getTopicQuestions(subject.id, board, topic.id);
+  const generated =
+    subject.id === "maths" ? generateMathsBank({ [topic.id]: topic.title }).filter((q) => q.topic === topic.id) : [];
+  const questions = [...getTopicQuestions(subject.id, board, topic.id), ...generated.slice(0, 3)];
   const deck = getTopicDeck(subject.id, board, topic.id);
 
   return (
@@ -153,6 +156,11 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
                 </li>
               ))}
             </ol>
+            {generated.length > 3 && (
+              <Button asChild variant="secondary" className="self-start">
+                <Link href={`/practice?subject=maths&topic=${topic.id}`}>Practise {generated.length - 3} more on this topic</Link>
+              </Button>
+            )}
           </div>
         )}
       </section>

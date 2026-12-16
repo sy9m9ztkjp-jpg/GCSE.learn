@@ -1,9 +1,14 @@
 import { PageHeader } from "@/components/shell/page-header";
 import { PracticeTabs } from "@/components/practice/practice-tabs";
-import { getSubjectSummaries } from "@/lib/content";
+import { getSubject, getSubjectSummaries } from "@/lib/content";
 import { getBoardPaperLinks, getPaperCatalogue, getQuestionBank } from "@/lib/practice";
 
 export const metadata = { title: "Practice" };
+
+function mathsTopicTitles() {
+  const m = getSubject("maths");
+  return Object.fromEntries((m?.boards.aqa?.papers ?? []).flatMap((p) => p.topics.map((t) => [t.id, t.title])));
+}
 
 export default function PracticePage() {
   return (
@@ -18,6 +23,7 @@ export default function PracticePage() {
         papers={getPaperCatalogue()}
         subjects={getSubjectSummaries()}
         boardLinks={getBoardPaperLinks()}
+        mathsTopicTitles={mathsTopicTitles()}
       />
     </>
   );
