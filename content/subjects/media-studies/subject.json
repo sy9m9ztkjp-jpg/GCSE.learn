@@ -1,0 +1,18 @@
+{
+  "id": "media-studies",
+  "name": "Media Studies",
+  "icon": "Clapperboard",
+  "group": "creative",
+  "order": 22,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

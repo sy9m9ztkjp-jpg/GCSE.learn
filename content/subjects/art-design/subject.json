@@ -1,0 +1,21 @@
+{
+  "id": "art-design",
+  "name": "Art & Design",
+  "icon": "Palette",
+  "group": "creative",
+  "order": 17,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

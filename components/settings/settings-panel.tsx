@@ -1,0 +1,126 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { Check } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/states";
+import { ThemeSwitch, FontSwitch } from "@/components/preferences";
+import { SubjectPicker, BoardPicker } from "@/components/subjects/pickers";
+import { useProfile } from "@/lib/profile";
+import { useHydrated } from "@/lib/use-hydrated";
+import { getStorage } from "@/lib/storage";
+import { EMPTY_PROFILE, type BoardId, type Profile, type SubjectSummary } from "@/lib/types";
+
+export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
+  const hydrated = useHydrated();
+  const [profile, setProfile] = useProfile();
+  // Edit a draft so nothing changes until "Save" is pressed.
+  const [draft, setDraft] = useState<Profile | null>(null);
+  const [saved, setSaved] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
+
+  useEffect(() => {
+    if (hydrated && !draft) setDraft(profile);
+  }, [hydrated, draft, profile]);
+
+  if (!hydrated || !draft) return <Skeleton className="h-96" />;
+
+  const toggle = (id: string) => {
+    setSaved(false);
+    setDraft((d) =>
+      d!.subjects.some((c) => c.id === id)
+        ? { ...d!, subjects: d!.subjects.filter((c) => c.id !== id) }
+        : { ...d!, subjects: [...d!.subjects, { id, board: subjects.find((s) => s.id === id)!.boards[0] }] },
+    );
+  };
+  const choose = (id: string, board: BoardId) => {
+    setSaved(false);
+    setDraft((d) => ({ ...d!, subjects: d!.subjects.map((c) => (c.id === id ? { ...c, board } : c)) }));
+  };
+  const save = () => {
+    const ordered = [...draft.subjects].sort(
+      (a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id),
+    );
+    setProfile({ ...draft, subjects: ordered, onboarded: ordered.length > 0 });
+    setSaved(true);
+  };
+  const reset = () => {
+    // Clears progress through the storage interface (works for any backend).
+    const s = getStorage();
+    ["profile", "font-pref"].forEach((k) => s.remove(k));
+    delete document.documentElement.dataset.font;
+    setDraft(EMPTY_PROFILE);
+    setConfirmReset(false);
+  };
+
+  return (
+    <div className="flex flex-col gap-10">
+      <section aria-labelledby="look" className="flex flex-col gap-4">
+        <h2 id="look" className="text-xl font-bold">Look and feel</h2>
+        <Card className="flex flex-col gap-4">
+          <ThemeSwitch />
+          <FontSwitch />
+        </Card>
+      </section>
+
+      <section aria-labelledby="subjects-h" className="flex flex-col gap-4">
+        <h2 id="subjects-h" className="text-xl font-bold">Subjects</h2>
+        <SubjectPicker subjects={subjects} selected={draft.subjects.map((c) => c.id)} onToggle={toggle} />
+      </section>
+
+      {draft.subjects.length > 0 && (
+        <section aria-labelledby="boards-h" className="flex flex-col gap-4">
+          <h2 id="boards-h" className="text-xl font-bold">Exam boards</h2>
+          <BoardPicker subjects={subjects} choices={draft.subjects} onChoose={choose} />
+        </section>
+      )}
+
+      <div className="sticky bottom-24 z-10 flex flex-wrap items-center gap-3 lg:bottom-6">
+        <Button size="lg" onClick={save}>
+          Save changes
+        </Button>
+        <span role="status" className="inline-flex items-center gap-1 font-semibold text-ink-soft">
+          {saved && (
+            <>
+              <Check className="size-5 text-rag-green" aria-hidden="true" /> Saved
+            </>
+          )}
+        </span>
+      </div>
+
+      <section aria-labelledby="exams-h" className="flex flex-col gap-3">
+        <h2 id="exams-h" className="text-xl font-bold">Exam dates</h2>
+        <p className="text-ink-soft">
+          Your exam dates come from the official summer timetable. They'll appear in the{" "}
+          <Link href="/planner" className="font-semibold text-ink underline underline-offset-4">
+            planner
+          </Link>{" "}
+          once it's ready.
+        </p>
+      </section>
+
+      <section aria-labelledby="reset-h" className="flex flex-col gap-3">
+        <h2 id="reset-h" className="text-xl font-bold">Start again</h2>
+        <p className="text-ink-soft">Removes your subjects and saved settings from this device. This can't be undone.</p>
+        <div className="flex flex-wrap gap-3">
+          {confirmReset ? (
+            <>
+              <Button variant="secondary" onClick={reset} className="border-rag-red text-rag-red">
+                Yes, reset everything
+              </Button>
+              <Button variant="ghost" onClick={() => setConfirmReset(false)}>
+                Keep my progress
+              </Button>
+            </>
+          ) : (
+            <Button variant="secondary" onClick={() => setConfirmReset(true)}>
+              Reset progress
+            </Button>
+          )}
+        </div>
+      </section>
+    </div>
+  );
+}

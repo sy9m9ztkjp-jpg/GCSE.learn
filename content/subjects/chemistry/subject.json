@@ -1,0 +1,21 @@
+{
+  "id": "chemistry",
+  "name": "Chemistry",
+  "icon": "FlaskConical",
+  "group": "science",
+  "order": 5,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

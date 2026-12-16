@@ -1,0 +1,15 @@
+{
+  "id": "sociology",
+  "name": "Sociology",
+  "icon": "Users",
+  "group": "social",
+  "order": 16,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

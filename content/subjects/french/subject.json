@@ -1,0 +1,18 @@
+{
+  "id": "french",
+  "name": "French",
+  "icon": "Languages",
+  "group": "languages",
+  "order": 11,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

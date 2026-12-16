@@ -1,0 +1,21 @@
+{
+  "id": "geography",
+  "name": "Geography",
+  "icon": "Globe",
+  "group": "humanities",
+  "order": 8,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

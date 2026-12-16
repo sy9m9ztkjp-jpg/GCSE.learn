@@ -1,0 +1,18 @@
+{
+  "id": "food-nutrition",
+  "name": "Food Preparation & Nutrition",
+  "icon": "ChefHat",
+  "group": "technical",
+  "order": 24,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

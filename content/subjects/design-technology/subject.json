@@ -1,0 +1,21 @@
+{
+  "id": "design-technology",
+  "name": "Design & Technology",
+  "icon": "Ruler",
+  "group": "technical",
+  "order": 18,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

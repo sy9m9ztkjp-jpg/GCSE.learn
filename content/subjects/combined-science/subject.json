@@ -1,0 +1,18 @@
+{
+  "id": "combined-science",
+  "name": "Combined Science",
+  "icon": "Microscope",
+  "group": "science",
+  "order": 3,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "statistics",
+  "name": "Statistics",
+  "icon": "Calculator",
+  "group": "core",
+  "order": 23,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    }
+  }
+}

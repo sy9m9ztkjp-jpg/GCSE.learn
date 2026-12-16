@@ -9,6 +9,8 @@
 export interface StorageAdapter {
   get<T>(key: string, fallback: T): T;
   set<T>(key: string, value: T): void;
+  /** Delete a saved value, so the next get() returns its fallback. */
+  remove(key: string): void;
   /** Called with the key whenever any value changes (this tab or another). */
   subscribe(listener: (key: string) => void): () => void;
 }
@@ -43,6 +45,15 @@ class LocalStorageAdapter implements StorageAdapter {
       window.localStorage.setItem(PREFIX + key, JSON.stringify(value));
     } catch {
       /* Storage unavailable — progress lasts for this visit only. */
+    }
+    this.emit(key);
+  }
+
+  remove(key: string) {
+    try {
+      window.localStorage.removeItem(PREFIX + key);
+    } catch {
+      /* nothing to remove */
     }
     this.emit(key);
   }

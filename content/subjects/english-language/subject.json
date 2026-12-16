@@ -1,0 +1,21 @@
+{
+  "id": "english-language",
+  "name": "English Language",
+  "icon": "PenLine",
+  "group": "core",
+  "order": 1,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

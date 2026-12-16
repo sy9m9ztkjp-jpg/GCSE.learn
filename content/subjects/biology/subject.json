@@ -1,0 +1,21 @@
+{
+  "id": "biology",
+  "name": "Biology",
+  "icon": "Leaf",
+  "group": "science",
+  "order": 4,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

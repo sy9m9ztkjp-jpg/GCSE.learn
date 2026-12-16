@@ -1,0 +1,18 @@
+{
+  "id": "german",
+  "name": "German",
+  "icon": "Languages",
+  "group": "languages",
+  "order": 13,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

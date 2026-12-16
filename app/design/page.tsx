@@ -10,7 +10,7 @@ import { subjectStyle } from "@/lib/utils";
 /*
  * Phase 1 preview: the design system on one page, so the first Vercel deploy
  * shows the tokens and core components in light and dark mode.
- * Phase 2 replaces this with the dashboard.
+ * Kept at /design as a living style guide.
  */
 const subjects = [
   ["maths", "Maths"],
@@ -22,6 +22,8 @@ const subjects = [
   ["history", "History"],
   ["geography", "Geography"],
 ] as const;
+
+export const metadata = { title: "Design system" };
 
 export default function DesignPreview() {
   return (

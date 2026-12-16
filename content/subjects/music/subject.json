@@ -1,0 +1,21 @@
+{
+  "id": "music",
+  "name": "Music",
+  "icon": "Music",
+  "group": "creative",
+  "order": 20,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "spanish",
+  "name": "Spanish",
+  "icon": "Languages",
+  "group": "languages",
+  "order": 12,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "religious-studies",
+  "name": "Religious Studies",
+  "icon": "Sparkles",
+  "group": "humanities",
+  "order": 9,
+  "boards": {
+    "aqa": {
+      "papers": []
+    },
+    "edexcel": {
+      "papers": []
+    },
+    "ocr": {
+      "papers": []
+    },
+    "eduqas": {
+      "papers": []
+    }
+  }
+}
