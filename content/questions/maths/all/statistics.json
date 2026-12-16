@@ -1,0 +1,37 @@
+[
+  {
+    "id": "m-st-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Here are six numbers: 4, 8, 6, 5, 9, 4. Find the mean, the median and the range.",
+        "marks": 3,
+        "answer": "Mean 6, median 5.5, range 5",
+        "markScheme": [
+          "B1 Mean = 6",
+          "B1 Median = 5.5",
+          "B1 Range = 5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-st-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "The mean of five numbers is 12. Four of the numbers are 9, 15, 10 and 14. Find the fifth number.",
+        "marks": 2,
+        "answer": "12",
+        "markScheme": [
+          "M1 5 × 12 = 60",
+          "A1 12"
+        ]
+      }
+    ]
+  }
+]

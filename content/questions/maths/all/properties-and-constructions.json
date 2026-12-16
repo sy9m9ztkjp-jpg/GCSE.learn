@@ -1,0 +1,36 @@
+[
+  {
+    "id": "m-pc-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Work out the size of each interior angle of a regular hexagon.",
+        "marks": 2,
+        "answer": "120°",
+        "markScheme": [
+          "M1 Exterior angle = 360 ÷ 6 = 60°, or (6 − 2) × 180 ÷ 6",
+          "A1 120°"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-pc-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "The interior angles of a polygon add up to 1440°. How many sides does the polygon have?",
+        "marks": 2,
+        "answer": "10",
+        "markScheme": [
+          "M1 (n − 2) × 180 = 1440",
+          "A1 10"
+        ]
+      }
+    ]
+  }
+]

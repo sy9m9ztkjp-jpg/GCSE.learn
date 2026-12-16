@@ -1,0 +1,58 @@
+[
+  {
+    "id": "m-fdp-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Work out 2/3 + 1/4. Give your answer as a fraction in its simplest form.",
+        "marks": 2,
+        "answer": "11/12",
+        "markScheme": [
+          "M1 Writes both fractions over a common denominator, e.g. 8/12 + 3/12",
+          "A1 11/12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-fdp-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "A laptop costs £640. In a sale the price is reduced by 15%. Work out the sale price.",
+        "marks": 2,
+        "answer": "£544",
+        "markScheme": [
+          "M1 640 × 0.85, or 640 − (0.15 × 640)",
+          "A1 £544"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-fdp-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "After a 20% increase, the price of a ticket is £78. Work out the price before the increase.",
+        "marks": 2,
+        "answer": "£65",
+        "markScheme": [
+          "M1 78 ÷ 1.2",
+          "A1 £65"
+        ]
+      }
+    ],
+    "solution": [
+      "The new price is 120% of the original, so the multiplier is 1.2",
+      "Original = 78 ÷ 1.2 = £65",
+      "Check: 65 × 1.2 = 78. (Taking 20% off £78 gives £62.40, which is wrong.)"
+    ]
+  }
+]

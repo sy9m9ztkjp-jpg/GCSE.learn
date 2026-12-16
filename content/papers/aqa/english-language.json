@@ -1,0 +1,43 @@
+{
+  "subject": "english-language",
+  "board": "aqa",
+  "link": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
+  "series": [
+    {
+      "year": 2017,
+      "season": "June"
+    },
+    {
+      "year": 2018,
+      "season": "June"
+    },
+    {
+      "year": 2019,
+      "season": "June"
+    },
+    {
+      "year": 2022,
+      "season": "June"
+    },
+    {
+      "year": 2023,
+      "season": "June"
+    },
+    {
+      "year": 2024,
+      "season": "June"
+    }
+  ],
+  "papers": [
+    {
+      "code": "1",
+      "name": "Paper 1: Explorations in creative reading and writing",
+      "maxMarks": 80
+    },
+    {
+      "code": "2",
+      "name": "Paper 2: Writers' viewpoints and perspectives",
+      "maxMarks": 80
+    }
+  ]
+}

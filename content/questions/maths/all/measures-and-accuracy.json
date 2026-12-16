@@ -1,0 +1,35 @@
+[
+  {
+    "id": "m-ma-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "Round 0.04786 to 2 significant figures.",
+        "marks": 1,
+        "answer": "0.048",
+        "markScheme": [
+          "B1 0.048"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-ma-2",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "A rectangle is 8.4 cm long and 5.2 cm wide. Both lengths are measured to the nearest 0.1 cm. Work out the upper bound for the area of the rectangle.",
+        "marks": 2,
+        "answer": "44.3625 cm²",
+        "markScheme": [
+          "M1 Uses both upper bounds, 8.45 and 5.25",
+          "A1 44.3625 cm²"
+        ]
+      }
+    ]
+  }
+]

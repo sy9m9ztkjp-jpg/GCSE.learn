@@ -1,0 +1,53 @@
+{
+  "subject": "maths",
+  "board": "eduqas",
+  "link": "https://www.eduqas.co.uk/home/past-papers/",
+  "series": [
+    {
+      "year": 2017,
+      "season": "June"
+    },
+    {
+      "year": 2018,
+      "season": "June"
+    },
+    {
+      "year": 2019,
+      "season": "June"
+    },
+    {
+      "year": 2022,
+      "season": "June"
+    },
+    {
+      "year": 2023,
+      "season": "June"
+    },
+    {
+      "year": 2024,
+      "season": "June"
+    }
+  ],
+  "papers": [
+    {
+      "code": "1F",
+      "name": "Component 1 (non-calculator)",
+      "tier": "Foundation"
+    },
+    {
+      "code": "2F",
+      "name": "Component 2 (calculator)",
+      "tier": "Foundation"
+    },
+    {
+      "code": "1H",
+      "name": "Component 1 (non-calculator)",
+      "tier": "Higher"
+    },
+    {
+      "code": "2H",
+      "name": "Component 2 (calculator)",
+      "tier": "Higher"
+    }
+  ]
+}

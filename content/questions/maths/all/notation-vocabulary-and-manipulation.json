@@ -1,0 +1,53 @@
+[
+  {
+    "id": "m-nvm-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Expand and simplify 3(x + 4) − 2(x − 1).",
+        "marks": 2,
+        "answer": "x + 14",
+        "markScheme": [
+          "M1 3x + 12 − 2x + 2 (three of the four terms correct)",
+          "A1 x + 14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-nvm-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Factorise fully 6x² − 9x.",
+        "marks": 2,
+        "answer": "3x(2x − 3)",
+        "markScheme": [
+          "M1 A correct partial factorisation, e.g. 3(2x² − 3x) or x(6x − 9)",
+          "A1 3x(2x − 3)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-nvm-3",
+    "tier": "higher",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Expand and simplify (x + 5)(x − 3).",
+        "marks": 2,
+        "answer": "x² + 2x − 15",
+        "markScheme": [
+          "M1 Four terms with at least three correct: x² − 3x + 5x − 15",
+          "A1 x² + 2x − 15"
+        ]
+      }
+    ]
+  }
+]

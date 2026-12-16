@@ -1,0 +1,54 @@
+[
+  {
+    "id": "b-cb-1",
+    "tier": "both",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Name the part of a plant cell where photosynthesis takes place.",
+        "marks": 1,
+        "answer": "Chloroplast",
+        "markScheme": [
+          "B1 Chloroplast(s)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b-cb-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "The image of a cell seen through a microscope is 12 mm long. The magnification is × 400. Calculate the real length of the cell in micrometres (µm).",
+        "marks": 3,
+        "answer": "30 µm",
+        "markScheme": [
+          "M1 12 ÷ 400",
+          "M1 0.03 mm",
+          "A1 30 µm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b-cb-3",
+    "tier": "both",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Root hair cells contain many mitochondria. Explain why.",
+        "marks": 3,
+        "answer": "They need lots of energy for active transport of mineral ions.",
+        "markScheme": [
+          "B1 Root hair cells absorb mineral ions by active transport",
+          "B1 Ions move against the concentration gradient (from dilute soil water into the cell)",
+          "B1 This needs energy, released by respiration in the mitochondria"
+        ]
+      }
+    ]
+  }
+]

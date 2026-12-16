@@ -1,0 +1,54 @@
+[
+  {
+    "id": "m-rp-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Share £84 in the ratio 3 : 4.",
+        "marks": 2,
+        "answer": "£36 and £48",
+        "markScheme": [
+          "M1 84 ÷ 7 = 12",
+          "A1 £36 and £48"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-rp-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "6 pencils cost £2.10. Work out the cost of 10 pencils.",
+        "marks": 2,
+        "answer": "£3.50",
+        "markScheme": [
+          "M1 2.10 ÷ 6 = 0.35",
+          "A1 £3.50"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-rp-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "y is inversely proportional to x. When x = 4, y = 15. Find the value of y when x = 10.",
+        "marks": 3,
+        "answer": "y = 6",
+        "markScheme": [
+          "M1 y = k ÷ x",
+          "M1 k = 60",
+          "A1 y = 6"
+        ]
+      }
+    ]
+  }
+]

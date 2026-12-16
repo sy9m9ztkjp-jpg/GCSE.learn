@@ -1,0 +1,101 @@
+{
+  "subject": "combined-science",
+  "board": "aqa",
+  "link": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
+  "series": [
+    {
+      "year": 2018,
+      "season": "June"
+    },
+    {
+      "year": 2019,
+      "season": "June"
+    },
+    {
+      "year": 2022,
+      "season": "June"
+    },
+    {
+      "year": 2023,
+      "season": "June"
+    },
+    {
+      "year": 2024,
+      "season": "June"
+    }
+  ],
+  "papers": [
+    {
+      "code": "B1F",
+      "name": "Biology paper 1",
+      "tier": "Foundation",
+      "maxMarks": 70
+    },
+    {
+      "code": "B2F",
+      "name": "Biology paper 2",
+      "tier": "Foundation",
+      "maxMarks": 70
+    },
+    {
+      "code": "C1F",
+      "name": "Chemistry paper 1",
+      "tier": "Foundation",
+      "maxMarks": 70
+    },
+    {
+      "code": "C2F",
+      "name": "Chemistry paper 2",
+      "tier": "Foundation",
+      "maxMarks": 70
+    },
+    {
+      "code": "P1F",
+      "name": "Physics paper 1",
+      "tier": "Foundation",
+      "maxMarks": 70
+    },
+    {
+      "code": "P2F",
+      "name": "Physics paper 2",
+      "tier": "Foundation",
+      "maxMarks": 70
+    },
+    {
+      "code": "B1H",
+      "name": "Biology paper 1",
+      "tier": "Higher",
+      "maxMarks": 70
+    },
+    {
+      "code": "B2H",
+      "name": "Biology paper 2",
+      "tier": "Higher",
+      "maxMarks": 70
+    },
+    {
+      "code": "C1H",
+      "name": "Chemistry paper 1",
+      "tier": "Higher",
+      "maxMarks": 70
+    },
+    {
+      "code": "C2H",
+      "name": "Chemistry paper 2",
+      "tier": "Higher",
+      "maxMarks": 70
+    },
+    {
+      "code": "P1H",
+      "name": "Physics paper 1",
+      "tier": "Higher",
+      "maxMarks": 70
+    },
+    {
+      "code": "P2H",
+      "name": "Physics paper 2",
+      "tier": "Higher",
+      "maxMarks": 70
+    }
+  ]
+}

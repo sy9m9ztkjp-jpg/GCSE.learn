@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { House, LibraryBig, Layers, CalendarDays, FileText, Settings, type LucideIcon } from "lucide-react";
+import { House, LibraryBig, Layers, CalendarDays, PenLine, Settings, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /*
@@ -16,7 +16,7 @@ export const NAV: { href: string; label: string; icon: LucideIcon }[] = [
   { href: "/subjects", label: "Subjects", icon: LibraryBig },
   { href: "/review", label: "Review", icon: Layers },
   { href: "/planner", label: "Planner", icon: CalendarDays },
-  { href: "/papers", label: "Papers", icon: FileText },
+  { href: "/practice", label: "Practice", icon: PenLine },
 ];
 
 function isActive(pathname: string, href: string) {

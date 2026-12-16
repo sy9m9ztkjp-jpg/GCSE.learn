@@ -1,0 +1,42 @@
+[
+  {
+    "id": "m-seq-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Here are the first four terms of a sequence: 5, 9, 13, 17. Find an expression for the nth term.",
+        "marks": 2,
+        "answer": "4n + 1",
+        "markScheme": [
+          "M1 4n seen",
+          "A1 4n + 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-seq-2",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Find the nth term of the quadratic sequence 3, 9, 19, 33, 51.",
+        "marks": 3,
+        "answer": "2n² + 1",
+        "markScheme": [
+          "M1 Second difference of 4, giving 2n²",
+          "M1 Subtracts 2n² from each term to get 1, 1, 1, …",
+          "A1 2n² + 1"
+        ]
+      }
+    ],
+    "solution": [
+      "First differences: 6, 10, 14, 18. Second difference: 4",
+      "Half the second difference gives the n² coefficient: 2n²",
+      "Sequence − 2n² = 1, 1, 1, 1, 1, so the nth term is 2n² + 1"
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "subject": "physics",
+  "board": "aqa",
+  "link": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes",
+  "series": [
+    {
+      "year": 2018,
+      "season": "June"
+    },
+    {
+      "year": 2019,
+      "season": "June"
+    },
+    {
+      "year": 2022,
+      "season": "June"
+    },
+    {
+      "year": 2023,
+      "season": "June"
+    },
+    {
+      "year": 2024,
+      "season": "June"
+    }
+  ],
+  "papers": [
+    {
+      "code": "1F",
+      "name": "Paper 1",
+      "tier": "Foundation",
+      "maxMarks": 100
+    },
+    {
+      "code": "2F",
+      "name": "Paper 2",
+      "tier": "Foundation",
+      "maxMarks": 100
+    },
+    {
+      "code": "1H",
+      "name": "Paper 1",
+      "tier": "Higher",
+      "maxMarks": 100
+    },
+    {
+      "code": "2H",
+      "name": "Paper 2",
+      "tier": "Higher",
+      "maxMarks": 100
+    }
+  ]
+}

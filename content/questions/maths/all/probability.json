@@ -1,0 +1,57 @@
+[
+  {
+    "id": "m-pr-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "The probability that a spinner lands on red is 0.35. Work out the probability that it does not land on red.",
+        "marks": 1,
+        "answer": "0.65",
+        "markScheme": [
+          "B1 0.65"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-pr-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "A bag contains 5 red counters and 3 blue counters. A counter is taken at random and put back. A second counter is then taken at random. Work out the probability that both counters are blue.",
+        "marks": 2,
+        "answer": "9/64",
+        "markScheme": [
+          "M1 3/8 × 3/8",
+          "A1 9/64"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-pr-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "The same bag holds 5 red and 3 blue counters. This time two counters are taken at random without replacement. Work out the probability that both are blue.",
+        "marks": 2,
+        "answer": "3/28",
+        "markScheme": [
+          "M1 3/8 × 2/7",
+          "A1 3/28 (accept 6/56)"
+        ]
+      }
+    ],
+    "solution": [
+      "First counter: 3 blue out of 8",
+      "Without replacement there are now 2 blue out of 7",
+      "3/8 × 2/7 = 6/56 = 3/28"
+    ]
+  }
+]

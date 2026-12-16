@@ -1,0 +1,53 @@
+[
+  {
+    "id": "m-mc-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "A circle has a radius of 6 cm. Work out its area. Give your answer to 1 decimal place.",
+        "marks": 2,
+        "answer": "113.1 cm²",
+        "markScheme": [
+          "M1 π × 6²",
+          "A1 113.1 cm²"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-mc-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "A right-angled triangle has two shorter sides of 9 cm and 12 cm. Work out the length of the hypotenuse.",
+        "marks": 2,
+        "answer": "15 cm",
+        "markScheme": [
+          "M1 9² + 12² = 225",
+          "A1 15 cm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-mc-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "In a right-angled triangle, the side opposite angle x is 7 cm and the hypotenuse is 12 cm. Work out the size of angle x to 1 decimal place.",
+        "marks": 2,
+        "answer": "35.7°",
+        "markScheme": [
+          "M1 sin x = 7 ÷ 12",
+          "A1 35.7°"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "subject": "maths",
+  "board": "ocr",
+  "link": "https://www.ocr.org.uk/qualifications/past-paper-finder/",
+  "series": [
+    {
+      "year": 2017,
+      "season": "June"
+    },
+    {
+      "year": 2018,
+      "season": "June"
+    },
+    {
+      "year": 2019,
+      "season": "June"
+    },
+    {
+      "year": 2022,
+      "season": "June"
+    },
+    {
+      "year": 2023,
+      "season": "June"
+    },
+    {
+      "year": 2024,
+      "season": "June"
+    }
+  ],
+  "papers": [
+    {
+      "code": "1",
+      "name": "Paper 1",
+      "tier": "Foundation",
+      "maxMarks": 100
+    },
+    {
+      "code": "2",
+      "name": "Paper 2",
+      "tier": "Foundation",
+      "maxMarks": 100
+    },
+    {
+      "code": "3",
+      "name": "Paper 3",
+      "tier": "Foundation",
+      "maxMarks": 100
+    },
+    {
+      "code": "4",
+      "name": "Paper 4",
+      "tier": "Higher",
+      "maxMarks": 100
+    },
+    {
+      "code": "5",
+      "name": "Paper 5",
+      "tier": "Higher",
+      "maxMarks": 100
+    },
+    {
+      "code": "6",
+      "name": "Paper 6",
+      "tier": "Higher",
+      "maxMarks": 100
+    }
+  ]
+}

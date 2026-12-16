@@ -1,0 +1,69 @@
+[
+  {
+    "id": "m-sc-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Write 360 as a product of its prime factors.",
+        "marks": 2,
+        "answer": "2³ × 3² × 5",
+        "markScheme": [
+          "M1 A correct method, such as a factor tree or repeated division, with at least two correct steps",
+          "A1 2³ × 3² × 5 (accept 2 × 2 × 2 × 3 × 3 × 5)"
+        ]
+      }
+    ],
+    "solution": [
+      "360 = 2 × 180 = 2 × 2 × 90 = 2 × 2 × 2 × 45",
+      "45 = 3 × 3 × 5",
+      "So 360 = 2³ × 3² × 5"
+    ]
+  },
+  {
+    "id": "m-sc-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Find the highest common factor (HCF) and the lowest common multiple (LCM) of 84 and 120.",
+        "marks": 3,
+        "answer": "HCF = 12, LCM = 840",
+        "markScheme": [
+          "M1 Writes both numbers as products of primes: 84 = 2² × 3 × 7 and 120 = 2³ × 3 × 5",
+          "A1 HCF = 12",
+          "A1 LCM = 840"
+        ]
+      }
+    ],
+    "solution": [
+      "84 = 2² × 3 × 7 and 120 = 2³ × 3 × 5",
+      "HCF: the primes they share, using the lowest powers: 2² × 3 = 12",
+      "LCM: every prime, using the highest powers: 2³ × 3 × 5 × 7 = 840"
+    ]
+  },
+  {
+    "id": "m-sc-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Work out (4.5 × 10⁵) × (3 × 10⁻²). Give your answer in standard form.",
+        "marks": 2,
+        "answer": "1.35 × 10⁴",
+        "markScheme": [
+          "M1 13.5 × 10³ or 13 500",
+          "A1 1.35 × 10⁴"
+        ]
+      }
+    ],
+    "solution": [
+      "Multiply the numbers: 4.5 × 3 = 13.5",
+      "Add the powers: 10⁵ × 10⁻² = 10³",
+      "13.5 × 10³ is not in standard form, so write it as 1.35 × 10⁴"
+    ]
+  }
+]

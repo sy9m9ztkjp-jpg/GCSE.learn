@@ -1,0 +1,19 @@
+[
+  {
+    "id": "m-vec-1",
+    "tier": "higher",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "a and b are column vectors. a has top number 3 and bottom number −1. b has top number −2 and bottom number 5. Work out 2a + b.",
+        "marks": 2,
+        "answer": "Top 4, bottom 3",
+        "markScheme": [
+          "M1 2a: top 6, bottom −2",
+          "A1 Top 4, bottom 3"
+        ]
+      }
+    ]
+  }
+]

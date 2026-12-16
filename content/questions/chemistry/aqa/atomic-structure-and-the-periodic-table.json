@@ -1,0 +1,54 @@
+[
+  {
+    "id": "c-as-1",
+    "tier": "both",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "An atom of fluorine has atomic number 9 and mass number 19. Give the number of protons, neutrons and electrons in the atom.",
+        "marks": 2,
+        "answer": "9 protons, 10 neutrons, 9 electrons",
+        "markScheme": [
+          "B1 9 protons and 9 electrons",
+          "B1 10 neutrons"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c-as-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "Copper has two isotopes: 69% is copper-63 and 31% is copper-65. Calculate the relative atomic mass of copper. Give your answer to 1 decimal place.",
+        "marks": 2,
+        "answer": "63.6",
+        "markScheme": [
+          "M1 (63 × 69 + 65 × 31) ÷ 100",
+          "A1 63.6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c-as-3",
+    "tier": "both",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Explain why the alkali metals get more reactive further down group 1.",
+        "marks": 3,
+        "answer": "The outer electron is further from the nucleus, so it is attracted less strongly and is lost more easily.",
+        "markScheme": [
+          "B1 The atoms get bigger / have more shells, so the outer electron is further from the nucleus",
+          "B1 The attraction between the nucleus and the outer electron is weaker",
+          "B1 So the outer electron is lost more easily"
+        ]
+      }
+    ]
+  }
+]

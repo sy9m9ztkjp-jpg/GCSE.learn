@@ -1,0 +1,55 @@
+[
+  {
+    "id": "m-gr-1",
+    "tier": "both",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Write down the gradient and the y-intercept of the line y = 3x − 7.",
+        "marks": 2,
+        "answer": "Gradient 3, y-intercept −7",
+        "markScheme": [
+          "B1 Gradient = 3",
+          "B1 y-intercept = −7, or (0, −7)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-gr-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Find the equation of the straight line through the points (1, 4) and (3, 10).",
+        "marks": 3,
+        "answer": "y = 3x + 1",
+        "markScheme": [
+          "M1 Gradient = (10 − 4) ÷ (3 − 1)",
+          "M1 Substitutes a point into y = 3x + c to find c",
+          "A1 y = 3x + 1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-gr-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Find the equation of the line that is perpendicular to y = 2x + 3 and passes through the point (4, 1).",
+        "marks": 3,
+        "answer": "y = −½x + 3",
+        "markScheme": [
+          "M1 Perpendicular gradient = −½",
+          "M1 1 = −½ × 4 + c",
+          "A1 y = −½x + 3"
+        ]
+      }
+    ]
+  }
+]

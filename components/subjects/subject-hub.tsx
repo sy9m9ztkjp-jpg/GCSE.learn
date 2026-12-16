@@ -7,10 +7,12 @@ import { ChevronRight, ExternalLink, FileText, Layers, ListChecks, TrendingUp, B
 import { Breadcrumbs } from "@/components/shell/page-header";
 import { Badge } from "@/components/ui/badge";
 import { EmptyState } from "@/components/ui/states";
+import { PaperList } from "@/components/practice/paper-list";
+import type { PaperEntry } from "@/lib/practice-types";
 import { SubjectIcon } from "@/lib/icons";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
-import { BOARDS, type BoardId, type Subject } from "@/lib/types";
+import { BOARDS, type BoardId, type Subject, type SubjectSummary } from "@/lib/types";
 import { cn, subjectStyle } from "@/lib/utils";
 
 /*
@@ -28,7 +30,21 @@ const TABS = [
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
 
-export function SubjectHub({ subject, noteKeys }: { subject: Subject; noteKeys: string[] }) {
+export function SubjectHub({
+  subject,
+  noteKeys,
+  papers,
+  summaries,
+  boardLinks,
+  questionCount,
+}: {
+  subject: Subject;
+  noteKeys: string[];
+  papers: PaperEntry[];
+  summaries: SubjectSummary[];
+  boardLinks: Record<string, string>;
+  questionCount: number;
+}) {
   const hydrated = useHydrated();
   const [profile] = useProfile();
   const boards = Object.keys(subject.boards) as BoardId[];
@@ -161,9 +177,24 @@ export function SubjectHub({ subject, noteKeys }: { subject: Subject; noteKeys: 
           )}
         </Tabs.Content>
 
+        <Tabs.Content value="papers" className="flex flex-col gap-6 focus-visible:outline-none">
+          {questionCount > 0 && (
+            <Link
+              href={`/practice?subject=${subject.id}`}
+              className="flex items-center justify-between gap-4 rounded-card border-2 border-line bg-surface-2 px-5 py-4 font-display font-bold hover:bg-surface"
+            >
+              <span>
+                Practise {questionCount} exam-style {subject.name} questions
+                <span className="block font-sans text-sm font-normal text-ink-soft">Self-mark with the mark scheme and track your scores.</span>
+              </span>
+              <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
+            </Link>
+          )}
+          <PaperList papers={papers} subjects={summaries} boardLinks={boardLinks} lockSubject={subject.id} />
+        </Tabs.Content>
+
         {(
           [
-            ["papers", FileText, "Past papers for this subject", "Every paper and mark scheme for your board, with a tick and a score box for each."],
             ["flashcards", Layers, "Flashcard decks", "A deck for every topic, scheduled so you review cards just before you'd forget them."],
             ["quizzes", ListChecks, "Topic quizzes", "Quick multiple-choice quizzes with an explanation for every answer."],
             ["progress", TrendingUp, "Your progress", "Rate each topic red, amber or green and see your weakest topics first."],

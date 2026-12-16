@@ -64,7 +64,7 @@ export function Dashboard({ subjects }: { subjects: SubjectSummary[] }) {
         {[
           { href: "/review", label: "Review flashcards", icon: Layers },
           { href: "/planner", label: "Plan my week", icon: CalendarDays },
-          { href: "/papers", label: "Past papers", icon: FileText },
+          { href: "/practice", label: "Practice questions", icon: FileText },
         ].map(({ href, label, icon: Icon }) => (
           <Link key={href} href={href} className="rounded-card">
             <Card interactive className="flex items-center gap-3 py-4">

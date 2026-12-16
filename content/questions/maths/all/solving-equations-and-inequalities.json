@@ -1,0 +1,66 @@
+[
+  {
+    "id": "m-sei-1",
+    "tier": "foundation",
+    "difficulty": 1,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Solve 4x + 7 = 31.",
+        "marks": 2,
+        "answer": "x = 6",
+        "markScheme": [
+          "M1 4x = 24",
+          "A1 x = 6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m-sei-2",
+    "tier": "both",
+    "difficulty": 2,
+    "calculator": false,
+    "parts": [
+      {
+        "text": "Solve the simultaneous equations 2x + y = 11 and x − y = 1.",
+        "marks": 3,
+        "answer": "x = 4, y = 3",
+        "markScheme": [
+          "M1 Adds the equations to eliminate y: 3x = 12",
+          "A1 x = 4",
+          "A1 y = 3"
+        ]
+      }
+    ],
+    "solution": [
+      "The y terms have opposite signs, so add the equations: 3x = 12, so x = 4",
+      "Substitute into x − y = 1: 4 − y = 1, so y = 3",
+      "Check in 2x + y = 11: 8 + 3 = 11"
+    ]
+  },
+  {
+    "id": "m-sei-3",
+    "tier": "higher",
+    "difficulty": 3,
+    "calculator": true,
+    "parts": [
+      {
+        "text": "Solve x² − 4x − 7 = 0. Give your answers correct to 2 decimal places.",
+        "marks": 3,
+        "answer": "x = 5.32 or x = −1.32",
+        "markScheme": [
+          "M1 Correct substitution into the quadratic formula: (4 ± √(16 + 28)) ÷ 2",
+          "A1 x = 5.32",
+          "A1 x = −1.32"
+        ]
+      }
+    ],
+    "solution": [
+      "a = 1, b = −4, c = −7",
+      "b² − 4ac = 16 + 28 = 44",
+      "x = (4 ± √44) ÷ 2 = 2 ± √11",
+      "x = 5.32 or x = −1.32 (2 d.p.)"
+    ]
+  }
+]

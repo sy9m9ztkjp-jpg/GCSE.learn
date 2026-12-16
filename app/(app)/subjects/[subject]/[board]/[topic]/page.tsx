@@ -10,6 +10,8 @@ import { Badge } from "@/components/ui/badge";
 import { EmptyState } from "@/components/ui/states";
 import { getSubject, getSubjects } from "@/lib/content";
 import { getNote } from "@/lib/notes";
+import { getTopicQuestions } from "@/lib/practice";
+import { QuestionCard } from "@/components/practice/question-card";
 import { BOARDS, type BoardId } from "@/lib/types";
 import { subjectStyle } from "@/lib/utils";
 
@@ -47,6 +49,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const { subject, spec, board, paper, topic, prev, next } = found;
   const note = getNote(subject.id, board, topic.id);
   const base = `/subjects/${subject.id}/${board}`;
+  const questions = getTopicQuestions(subject.id, board, topic.id);
 
   return (
     <div style={subjectStyle(subject.id)} className="flex flex-col gap-8">
@@ -109,8 +112,20 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         <div className="grid gap-4 md:grid-cols-3">
           <EmptyState icon={<Layers />} title="Flashcards" body="A deck for this topic is coming in the next update." />
           <EmptyState icon={<ListChecks />} title="Quiz" body="Ten quick questions with explanations, coming soon." />
-          <EmptyState icon={<FileText />} title="Past paper questions" body="Linked exam questions on this topic, coming soon." />
+          <EmptyState icon={<FileText />} title="Past papers" body="Full papers for your board are in Practice." />
         </div>
+        {questions.length > 0 && (
+          <div className="flex flex-col gap-4 pt-4">
+            <h3 className="text-lg font-bold">Exam-style questions</h3>
+            <ol className="flex flex-col gap-5">
+              {questions.map((q, i) => (
+                <li key={q.id}>
+                  <QuestionCard q={q} number={i + 1} />
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
       </section>
 
       <nav aria-label="Topic navigation" className="flex flex-wrap justify-between gap-4">
