@@ -10,6 +10,14 @@ function mathsTopicTitles() {
   return Object.fromEntries((m?.boards.aqa?.papers ?? []).flatMap((p) => p.topics.map((t) => [t.id, t.title])));
 }
 
+function scienceTopicTitles() {
+  return Object.fromEntries(
+    ["biology", "chemistry", "physics"].flatMap((id) =>
+      (getSubject(id)?.boards.aqa?.papers ?? []).flatMap((p) => p.topics.map((t) => [`${id}/${t.id}`, t.title])),
+    ),
+  );
+}
+
 export default function PracticePage() {
   return (
     <>
@@ -24,6 +32,7 @@ export default function PracticePage() {
         subjects={getSubjectSummaries()}
         boardLinks={getBoardPaperLinks()}
         mathsTopicTitles={mathsTopicTitles()}
+        scienceTopicTitles={scienceTopicTitles()}
       />
     </>
   );

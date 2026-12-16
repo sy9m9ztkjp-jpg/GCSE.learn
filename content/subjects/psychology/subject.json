@@ -6,7 +6,55 @@
   "order": 15,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8182",
+      "specUrl": "https://www.aqa.org.uk/8182",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Cognition and behaviour",
+          "topics": [
+            {
+              "id": "memory",
+              "title": "Memory"
+            },
+            {
+              "id": "perception",
+              "title": "Perception"
+            },
+            {
+              "id": "development",
+              "title": "Development"
+            },
+            {
+              "id": "research-methods",
+              "title": "Research methods"
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: Social context and behaviour",
+          "topics": [
+            {
+              "id": "social-influence",
+              "title": "Social influence"
+            },
+            {
+              "id": "language-thought-and-communication",
+              "title": "Language, thought and communication"
+            },
+            {
+              "id": "brain-and-neuropsychology",
+              "title": "Brain and neuropsychology"
+            },
+            {
+              "id": "psychological-problems",
+              "title": "Psychological problems"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

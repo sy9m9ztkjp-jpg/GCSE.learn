@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bus-fin-1",
+    "front": "Revenue",
+    "back": "Selling price × quantity sold."
+  },
+  {
+    "id": "bus-fin-2",
+    "front": "Total costs",
+    "back": "Fixed costs + variable costs."
+  },
+  {
+    "id": "bus-fin-3",
+    "front": "Profit",
+    "back": "Revenue − total costs."
+  },
+  {
+    "id": "bus-fin-4",
+    "front": "Break-even point",
+    "back": "Where total revenue equals total costs: no profit and no loss."
+  },
+  {
+    "id": "bus-fin-5",
+    "front": "Break-even output formula",
+    "back": "Fixed costs ÷ (selling price − variable cost per unit)."
+  },
+  {
+    "id": "bus-fin-6",
+    "front": "Average rate of return (ARR)",
+    "back": "Average annual profit ÷ cost of investment × 100."
+  },
+  {
+    "id": "bus-fin-7",
+    "front": "What does a cash-flow forecast show?",
+    "back": "Expected money coming in and going out over a period."
+  }
+]

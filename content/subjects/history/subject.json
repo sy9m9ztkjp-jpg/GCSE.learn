@@ -6,7 +6,78 @@
   "order": 7,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8145",
+      "specUrl": "https://www.aqa.org.uk/8145",
+      "examNote": "Two papers of 2 hours, each worth 50%. Your school chooses one option from each section; the common options are listed here.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Understanding the modern world",
+          "topics": [
+            {
+              "id": "germany-1890-1945-democracy-and-dictatorship",
+              "title": "Germany, 1890–1945: Democracy and dictatorship",
+              "specRef": "1B"
+            },
+            {
+              "id": "america-1920-1973-opportunity-and-inequality",
+              "title": "America, 1920–1973: Opportunity and inequality",
+              "specRef": "1D"
+            },
+            {
+              "id": "russia-1894-1945-tsardom-and-communism",
+              "title": "Russia, 1894–1945: Tsardom and communism",
+              "specRef": "1C"
+            },
+            {
+              "id": "conflict-and-tension-1918-1939",
+              "title": "Conflict and tension, 1918–1939",
+              "specRef": "1B (wider world)"
+            },
+            {
+              "id": "conflict-and-tension-between-east-and-west-1945-1972",
+              "title": "Conflict and tension between East and West, 1945–1972",
+              "specRef": "1C (wider world)"
+            },
+            {
+              "id": "conflict-and-tension-1894-1918",
+              "title": "Conflict and tension, 1894–1918",
+              "specRef": "1A (wider world)"
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: Shaping the nation",
+          "topics": [
+            {
+              "id": "britain-health-and-the-people-c1000-to-the-present-day",
+              "title": "Britain: Health and the people, c1000 to the present day",
+              "specRef": "2A"
+            },
+            {
+              "id": "britain-power-and-the-people-c1170-to-the-present-day",
+              "title": "Britain: Power and the people, c1170 to the present day",
+              "specRef": "2B"
+            },
+            {
+              "id": "britain-migration-empires-and-the-people-c790-to-the-present-day",
+              "title": "Britain: Migration, empires and the people, c790 to the present day",
+              "specRef": "2C"
+            },
+            {
+              "id": "norman-england-c1066-c1100",
+              "title": "Norman England, c1066–c1100",
+              "specRef": "2B (depth)"
+            },
+            {
+              "id": "elizabethan-england-c1568-1603",
+              "title": "Elizabethan England, c1568–1603",
+              "specRef": "2C (depth)"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

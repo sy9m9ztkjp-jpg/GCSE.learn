@@ -6,9 +6,47 @@
   "order": 16,
   "boards": {
     "aqa": {
-      "papers": [],
       "specCode": "8192",
-      "specUrl": "https://www.aqa.org.uk/8192"
+      "specUrl": "https://www.aqa.org.uk/8192",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%. Research methods are tested on both.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: The sociology of families and education",
+          "topics": [
+            {
+              "id": "the-sociological-approach",
+              "title": "The sociological approach"
+            },
+            {
+              "id": "families",
+              "title": "Families"
+            },
+            {
+              "id": "education",
+              "title": "Education"
+            },
+            {
+              "id": "research-methods",
+              "title": "Research methods"
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: The sociology of crime and deviance and social stratification",
+          "topics": [
+            {
+              "id": "crime-and-deviance",
+              "title": "Crime and deviance"
+            },
+            {
+              "id": "social-stratification",
+              "title": "Social stratification"
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
       "papers": []

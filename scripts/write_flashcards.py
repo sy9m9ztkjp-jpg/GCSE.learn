@@ -391,3 +391,96 @@ for t, pairs in {
 }.items():
     n += deck(*EG, t, "lang-" + slug(t)[:24], pairs)
 print(n, "flashcards")
+
+# --- added: Computer Science, Business, Geography (AQA) ---
+CS = "computer-science", "aqa"
+m = 0
+m += deck(*CS, "fundamentals-of-algorithms", "cs-alg", [
+ ("What is an algorithm?", "A sequence of steps that can be followed to complete a task."),
+ ("Decomposition", "Breaking a problem into smaller sub-problems that are easier to solve."),
+ ("Abstraction", "Removing unnecessary detail from a problem to focus on what matters."),
+ ("Linear search", "Checks each item in turn. Works on unsorted data."),
+ ("Binary search", "Repeatedly halves a sorted list by comparing with the middle item. Data must be sorted."),
+ ("Bubble sort", "Repeatedly compares adjacent pairs and swaps them if they are in the wrong order."),
+ ("Merge sort", "Splits the list into single items, then merges them back together in order. Usually faster than bubble sort on large lists."),
+])
+m += deck(*CS, "fundamentals-of-data-representation", "cs-data", [
+ ("Bits in a byte", "8."),
+ ("Bits in a nibble", "4."),
+ ("Binary 1010 in denary", "10."),
+ ("Hexadecimal digits after 9", "A, B, C, D, E, F (10 to 15)."),
+ ("Why do programmers use hexadecimal?", "It is shorter and easier to read than binary, and converts to it easily (one hex digit = 4 bits)."),
+ ("Image file size (bits)", "Width × height × colour depth."),
+ ("Sound file size (bits)", "Sample rate × sample resolution × seconds."),
+ ("Lossy vs lossless compression", "Lossy removes data permanently. Lossless keeps all the data so the original can be rebuilt."),
+])
+m += deck(*CS, "computer-systems", "cs-sys", [
+ ("Hardware vs software", "Hardware is the physical parts of a computer. Software is the programs that run on it."),
+ ("What does the ALU do?", "Carries out arithmetic and logical operations."),
+ ("What does the control unit do?", "Decodes instructions and controls the flow of data in the CPU."),
+ ("Three factors that affect CPU performance", "Clock speed, number of cores and cache size."),
+ ("RAM vs ROM", "RAM is volatile and holds programs in use. ROM is non-volatile and holds the start-up instructions."),
+ ("AND gate output", "1 only when both inputs are 1."),
+ ("OR gate output", "1 when at least one input is 1."),
+ ("NOT gate", "Reverses the input."),
+])
+m += deck(*CS, "fundamentals-of-computer-networks", "cs-net", [
+ ("LAN vs WAN", "A LAN covers a small area such as one site. A WAN covers a large geographical area."),
+ ("What is a protocol?", "A set of rules for how data is sent across a network."),
+ ("What does HTTPS add to HTTP?", "Encryption, so data sent between browser and server is secure."),
+ ("Star topology", "Every device connects to a central switch. If one cable fails, only that device is affected."),
+ ("What is a firewall?", "Hardware or software that monitors traffic and blocks unauthorised access."),
+])
+m += deck(*CS, "cyber-security", "cs-cyber", [
+ ("What is phishing?", "Fake messages that trick people into giving away personal details."),
+ ("What is malware?", "Software designed to harm a computer or steal data, such as viruses, trojans and spyware."),
+ ("What is social engineering?", "Manipulating people into breaking security procedures."),
+ ("Penetration testing", "Testing a system by simulating attacks to find weaknesses."),
+ ("Two ways to protect against attacks", "E.g. strong passwords, two-factor authentication, anti-malware software, automatic updates."),
+])
+B2 = "business", "aqa"
+m += deck(*B2, "business-in-the-real-world", "bus-rw", [
+ ("What is an entrepreneur?", "Someone who takes a risk to start a business."),
+ ("Sole trader: key feature", "Owned by one person with unlimited liability."),
+ ("Unlimited liability", "The owner is personally responsible for all the business's debts."),
+ ("Private limited company (Ltd)", "Owned by shareholders with limited liability; shares cannot be sold to the public."),
+ ("What are stakeholders?", "Anyone with an interest in a business, e.g. owners, employees, customers, suppliers, the local community."),
+ ("Two business aims", "E.g. survival, profit, growth, market share."),
+])
+m += deck(*B2, "finance", "bus-fin", [
+ ("Revenue", "Selling price × quantity sold."),
+ ("Total costs", "Fixed costs + variable costs."),
+ ("Profit", "Revenue − total costs."),
+ ("Break-even point", "Where total revenue equals total costs: no profit and no loss."),
+ ("Break-even output formula", "Fixed costs ÷ (selling price − variable cost per unit)."),
+ ("Average rate of return (ARR)", "Average annual profit ÷ cost of investment × 100."),
+ ("What does a cash-flow forecast show?", "Expected money coming in and going out over a period."),
+])
+m += deck(*B2, "marketing", "bus-mkt", [
+ ("The marketing mix", "Price, product, promotion and place (the 4 Ps)."),
+ ("Primary vs secondary research", "Primary is new data collected first-hand. Secondary uses data that already exists."),
+ ("Market segmentation", "Dividing a market into groups of customers with similar characteristics."),
+ ("Product life cycle stages", "Development, introduction, growth, maturity, decline."),
+])
+G = "geography", "aqa"
+m += deck(*G, "the-challenge-of-natural-hazards", "geo-haz", [
+ ("What is a natural hazard?", "A natural process that could cause death, injury or damage to property."),
+ ("Constructive plate margin", "Plates move apart; magma rises to form new crust."),
+ ("Destructive plate margin", "Oceanic crust is subducted under continental crust, causing earthquakes and explosive volcanoes."),
+ ("Conservative plate margin", "Plates slide past each other; earthquakes but no volcanoes."),
+ ("Primary vs secondary effects", "Primary: immediate effects of the hazard. Secondary: effects that follow later, e.g. disease or fire."),
+ ("Four ways to reduce tectonic risk", "Monitoring, prediction, protection and planning."),
+])
+m += deck(*G, "the-living-world", "geo-liv", [
+ ("What is an ecosystem?", "A community of living things interacting with each other and the non-living environment."),
+ ("Producer, consumer, decomposer", "Producers make food by photosynthesis; consumers eat other organisms; decomposers break down dead material."),
+ ("Rainforest soil", "Thin and nutrient-poor, because nutrients are recycled quickly by plants."),
+ ("Two causes of deforestation", "E.g. logging, farming, mineral extraction, road building, energy development."),
+])
+m += deck(*G, "urban-issues-and-challenges", "geo-urb", [
+ ("Urbanisation", "An increase in the proportion of people living in towns and cities."),
+ ("Push and pull factors", "Push factors drive people away from rural areas; pull factors attract them to cities."),
+ ("What is a megacity?", "An urban area with more than 10 million people."),
+ ("What is urban sprawl?", "Unplanned growth of a city into the surrounding countryside."),
+])
+print(m, "extra flashcards")

@@ -11,6 +11,7 @@ import { useHydrated } from "@/lib/use-hydrated";
 import type { BankQuestion, QuestionResult } from "@/lib/practice-types";
 import type { SubjectSummary } from "@/lib/types";
 import { generateMathsBank } from "@/lib/generators/maths";
+import { generateScienceBank } from "@/lib/generators/science";
 import { Button } from "@/components/ui/button";
 
 type Status = "all" | "new" | "retry" | "done";
@@ -22,13 +23,18 @@ export function QuestionBank({
   questions: written,
   subjects,
   mathsTopicTitles,
+  scienceTopicTitles,
 }: {
   questions: BankQuestion[];
   subjects: SubjectSummary[];
   mathsTopicTitles: Record<string, string>;
+  scienceTopicTitles: Record<string, string>;
 }) {
-  // Hand-written questions plus 1,000+ generated maths questions.
-  const questions = useMemo(() => [...written, ...generateMathsBank(mathsTopicTitles)], [written, mathsTopicTitles]);
+  // Hand-written questions plus generated maths and science calculations.
+  const questions = useMemo(
+    () => [...written, ...generateMathsBank(mathsTopicTitles), ...generateScienceBank(scienceTopicTitles)],
+    [written, mathsTopicTitles, scienceTopicTitles],
+  );
   const [visible, setVisible] = useState(PAGE);
   const hydrated = useHydrated();
   const [profile] = useProfile();
@@ -148,7 +154,7 @@ export function QuestionBank({
         </Button>
       )}
       <p className="text-sm text-ink-soft">
-        These are original exam-style questions written for GCSE.Learn. Maths questions are generated with fresh numbers, and
+        These are original exam-style questions written for GCSE.Learn. Maths and science calculations are generated with fresh numbers, and
         every answer and mark scheme is worked out by the computer. For real exam questions, use the past papers tab.
       </p>
     </div>

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cs-net-1",
+    "front": "LAN vs WAN",
+    "back": "A LAN covers a small area such as one site. A WAN covers a large geographical area."
+  },
+  {
+    "id": "cs-net-2",
+    "front": "What is a protocol?",
+    "back": "A set of rules for how data is sent across a network."
+  },
+  {
+    "id": "cs-net-3",
+    "front": "What does HTTPS add to HTTP?",
+    "back": "Encryption, so data sent between browser and server is secure."
+  },
+  {
+    "id": "cs-net-4",
+    "front": "Star topology",
+    "back": "Every device connects to a central switch. If one cable fails, only that device is affected."
+  },
+  {
+    "id": "cs-net-5",
+    "front": "What is a firewall?",
+    "back": "Hardware or software that monitors traffic and blocks unauthorised access."
+  }
+]

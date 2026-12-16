@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-haz-1",
+    "front": "What is a natural hazard?",
+    "back": "A natural process that could cause death, injury or damage to property."
+  },
+  {
+    "id": "geo-haz-2",
+    "front": "Constructive plate margin",
+    "back": "Plates move apart; magma rises to form new crust."
+  },
+  {
+    "id": "geo-haz-3",
+    "front": "Destructive plate margin",
+    "back": "Oceanic crust is subducted under continental crust, causing earthquakes and explosive volcanoes."
+  },
+  {
+    "id": "geo-haz-4",
+    "front": "Conservative plate margin",
+    "back": "Plates slide past each other; earthquakes but no volcanoes."
+  },
+  {
+    "id": "geo-haz-5",
+    "front": "Primary vs secondary effects",
+    "back": "Primary: immediate effects of the hazard. Secondary: effects that follow later, e.g. disease or fire."
+  },
+  {
+    "id": "geo-haz-6",
+    "front": "Four ways to reduce tectonic risk",
+    "back": "Monitoring, prediction, protection and planning."
+  }
+]

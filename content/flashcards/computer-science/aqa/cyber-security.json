@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cs-cyber-1",
+    "front": "What is phishing?",
+    "back": "Fake messages that trick people into giving away personal details."
+  },
+  {
+    "id": "cs-cyber-2",
+    "front": "What is malware?",
+    "back": "Software designed to harm a computer or steal data, such as viruses, trojans and spyware."
+  },
+  {
+    "id": "cs-cyber-3",
+    "front": "What is social engineering?",
+    "back": "Manipulating people into breaking security procedures."
+  },
+  {
+    "id": "cs-cyber-4",
+    "front": "Penetration testing",
+    "back": "Testing a system by simulating attacks to find weaknesses."
+  },
+  {
+    "id": "cs-cyber-5",
+    "front": "Two ways to protect against attacks",
+    "back": "E.g. strong passwords, two-factor authentication, anti-malware software, automatic updates."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cs-data-1",
+    "front": "Bits in a byte",
+    "back": "8."
+  },
+  {
+    "id": "cs-data-2",
+    "front": "Bits in a nibble",
+    "back": "4."
+  },
+  {
+    "id": "cs-data-3",
+    "front": "Binary 1010 in denary",
+    "back": "10."
+  },
+  {
+    "id": "cs-data-4",
+    "front": "Hexadecimal digits after 9",
+    "back": "A, B, C, D, E, F (10 to 15)."
+  },
+  {
+    "id": "cs-data-5",
+    "front": "Why do programmers use hexadecimal?",
+    "back": "It is shorter and easier to read than binary, and converts to it easily (one hex digit = 4 bits)."
+  },
+  {
+    "id": "cs-data-6",
+    "front": "Image file size (bits)",
+    "back": "Width × height × colour depth."
+  },
+  {
+    "id": "cs-data-7",
+    "front": "Sound file size (bits)",
+    "back": "Sample rate × sample resolution × seconds."
+  },
+  {
+    "id": "cs-data-8",
+    "front": "Lossy vs lossless compression",
+    "back": "Lossy removes data permanently. Lossless keeps all the data so the original can be rebuilt."
+  }
+]

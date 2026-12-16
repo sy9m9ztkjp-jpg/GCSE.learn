@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bus-rw-1",
+    "front": "What is an entrepreneur?",
+    "back": "Someone who takes a risk to start a business."
+  },
+  {
+    "id": "bus-rw-2",
+    "front": "Sole trader: key feature",
+    "back": "Owned by one person with unlimited liability."
+  },
+  {
+    "id": "bus-rw-3",
+    "front": "Unlimited liability",
+    "back": "The owner is personally responsible for all the business's debts."
+  },
+  {
+    "id": "bus-rw-4",
+    "front": "Private limited company (Ltd)",
+    "back": "Owned by shareholders with limited liability; shares cannot be sold to the public."
+  },
+  {
+    "id": "bus-rw-5",
+    "front": "What are stakeholders?",
+    "back": "Anyone with an interest in a business, e.g. owners, employees, customers, suppliers, the local community."
+  },
+  {
+    "id": "bus-rw-6",
+    "front": "Two business aims",
+    "back": "E.g. survival, profit, growth, market share."
+  }
+]

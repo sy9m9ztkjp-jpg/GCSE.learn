@@ -6,7 +6,47 @@
   "order": 14,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8132",
+      "specUrl": "https://www.aqa.org.uk/8132",
+      "examNote": "Two papers of 1 hour 45 minutes, each worth 50%. Both papers can test any topic.",
+      "papers": [
+        {
+          "id": "all",
+          "name": "All topics (both papers)",
+          "topics": [
+            {
+              "id": "business-in-the-real-world",
+              "title": "Business in the real world",
+              "specRef": "3.1"
+            },
+            {
+              "id": "influences-on-business",
+              "title": "Influences on business",
+              "specRef": "3.2"
+            },
+            {
+              "id": "business-operations",
+              "title": "Business operations",
+              "specRef": "3.3"
+            },
+            {
+              "id": "human-resources",
+              "title": "Human resources",
+              "specRef": "3.4"
+            },
+            {
+              "id": "marketing",
+              "title": "Marketing",
+              "specRef": "3.5"
+            },
+            {
+              "id": "finance",
+              "title": "Finance",
+              "specRef": "3.6"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

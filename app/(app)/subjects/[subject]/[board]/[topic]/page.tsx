@@ -16,6 +16,7 @@ import { getNote } from "@/lib/notes";
 import { getTopicQuestions } from "@/lib/practice";
 import { getTopicDeck } from "@/lib/study";
 import { generateMathsBank } from "@/lib/generators/maths";
+import { generateScienceBank } from "@/lib/generators/science";
 import { Button } from "@/components/ui/button";
 import { QuestionCard } from "@/components/practice/question-card";
 import { BOARDS, type BoardId } from "@/lib/types";
@@ -56,7 +57,11 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const note = getNote(subject.id, board, topic.id);
   const base = `/subjects/${subject.id}/${board}`;
   const generated =
-    subject.id === "maths" ? generateMathsBank({ [topic.id]: topic.title }).filter((q) => q.topic === topic.id) : [];
+    subject.id === "maths"
+      ? generateMathsBank({ [topic.id]: topic.title }).filter((q) => q.topic === topic.id)
+      : ["biology", "chemistry", "physics"].includes(subject.id) && board === "aqa"
+        ? generateScienceBank({ [`${subject.id}/${topic.id}`]: topic.title }).filter((q) => q.subject === subject.id && q.topic === topic.id)
+        : [];
   const questions = [...getTopicQuestions(subject.id, board, topic.id), ...generated.slice(0, 3)];
   const deck = getTopicDeck(subject.id, board, topic.id);
 
@@ -162,7 +167,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             </ol>
             {generated.length > 3 && (
               <Button asChild variant="secondary" className="self-start">
-                <Link href={`/practice?subject=maths&topic=${topic.id}`}>Practise {generated.length - 3} more on this topic</Link>
+                <Link href={`/practice?subject=${subject.id}&topic=${topic.id}`}>Practise {generated.length - 3} more on this topic</Link>
               </Button>
             )}
           </div>

@@ -6,7 +6,175 @@
   "order": 10,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8525",
+      "specUrl": "https://www.aqa.org.uk/8525",
+      "examNote": "Two papers of 2 hours, each worth 50%. Paper 1 is computational thinking and programming; Paper 2 is computing concepts.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Computational thinking and programming skills",
+          "topics": [
+            {
+              "id": "fundamentals-of-algorithms",
+              "title": "Fundamentals of algorithms",
+              "specRef": "3.1",
+              "subtopics": [
+                {
+                  "id": "representing-algorithms",
+                  "title": "Representing algorithms"
+                },
+                {
+                  "id": "efficiency-of-algorithms",
+                  "title": "Efficiency of algorithms"
+                },
+                {
+                  "id": "searching-algorithms",
+                  "title": "Searching algorithms"
+                },
+                {
+                  "id": "sorting-algorithms",
+                  "title": "Sorting algorithms"
+                }
+              ]
+            },
+            {
+              "id": "programming",
+              "title": "Programming",
+              "specRef": "3.2",
+              "subtopics": [
+                {
+                  "id": "data-types",
+                  "title": "Data types"
+                },
+                {
+                  "id": "programming-concepts",
+                  "title": "Programming concepts"
+                },
+                {
+                  "id": "arithmetic-relational-and-boolean-operations",
+                  "title": "Arithmetic, relational and Boolean operations"
+                },
+                {
+                  "id": "data-structures",
+                  "title": "Data structures"
+                },
+                {
+                  "id": "input-and-output",
+                  "title": "Input and output"
+                },
+                {
+                  "id": "string-handling",
+                  "title": "String handling"
+                },
+                {
+                  "id": "random-number-generation",
+                  "title": "Random number generation"
+                },
+                {
+                  "id": "subroutines",
+                  "title": "Subroutines"
+                },
+                {
+                  "id": "structured-programming",
+                  "title": "Structured programming"
+                },
+                {
+                  "id": "robust-and-secure-programming",
+                  "title": "Robust and secure programming"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: Computing concepts",
+          "topics": [
+            {
+              "id": "fundamentals-of-data-representation",
+              "title": "Fundamentals of data representation",
+              "specRef": "3.3",
+              "subtopics": [
+                {
+                  "id": "number-bases",
+                  "title": "Number bases"
+                },
+                {
+                  "id": "converting-between-number-bases",
+                  "title": "Converting between number bases"
+                },
+                {
+                  "id": "units-of-information",
+                  "title": "Units of information"
+                },
+                {
+                  "id": "binary-arithmetic",
+                  "title": "Binary arithmetic"
+                },
+                {
+                  "id": "character-encoding",
+                  "title": "Character encoding"
+                },
+                {
+                  "id": "representing-images",
+                  "title": "Representing images"
+                },
+                {
+                  "id": "representing-sound",
+                  "title": "Representing sound"
+                },
+                {
+                  "id": "data-compression",
+                  "title": "Data compression"
+                }
+              ]
+            },
+            {
+              "id": "computer-systems",
+              "title": "Computer systems",
+              "specRef": "3.4",
+              "subtopics": [
+                {
+                  "id": "hardware-and-software",
+                  "title": "Hardware and software"
+                },
+                {
+                  "id": "boolean-logic",
+                  "title": "Boolean logic"
+                },
+                {
+                  "id": "software-classification",
+                  "title": "Software classification"
+                },
+                {
+                  "id": "systems-architecture",
+                  "title": "Systems architecture"
+                }
+              ]
+            },
+            {
+              "id": "fundamentals-of-computer-networks",
+              "title": "Fundamentals of computer networks",
+              "specRef": "3.5"
+            },
+            {
+              "id": "cyber-security",
+              "title": "Cyber security",
+              "specRef": "3.6"
+            },
+            {
+              "id": "relational-databases-and-structured-query-language-sql",
+              "title": "Relational databases and structured query language (SQL)",
+              "specRef": "3.7"
+            },
+            {
+              "id": "ethical-legal-and-environmental-impacts-of-digital-technology",
+              "title": "Ethical, legal and environmental impacts of digital technology",
+              "specRef": "3.8"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

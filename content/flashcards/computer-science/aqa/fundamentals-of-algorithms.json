@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cs-alg-1",
+    "front": "What is an algorithm?",
+    "back": "A sequence of steps that can be followed to complete a task."
+  },
+  {
+    "id": "cs-alg-2",
+    "front": "Decomposition",
+    "back": "Breaking a problem into smaller sub-problems that are easier to solve."
+  },
+  {
+    "id": "cs-alg-3",
+    "front": "Abstraction",
+    "back": "Removing unnecessary detail from a problem to focus on what matters."
+  },
+  {
+    "id": "cs-alg-4",
+    "front": "Linear search",
+    "back": "Checks each item in turn. Works on unsorted data."
+  },
+  {
+    "id": "cs-alg-5",
+    "front": "Binary search",
+    "back": "Repeatedly halves a sorted list by comparing with the middle item. Data must be sorted."
+  },
+  {
+    "id": "cs-alg-6",
+    "front": "Bubble sort",
+    "back": "Repeatedly compares adjacent pairs and swaps them if they are in the wrong order."
+  },
+  {
+    "id": "cs-alg-7",
+    "front": "Merge sort",
+    "back": "Splits the list into single items, then merges them back together in order. Usually faster than bubble sort on large lists."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cs-sys-1",
+    "front": "Hardware vs software",
+    "back": "Hardware is the physical parts of a computer. Software is the programs that run on it."
+  },
+  {
+    "id": "cs-sys-2",
+    "front": "What does the ALU do?",
+    "back": "Carries out arithmetic and logical operations."
+  },
+  {
+    "id": "cs-sys-3",
+    "front": "What does the control unit do?",
+    "back": "Decodes instructions and controls the flow of data in the CPU."
+  },
+  {
+    "id": "cs-sys-4",
+    "front": "Three factors that affect CPU performance",
+    "back": "Clock speed, number of cores and cache size."
+  },
+  {
+    "id": "cs-sys-5",
+    "front": "RAM vs ROM",
+    "back": "RAM is volatile and holds programs in use. ROM is non-volatile and holds the start-up instructions."
+  },
+  {
+    "id": "cs-sys-6",
+    "front": "AND gate output",
+    "back": "1 only when both inputs are 1."
+  },
+  {
+    "id": "cs-sys-7",
+    "front": "OR gate output",
+    "back": "1 when at least one input is 1."
+  },
+  {
+    "id": "cs-sys-8",
+    "front": "NOT gate",
+    "back": "Reverses the input."
+  }
+]

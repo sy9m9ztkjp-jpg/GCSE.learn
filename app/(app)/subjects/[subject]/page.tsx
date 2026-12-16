@@ -4,6 +4,8 @@ import { getSubject, getSubjects, getSubjectSummaries } from "@/lib/content";
 import { getBoardPaperLinks, getPaperCatalogue, getQuestionBank } from "@/lib/practice";
 import { listNoteKeys } from "@/lib/notes";
 import { getDecks } from "@/lib/study";
+import { generateMathsBank } from "@/lib/generators/maths";
+import { generateScienceBank } from "@/lib/generators/science";
 
 /** Build every subject page ahead of time. */
 export function generateStaticParams() {
@@ -27,7 +29,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ subjec
       papers={getPaperCatalogue().filter((p) => p.subject === id)}
       summaries={getSubjectSummaries()}
       boardLinks={getBoardPaperLinks()}
-      questionCount={getQuestionBank().filter((q) => q.subject === id).length}
+      questionCount={[...getQuestionBank(), ...generateMathsBank({}), ...generateScienceBank({})].filter((q) => q.subject === id).length}
       decks={getDecks().filter((d) => d.subject === id)}
     />
   );

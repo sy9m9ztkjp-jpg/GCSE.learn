@@ -6,7 +6,79 @@
   "order": 9,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8062",
+      "specUrl": "https://www.aqa.org.uk/8062",
+      "examNote": "Specification A. Two papers of 1 hour 45 minutes. Component 1 covers two religions; Component 2 covers four themes. Your school chooses which.",
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1: The study of religions",
+          "topics": [
+            {
+              "id": "christianity-beliefs-and-teachings",
+              "title": "Christianity: beliefs and teachings"
+            },
+            {
+              "id": "christianity-practices",
+              "title": "Christianity: practices"
+            },
+            {
+              "id": "islam-beliefs-and-teachings",
+              "title": "Islam: beliefs and teachings"
+            },
+            {
+              "id": "islam-practices",
+              "title": "Islam: practices"
+            },
+            {
+              "id": "buddhism-beliefs-and-teachings",
+              "title": "Buddhism: beliefs and teachings"
+            },
+            {
+              "id": "buddhism-practices",
+              "title": "Buddhism: practices"
+            },
+            {
+              "id": "judaism-beliefs-and-teachings",
+              "title": "Judaism: beliefs and teachings"
+            },
+            {
+              "id": "judaism-practices",
+              "title": "Judaism: practices"
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2: Thematic studies",
+          "topics": [
+            {
+              "id": "relationships-and-families",
+              "title": "Relationships and families"
+            },
+            {
+              "id": "religion-and-life",
+              "title": "Religion and life"
+            },
+            {
+              "id": "the-existence-of-god-and-revelation",
+              "title": "The existence of God and revelation"
+            },
+            {
+              "id": "religion-peace-and-conflict",
+              "title": "Religion, peace and conflict"
+            },
+            {
+              "id": "religion-crime-and-punishment",
+              "title": "Religion, crime and punishment"
+            },
+            {
+              "id": "religion-human-rights-and-social-justice",
+              "title": "Religion, human rights and social justice"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []

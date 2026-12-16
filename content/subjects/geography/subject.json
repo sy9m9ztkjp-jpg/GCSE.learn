@@ -6,7 +6,117 @@
   "order": 8,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8035",
+      "specUrl": "https://www.aqa.org.uk/8035",
+      "examNote": "Three papers. Paper 1 (physical) and Paper 2 (human) are 1 hour 30 minutes each; Paper 3 (geographical applications, with a pre-release resource) is 1 hour 15 minutes.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Living with the physical environment",
+          "topics": [
+            {
+              "id": "the-challenge-of-natural-hazards",
+              "title": "The challenge of natural hazards",
+              "subtopics": [
+                {
+                  "id": "natural-hazards",
+                  "title": "Natural hazards"
+                },
+                {
+                  "id": "tectonic-hazards",
+                  "title": "Tectonic hazards"
+                },
+                {
+                  "id": "weather-hazards",
+                  "title": "Weather hazards"
+                },
+                {
+                  "id": "climate-change",
+                  "title": "Climate change"
+                }
+              ]
+            },
+            {
+              "id": "the-living-world",
+              "title": "The living world",
+              "subtopics": [
+                {
+                  "id": "ecosystems",
+                  "title": "Ecosystems"
+                },
+                {
+                  "id": "tropical-rainforests",
+                  "title": "Tropical rainforests"
+                },
+                {
+                  "id": "hot-deserts-or-cold-environments",
+                  "title": "Hot deserts or cold environments"
+                }
+              ]
+            },
+            {
+              "id": "physical-landscapes-in-the-uk",
+              "title": "Physical landscapes in the UK",
+              "subtopics": [
+                {
+                  "id": "coastal-landscapes",
+                  "title": "Coastal landscapes"
+                },
+                {
+                  "id": "river-landscapes",
+                  "title": "River landscapes"
+                },
+                {
+                  "id": "glacial-landscapes",
+                  "title": "Glacial landscapes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: Challenges in the human environment",
+          "topics": [
+            {
+              "id": "urban-issues-and-challenges",
+              "title": "Urban issues and challenges"
+            },
+            {
+              "id": "the-changing-economic-world",
+              "title": "The changing economic world"
+            },
+            {
+              "id": "the-challenge-of-resource-management",
+              "title": "The challenge of resource management",
+              "subtopics": [
+                {
+                  "id": "resource-management-in-the-uk",
+                  "title": "Resource management in the UK"
+                },
+                {
+                  "id": "food-water-or-energy",
+                  "title": "Food, water or energy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-3",
+          "name": "Paper 3: Geographical applications",
+          "topics": [
+            {
+              "id": "issue-evaluation",
+              "title": "Issue evaluation"
+            },
+            {
+              "id": "fieldwork",
+              "title": "Fieldwork"
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
       "papers": []
