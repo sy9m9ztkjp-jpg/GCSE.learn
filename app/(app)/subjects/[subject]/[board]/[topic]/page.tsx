@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
-import { ArrowLeft, ArrowRight, ExternalLink, Layers, ListChecks, FileText, PenLine, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Layers, ListChecks, FileText, PenLine } from "lucide-react";
 import { Breadcrumbs } from "@/components/shell/page-header";
 import { TableOfContents } from "@/components/notes/toc";
 import { mdxComponents } from "@/components/notes/mdx-components";
@@ -13,10 +13,10 @@ import { TopicVisit } from "@/components/progress/topic-visit";
 import { EmptyState } from "@/components/ui/states";
 import { getSubject, getSubjects } from "@/lib/content";
 import { getNote } from "@/lib/notes";
-import { getTopicQuestions } from "@/lib/practice";
-import { getTopicDeck } from "@/lib/study";
-import { generateMathsBank } from "@/lib/generators/maths";
-import { generateScienceBank } from "@/lib/generators/science";
+import { getTopicDecks } from "@/lib/study";
+import { getKnowledge, questionsForTopic, topicKeys } from "@/lib/bank";
+import { KnowledgeNotes } from "@/components/notes/knowledge-notes";
+import { LessonButton } from "@/components/learn/lesson-button";
 import { Button } from "@/components/ui/button";
 import { PmtLinks } from "@/components/subjects/pmt-links";
 import { QuestionCard } from "@/components/practice/question-card";
@@ -57,14 +57,18 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const { subject, spec, board, paper, topic, prev, next } = found;
   const note = getNote(subject.id, board, topic.id);
   const base = `/subjects/${subject.id}/${board}`;
-  const generated =
-    subject.id === "maths"
-      ? generateMathsBank({ [topic.id]: topic.title }).filter((q) => q.topic === topic.id)
-      : ["biology", "chemistry", "physics"].includes(subject.id) && board === "aqa"
-        ? generateScienceBank({ [`${subject.id}/${topic.id}`]: topic.title }).filter((q) => q.subject === subject.id && q.topic === topic.id)
-        : [];
-  const questions = [...getTopicQuestions(subject.id, board, topic.id), ...generated.slice(0, 3)];
-  const deck = getTopicDeck(subject.id, board, topic.id);
+  const allQuestions = questionsForTopic(subject.id, board, topic);
+  // Show one of each difficulty first, then the rest in the question bank.
+  const questions = [1, 2, 3]
+    .map((d) => allQuestions.find((q) => q.difficulty === d))
+    .filter((q): q is NonNullable<typeof q> => !!q);
+  const decks = getTopicDecks(subject.id, board, topic.id);
+  const deck = decks[0];
+  const knowledge = topicKeys(subject.id, topic)
+    .map((k) => ({ k, data: getKnowledge(k) }))
+    .filter((x): x is { k: string; data: NonNullable<ReturnType<typeof getKnowledge>> } => !!x.data);
+  const bankTopic = allQuestions[0]?.topic ?? topic.id;
+  const bankSubject = allQuestions[0]?.subject ?? subject.id;
 
   return (
     <div style={subjectStyle(subject.id)} className="flex flex-col gap-8">
@@ -82,10 +86,11 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         </div>
         {note?.summary && <p className="max-w-2xl text-base">{note.summary}</p>}
         <div className="flex flex-wrap gap-2">
-          <Badge className="bg-surface">{BOARDS[board].short}</Badge>
+          <Badge className="bg-surface">{spec.label ?? BOARDS[board].short}</Badge>
           <Badge className="bg-surface">{paper.name}</Badge>
           {topic.specRef && <Badge className="bg-surface">Spec {topic.specRef}</Badge>}
         </div>
+        <LessonButton lessonKey={`${subject.id}/${board}/${topic.id}`} href={`/learn/${subject.id}/${board}/${topic.id}`} />
         <RagRater topicKey={`${subject.id}/${board}/${topic.id}`} label="How confident are you with this topic?" />
         <TopicVisit topicKey={`${subject.id}/${board}/${topic.id}`} title={topic.title} subject={subject.id} href={`${base}/${topic.id}`} />
       </header>
@@ -98,6 +103,12 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
           <article className="max-w-[68ch] text-base leading-relaxed lg:order-1">
             <MDXRemote source={note.body} components={mdxComponents} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
           </article>
+        </div>
+      ) : knowledge.length > 0 ? (
+        <div className="flex flex-col gap-12">
+          {knowledge.map(({ k, data }) => (
+            <KnowledgeNotes key={k} k={data} heading={knowledge.length > 1 ? data.title : undefined} />
+          ))}
         </div>
       ) : (
         <section aria-labelledby="todo" className="flex max-w-[68ch] flex-col gap-5">
@@ -128,20 +139,15 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
       )}
 
       <section aria-labelledby="practise" className="flex flex-col gap-4 border-t border-hair pt-8">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 id="practise" className="text-xl font-bold">Practise this topic</h2>
-          <Button asChild variant="violet" size="sm">
-            <Link href={`/tutor?subject=${subject.id}&topic=${encodeURIComponent(topic.title)}`}>
-              <Sparkles /> Ask the AI tutor
-            </Link>
-          </Button>
-        </div>
+        <h2 id="practise" className="text-xl font-bold">Practise this topic</h2>
         <div className="grid gap-4 md:grid-cols-3">
           {deck ? (
             <div className="flex flex-col items-start gap-3 rounded-card border border-line bg-band-lavender p-5">
               <Layers className="size-8" aria-hidden="true" />
               <h3 className="text-lg">Flashcards</h3>
-              <p className="text-ink-soft">{deck.cards.length} cards, scheduled with spaced repetition.</p>
+              <p className="text-ink-soft">
+                {decks.reduce((n, d) => n + d.cards.length, 0)} cards{decks.length > 1 ? ` in ${decks.length} decks` : ""}, scheduled with spaced repetition.
+              </p>
               <Button asChild size="sm">
                 <Link href={`/review?deck=${encodeURIComponent(deck.key)}`}>Study the deck</Link>
               </Button>
@@ -173,9 +179,11 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
                 </li>
               ))}
             </ol>
-            {generated.length > 3 && (
+            {allQuestions.length > questions.length && (
               <Button asChild variant="secondary" className="self-start">
-                <Link href={`/practice?subject=${subject.id}&topic=${topic.id}`}>Practise {generated.length - 3} more on this topic</Link>
+                <Link href={`/practice?subject=${bankSubject}&topic=${bankTopic}`}>
+                  Practise all {allQuestions.length} questions on this topic
+                </Link>
               </Button>
             )}
           </div>

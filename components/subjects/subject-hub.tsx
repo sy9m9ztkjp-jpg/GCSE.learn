@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import * as Tabs from "@radix-ui/react-tabs";
-import { Award, ChevronRight, ExternalLink, FileText, Layers, ListChecks, TrendingUp, BookOpenCheck } from "lucide-react";
+import { Award, Route, ChevronRight, ExternalLink, FileText, Layers, ListChecks, TrendingUp, BookOpenCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/shell/page-header";
 import { StickerCluster } from "@/components/ui/stickers";
 import { Badge } from "@/components/ui/badge";
@@ -11,6 +11,7 @@ import { EmptyState } from "@/components/ui/states";
 import { PaperList } from "@/components/practice/paper-list";
 import { PmtLinks } from "@/components/subjects/pmt-links";
 import { ModelAnswers } from "@/components/subjects/model-answers";
+import { LearnPath } from "@/components/learn/learn-path";
 import type { PaperEntry } from "@/lib/practice-types";
 import type { Deck, QuizResult } from "@/lib/study-types";
 import type { CardState } from "@/lib/srs";
@@ -32,6 +33,7 @@ import { cn, subjectStyle } from "@/lib/utils";
  * (UI/UX Pro Max: deep linking).
  */
 const TABS = [
+  { id: "learn", label: "Learn", icon: Route },
   { id: "topics", label: "Topics", icon: BookOpenCheck },
   { id: "papers", label: "Papers", icon: FileText },
   { id: "flashcards", label: "Flashcards", icon: Layers },
@@ -92,7 +94,7 @@ export function SubjectHub({
   if (hydrated) topicKeys.forEach((k) => (rag[k] ? counts[rag[k]]++ : counts.none++));
   const today = todayISO();
 
-  const [tab, setTab] = useState<TabId>("topics");
+  const [tab, setTab] = useState<TabId>("learn");
   useEffect(() => {
     const h = window.location.hash.slice(1) as TabId;
     if (TABS.some((t) => t.id === h)) setTab(h);
@@ -133,7 +135,7 @@ export function SubjectHub({
                   b === board ? "bg-ink text-paper" : "bg-surface/70 text-ink hover:bg-surface",
                 )}
               >
-                {BOARDS[b].short}
+                {subject.boards[b]?.label ?? BOARDS[b].short}
                 {b === myBoard && hydrated && <span className="sr-only"> (your board)</span>}
               </button>
             ))}
@@ -173,6 +175,13 @@ export function SubjectHub({
           ))}
         </Tabs.List>
 
+        <Tabs.Content value="learn" className="focus-visible:outline-none">
+          {spec.papers.some((p) => p.topics.length) ? (
+            <LearnPath subject={subject.id} board={board} papers={spec.papers} />
+          ) : (
+            <EmptyState icon={<Route />} title="Lessons are on their way" body="This board's topic list is still being added." />
+          )}
+        </Tabs.Content>
         <Tabs.Content value="topics" className="flex flex-col gap-8 focus-visible:outline-none">
           {spec.examNote && <p className="max-w-3xl text-ink-soft">{spec.examNote}</p>}
           {hasTextChoice && (

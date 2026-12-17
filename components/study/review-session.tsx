@@ -12,7 +12,7 @@ import { AnkiImport } from "@/components/study/anki-import";
 import { useProfile } from "@/lib/profile";
 import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
-import { logActivity } from "@/lib/activity";
+import { addXp, XP } from "@/lib/xp";
 import { review, previewInterval, isDue, isLearned, type CardState, type Grade } from "@/lib/srs";
 import type { Deck, Flashcard } from "@/lib/study-types";
 import type { SubjectSummary } from "@/lib/types";
@@ -134,7 +134,7 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
       if (!current || !flipped) return;
       const next = review(states[current.id], g);
       setStates((s) => ({ ...s, [current.id]: next }));
-      logActivity();
+      addXp(g === "again" ? 1 : XP.card, "Flashcard");
       setDone((n) => n + 1);
       setFlipped(false);
       // "Again" puts the card back near the end of this session.

@@ -37,6 +37,9 @@ export function getSubjectSummaries(): SubjectSummary[] {
     group,
     order,
     boards: Object.keys(boards) as BoardId[],
+    labels: Object.fromEntries(
+      (Object.entries(boards) as [BoardId, { label?: string }][]).filter(([, b]) => b.label).map(([k, b]) => [k, b.label!]),
+    ) as Partial<Record<BoardId, string>>,
   }));
 }
 

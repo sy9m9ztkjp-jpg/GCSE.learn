@@ -1,10 +1,7 @@
 import { Dashboard } from "@/components/dashboard/dashboard";
 import { getSubjectSummaries, getTopicIndex } from "@/lib/content";
 import { getDecks } from "@/lib/study";
-import { getQuestionBank } from "@/lib/practice";
-import { listNoteKeys } from "@/lib/notes";
-import { generateMathsBank } from "@/lib/generators/maths";
-import { generateScienceBank } from "@/lib/generators/science";
+import { getAllQuestions, notedTopicKeys } from "@/lib/bank";
 
 export default function HomePage() {
   const decks = getDecks();
@@ -15,10 +12,10 @@ export default function HomePage() {
       topics={getTopicIndex()}
       deckCards={decks.map((d) => ({ subject: d.subject, board: d.board, ids: d.cards.map((c) => c.id) }))}
       stats={{
-        questions: getQuestionBank().length + generateMathsBank({}).length + generateScienceBank({}).length,
+        questions: getAllQuestions().length,
         flashcards: uniqueCards,
         subjects: getSubjectSummaries().length,
-        notes: listNoteKeys().length,
+        notes: new Set(notedTopicKeys().map((k) => k.split("/").filter((_, i) => i !== 1).join("/"))).size,
       }}
     />
   );

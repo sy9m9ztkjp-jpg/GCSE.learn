@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { SubjectIcon } from "@/lib/icons";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
-import { BOARDS, type SubjectSummary } from "@/lib/types";
+import { boardLabel, type SubjectSummary } from "@/lib/types";
 import { subjectStyle } from "@/lib/utils";
 
 /** All subjects, with the student's own listed first and marked with their board. */
@@ -29,9 +29,9 @@ export function SubjectGrid({ subjects }: { subjects: SubjectSummary[] }) {
             <span className="flex min-w-0 flex-col gap-1">
               <span className="font-sans text-base font-bold">{s.name}</span>
               {board ? (
-                <Badge className="self-start">{BOARDS[board].short}</Badge>
+                <Badge className="self-start">{boardLabel(board, s.labels)}</Badge>
               ) : (
-                <span className="text-xs text-ink-soft">{s.boards.map((b) => BOARDS[b].short).join(", ")}</span>
+                <span className="text-xs text-ink-soft">{s.boards.map((b) => boardLabel(b, s.labels)).join(", ")}</span>
               )}
             </span>
           </Card>

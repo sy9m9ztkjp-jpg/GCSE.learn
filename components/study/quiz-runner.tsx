@@ -10,6 +10,7 @@ import { Sticker } from "@/components/ui/stickers";
 import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
 import { logActivity } from "@/lib/activity";
+import { addXp, XP } from "@/lib/xp";
 import type { Deck, QuizResult } from "@/lib/study-types";
 import type { SubjectSummary } from "@/lib/types";
 import { cn, subjectStyle, todayISO } from "@/lib/utils";
@@ -90,7 +91,10 @@ export function QuizRunner({ decks, subjects }: { decks: Deck[]; subjects: Subje
   function choose(n: number) {
     if (picked !== null) return;
     setPicked(n);
-    if (n === questions[i].answer) setScore((s) => s + 1);
+    if (n === questions[i].answer) {
+      setScore((s) => s + 1);
+      addXp(XP.quizCorrect, "Quiz");
+    }
   }
   function next() {
     if (i + 1 >= questions.length) {

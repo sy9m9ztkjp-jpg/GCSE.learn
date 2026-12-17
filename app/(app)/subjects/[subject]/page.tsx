@@ -1,11 +1,9 @@
 import { notFound } from "next/navigation";
 import { SubjectHub } from "@/components/subjects/subject-hub";
 import { getSubject, getSubjects, getSubjectSummaries } from "@/lib/content";
-import { getBoardPaperLinks, getPaperCatalogue, getQuestionBank } from "@/lib/practice";
-import { listNoteKeys } from "@/lib/notes";
+import { getBoardPaperLinks, getPaperCatalogue } from "@/lib/practice";
+import { notedTopicKeys, questionsForSubject } from "@/lib/bank";
 import { getDecks } from "@/lib/study";
-import { generateMathsBank } from "@/lib/generators/maths";
-import { generateScienceBank } from "@/lib/generators/science";
 
 /** Build every subject page ahead of time. */
 export function generateStaticParams() {
@@ -21,7 +19,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ subjec
   const { subject: id } = await params;
   const subject = getSubject(id);
   if (!subject) notFound();
-  const noteKeys = listNoteKeys().filter((k) => k.startsWith(`${id}/`));
+  const noteKeys = notedTopicKeys().filter((k) => k.startsWith(`${id}/`));
   return (
     <SubjectHub
       subject={subject}
@@ -29,7 +27,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ subjec
       papers={getPaperCatalogue().filter((p) => p.subject === id)}
       summaries={getSubjectSummaries()}
       boardLinks={getBoardPaperLinks()}
-      questionCount={[...getQuestionBank(), ...generateMathsBank({}), ...generateScienceBank({})].filter((q) => q.subject === id).length}
+      questionCount={questionsForSubject(id).length}
       decks={getDecks().filter((d) => d.subject === id)}
     />
   );

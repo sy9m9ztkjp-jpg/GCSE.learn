@@ -11,8 +11,6 @@ import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
 import type { BankQuestion, QuestionResult } from "@/lib/practice-types";
 import type { SubjectSummary } from "@/lib/types";
-import { generateMathsBank } from "@/lib/generators/maths";
-import { generateScienceBank } from "@/lib/generators/science";
 import { Button } from "@/components/ui/button";
 
 type Status = "all" | "new" | "retry" | "done";
@@ -20,32 +18,21 @@ type Status = "all" | "new" | "retry" | "done";
 /** Topic-by-topic exam-style questions with filters, like a printed question bank. */
 const PAGE = 15;
 
-export function QuestionBank({
-  questions: written,
-  subjects,
-  mathsTopicTitles,
-  scienceTopicTitles,
-}: {
-  questions: BankQuestion[];
-  subjects: SubjectSummary[];
-  mathsTopicTitles: Record<string, string>;
-  scienceTopicTitles: Record<string, string>;
-}) {
-  // Hand-written questions plus generated maths and science calculations.
-  const questions = useMemo(
-    () => [...written, ...generateMathsBank(mathsTopicTitles), ...generateScienceBank(scienceTopicTitles)],
-    [written, mathsTopicTitles, scienceTopicTitles],
-  );
+export function QuestionBank({ subjects, counts }: { subjects: SubjectSummary[]; counts: Record<string, number> }) {
+  // Each subject's questions load on demand from /bank/<subject> (static JSON).
+  const [loaded, setLoaded] = useState<Record<string, BankQuestion[]>>({});
+  const [loadError, setLoadError] = useState(false);
   const [visible, setVisible] = useState(PAGE);
   const hydrated = useHydrated();
   const [profile] = useProfile();
   const [results] = useStored<Record<string, QuestionResult>>("qbank", {});
 
-  const withQuestions = subjects.filter((s) => questions.some((q) => q.subject === s.id));
+  const withQuestions = subjects.filter((s) => (counts[s.id] ?? 0) > 0);
   const [subject, setSubject] = useState<string>("");
   const [topic, setTopic] = useState("all");
   const [tier, setTier] = useState<"all" | "foundation" | "higher">("all");
   const [status, setStatus] = useState<Status>("all");
+  const [level, setLevel] = useState<"all" | "1" | "2" | "3">("all");
 
   // Start on ?subject=… if given, else the student's first subject that has questions.
   useEffect(() => {
@@ -57,7 +44,19 @@ export function QuestionBank({
     setSubject(fromUrl && withQuestions.some((s) => s.id === fromUrl) ? fromUrl : mine ?? withQuestions[0]?.id ?? "");
   }, [hydrated, subject, profile.subjects, withQuestions]);
 
-  const inSubject = useMemo(() => questions.filter((q) => q.subject === subject), [questions, subject]);
+  useEffect(() => {
+    if (!subject || loaded[subject]) return;
+    let live = true;
+    setLoadError(false);
+    fetch(`/bank/${subject}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((qs: BankQuestion[]) => live && setLoaded((l) => ({ ...l, [subject]: qs })))
+      .catch(() => live && setLoadError(true));
+    return () => {
+      live = false;
+    };
+  }, [subject, loaded]);
+  const inSubject = useMemo(() => loaded[subject] ?? [], [loaded, subject]);
   const topics = useMemo(() => [...new Map(inSubject.map((q) => [q.topic, q.topicTitle])).entries()], [inSubject]);
 
   const statusOf = (q: BankQuestion): Status => {
@@ -69,13 +68,16 @@ export function QuestionBank({
     (q) =>
       (topic === "all" || q.topic === topic) &&
       (tier === "all" || q.tier === "both" || q.tier === tier) &&
-      (status === "all" || statusOf(q) === status),
+      (status === "all" || statusOf(q) === status) &&
+      (level === "all" || String(q.difficulty) === level),
   );
 
   // Start from the first page whenever a filter changes.
-  useEffect(() => setVisible(PAGE), [subject, topic, tier, status]);
+  useEffect(() => setVisible(PAGE), [subject, topic, tier, status, level]);
 
   if (!hydrated || !subject) return <Skeleton className="h-96" />;
+  if (loadError)
+    return <EmptyState icon={<ListChecks />} title="Couldn't load questions" body="Check your connection and refresh the page." />;
   if (withQuestions.length === 0)
     return <EmptyState icon={<ListChecks />} title="No questions yet" body="Questions are being added topic by topic." />;
 
@@ -89,7 +91,7 @@ export function QuestionBank({
             setSubject(v);
             setTopic("all");
           }}
-          options={withQuestions.map((s) => ({ value: s.id, label: s.name, count: questions.filter((q) => q.subject === s.id).length }))}
+          options={withQuestions.map((s) => ({ value: s.id, label: s.name, count: counts[s.id] }))}
         />
         <label className="flex max-w-md flex-col gap-2 text-sm font-semibold text-ink-soft">
           Topic
@@ -118,6 +120,17 @@ export function QuestionBank({
             ]}
           />
           <ChipGroup
+            label="Difficulty"
+            value={level}
+            onChange={setLevel}
+            options={[
+              { value: "all", label: "All" },
+              { value: "1", label: "Warm-up", count: inSubject.filter((q) => q.difficulty === 1 && (topic === "all" || q.topic === topic)).length },
+              { value: "2", label: "Exam standard", count: inSubject.filter((q) => q.difficulty === 2 && (topic === "all" || q.topic === topic)).length },
+              { value: "3", label: "Challenge", count: inSubject.filter((q) => q.difficulty === 3 && (topic === "all" || q.topic === topic)).length },
+            ]}
+          />
+          <ChipGroup
             label="Show"
             value={status}
             onChange={setStatus}
@@ -134,7 +147,9 @@ export function QuestionBank({
       <p role="status" className="font-semibold">
         {shown.length} question{shown.length === 1 ? "" : "s"}
       </p>
-      {shown.length === 0 ? (
+      {!loaded[subject] ? (
+        <Skeleton className="h-96" />
+      ) : shown.length === 0 ? (
         <EmptyState
           icon={<ListChecks />}
           title="Nothing matches these filters"
@@ -156,8 +171,8 @@ export function QuestionBank({
       )}
       <PmtLinks subject={subject} board={profile.subjects.find((s) => s.id === subject)?.board ?? "aqa"} compact />
       <p className="text-sm text-ink-soft">
-        These are original exam-style questions written for GCSE.Learn. Maths and science calculations are generated with fresh numbers, and
-        every answer and mark scheme is worked out by the computer. For real exam questions, use the past papers tab.
+        These are original exam-style questions written for GCSE.Learn in the style of each board's papers. Maths and science calculations
+        are generated with fresh numbers and checked by the computer. For the boards' real past papers, use the past papers tab.
       </p>
     </div>
   );

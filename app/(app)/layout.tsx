@@ -1,6 +1,7 @@
 import { Sidebar, MobileHeader, BottomTabs } from "@/components/shell/app-nav";
 import { SearchPalette } from "@/components/search/search-palette";
 import { SetupGate } from "@/components/shell/setup-gate";
+import { XpToast } from "@/components/xp/xp-toast";
 import { getSearchIndex } from "@/lib/search-index";
 
 /** Shell for every main page: sidebar on desktop, header + bottom tabs on mobile. */
@@ -17,6 +18,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <BottomTabs />
       <SearchPalette items={getSearchIndex()} />
       <SetupGate />
+      <XpToast />
     </div>
   );
 }

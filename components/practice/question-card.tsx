@@ -5,6 +5,7 @@ import { Check, ChevronDown, Calculator, Ban } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useStored } from "@/lib/use-stored";
+import { addXp, XP } from "@/lib/xp";
 import { useHydrated } from "@/lib/use-hydrated";
 import { DIFFICULTY, type BankQuestion, type QuestionResult } from "@/lib/practice-types";
 import { cn, todayISO } from "@/lib/utils";
@@ -24,7 +25,7 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
   const [open, setOpen] = useState(false);
   const [ticked, setTicked] = useState<Set<string>>(new Set());
   const [showSolution, setShowSolution] = useState(false);
-  const score = ticked.size;
+  const score = Math.min(ticked.size, max);
 
   const toggle = (k: string) =>
     setTicked((prev) => {
@@ -33,7 +34,11 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
       else next.add(k);
       return next;
     });
-  const save = () => setResults((r) => ({ ...r, [q.id]: { score, max, at: todayISO() } }));
+  const save = () => {
+    // XP only for marks above your previous best, so re-saving doesn't farm XP.
+    addXp((score - Math.min(saved?.score ?? 0, score)) * XP.mark, "Exam question");
+    setResults((r) => ({ ...r, [q.id]: { score: Math.max(score, r[q.id]?.score ?? 0), max, at: todayISO() } }));
+  };
 
   const pct = saved ? saved.score / saved.max : 0;
   const scoreTone = !saved ? undefined : pct >= 0.8 ? "green" : pct >= 0.5 ? "amber" : "red";
@@ -89,7 +94,11 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
                   <span className="font-sans font-bold">{p.answer}</span>
                 </p>
                 <fieldset className="flex flex-col gap-2">
-                  <legend className="mb-2 text-sm text-ink-soft">Tick each mark you earned.</legend>
+                  <legend className="mb-2 text-sm text-ink-soft">
+                    {p.markScheme.length > p.marks
+                      ? `Credit any ${p.marks} of these points. Tick each one your answer makes.`
+                      : "Tick each mark you earned."}
+                  </legend>
                   {p.markScheme.map((m, j) => {
                     const k = `${i}-${j}`;
                     const on = ticked.has(k);

@@ -5,17 +5,15 @@ import * as Tabs from "@radix-ui/react-tabs";
 import { FileText, ListChecks } from "lucide-react";
 import { QuestionBank } from "@/components/practice/question-bank";
 import { PaperList } from "@/components/practice/paper-list";
-import type { BankQuestion, PaperEntry } from "@/lib/practice-types";
+import type { PaperEntry } from "@/lib/practice-types";
 import type { SubjectSummary } from "@/lib/types";
 
 /** Question bank and past papers side by side; the tab is kept in the URL hash. */
 export function PracticeTabs(props: {
-  questions: BankQuestion[];
+  counts: Record<string, number>;
   papers: PaperEntry[];
   subjects: SubjectSummary[];
   boardLinks: Record<string, string>;
-  mathsTopicTitles: Record<string, string>;
-  scienceTopicTitles: Record<string, string>;
 }) {
   const [tab, setTab] = useState("questions");
   useEffect(() => {
@@ -46,7 +44,7 @@ export function PracticeTabs(props: {
         })}
       </Tabs.List>
       <Tabs.Content value="questions" className="focus-visible:outline-none">
-        <QuestionBank questions={props.questions} subjects={props.subjects} mathsTopicTitles={props.mathsTopicTitles} scienceTopicTitles={props.scienceTopicTitles} />
+        <QuestionBank counts={props.counts} subjects={props.subjects} />
       </Tabs.Content>
       <Tabs.Content value="papers" className="focus-visible:outline-none">
         <PaperList papers={props.papers} subjects={props.subjects} boardLinks={props.boardLinks} />

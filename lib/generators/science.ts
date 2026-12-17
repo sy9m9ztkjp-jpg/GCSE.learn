@@ -207,7 +207,7 @@ export function generateScienceBank(titles: Record<string, string>): BankQuestio
       out.push({
         id: `gen-${t.subject}-${t.id}-${s}`,
         subject: t.subject,
-        board: "aqa",
+        board: "all",
         topic: t.topic,
         topicTitle: titles[`${t.subject}/${t.topic}`] ?? t.topic,
         tier: t.tier,

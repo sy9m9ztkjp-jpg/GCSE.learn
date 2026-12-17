@@ -2,6 +2,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 import { getSubjects } from "@/lib/content";
+import { getKnowledge, knowledgeKeys, topicKeys } from "@/lib/knowledge";
 import type { Deck, Flashcard } from "@/lib/study-types";
 
 const ROOT = path.join(process.cwd(), "content", "flashcards");
@@ -32,21 +33,52 @@ export function getDecks(): Deck[] {
     }
   }
 
-  // Combined Science reuses the separate-science decks: "bio-cell-biology"
-  // maps to biology/aqa/cell-biology. Card ids are shared, so progress is too.
-  const combined = subjects.find((s) => s.id === "combined-science")?.boards.aqa;
-  const prefixes: Record<string, string> = { bio: "biology", chem: "chemistry", phys: "physics" };
-  combined?.papers.forEach((p) =>
-    p.topics.forEach((t) => {
-      const [pre, ...rest] = t.id.split("-");
-      const base = decks.find((d) => d.subject === prefixes[pre] && d.board === "aqa" && d.topic === rest.join("-"));
-      if (base) decks.push({ ...base, key: `combined-science/aqa/${t.id}`, subject: "combined-science", topic: t.id, topicTitle: t.title });
-    }),
-  );
+  // Decks built from topic knowledge: every key term becomes a card.
+  for (const key of knowledgeKeys()) {
+    const k = getKnowledge(key);
+    if (!k || k.terms.length < 3) continue;
+    const [subject, topic] = key.split("/");
+    const s = subjects.find((x) => x.id === subject);
+    const title =
+      Object.values(s?.boards ?? {})
+        .flatMap((b) => b!.papers.flatMap((p) => p.topics))
+        .find((t) => t.id === topic)?.title ?? topic.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+    decks.push({
+      key: `k/${subject}/${topic}`,
+      subject,
+      board: "all",
+      topic,
+      topicTitle: `${title}: key terms`,
+      cards: k.terms.map(([front, back], i) => ({ id: `kt-${subject}-${topic}-${i}`, front, back })),
+    });
+  }
+
+  // Topics that draw on shared knowledge (Combined Science, OCR B and so on)
+  // reuse those decks under their own subject, board and topic. Card ids are
+  // shared, so progress is too.
+  const base = [...decks];
+  for (const s of subjects)
+    for (const [board, spec] of Object.entries(s.boards))
+      for (const p of spec!.papers)
+        for (const t of p.topics) {
+          if (!t.draws?.length) continue;
+          const keys = new Set(topicKeys(s.id, t).slice(1));
+          base
+            .filter((d) => keys.has(`${d.subject}/${d.topic}`) && (d.board === "all" || d.board === board || (d.board === "aqa" && board !== "aqa")))
+            .forEach((d) =>
+              decks.push({ ...d, key: `${s.id}/${board}/${t.id}/${d.key}`, subject: s.id, board, topic: t.id, topicTitle: d.board === "all" ? d.topicTitle : `${t.title}` }),
+            );
+        }
   return decks;
 }
 
 /** Decks for one topic page: the board's own plus any marked "all". */
-export function getTopicDeck(subject: string, board: string, topic: string) {
-  return getDecks().find((d) => d.subject === subject && d.topic === topic && (d.board === board || d.board === "all"));
+let cached: Deck[] | null = null;
+function allDecks() {
+  return (cached ??= getDecks());
+}
+
+/** Decks for one topic page: the board's own, any marked "all", and decks it draws on. */
+export function getTopicDecks(subject: string, board: string, topic: string) {
+  return allDecks().filter((d) => d.subject === subject && d.topic === topic && (d.board === board || d.board === "all"));
 }

@@ -2,7 +2,7 @@
 
 import { Check } from "lucide-react";
 import { SubjectIcon } from "@/lib/icons";
-import { BOARDS, type BoardId, type SubjectSummary } from "@/lib/types";
+import { boardLabel, type BoardId, type SubjectSummary } from "@/lib/types";
 import { cn, subjectStyle } from "@/lib/utils";
 
 const GROUPS: { id: SubjectSummary["group"]; label: string }[] = [
@@ -124,7 +124,7 @@ export function BoardPicker({
                         checked={on}
                         onChange={() => onChoose(s.id, b)}
                       />
-                      {BOARDS[b].short}
+                      {boardLabel(b, s.labels)}
                     </label>
                   );
                 })}

@@ -2,14 +2,34 @@
  * Content schema. Every subject lives in content/subjects/<id>/subject.json.
  * Hierarchy: Subject → Exam board → Paper/Component → Topic → Subtopic.
  */
-export type BoardId = "aqa" | "edexcel" | "ocr" | "eduqas";
+/**
+ * Exam boards. Some boards run two versions of a subject (OCR Geography A and
+ * B, OCR History A and B, OCR Gateway and Twenty First Century sciences,
+ * Edexcel Geography A and B...). The second version is its own board id
+ * ending in "-b"; BoardSpec.label gives each version its full name.
+ */
+export type BoardId = "aqa" | "aqa-b" | "edexcel" | "edexcel-b" | "ocr" | "ocr-b" | "eduqas" | "eduqas-b";
 
 export const BOARDS: Record<BoardId, { name: string; short: string }> = {
   aqa: { name: "AQA", short: "AQA" },
   edexcel: { name: "Pearson Edexcel", short: "Edexcel" },
   ocr: { name: "OCR", short: "OCR" },
   eduqas: { name: "WJEC Eduqas", short: "Eduqas" },
+  "aqa-b": { name: "AQA (Specification B)", short: "AQA B" },
+  "edexcel-b": { name: "Pearson Edexcel (Specification B)", short: "Edexcel B" },
+  "ocr-b": { name: "OCR (Specification B)", short: "OCR B" },
+  "eduqas-b": { name: "WJEC Eduqas (Specification B)", short: "Eduqas B" },
 };
+
+/** The organisation behind a board id, for links and past papers. */
+export const BOARD_FAMILY: Record<BoardId, "aqa" | "edexcel" | "ocr" | "eduqas"> = {
+  aqa: "aqa", "aqa-b": "aqa", edexcel: "edexcel", "edexcel-b": "edexcel", ocr: "ocr", "ocr-b": "ocr", eduqas: "eduqas", "eduqas-b": "eduqas",
+};
+
+/** Short label for a board on one subject, e.g. "OCR A" or "OCR B (21st Century)". */
+export function boardLabel(board: BoardId, labels?: Partial<Record<BoardId, string>>) {
+  return labels?.[board] ?? BOARDS[board].short;
+}
 
 export interface Subtopic {
   id: string;
@@ -31,6 +51,12 @@ export interface Topic {
   specRef?: string;
   /** Set-text subjects (English Literature): what kind of text this is. Schools pick one or more per kind. */
   group?: TextGroup;
+  /**
+   * Shared knowledge this topic uses for notes, flashcards and questions:
+   * topic ids in the same subject, or "subject/topic" (e.g. Combined Science
+   * topics draw on "biology/cell-biology").
+   */
+  draws?: string[];
   subtopics?: Subtopic[];
 }
 
@@ -47,6 +73,8 @@ export interface BoardSpec {
   specUrl?: string;
   /** One or two sentences on how the exams are structured for this board. */
   examNote?: string;
+  /** Short name when a board offers more than one version, e.g. "OCR A (Gateway)". */
+  label?: string;
   papers: Paper[];
 }
 
@@ -100,4 +128,8 @@ export function isSetUp(p: Profile) {
 }
 
 /** Lightweight subject info that is safe to pass to client components. */
-export type SubjectSummary = Pick<Subject, "id" | "name" | "icon" | "group" | "order"> & { boards: BoardId[] };
+export type SubjectSummary = Pick<Subject, "id" | "name" | "icon" | "group" | "order"> & {
+  boards: BoardId[];
+  /** Board labels where a subject has A and B versions. */
+  labels?: Partial<Record<BoardId, string>>;
+};

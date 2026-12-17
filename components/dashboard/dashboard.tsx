@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { ProgressRing } from "@/components/ui/progress-ring";
 import { Skeleton } from "@/components/ui/states";
 import { Marquee } from "@/components/ui/marquee";
+import { XpOverview } from "@/components/xp/xp-overview";
 import { Sticker, StickerCluster } from "@/components/ui/stickers";
 import { useProfile } from "@/lib/profile";
 import { useStored } from "@/lib/use-stored";
@@ -132,6 +133,8 @@ export function Dashboard({
           ]}
         />
       </div>
+
+      <XpOverview compact />
 
       <div className="grid gap-4 md:grid-cols-[1fr_1.4fr_1fr]">
         <section aria-labelledby="streak-h" className="flex flex-col gap-3 rounded-card border border-line bg-volt p-5 text-volt-ink">
