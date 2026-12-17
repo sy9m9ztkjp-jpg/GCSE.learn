@@ -56,7 +56,7 @@ export function PageHeader({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="flex flex-col gap-3">
           <div className="flex items-start gap-3">
-            <h1 className="text-[clamp(2.75rem,8vw,5.5rem)] lowercase">{title}</h1>
+            <h1 className="text-[clamp(2.25rem,8vw,5.5rem)] lowercase">{title}</h1>
             <StickerCluster stickers={stickers} className="hidden sm:flex" />
           </div>
           {description && <p className="max-w-2xl text-ink-soft">{description}</p>}

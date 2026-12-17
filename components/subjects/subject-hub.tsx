@@ -21,7 +21,7 @@ import { todayISO } from "@/lib/utils";
 import { SubjectIcon } from "@/lib/icons";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
-import { BOARDS, type BoardId, type Subject, type SubjectSummary } from "@/lib/types";
+import { BOARDS, inMyCourse, type BoardId, type Subject, type SubjectSummary } from "@/lib/types";
 import { cn, subjectStyle } from "@/lib/utils";
 
 /*
@@ -64,7 +64,19 @@ export function SubjectHub({
   const fallback = boards.find((b) => subject.boards[b]!.papers.length > 0) ?? boards[0];
   const [picked, setPicked] = useState<BoardId | null>(null);
   const board = picked ?? (hydrated && myBoard && boards.includes(myBoard) ? myBoard : fallback);
-  const spec = subject.boards[board]!;
+  const fullSpec = subject.boards[board]!;
+  // Set-text subjects: only the texts this student studies, unless they ask to see all.
+  const [showAllTexts, setShowAllTexts] = useState(false);
+  const filtering = hydrated && !showAllTexts && (profile.texts?.[subject.id]?.length ?? 0) > 0;
+  const spec = filtering
+    ? {
+        ...fullSpec,
+        papers: fullSpec.papers
+          .map((p) => ({ ...p, topics: p.topics.filter((t) => inMyCourse(profile, subject.id, t.id, t.group)) }))
+          .filter((p) => p.topics.length),
+      }
+    : fullSpec;
+  const hasTextChoice = hydrated && (profile.texts?.[subject.id]?.length ?? 0) > 0;
 
   const [cardStates] = useStored<Record<string, CardState>>("cards", {});
   const [quizResults] = useStored<Record<string, QuizResult>>("quiz", {});
@@ -88,10 +100,10 @@ export function SubjectHub({
 
   return (
     <div style={subjectStyle(subject.id)} className="flex flex-col gap-8">
-      <header className="relative -mx-4 -mt-6 flex flex-col gap-6 overflow-hidden border-b border-line bg-subject px-4 pb-8 pt-6 text-on-subject sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border lg:p-10">
+      <header className="relative flex flex-col gap-6 rounded-band border border-line bg-subject px-5 pb-8 pt-6 text-on-subject sm:px-8 lg:rounded-hero lg:p-10">
         <Breadcrumbs crumbs={[{ label: "Home", href: "/" }, { label: "Subjects", href: "/subjects" }, { label: subject.name }]} />
         <div className="flex items-end gap-4">
-          <h1 className="text-[clamp(3rem,10vw,7.5rem)] lowercase text-on-subject">{subject.name}</h1>
+          <h1 className="text-[clamp(2.25rem,8vw,6.5rem)] lowercase text-on-subject">{subject.name}</h1>
           <StickerCluster
             className="hidden md:flex"
             stickers={[
@@ -159,6 +171,21 @@ export function SubjectHub({
 
         <Tabs.Content value="topics" className="flex flex-col gap-8 focus-visible:outline-none">
           {spec.examNote && <p className="max-w-3xl text-ink-soft">{spec.examNote}</p>}
+          {hasTextChoice && (
+            <div className="flex flex-wrap items-center gap-3 rounded-card border border-line bg-band-lavender px-5 py-4">
+              <p className="flex-1 font-bold">{showAllTexts ? "Showing every set text on this board." : "Showing only the texts you study."}</p>
+              <button
+                type="button"
+                onClick={() => setShowAllTexts((v) => !v)}
+                className="h-11 cursor-pointer rounded-full border border-line bg-surface px-4 text-sm font-bold hover:bg-surface-2"
+              >
+                {showAllTexts ? "Show only mine" : "Show all texts"}
+              </button>
+              <Link href="/settings#texts-h" className="text-sm font-bold underline underline-offset-4">
+                Change my texts
+              </Link>
+            </div>
+          )}
           {spec.papers.length === 0 ? (
             <EmptyState
               icon={<BookOpenCheck />}

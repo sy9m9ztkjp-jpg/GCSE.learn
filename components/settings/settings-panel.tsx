@@ -8,13 +8,14 @@ import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/states";
 import { ThemeSwitch, FontSwitch } from "@/components/preferences";
 import { SubjectPicker, BoardPicker } from "@/components/subjects/pickers";
+import { SetTextPicker } from "@/components/subjects/set-text-picker";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
 import { getStorage } from "@/lib/storage";
-import { EMPTY_PROFILE, type BoardId, type Profile, type SubjectSummary, type YearGroup } from "@/lib/types";
+import { EMPTY_PROFILE, type BoardId, type Profile, type Subject, type SubjectSummary, type YearGroup } from "@/lib/types";
 import { seriesFor } from "@/config/exams";
 
-export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
+export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummary[]; litBoards: Subject["boards"] }) {
   const hydrated = useHydrated();
   const [profile, setProfile] = useProfile();
   // Edit a draft so nothing changes until "Save" is pressed.
@@ -50,7 +51,7 @@ export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
   const reset = () => {
     // Clears progress through the storage interface (works for any backend).
     const s = getStorage();
-    ["profile", "font-pref", "cards", "quiz", "qbank", "papers", "rag", "recent", "activity", "plan-sessions", "plan-settings", "custom-exams"].forEach((k) =>
+    ["profile", "font-pref", "cards", "quiz", "qbank", "papers", "rag", "recent", "activity", "plan-sessions", "plan-settings", "custom-exams", "custom-decks", "review-prefs"].forEach((k) =>
       s.remove(k),
     );
     delete document.documentElement.dataset.font;
@@ -109,6 +110,25 @@ export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
           <BoardPicker subjects={subjects} choices={draft.subjects} onChoose={choose} />
         </section>
       )}
+
+      {(() => {
+        const lit = draft.subjects.find((c) => c.id === "english-literature");
+        const spec = lit && litBoards[lit.board];
+        if (!spec) return null;
+        return (
+          <section aria-labelledby="texts-h" className="flex flex-col gap-4">
+            <h2 id="texts-h" className="text-xl font-bold">English Literature texts</h2>
+            <SetTextPicker
+              spec={spec}
+              selected={draft.texts?.["english-literature"] ?? []}
+              onChange={(ids) => {
+                setSaved(false);
+                setDraft((d) => ({ ...d!, texts: { ...d!.texts, "english-literature": ids } }));
+              }}
+            />
+          </section>
+        );
+      })()}
 
       <div className="sticky bottom-24 z-10 flex flex-wrap items-center gap-3 lg:bottom-6">
         <Button size="lg" onClick={save}>

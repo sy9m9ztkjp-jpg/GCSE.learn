@@ -53,6 +53,7 @@ export function getTopicIndex(): TopicIndexItem[] {
           topic: t.id,
           title: t.title,
           href: `/subjects/${s.id}/${board}/${t.id}`,
+          ...(t.group ? { group: t.group } : {}),
         })),
       ),
     ),

@@ -16,11 +16,21 @@ export interface Subtopic {
   title: string;
 }
 
+export type TextGroup = "shakespeare" | "novel" | "modern" | "poetry" | "unseen";
+export const TEXT_GROUPS: { id: Exclude<TextGroup, "unseen">; label: string; hint: string }[] = [
+  { id: "shakespeare", label: "Shakespeare play", hint: "Usually one" },
+  { id: "novel", label: "19th-century novel", hint: "Usually one" },
+  { id: "modern", label: "Modern text", hint: "Usually one" },
+  { id: "poetry", label: "Poetry", hint: "Your anthology cluster" },
+];
+
 export interface Topic {
   id: string;
   title: string;
   /** Reference in the board's specification, e.g. "4.1.1". */
   specRef?: string;
+  /** Set-text subjects (English Literature): what kind of text this is. Schools pick one or more per kind. */
+  group?: TextGroup;
   subtopics?: Subtopic[];
 }
 
@@ -61,6 +71,8 @@ export interface Profile {
   subjects: { id: string; board: BoardId }[];
   /** Tier for tiered subjects (maths, sciences, languages), keyed by subject id. */
   tiers?: Record<string, TierChoice>;
+  /** Set texts the student studies, by subject id (topic ids). Unset means show everything. */
+  texts?: Record<string, string[]>;
   onboarded: boolean;
 }
 
@@ -68,6 +80,18 @@ export const EMPTY_PROFILE: Profile = { name: "", subjects: [], onboarded: false
 
 /** Subjects with Foundation and Higher tiers. */
 export const TIERED = ["maths", "combined-science", "biology", "chemistry", "physics", "french", "spanish", "german", "statistics"];
+
+/**
+ * Whether a topic is part of this student's course. Only set-text topics can
+ * be hidden; unseen poetry and every non-text topic always show.
+ */
+export function inMyCourse(p: Profile, subject: string, topicId: string, group?: TextGroup) {
+  const chosen = p.texts?.[subject];
+  if (!chosen?.length) return true;
+  if (group === "unseen") return true;
+  if (group) return chosen.includes(topicId);
+  return true;
+}
 
 /** Setup is complete only when every required question has an answer. */
 export function isSetUp(p: Profile) {

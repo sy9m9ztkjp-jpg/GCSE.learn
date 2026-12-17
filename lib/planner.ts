@@ -1,7 +1,7 @@
 "use client";
 
 import { EXAMS, PAPER_DATES_YEAR, examYearFor, type ExamPaper } from "@/config/exams";
-import type { Profile } from "@/lib/types";
+import { inMyCourse, type Profile } from "@/lib/types";
 import type { Rag } from "@/lib/progress";
 import { daysUntil, todayISO } from "@/lib/utils";
 
@@ -87,7 +87,9 @@ export function suggestWeek(opts: {
 }): Session[] {
   const { start, profile, topics, rag, exams, settings } = opts;
   const today = todayISO();
-  const mine = topics.filter((t) => profile.subjects.some((s) => s.id === t.subject && s.board === t.board));
+  const mine = topics.filter(
+    (t) => profile.subjects.some((s) => s.id === t.subject && s.board === t.board) && inMyCourse(profile, t.subject, t.topic, t.group),
+  );
   if (!mine.length) return [];
 
   const ragWeight = (k: string) => (rag[k] === "red" ? 3 : rag[k] === "amber" ? 2 : rag[k] === "green" ? 0.4 : 1.5);

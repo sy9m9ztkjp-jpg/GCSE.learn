@@ -61,7 +61,7 @@ export function Splash() {
             </motion.div>
           ))}
           <div className="absolute inset-0 grid place-items-center">
-            <p className="flex font-display text-[clamp(3.5rem,14vw,10rem)] leading-none text-ink">
+            <p className="flex font-display text-[clamp(2.5rem,10vw,9rem)] leading-none text-ink">
               {WORD.map((ch, i) => (
                 <motion.span
                   key={i}

@@ -15,7 +15,7 @@ import { useRag, progressPct, type RecentVisit } from "@/lib/progress";
 import { streakFrom, logActivity } from "@/lib/activity";
 import { myExams, type CustomExam, type Session } from "@/lib/planner";
 import { seriesFor } from "@/config/exams";
-import { isSetUp } from "@/lib/types";
+import { inMyCourse, isSetUp } from "@/lib/types";
 import type { CardState } from "@/lib/srs";
 import type { QuizResult } from "@/lib/study-types";
 import type { TopicIndexItem } from "@/lib/content-types";
@@ -65,7 +65,9 @@ export function Dashboard({
 
   const today = todayISO();
   const name = (id: string) => subjects.find((s) => s.id === id)?.name ?? id;
-  const mineTopics = topics.filter((t) => profile.subjects.some((s) => s.id === t.subject && s.board === t.board));
+  const mineTopics = topics.filter(
+    (t) => profile.subjects.some((s) => s.id === t.subject && s.board === t.board) && inMyCourse(profile, t.subject, t.topic, t.group),
+  );
   const exams = myExams(profile, custom).filter((e) => e.date >= today);
   const series = seriesFor(profile.yearGroup);
   const daysToFirst = daysUntil(exams[0]?.date ?? series.firstExam);
@@ -98,7 +100,7 @@ export function Dashboard({
     <div className="flex flex-col gap-8">
       <section className="relative flex flex-col gap-6 rounded-band border border-line bg-band-sky px-5 pb-8 pt-10 sm:px-8 lg:rounded-hero lg:p-12">
         <div className="flex items-start justify-between gap-4">
-          <h1 className="text-[clamp(3.5rem,12vw,9rem)] lowercase">{profile.name ? `hi ${profile.name}.` : "let's go."}</h1>
+          <h1 className="text-[clamp(2.75rem,10vw,8rem)] lowercase">{profile.name ? `hi ${profile.name}.` : "let's go."}</h1>
           <StickerCluster className="hidden sm:flex" stickers={[["rocket", "ember"], ["star", "sun"], ["book", "lavender"]]} />
         </div>
         <p className="max-w-xl text-lg font-medium">

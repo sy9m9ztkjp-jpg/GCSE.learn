@@ -8,7 +8,7 @@
     "aqa": {
       "specCode": "8702",
       "specUrl": "https://www.aqa.org.uk/8702",
-      "examNote": "Paper 1 (1 hour 45 minutes, 40%): Shakespeare and the 19th-century novel. Paper 2 (2 hours 15 minutes, 60%): modern texts and poetry. Your school chooses the set texts.",
+      "examNote": "Paper 1 (1 hour 45 minutes, 40%): one Shakespeare play and one 19th-century novel. Paper 2 (2 hours 15 minutes, 60%): one modern text, one poetry cluster and unseen poetry. Your school chooses which texts you study.",
       "papers": [
         {
           "id": "paper-1",
@@ -16,19 +16,68 @@
           "topics": [
             {
               "id": "macbeth",
-              "title": "Macbeth"
+              "title": "Macbeth",
+              "group": "shakespeare"
             },
             {
               "id": "romeo-and-juliet",
-              "title": "Romeo and Juliet"
+              "title": "Romeo and Juliet",
+              "group": "shakespeare"
             },
             {
-              "id": "a-christmas-carol",
-              "title": "A Christmas Carol"
+              "id": "the-tempest",
+              "title": "The Tempest",
+              "group": "shakespeare"
+            },
+            {
+              "id": "the-merchant-of-venice",
+              "title": "The Merchant of Venice",
+              "group": "shakespeare"
+            },
+            {
+              "id": "much-ado-about-nothing",
+              "title": "Much Ado About Nothing",
+              "group": "shakespeare"
+            },
+            {
+              "id": "julius-caesar",
+              "title": "Julius Caesar",
+              "group": "shakespeare"
             },
             {
               "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
-              "title": "The Strange Case of Dr Jekyll and Mr Hyde"
+              "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+              "group": "novel"
+            },
+            {
+              "id": "a-christmas-carol",
+              "title": "A Christmas Carol",
+              "group": "novel"
+            },
+            {
+              "id": "great-expectations",
+              "title": "Great Expectations",
+              "group": "novel"
+            },
+            {
+              "id": "jane-eyre",
+              "title": "Jane Eyre",
+              "group": "novel"
+            },
+            {
+              "id": "frankenstein",
+              "title": "Frankenstein",
+              "group": "novel"
+            },
+            {
+              "id": "pride-and-prejudice",
+              "title": "Pride and Prejudice",
+              "group": "novel"
+            },
+            {
+              "id": "the-sign-of-four",
+              "title": "The Sign of Four",
+              "group": "novel"
             }
           ]
         },
@@ -38,36 +87,501 @@
           "topics": [
             {
               "id": "an-inspector-calls",
-              "title": "An Inspector Calls"
+              "title": "An Inspector Calls",
+              "group": "modern"
             },
             {
               "id": "blood-brothers",
-              "title": "Blood Brothers"
+              "title": "Blood Brothers",
+              "group": "modern"
+            },
+            {
+              "id": "dna",
+              "title": "DNA",
+              "group": "modern"
+            },
+            {
+              "id": "a-taste-of-honey",
+              "title": "A Taste of Honey",
+              "group": "modern"
+            },
+            {
+              "id": "princess-and-the-hustler",
+              "title": "Princess & The Hustler",
+              "group": "modern"
+            },
+            {
+              "id": "leave-taking",
+              "title": "Leave Taking",
+              "group": "modern"
+            },
+            {
+              "id": "lord-of-the-flies",
+              "title": "Lord of the Flies",
+              "group": "modern"
+            },
+            {
+              "id": "telling-tales",
+              "title": "Telling Tales",
+              "group": "modern"
+            },
+            {
+              "id": "animal-farm",
+              "title": "Animal Farm",
+              "group": "modern"
+            },
+            {
+              "id": "anita-and-me",
+              "title": "Anita and Me",
+              "group": "modern"
+            },
+            {
+              "id": "pigeon-english",
+              "title": "Pigeon English",
+              "group": "modern"
+            },
+            {
+              "id": "my-name-is-leon",
+              "title": "My Name is Leon",
+              "group": "modern"
             },
             {
               "id": "power-and-conflict-poetry",
-              "title": "Power and conflict poetry"
+              "title": "Power and conflict poetry",
+              "group": "poetry"
             },
             {
               "id": "love-and-relationships-poetry",
-              "title": "Love and relationships poetry"
+              "title": "Love and relationships poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "worlds-and-lives-poetry",
+              "title": "Worlds and lives poetry",
+              "group": "poetry"
             },
             {
               "id": "unseen-poetry",
-              "title": "Unseen poetry"
+              "title": "Unseen poetry",
+              "group": "unseen"
             }
           ]
         }
       ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1ET0",
+      "examNote": "Paper 1 (1 hour 45 minutes, 50%): Shakespeare and a post-1914 text. Paper 2 (2 hours 15 minutes, 50%): a 19th-century novel, one poetry collection and unseen poetry. Your school chooses which texts you study.",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1: Shakespeare and post-1914 literature",
+          "topics": [
+            {
+              "id": "macbeth",
+              "title": "Macbeth",
+              "group": "shakespeare"
+            },
+            {
+              "id": "much-ado-about-nothing",
+              "title": "Much Ado About Nothing",
+              "group": "shakespeare"
+            },
+            {
+              "id": "romeo-and-juliet",
+              "title": "Romeo and Juliet",
+              "group": "shakespeare"
+            },
+            {
+              "id": "the-merchant-of-venice",
+              "title": "The Merchant of Venice",
+              "group": "shakespeare"
+            },
+            {
+              "id": "twelfth-night",
+              "title": "Twelfth Night",
+              "group": "shakespeare"
+            },
+            {
+              "id": "an-inspector-calls",
+              "title": "An Inspector Calls",
+              "group": "modern"
+            },
+            {
+              "id": "anita-and-me",
+              "title": "Anita and Me",
+              "group": "modern"
+            },
+            {
+              "id": "animal-farm",
+              "title": "Animal Farm",
+              "group": "modern"
+            },
+            {
+              "id": "blood-brothers",
+              "title": "Blood Brothers",
+              "group": "modern"
+            },
+            {
+              "id": "lord-of-the-flies",
+              "title": "Lord of the Flies",
+              "group": "modern"
+            },
+            {
+              "id": "the-woman-in-black",
+              "title": "The Woman in Black",
+              "group": "modern"
+            },
+            {
+              "id": "boys-dont-cry",
+              "title": "Boys Don't Cry",
+              "group": "modern"
+            },
+            {
+              "id": "coram-boy",
+              "title": "Coram Boy",
+              "group": "modern"
+            },
+            {
+              "id": "hobsons-choice",
+              "title": "Hobson's Choice",
+              "group": "modern"
+            },
+            {
+              "id": "journeys-end",
+              "title": "Journey's End",
+              "group": "modern"
+            },
+            {
+              "id": "refugee-boy",
+              "title": "Refugee Boy",
+              "group": "modern"
+            },
+            {
+              "id": "the-empress",
+              "title": "The Empress",
+              "group": "modern"
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2: 19th-century novel and poetry",
+          "topics": [
+            {
+              "id": "jane-eyre",
+              "title": "Jane Eyre",
+              "group": "novel"
+            },
+            {
+              "id": "pride-and-prejudice",
+              "title": "Pride and Prejudice",
+              "group": "novel"
+            },
+            {
+              "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+              "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+              "group": "novel"
+            },
+            {
+              "id": "a-christmas-carol",
+              "title": "A Christmas Carol",
+              "group": "novel"
+            },
+            {
+              "id": "great-expectations",
+              "title": "Great Expectations",
+              "group": "novel"
+            },
+            {
+              "id": "frankenstein",
+              "title": "Frankenstein",
+              "group": "novel"
+            },
+            {
+              "id": "silas-marner",
+              "title": "Silas Marner",
+              "group": "novel"
+            },
+            {
+              "id": "relationships-poetry",
+              "title": "Relationships poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "conflict-poetry",
+              "title": "Conflict poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "time-and-place-poetry",
+              "title": "Time and place poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "belonging-poetry",
+              "title": "Belonging poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "unseen-poetry",
+              "title": "Unseen poetry",
+              "group": "unseen"
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J352",
+      "examNote": "Component 1 (2 hours, 50%): a modern text and a poetry cluster. Component 2 (2 hours, 50%): a 19th-century novel and a Shakespeare play. Your school chooses which texts you study.",
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1: Modern texts and poetry",
+          "topics": [
+            {
+              "id": "an-inspector-calls",
+              "title": "An Inspector Calls",
+              "group": "modern"
+            },
+            {
+              "id": "anita-and-me",
+              "title": "Anita and Me",
+              "group": "modern"
+            },
+            {
+              "id": "animal-farm",
+              "title": "Animal Farm",
+              "group": "modern"
+            },
+            {
+              "id": "dna",
+              "title": "DNA",
+              "group": "modern"
+            },
+            {
+              "id": "leave-taking",
+              "title": "Leave Taking",
+              "group": "modern"
+            },
+            {
+              "id": "never-let-me-go",
+              "title": "Never Let Me Go",
+              "group": "modern"
+            },
+            {
+              "id": "love-and-relationships-poetry",
+              "title": "Love and relationships poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "conflict-poetry",
+              "title": "Conflict poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "youth-and-age-poetry",
+              "title": "Youth and age poetry",
+              "group": "poetry"
+            },
+            {
+              "id": "unseen-poetry",
+              "title": "Unseen poetry",
+              "group": "unseen"
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2: 19th-century novel and Shakespeare",
+          "topics": [
+            {
+              "id": "jane-eyre",
+              "title": "Jane Eyre",
+              "group": "novel"
+            },
+            {
+              "id": "pride-and-prejudice",
+              "title": "Pride and Prejudice",
+              "group": "novel"
+            },
+            {
+              "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+              "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+              "group": "novel"
+            },
+            {
+              "id": "great-expectations",
+              "title": "Great Expectations",
+              "group": "novel"
+            },
+            {
+              "id": "the-war-of-the-worlds",
+              "title": "The War of the Worlds",
+              "group": "novel"
+            },
+            {
+              "id": "macbeth",
+              "title": "Macbeth",
+              "group": "shakespeare"
+            },
+            {
+              "id": "much-ado-about-nothing",
+              "title": "Much Ado About Nothing",
+              "group": "shakespeare"
+            },
+            {
+              "id": "romeo-and-juliet",
+              "title": "Romeo and Juliet",
+              "group": "shakespeare"
+            },
+            {
+              "id": "the-merchant-of-venice",
+              "title": "The Merchant of Venice",
+              "group": "shakespeare"
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C720QS",
+      "examNote": "Component 1 (2 hours, 40%): Shakespeare and poetry from the Eduqas anthology. Component 2 (2 hours 30 minutes, 60%): a post-1914 text, a 19th-century novel and unseen poetry. Your school chooses which texts you study.",
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1: Shakespeare and poetry",
+          "topics": [
+            {
+              "id": "macbeth",
+              "title": "Macbeth",
+              "group": "shakespeare"
+            },
+            {
+              "id": "much-ado-about-nothing",
+              "title": "Much Ado About Nothing",
+              "group": "shakespeare"
+            },
+            {
+              "id": "romeo-and-juliet",
+              "title": "Romeo and Juliet",
+              "group": "shakespeare"
+            },
+            {
+              "id": "the-merchant-of-venice",
+              "title": "The Merchant of Venice",
+              "group": "shakespeare"
+            },
+            {
+              "id": "henry-v",
+              "title": "Henry V",
+              "group": "shakespeare"
+            },
+            {
+              "id": "othello",
+              "title": "Othello",
+              "group": "shakespeare"
+            },
+            {
+              "id": "eduqas-poetry-anthology",
+              "title": "Eduqas poetry anthology",
+              "group": "poetry"
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2: Post-1914 prose and drama, 19th-century prose and unseen poetry",
+          "topics": [
+            {
+              "id": "an-inspector-calls",
+              "title": "An Inspector Calls",
+              "group": "modern"
+            },
+            {
+              "id": "anita-and-me",
+              "title": "Anita and Me",
+              "group": "modern"
+            },
+            {
+              "id": "blood-brothers",
+              "title": "Blood Brothers",
+              "group": "modern"
+            },
+            {
+              "id": "lord-of-the-flies",
+              "title": "Lord of the Flies",
+              "group": "modern"
+            },
+            {
+              "id": "a-taste-of-honey",
+              "title": "A Taste of Honey",
+              "group": "modern"
+            },
+            {
+              "id": "the-woman-in-black",
+              "title": "The Woman in Black",
+              "group": "modern"
+            },
+            {
+              "id": "never-let-me-go",
+              "title": "Never Let Me Go",
+              "group": "modern"
+            },
+            {
+              "id": "oranges-are-not-the-only-fruit",
+              "title": "Oranges are not the Only Fruit",
+              "group": "modern"
+            },
+            {
+              "id": "the-curious-incident-of-the-dog-in-the-night-time",
+              "title": "The Curious Incident of the Dog in the Night-Time",
+              "group": "modern"
+            },
+            {
+              "id": "the-history-boys",
+              "title": "The History Boys",
+              "group": "modern"
+            },
+            {
+              "id": "jane-eyre",
+              "title": "Jane Eyre",
+              "group": "novel"
+            },
+            {
+              "id": "pride-and-prejudice",
+              "title": "Pride and Prejudice",
+              "group": "novel"
+            },
+            {
+              "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+              "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+              "group": "novel"
+            },
+            {
+              "id": "a-christmas-carol",
+              "title": "A Christmas Carol",
+              "group": "novel"
+            },
+            {
+              "id": "silas-marner",
+              "title": "Silas Marner",
+              "group": "novel"
+            },
+            {
+              "id": "the-war-of-the-worlds",
+              "title": "The War of the Worlds",
+              "group": "novel"
+            },
+            {
+              "id": "unseen-poetry",
+              "title": "Unseen poetry",
+              "group": "unseen"
+            }
+          ]
+        }
+      ]
     }
   }
 }

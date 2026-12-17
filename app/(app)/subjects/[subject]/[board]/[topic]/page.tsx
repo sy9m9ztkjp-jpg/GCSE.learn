@@ -68,7 +68,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
 
   return (
     <div style={subjectStyle(subject.id)} className="flex flex-col gap-8">
-      <header className="-mx-4 -mt-6 flex flex-col gap-5 border-b border-line bg-subject px-4 py-8 text-on-subject sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border lg:p-10">
+      <header className="flex flex-col gap-5 rounded-band border border-line bg-subject px-5 py-8 text-on-subject sm:px-8 lg:rounded-hero lg:p-10">
         <Breadcrumbs
           crumbs={[
             { label: "Subjects", href: "/subjects" },
@@ -77,7 +77,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
           ]}
         />
         <div className="flex items-end gap-4">
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] lowercase text-on-subject">{topic.title}</h1>
+          <h1 className="text-[clamp(2.25rem,7vw,5.5rem)] lowercase text-on-subject">{topic.title}</h1>
           <StickerCluster className="hidden md:flex" stickers={[["bulb", "sun"], ["check", "white"], ["bolt", "violet"]]} />
         </div>
         {note?.summary && <p className="max-w-2xl text-base">{note.summary}</p>}

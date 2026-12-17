@@ -8,4 +8,5 @@ export interface TopicIndexItem {
   topic: string;
   title: string;
   href: string;
+  group?: import("./types").TextGroup;
 }

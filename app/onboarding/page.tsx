@@ -1,5 +1,5 @@
 import { OnboardingFlow } from "@/components/onboarding/onboarding-flow";
-import { getSubjectSummaries } from "@/lib/content";
+import { getSubject, getSubjectSummaries } from "@/lib/content";
 
 export const metadata = { title: "Set up" };
 
@@ -10,7 +10,7 @@ export default function OnboardingPage() {
       <p className="mx-auto mb-8 max-w-3xl font-display text-2xl leading-none">
         GCSE<span className="text-primary">.</span>Learn
       </p>
-      <OnboardingFlow subjects={getSubjectSummaries()} />
+      <OnboardingFlow subjects={getSubjectSummaries()} litBoards={getSubject("english-literature")?.boards ?? {}} />
     </main>
   );
 }

@@ -6,10 +6,11 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { StickerCluster } from "@/components/ui/stickers";
 import { SubjectPicker, BoardPicker } from "@/components/subjects/pickers";
+import { SetTextPicker } from "@/components/subjects/set-text-picker";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
 import { seriesFor } from "@/config/exams";
-import { TIERED, type BoardId, type SubjectSummary, type TierChoice, type YearGroup } from "@/lib/types";
+import { TIERED, type BoardId, type Subject, type SubjectSummary, type TierChoice, type YearGroup } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 /*
@@ -26,7 +27,7 @@ const YEARS: { v: YearGroup; label: string; sub: string }[] = [
   { v: "resit", label: "Resitting", sub: "Retaking a GCSE" },
 ];
 
-export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
+export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSummary[]; litBoards: Subject["boards"] }) {
   const router = useRouter();
   const hydrated = useHydrated();
   const [profile, setProfile] = useProfile();
@@ -35,6 +36,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
   const [year, setYear] = useState<YearGroup | undefined>();
   const [choices, setChoices] = useState<{ id: string; board: BoardId }[]>([]);
   const [tiers, setTiers] = useState<Record<string, TierChoice>>({});
+  const [texts, setTexts] = useState<string[]>([]);
   const [error, setError] = useState("");
 
   // Returning students who are missing an answer start with what they already gave.
@@ -44,6 +46,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
     setYear(profile.yearGroup);
     setChoices(profile.subjects);
     setTiers(profile.tiers ?? {});
+    setTexts(profile.texts?.["english-literature"] ?? []);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hydrated]);
 
@@ -65,11 +68,16 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
       return;
     }
     const ordered = [...choices].sort((a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id));
-    setProfile({ name: name.trim(), yearGroup: year, subjects: ordered, tiers, onboarded: true });
+    const litBoard = ordered.find((c) => c.id === "english-literature")?.board;
+    // Keep only texts that exist on the chosen board.
+    const valid = litBoard ? texts.filter((t) => litBoards[litBoard]?.papers.some((p) => p.topics.some((x) => x.id === t))) : [];
+    setProfile({ name: name.trim(), yearGroup: year, subjects: ordered, tiers, texts: { ...profile.texts, "english-literature": valid }, onboarded: true });
     router.push("/");
   };
 
   const tiered = choices.filter((c) => TIERED.includes(c.id));
+  const lit = choices.find((c) => c.id === "english-literature");
+  const litSpec = lit ? litBoards[lit.board] : undefined;
   const series = year ? seriesFor(year) : null;
 
   return (
@@ -88,7 +96,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
       {step === 0 && (
         <section className="flex flex-col gap-6">
           <div className="flex flex-wrap items-end gap-x-4 gap-y-2">
-            <h1 className="text-[clamp(3rem,10vw,6rem)] lowercase">let's set you up.</h1>
+            <h1 className="text-[clamp(2.5rem,9vw,6rem)] lowercase">let's set you up.</h1>
             <StickerCluster stickers={[["star", "sun"], ["pencil", "violet"], ["book", "lavender"]]} />
           </div>
           <p className="max-w-xl text-lg">A few quick questions, once. Then everything on GCSE.Learn matches your exams.</p>
@@ -146,7 +154,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
 
       {step === 1 && (
         <section className="flex flex-col gap-5">
-          <h1 className="text-[clamp(2.75rem,9vw,5.5rem)] lowercase">your subjects.</h1>
+          <h1 className="text-[clamp(2.25rem,8vw,5.5rem)] lowercase">your subjects.</h1>
           <p className="text-lg">Tick every GCSE you're taking. {choices.length} chosen.</p>
           <SubjectPicker subjects={subjects} selected={choices.map((c) => c.id)} onToggle={toggle} />
         </section>
@@ -154,7 +162,7 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
 
       {step === 2 && (
         <section className="flex flex-col gap-5">
-          <h1 className="text-[clamp(2.75rem,9vw,5.5rem)] lowercase">boards and tiers.</h1>
+          <h1 className="text-[clamp(2.25rem,8vw,5.5rem)] lowercase">boards and tiers.</h1>
           <p className="text-lg">Not sure? Check the front of a past paper or ask your teacher. You can change these later in Settings.</p>
           <BoardPicker subjects={subjects} choices={choices} onChoose={choose} />
           {tiered.length > 0 && (
@@ -187,6 +195,13 @@ export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
                   );
                 })}
               </ul>
+            </div>
+          )}
+          {litSpec && (
+            <div className="flex flex-col gap-3">
+              <h2 className="text-xl">Which English Literature texts do you study?</h2>
+              <p className="text-ink-soft">Every school picks different books. Tick yours and we'll only show those.</p>
+              <SetTextPicker spec={litSpec} selected={texts} onChange={setTexts} />
             </div>
           )}
         </section>

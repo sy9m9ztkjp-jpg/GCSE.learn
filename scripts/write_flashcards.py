@@ -321,7 +321,8 @@ n += deck(*MA, "statistics", "m-st", [
  ("Range", "Largest value − smallest value."),
  ("Mean from a frequency table", "Σ(value × frequency) ÷ total frequency."),
 ])
-EL = "english-literature", "aqa"
+EL = "english-literature", "all"  # set texts are the same on every board
+ELA = "english-literature", "aqa"
 n += deck(*EL, "macbeth", "lit-mac", [
  ("“Fair is foul, and foul is fair”", "The witches, Act 1 Scene 1. Nothing is as it seems; sets up appearance versus reality."),
  ("“Stars, hide your fires; Let not light see my black and deep desires”", "Macbeth, Act 1 Scene 4. He hides his ambition to be king."),
@@ -367,7 +368,7 @@ n += deck(*EL, "blood-brothers", "lit-bb", [
  ("Main themes", "Social class, fate and superstition, nature versus nurture, friendship."),
  ("Who are Mrs Johnstone and Mrs Lyons?", "Mrs Johnstone is the twins' working-class mother. Mrs Lyons is the wealthy woman who takes Eddie."),
 ])
-n += deck(*EL, "power-and-conflict-poetry", "lit-pc", [
+n += deck(*ELA, "power-and-conflict-poetry", "lit-pc", [
  ("“Look on my works, ye Mighty, and despair!”", "Ozymandias, Shelley. The ruler's arrogance; his power has crumbled to nothing."),
  ("“sneer of cold command”", "Ozymandias, Shelley. The cruelty of power, preserved only in stone."),
  ("“mind-forg'd manacles”", "London, Blake. People are trapped by their own thinking and by those in power."),
