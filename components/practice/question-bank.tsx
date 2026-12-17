@@ -6,6 +6,7 @@ import { ChipGroup } from "@/components/ui/chips";
 import { EmptyState, Skeleton } from "@/components/ui/states";
 import { QuestionCard } from "@/components/practice/question-card";
 import { useProfile } from "@/lib/profile";
+import { PmtLinks } from "@/components/subjects/pmt-links";
 import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
 import type { BankQuestion, QuestionResult } from "@/lib/practice-types";
@@ -153,6 +154,7 @@ export function QuestionBank({
           Show {Math.min(PAGE, shown.length - visible)} more of {shown.length - visible}
         </Button>
       )}
+      <PmtLinks subject={subject} board={profile.subjects.find((s) => s.id === subject)?.board ?? "aqa"} compact />
       <p className="text-sm text-ink-soft">
         These are original exam-style questions written for GCSE.Learn. Maths and science calculations are generated with fresh numbers, and
         every answer and mark scheme is worked out by the computer. For real exam questions, use the past papers tab.

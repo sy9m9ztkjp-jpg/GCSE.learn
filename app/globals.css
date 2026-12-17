@@ -172,7 +172,8 @@
   h1 {
     @apply font-display text-ink;
     font-weight: 400;
-    line-height: 0.85;
+    line-height: 0.95;
+    padding-top: 0.06em;
     text-wrap: balance;
   }
   h2,
@@ -203,6 +204,11 @@
   to {
     transform: translateX(-50%);
   }
+}
+@keyframes hop {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  40% { transform: translateY(-22px) rotate(-8deg); }
+  60% { transform: translateY(0) rotate(4deg); }
 }
 
 /* Motion is opt-out: anything that animates must still land in its final state. */

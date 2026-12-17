@@ -9,6 +9,7 @@ import { StickerCluster } from "@/components/ui/stickers";
 import { Badge } from "@/components/ui/badge";
 import { EmptyState } from "@/components/ui/states";
 import { PaperList } from "@/components/practice/paper-list";
+import { PmtLinks } from "@/components/subjects/pmt-links";
 import type { PaperEntry } from "@/lib/practice-types";
 import type { Deck, QuizResult } from "@/lib/study-types";
 import type { CardState } from "@/lib/srs";
@@ -218,6 +219,7 @@ export function SubjectHub({
               <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
             </Link>
           )}
+          <PmtLinks subject={subject.id} board={board} />
           <PaperList papers={papers} subjects={summaries} boardLinks={boardLinks} lockSubject={subject.id} />
         </Tabs.Content>
 

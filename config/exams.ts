@@ -9,13 +9,51 @@
  */
 import type { BoardId } from "@/lib/types";
 
-export const EXAM_SERIES = {
-  name: "Summer 2027",
-  firstExam: "2027-05-10",
-  lastExam: "2027-06-18",
-  contingencyDay: "2027-06-23",
-  resultsDay: "2027-08-19",
+export interface ExamSeries {
+  year: number;
+  name: string;
+  firstExam: string;
+  lastExam: string;
+  resultsDay: string;
+  /** True when JCQ hasn't confirmed the dates yet and these are estimates. */
+  estimated: boolean;
+}
+
+/** Summer series by year. 2027 is confirmed by JCQ; later years are estimates until JCQ publishes. */
+export const EXAM_SERIES_BY_YEAR: Record<number, ExamSeries> = {
+  2027: { year: 2027, name: "Summer 2027", firstExam: "2027-05-10", lastExam: "2027-06-18", resultsDay: "2027-08-19", estimated: false },
+  2028: { year: 2028, name: "Summer 2028", firstExam: "2028-05-08", lastExam: "2028-06-16", resultsDay: "2028-08-24", estimated: true },
+  2029: { year: 2029, name: "Summer 2029", firstExam: "2029-05-07", lastExam: "2029-06-15", resultsDay: "2029-08-23", estimated: true },
 };
+
+/** The year the paper-by-paper dates in EXAMS below belong to. */
+export const PAPER_DATES_YEAR = 2027;
+
+/** Kept for older imports: the current Year 11 series. */
+export const EXAM_SERIES = { ...EXAM_SERIES_BY_YEAR[2027], contingencyDay: "2027-06-23" };
+
+/** Which summer a student sits their GCSEs, from their school year. */
+export function examYearFor(yearGroup: 9 | 10 | 11 | "resit" | undefined, today = new Date()) {
+  // The school year runs September to July; summer exams end it.
+  const summer = today.getMonth() >= 8 ? today.getFullYear() + 1 : today.getFullYear();
+  if (yearGroup === 10) return summer + 1;
+  if (yearGroup === 9) return summer + 2;
+  return summer; // Year 11 and resits
+}
+
+export function seriesFor(yearGroup: 9 | 10 | 11 | "resit" | undefined): ExamSeries {
+  const y = examYearFor(yearGroup);
+  return (
+    EXAM_SERIES_BY_YEAR[y] ?? {
+      year: y,
+      name: `Summer ${y}`,
+      firstExam: `${y}-05-10`,
+      lastExam: `${y}-06-18`,
+      resultsDay: `${y}-08-20`,
+      estimated: true,
+    }
+  );
+}
 
 export interface ExamPaper {
   subject: string;

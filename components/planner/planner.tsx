@@ -22,7 +22,7 @@ import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
 import { useRag } from "@/lib/progress";
 import { logActivity } from "@/lib/activity";
-import { EXAM_SERIES } from "@/config/exams";
+import { seriesFor } from "@/config/exams";
 import {
   DEFAULT_SETTINGS,
   addDays,
@@ -62,6 +62,7 @@ export function Planner({ subjects, topics }: { subjects: SubjectSummary[]; topi
   const today = todayISO();
   const upcoming = exams.filter((e) => e.date >= today);
   const next = upcoming[0];
+  const series = seriesFor(profile.yearGroup);
   const days = Array.from({ length: 7 }, (_, i) => addDays(start, i));
   const week = sessions.filter((s) => s.date >= days[0] && s.date <= days[6]);
 
@@ -90,9 +91,12 @@ export function Planner({ subjects, topics }: { subjects: SubjectSummary[]; topi
         </h2>
         {next ? (
           <>
-            <p className="text-sm font-bold uppercase tracking-[0.032em]">Your next exam</p>
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <p className="text-sm font-bold uppercase tracking-[0.032em]">Your next exam</p>
+              <StickerCluster className="hidden md:flex" stickers={[["clock", "sun"], ["star", "white"], ["bolt", "violet"]]} />
+            </div>
             <div className="flex flex-wrap items-end gap-x-6 gap-y-2">
-              <p className="font-display text-[clamp(5rem,18vw,11rem)] leading-[0.8]">{Math.max(0, daysUntil(next.date))}</p>
+              <p className="font-display text-[clamp(5rem,18vw,11rem)] leading-[0.9]">{Math.max(0, daysUntil(next.date))}</p>
               <p className="pb-2 text-xl font-bold">
                 days until {name(next.subject)}, {next.paper}
                 <span className="block text-base font-medium text-ink-soft">
@@ -103,15 +107,18 @@ export function Planner({ subjects, topics }: { subjects: SubjectSummary[]; topi
             </div>
           </>
         ) : (
-          <p className="text-xl font-bold">
-            {profile.onboarded ? "No exams to count down to. Add yours below." : "Set up your subjects to see your exam dates."}
-          </p>
+          <>
+            <p className="text-sm font-bold uppercase tracking-[0.032em]">Your exams start</p>
+            <div className="flex flex-wrap items-end gap-x-6 gap-y-2">
+              <p className="font-display text-[clamp(5rem,18vw,11rem)] leading-[0.9]">{Math.max(0, daysUntil(series.firstExam))}</p>
+              <p className="pb-2 text-xl font-bold">days until {series.name}</p>
+            </div>
+          </>
         )}
-        <StickerCluster className="absolute right-6 top-6 hidden md:flex" stickers={[["clock", "sun"], ["star", "white"], ["bolt", "violet"]]} />
         <p className="text-sm text-ink-soft">
-          {EXAM_SERIES.name} runs {fmt(EXAM_SERIES.firstExam, { day: "numeric", month: "long" })} to{" "}
-          {fmt(EXAM_SERIES.lastExam, { day: "numeric", month: "long" })}. Results day is{" "}
-          {fmt(EXAM_SERIES.resultsDay, { day: "numeric", month: "long" })}. Check dates against your school's timetable.
+          {series.name} runs {fmt(series.firstExam, { day: "numeric", month: "long" })} to {fmt(series.lastExam, { day: "numeric", month: "long" })}
+          {series.estimated ? " (estimated: the official timetable is published about a year before)" : ""}. Results day is{" "}
+          {fmt(series.resultsDay, { day: "numeric", month: "long" })}. Check dates against your school's timetable.
         </p>
       </section>
 

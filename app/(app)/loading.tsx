@@ -1,15 +1,24 @@
-import { Skeleton } from "@/components/ui/states";
+import { Sticker } from "@/components/ui/stickers";
 
-/** Shown while a page loads; fixed sizes so nothing jumps when it arrives. */
+/**
+ * Between pages: three stickers hop in turn (Slush-style), centred where the
+ * page will appear. Static under reduced motion.
+ */
 export default function Loading() {
   return (
-    <div className="flex flex-col gap-6" aria-busy="true" aria-label="Loading">
-      <Skeleton className="h-16 w-2/3" />
-      <Skeleton className="h-56 rounded-hero" />
-      <div className="grid gap-4 md:grid-cols-3">
-        <Skeleton className="h-36" />
-        <Skeleton className="h-36" />
-        <Skeleton className="h-36" />
+    <div role="status" aria-label="Loading" className="grid min-h-[50vh] place-items-center">
+      <div className="flex items-end gap-3">
+        {(
+          [
+            ["star", "sun", "0ms"],
+            ["bolt", "blue", "120ms"],
+            ["book", "lavender", "240ms"],
+          ] as const
+        ).map(([k, c, d]) => (
+          <span key={k} className="animate-[hop_0.9s_ease-in-out_infinite] motion-reduce:animate-none" style={{ animationDelay: d }}>
+            <Sticker kind={k} color={c} size={56} />
+          </span>
+        ))}
       </div>
     </div>
   );

@@ -7,14 +7,15 @@ import { Badge } from "@/components/ui/badge";
 import { ProgressRing } from "@/components/ui/progress-ring";
 import { Skeleton } from "@/components/ui/states";
 import { Marquee } from "@/components/ui/marquee";
-import { Sticker, StickerCluster, type StickerKind } from "@/components/ui/stickers";
+import { Sticker, StickerCluster } from "@/components/ui/stickers";
 import { useProfile } from "@/lib/profile";
 import { useStored } from "@/lib/use-stored";
 import { useHydrated } from "@/lib/use-hydrated";
 import { useRag, progressPct, type RecentVisit } from "@/lib/progress";
 import { streakFrom, logActivity } from "@/lib/activity";
 import { myExams, type CustomExam, type Session } from "@/lib/planner";
-import { EXAM_SERIES } from "@/config/exams";
+import { seriesFor } from "@/config/exams";
+import { isSetUp } from "@/lib/types";
 import type { CardState } from "@/lib/srs";
 import type { QuizResult } from "@/lib/study-types";
 import type { TopicIndexItem } from "@/lib/content-types";
@@ -49,7 +50,8 @@ export function Dashboard({
   const [sessions, setSessions] = useStored<Session[]>("plan-sessions", []);
   const [custom] = useStored<CustomExam[]>("custom-exams", []);
 
-  if (!hydrated)
+  // Not set up yet: the setup gate is sending them to /onboarding.
+  if (!hydrated || !isSetUp(profile))
     return (
       <div className="flex flex-col gap-6" aria-busy="true">
         <Skeleton className="h-72 rounded-hero" />
@@ -61,13 +63,12 @@ export function Dashboard({
       </div>
     );
 
-  if (!profile.onboarded) return <Welcome stats={stats} />;
-
   const today = todayISO();
   const name = (id: string) => subjects.find((s) => s.id === id)?.name ?? id;
   const mineTopics = topics.filter((t) => profile.subjects.some((s) => s.id === t.subject && s.board === t.board));
   const exams = myExams(profile, custom).filter((e) => e.date >= today);
-  const daysToFirst = daysUntil(exams[0]?.date ?? EXAM_SERIES.firstExam);
+  const series = seriesFor(profile.yearGroup);
+  const daysToFirst = daysUntil(exams[0]?.date ?? series.firstExam);
   const myCardIds = deckCards
     .filter((d) => profile.subjects.some((s) => s.id === d.subject && (d.board === "all" || d.board === s.board)))
     .flatMap((d) => d.ids);
@@ -95,13 +96,15 @@ export function Dashboard({
 
   return (
     <div className="flex flex-col gap-8">
-      <section className="relative -mx-4 -mt-6 flex flex-col gap-6 overflow-hidden border-b border-line bg-band-sky px-4 pb-8 pt-8 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border lg:p-10">
+      <section className="relative flex flex-col gap-6 rounded-band border border-line bg-band-sky px-5 pb-8 pt-10 sm:px-8 lg:rounded-hero lg:p-12">
         <div className="flex items-start justify-between gap-4">
           <h1 className="text-[clamp(3.5rem,12vw,9rem)] lowercase">{profile.name ? `hi ${profile.name}.` : "let's go."}</h1>
           <StickerCluster className="hidden sm:flex" stickers={[["rocket", "ember"], ["star", "sun"], ["book", "lavender"]]} />
         </div>
         <p className="max-w-xl text-lg font-medium">
-          {daysToFirst > 0 ? `${daysToFirst} days until your first exam.` : "Exam season is here. You've got this."}{" "}
+          {daysToFirst > 0
+            ? `${daysToFirst} days until your first exam${series.estimated ? ` (${series.name}, estimated)` : ""}.`
+            : "Exam season is here. You've got this."}{" "}
           {due > 0 ? `${due} flashcards are ready for review.` : "Your flashcards are all caught up."}
         </p>
         <div className="flex flex-wrap gap-3">
@@ -116,7 +119,7 @@ export function Dashboard({
         </div>
       </section>
 
-      <div className="-mx-4 sm:-mx-6 lg:mx-0 lg:overflow-hidden lg:rounded-full">
+      <div className="overflow-hidden rounded-full">
         <Marquee
           items={[
             `${Math.max(0, daysToFirst)} days to go`,
@@ -133,7 +136,7 @@ export function Dashboard({
           <h2 id="streak-h" className="flex items-center gap-2 text-base text-volt-ink">
             <Flame className="size-5" aria-hidden="true" /> Study streak
           </h2>
-          <p className="font-display text-7xl leading-[0.8]">{streak}</p>
+          <p className="font-display text-7xl leading-[0.95]">{streak}</p>
           <p className="font-bold">{streak === 1 ? "day" : "days"} in a row</p>
           <ol className="mt-auto flex gap-1.5" aria-label="Last 7 days">
             {week.map((d) => {
@@ -280,55 +283,6 @@ export function Dashboard({
           })}
         </ul>
       </section>
-    </div>
-  );
-}
-
-/** First visit: what GCSE.Learn is, and one button to start. */
-function Welcome({ stats }: { stats: DashboardStats }) {
-  const features: { title: string; body: string; sticker: StickerKind; color: "sun" | "blue" | "lavender" | "mint"; bg: string }[] = [
-    { title: `${stats.questions.toLocaleString("en-GB")} exam-style questions`, body: "Self-mark with exam-style mark schemes, filtered by topic and tier.", sticker: "pencil", color: "sun", bg: "bg-band-sky" },
-    { title: `${stats.flashcards} flashcards`, body: "Spaced repetition brings each card back just before you'd forget it.", sticker: "book", color: "lavender", bg: "bg-volt text-volt-ink" },
-    { title: `${stats.subjects} subjects, 4 exam boards`, body: "Pick yours once and everything matches your specification.", sticker: "atom", color: "mint", bg: "bg-band-lavender" },
-    { title: "A planner that thinks", body: "Countdowns to every paper and a week built around your weakest topics.", sticker: "clock", color: "blue", bg: "bg-band-concrete" },
-  ];
-  return (
-    <div className="flex flex-col gap-8">
-      <section className="relative -mx-4 -mt-6 flex flex-col gap-8 overflow-hidden border-b border-line bg-band-sky px-4 pb-10 pt-10 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-0 lg:rounded-hero lg:border lg:p-14">
-        <div className="flex flex-wrap items-end gap-x-6 gap-y-4">
-          <h1 className="text-[clamp(4rem,14vw,11rem)] lowercase">
-            your gcses,
-            <br />
-            sorted.
-          </h1>
-          <StickerCluster stickers={[["star", "sun"], ["rocket", "ember"], ["check", "violet"]]} className="mb-4" />
-        </div>
-        <p className="max-w-xl text-lg font-medium">
-          Notes, flashcards, quizzes, past papers and a revision planner, matched to your subjects and exam boards. Free, and it remembers your progress.
-        </p>
-        <div className="flex flex-wrap gap-3">
-          <Button asChild size="lg">
-            <Link href="/onboarding">
-              Set up my subjects <ArrowRight />
-            </Link>
-          </Button>
-          <Button asChild size="lg" variant="secondary">
-            <Link href="/practice">Try a question</Link>
-          </Button>
-        </div>
-      </section>
-      <div className="-mx-4 sm:-mx-6 lg:mx-0 lg:overflow-hidden lg:rounded-full">
-        <Marquee items={["Maths", "English", "Biology", "Chemistry", "Physics", "History", "Geography", "Languages", "and 17 more"]} />
-      </div>
-      <ul className="grid gap-4 sm:grid-cols-2">
-        {features.map((f, i) => (
-          <li key={f.title} className={cn("relative flex min-h-48 flex-col justify-end gap-2 overflow-hidden rounded-card border border-line p-6", f.bg)}>
-            <Sticker kind={f.sticker} color={f.color} size={72} rotate={i % 2 ? 10 : -10} className="absolute right-5 top-5" />
-            <h2 className="max-w-[80%] text-2xl text-inherit">{f.title}</h2>
-            <p className="max-w-md opacity-80">{f.body}</p>
-          </li>
-        ))}
-      </ul>
     </div>
   );
 }

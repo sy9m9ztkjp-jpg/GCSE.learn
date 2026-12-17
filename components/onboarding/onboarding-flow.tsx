@@ -1,120 +1,201 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { StickerCluster } from "@/components/ui/stickers";
 import { SubjectPicker, BoardPicker } from "@/components/subjects/pickers";
 import { useProfile } from "@/lib/profile";
-import type { BoardId, SubjectSummary } from "@/lib/types";
+import { useHydrated } from "@/lib/use-hydrated";
+import { seriesFor } from "@/config/exams";
+import { TIERED, type BoardId, type SubjectSummary, type TierChoice, type YearGroup } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 /*
- * Three-step setup. Layout follows 21st.dev "Multi-Step Setup Wizard"
- * (@olewandowski1, onboarding-3) and "Segmented Progress Questionnaire"
- * (@sean0205): a "Step x of y" bar on top, one card of content, Back and
- * Continue at the bottom. Restyled with our tokens.
+ * One-off setup every student completes before using the site: school year
+ * (so we know which summer their exams are), subjects, exam boards and
+ * tiers. Layout follows 21st.dev "Multi-Step Setup Wizard" (@olewandowski1)
+ * and "Segmented Progress Questionnaire" (@sean0205).
  */
-const STEPS = ["Your name", "Your subjects", "Your exam boards"] as const;
+const STEPS = ["Your year", "Your subjects", "Boards and tiers"] as const;
+const YEARS: { v: YearGroup; label: string; sub: string }[] = [
+  { v: 11, label: "Year 11", sub: "Exams this summer" },
+  { v: 10, label: "Year 10", sub: "Exams next summer" },
+  { v: 9, label: "Year 9", sub: "Getting a head start" },
+  { v: "resit", label: "Resitting", sub: "Retaking a GCSE" },
+];
 
 export function OnboardingFlow({ subjects }: { subjects: SubjectSummary[] }) {
   const router = useRouter();
+  const hydrated = useHydrated();
   const [profile, setProfile] = useProfile();
   const [step, setStep] = useState(0);
-  const [name, setName] = useState(profile.name);
-  const [choices, setChoices] = useState(profile.subjects);
+  const [name, setName] = useState("");
+  const [year, setYear] = useState<YearGroup | undefined>();
+  const [choices, setChoices] = useState<{ id: string; board: BoardId }[]>([]);
+  const [tiers, setTiers] = useState<Record<string, TierChoice>>({});
   const [error, setError] = useState("");
+
+  // Returning students who are missing an answer start with what they already gave.
+  useEffect(() => {
+    if (!hydrated) return;
+    setName(profile.name);
+    setYear(profile.yearGroup);
+    setChoices(profile.subjects);
+    setTiers(profile.tiers ?? {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hydrated]);
 
   const toggle = (id: string) => {
     setError("");
     setChoices((prev) =>
-      prev.some((c) => c.id === id)
-        ? prev.filter((c) => c.id !== id)
-        : [...prev, { id, board: subjects.find((s) => s.id === id)!.boards[0] }],
+      prev.some((c) => c.id === id) ? prev.filter((c) => c.id !== id) : [...prev, { id, board: subjects.find((s) => s.id === id)!.boards[0] }],
     );
   };
-  const choose = (id: string, board: BoardId) =>
-    setChoices((prev) => prev.map((c) => (c.id === id ? { ...c, board } : c)));
+  const choose = (id: string, board: BoardId) => setChoices((prev) => prev.map((c) => (c.id === id ? { ...c, board } : c)));
 
   const next = () => {
-    if (step === 1 && choices.length === 0) {
-      setError("Pick at least one subject to continue.");
-      return;
-    }
+    if (step === 0 && !year) return setError("Choose your school year to continue.");
+    if (step === 1 && choices.length === 0) return setError("Pick at least one subject to continue.");
+    setError("");
     if (step < STEPS.length - 1) {
       setStep(step + 1);
       window.scrollTo({ top: 0 });
       return;
     }
-    // Keep subjects in catalogue order so they appear consistently everywhere.
-    const ordered = [...choices].sort(
-      (a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id),
-    );
-    setProfile({ name: name.trim(), subjects: ordered, onboarded: true });
+    const ordered = [...choices].sort((a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id));
+    setProfile({ name: name.trim(), yearGroup: year, subjects: ordered, tiers, onboarded: true });
     router.push("/");
   };
 
+  const tiered = choices.filter((c) => TIERED.includes(c.id));
+  const series = year ? seriesFor(year) : null;
+
   return (
-    <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
+    <div className="mx-auto flex w-full max-w-3xl flex-col gap-8">
       <div className="flex flex-col gap-2">
-        <p className="text-sm font-semibold text-ink-soft">
-          Step {step + 1} of {STEPS.length}
+        <p className="text-sm font-bold">
+          Step {step + 1} of {STEPS.length}: {STEPS[step]}
         </p>
-        <div
-          className="grid grid-cols-3 gap-2"
-          role="progressbar"
-          aria-label="Setup progress"
-          aria-valuemin={1}
-          aria-valuemax={STEPS.length}
-          aria-valuenow={step + 1}
-        >
+        <div className="grid grid-cols-3 gap-2" role="progressbar" aria-label="Setup progress" aria-valuemin={1} aria-valuemax={STEPS.length} aria-valuenow={step + 1}>
           {STEPS.map((s, i) => (
-            <span key={s} className={`h-2.5 rounded-full border border-line ${i <= step ? "bg-primary" : "bg-surface"}`} />
+            <span key={s} className={cn("h-3 rounded-full border border-line", i <= step ? "bg-ink" : "bg-surface")} />
           ))}
         </div>
       </div>
 
       {step === 0 && (
-        <section className="flex flex-col gap-4">
-          <h1 className="text-[clamp(2.5rem,8vw,5rem)] lowercase">Let's set up your revision.</h1>
-          <p className="text-ink-soft">
-            Tell us your subjects and exam boards, and everything on GCSE.Learn will match your exams. It takes about a
-            minute, and you can change it later in Settings.
-          </p>
-          <label className="flex max-w-sm flex-col gap-2 font-semibold">
-            What should we call you? <span className="font-normal text-ink-soft">(optional)</span>
+        <section className="flex flex-col gap-6">
+          <div className="flex flex-wrap items-end gap-x-4 gap-y-2">
+            <h1 className="text-[clamp(3rem,10vw,6rem)] lowercase">let's set you up.</h1>
+            <StickerCluster stickers={[["star", "sun"], ["pencil", "violet"], ["book", "lavender"]]} />
+          </div>
+          <p className="max-w-xl text-lg">A few quick questions, once. Then everything on GCSE.Learn matches your exams.</p>
+          <fieldset className="flex flex-col gap-3">
+            <legend className="mb-3 text-xl font-bold">What year are you in?</legend>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {YEARS.map((y) => {
+                const on = year === y.v;
+                return (
+                  <label
+                    key={String(y.v)}
+                    className={cn(
+                      "flex min-h-20 cursor-pointer flex-col justify-center rounded-card border border-line px-5 py-4 transition-colors",
+                      "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring has-[:focus-visible]:outline-offset-2",
+                      on ? "bg-ink text-paper" : "bg-surface hover:bg-band-sky",
+                    )}
+                  >
+                    <input
+                      type="radio"
+                      name="year"
+                      className="sr-only"
+                      checked={on}
+                      onChange={() => {
+                        setYear(y.v);
+                        setError("");
+                      }}
+                    />
+                    <span className="text-xl font-bold">{y.label}</span>
+                    <span className={cn("text-sm", on ? "opacity-80" : "text-ink-soft")}>{y.sub}</span>
+                  </label>
+                );
+              })}
+            </div>
+          </fieldset>
+          {series && (
+            <p className="rounded-card border border-line bg-band-sky px-5 py-4 font-medium" role="status">
+              Your GCSEs: {series.name}, starting{" "}
+              {new Date(`${series.firstExam}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
+              {series.estimated ? " (estimated until the official timetable is published)" : ""}.
+            </p>
+          )}
+          <label className="flex max-w-sm flex-col gap-2 font-bold">
+            What should we call you? <span className="font-medium text-ink-soft">Optional</span>
             <input
               id="onboarding-name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               maxLength={30}
               autoComplete="given-name"
-              className="h-12 rounded-input border border-line bg-surface px-4 text-base font-normal"
+              className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
             />
           </label>
         </section>
       )}
 
       {step === 1 && (
-        <section className="flex flex-col gap-4">
-          <h1 className="text-[clamp(2.5rem,8vw,5rem)] lowercase">Which subjects are you taking?</h1>
-          <p className="text-ink-soft">Tick every GCSE you're studying. {choices.length} chosen.</p>
-          {error && (
-            <p role="alert" className="font-semibold text-rag-red">
-              {error}
-            </p>
-          )}
+        <section className="flex flex-col gap-5">
+          <h1 className="text-[clamp(2.75rem,9vw,5.5rem)] lowercase">your subjects.</h1>
+          <p className="text-lg">Tick every GCSE you're taking. {choices.length} chosen.</p>
           <SubjectPicker subjects={subjects} selected={choices.map((c) => c.id)} onToggle={toggle} />
         </section>
       )}
 
       {step === 2 && (
-        <section className="flex flex-col gap-4">
-          <h1 className="text-[clamp(2.5rem,8vw,5rem)] lowercase">Which exam board for each?</h1>
-          <p className="text-ink-soft">
-            Not sure? Check the front of a past paper or ask your teacher. You can change this any time.
-          </p>
+        <section className="flex flex-col gap-5">
+          <h1 className="text-[clamp(2.75rem,9vw,5.5rem)] lowercase">boards and tiers.</h1>
+          <p className="text-lg">Not sure? Check the front of a past paper or ask your teacher. You can change these later in Settings.</p>
           <BoardPicker subjects={subjects} choices={choices} onChoose={choose} />
+          {tiered.length > 0 && (
+            <div className="flex flex-col gap-3">
+              <h2 className="text-xl">Which tier are you sitting?</h2>
+              <ul className="flex flex-col gap-3">
+                {tiered.map((c) => {
+                  const sName = subjects.find((s) => s.id === c.id)?.name;
+                  return (
+                    <li key={c.id} className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-line bg-surface p-4">
+                      <span className="font-bold">{sName}</span>
+                      <div role="radiogroup" aria-label={`Tier for ${sName}`} className="flex flex-wrap gap-2">
+                        {(["foundation", "higher", "unsure"] as const).map((t) => {
+                          const on = (tiers[c.id] ?? "unsure") === t;
+                          return (
+                            <button
+                              key={t}
+                              type="button"
+                              role="radio"
+                              aria-checked={on}
+                              onClick={() => setTiers((x) => ({ ...x, [c.id]: t }))}
+                              className={cn("h-11 cursor-pointer rounded-full border border-line px-4 text-sm font-bold", on ? "bg-ink text-paper" : "bg-surface hover:bg-surface-2")}
+                            >
+                              {t === "unsure" ? "Not sure yet" : t === "higher" ? "Higher" : "Foundation"}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
         </section>
+      )}
+
+      {error && (
+        <p role="alert" className="rounded-card border border-line bg-rag-red px-4 py-3 font-bold text-on-subject">
+          {error}
+        </p>
       )}
 
       <div className="sticky bottom-0 -mx-4 flex items-center justify-between gap-3 border-t border-line bg-paper px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:static sm:mx-0 sm:border-0 sm:bg-transparent sm:px-0">

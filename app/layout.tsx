@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Bowlby_One, Figtree, Lexend } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
+import { Splash } from "@/components/shell/splash";
 import "./globals.css";
 
 /*
@@ -47,7 +48,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <Splash />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

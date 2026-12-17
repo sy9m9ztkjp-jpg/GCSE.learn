@@ -1,6 +1,6 @@
 "use client";
 
-import { EXAMS, type ExamPaper } from "@/config/exams";
+import { EXAMS, PAPER_DATES_YEAR, examYearFor, type ExamPaper } from "@/config/exams";
 import type { Profile } from "@/lib/types";
 import type { Rag } from "@/lib/progress";
 import { daysUntil, todayISO } from "@/lib/utils";
@@ -40,7 +40,10 @@ export interface MyExam {
 
 /** The student's exams: timetable entries for their subjects and boards, plus any they added. */
 export function myExams(profile: Profile, custom: CustomExam[]): MyExam[] {
-  const fromConfig = EXAMS.filter((e: ExamPaper) =>
+  // Paper-by-paper dates only exist for the confirmed year; younger students
+  // see the series dates (estimated) until their timetable is published.
+  const sameYear = examYearFor(profile.yearGroup) === PAPER_DATES_YEAR;
+  const fromConfig = (sameYear ? EXAMS : []).filter((e: ExamPaper) =>
     profile.subjects.some((s) => s.id === e.subject && e.boards.includes(s.board)),
   ).map((e) => ({ id: `${e.subject}-${e.paper}-${e.date}`, subject: e.subject, paper: e.paper, date: e.date, session: e.session, custom: false }));
   return [...fromConfig, ...custom.map((c) => ({ ...c, custom: true }))].sort((a, b) => a.date.localeCompare(b.date));

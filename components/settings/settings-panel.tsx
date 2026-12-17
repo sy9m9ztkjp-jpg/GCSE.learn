@@ -11,7 +11,8 @@ import { SubjectPicker, BoardPicker } from "@/components/subjects/pickers";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
 import { getStorage } from "@/lib/storage";
-import { EMPTY_PROFILE, type BoardId, type Profile, type SubjectSummary } from "@/lib/types";
+import { EMPTY_PROFILE, type BoardId, type Profile, type SubjectSummary, type YearGroup } from "@/lib/types";
+import { seriesFor } from "@/config/exams";
 
 export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
   const hydrated = useHydrated();
@@ -65,6 +66,36 @@ export function SettingsPanel({ subjects }: { subjects: SubjectSummary[] }) {
           <ThemeSwitch />
           <FontSwitch />
         </Card>
+      </section>
+
+      <section aria-labelledby="year-h" className="flex flex-col gap-3">
+        <h2 id="year-h" className="text-xl font-bold">School year</h2>
+        <label className="flex max-w-sm flex-col gap-2 font-bold">
+          Year group
+          <select
+            value={String(draft.yearGroup ?? "")}
+            onChange={(e) => {
+              setSaved(false);
+              const v = e.target.value;
+              setDraft((d) => ({ ...d!, yearGroup: (v === "resit" ? "resit" : Number(v)) as YearGroup }));
+            }}
+            className="h-12 rounded-input border border-line bg-surface px-3 text-base font-medium"
+          >
+            <option value="" disabled>
+              Choose your year
+            </option>
+            <option value="11">Year 11</option>
+            <option value="10">Year 10</option>
+            <option value="9">Year 9</option>
+            <option value="resit">Resitting</option>
+          </select>
+        </label>
+        {draft.yearGroup && (
+          <p className="text-ink-soft">
+            Your exams: {seriesFor(draft.yearGroup).name}
+            {seriesFor(draft.yearGroup).estimated ? " (dates estimated until the official timetable is out)" : ""}.
+          </p>
+        )}
       </section>
 
       <section aria-labelledby="subjects-h" className="flex flex-col gap-4">

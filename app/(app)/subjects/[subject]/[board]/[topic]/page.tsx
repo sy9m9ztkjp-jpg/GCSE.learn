@@ -18,6 +18,7 @@ import { getTopicDeck } from "@/lib/study";
 import { generateMathsBank } from "@/lib/generators/maths";
 import { generateScienceBank } from "@/lib/generators/science";
 import { Button } from "@/components/ui/button";
+import { PmtLinks } from "@/components/subjects/pmt-links";
 import { QuestionCard } from "@/components/practice/question-card";
 import { BOARDS, type BoardId } from "@/lib/types";
 import { subjectStyle } from "@/lib/utils";
@@ -172,6 +173,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             )}
           </div>
         )}
+        <PmtLinks subject={subject.id} board={board} area={subject.id === "maths" ? paper.id : undefined} />
       </section>
 
       <nav aria-label="Topic navigation" className="flex flex-wrap justify-between gap-4">
