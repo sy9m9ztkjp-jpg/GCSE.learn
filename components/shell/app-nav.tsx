@@ -28,9 +28,9 @@ function isActive(pathname: string, href: string) {
 export function Sidebar() {
   const pathname = usePathname();
   return (
-    <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col gap-6 border-r border-line bg-surface px-4 py-6 lg:flex">
-      <Link href="/" className="px-3 font-display text-2xl leading-none">
-        GCSE<span className="text-primary">.</span>Learn
+    <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 overflow-hidden flex-col gap-6 border-r border-line bg-surface px-4 py-6 lg:flex">
+      <Link href="/" className="block max-w-full overflow-hidden whitespace-nowrap px-3 pt-1 font-display text-[1.375rem] leading-tight">
+        GCSE<span className="text-violet">.</span>Learn
       </Link>
       <SearchButton />
       <nav aria-label="Main" className="flex flex-1 flex-col gap-1">
@@ -71,8 +71,8 @@ export function Sidebar() {
 export function MobileHeader() {
   return (
     <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b border-line bg-paper px-4 lg:hidden">
-      <Link href="/" className="font-display text-xl leading-none">
-        GCSE<span className="text-primary">.</span>Learn
+      <Link href="/" className="whitespace-nowrap font-display text-[1.25rem] leading-tight">
+        GCSE<span className="text-violet">.</span>Learn
       </Link>
       <div className="flex items-center gap-2">
         <SearchButton compact />

@@ -100,7 +100,7 @@ export function Dashboard({
     <div className="flex flex-col gap-8">
       <section className="relative flex flex-col gap-6 rounded-band border border-line bg-band-sky px-5 pb-8 pt-10 sm:px-8 lg:rounded-hero lg:p-12">
         <div className="flex items-start justify-between gap-4">
-          <h1 className="text-[clamp(2.75rem,10vw,8rem)] lowercase">{profile.name ? `hi ${profile.name}.` : "let's go."}</h1>
+          <h1 className="min-w-0 flex-1 text-[clamp(2.75rem,8vw,6.5rem)] lowercase">{profile.name ? `hi ${profile.name}.` : "let's go."}</h1>
           <StickerCluster className="hidden sm:flex" stickers={[["rocket", "ember"], ["star", "sun"], ["book", "lavender"]]} />
         </div>
         <p className="max-w-xl text-lg font-medium">

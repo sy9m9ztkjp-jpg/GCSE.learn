@@ -19,7 +19,7 @@ import { cn } from "@/lib/utils";
  * tiers. Layout follows 21st.dev "Multi-Step Setup Wizard" (@olewandowski1)
  * and "Segmented Progress Questionnaire" (@sean0205).
  */
-const STEPS = ["Your year", "Your subjects", "Boards and tiers"] as const;
+const BASE_STEPS = ["Your year", "Your subjects", "Boards and tiers"];
 const YEARS: { v: YearGroup; label: string; sub: string }[] = [
   { v: 11, label: "Year 11", sub: "Exams this summer" },
   { v: 10, label: "Year 10", sub: "Exams next summer" },
@@ -50,6 +50,10 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hydrated]);
 
+  const lit = choices.find((c) => c.id === "english-literature");
+  const litSpec = lit ? litBoards[lit.board] : undefined;
+  const STEPS = litSpec?.papers.some((p) => p.topics.some((t) => t.group)) ? [...BASE_STEPS, "Your set texts"] : BASE_STEPS;
+
   const toggle = (id: string) => {
     setError("");
     setChoices((prev) =>
@@ -58,9 +62,10 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   };
   const choose = (id: string, board: BoardId) => setChoices((prev) => prev.map((c) => (c.id === id ? { ...c, board } : c)));
 
-  const next = () => {
+  const next = (skipTexts = false) => {
     if (step === 0 && !year) return setError("Choose your school year to continue.");
     if (step === 1 && choices.length === 0) return setError("Pick at least one subject to continue.");
+    if (step === 3 && texts.length === 0 && !skipTexts) return setError("Tick the texts you study, or choose “I don't know yet”.");
     setError("");
     if (step < STEPS.length - 1) {
       setStep(step + 1);
@@ -70,14 +75,12 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
     const ordered = [...choices].sort((a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id));
     const litBoard = ordered.find((c) => c.id === "english-literature")?.board;
     // Keep only texts that exist on the chosen board.
-    const valid = litBoard ? texts.filter((t) => litBoards[litBoard]?.papers.some((p) => p.topics.some((x) => x.id === t))) : [];
+    const valid = litBoard && !skipTexts ? texts.filter((t) => litBoards[litBoard]?.papers.some((p) => p.topics.some((x) => x.id === t))) : [];
     setProfile({ name: name.trim(), yearGroup: year, subjects: ordered, tiers, texts: { ...profile.texts, "english-literature": valid }, onboarded: true });
     router.push("/");
   };
 
   const tiered = choices.filter((c) => TIERED.includes(c.id));
-  const lit = choices.find((c) => c.id === "english-literature");
-  const litSpec = lit ? litBoards[lit.board] : undefined;
   const series = year ? seriesFor(year) : null;
 
   return (
@@ -86,7 +89,7 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
         <p className="text-sm font-bold">
           Step {step + 1} of {STEPS.length}: {STEPS[step]}
         </p>
-        <div className="grid grid-cols-3 gap-2" role="progressbar" aria-label="Setup progress" aria-valuemin={1} aria-valuemax={STEPS.length} aria-valuenow={step + 1}>
+        <div className={cn("grid gap-2", STEPS.length === 4 ? "grid-cols-4" : "grid-cols-3")} role="progressbar" aria-label="Setup progress" aria-valuemin={1} aria-valuemax={STEPS.length} aria-valuenow={step + 1}>
           {STEPS.map((s, i) => (
             <span key={s} className={cn("h-3 rounded-full border border-line", i <= step ? "bg-ink" : "bg-surface")} />
           ))}
@@ -197,13 +200,20 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
               </ul>
             </div>
           )}
-          {litSpec && (
-            <div className="flex flex-col gap-3">
-              <h2 className="text-xl">Which English Literature texts do you study?</h2>
-              <p className="text-ink-soft">Every school picks different books. Tick yours and we'll only show those.</p>
-              <SetTextPicker spec={litSpec} selected={texts} onChange={setTexts} />
-            </div>
-          )}
+        </section>
+      )}
+
+      {step === 3 && litSpec && (
+        <section className="flex flex-col gap-5">
+          <h1 className="text-[clamp(2.25rem,8vw,5.5rem)] lowercase">your set texts.</h1>
+          <p className="text-lg">
+            Which English Literature books, plays and poems does your school teach? Every school picks different ones, so tick yours and
+            we'll only show those.
+          </p>
+          <SetTextPicker spec={litSpec} selected={texts} onChange={(ids) => {
+              setTexts(ids);
+              setError("");
+            }} />
         </section>
       )}
 
@@ -221,9 +231,16 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
         ) : (
           <span />
         )}
-        <Button size="lg" onClick={next}>
-          {step === STEPS.length - 1 ? "Start revising" : "Continue"} <ArrowRight />
-        </Button>
+        <div className="flex flex-wrap items-center justify-end gap-2">
+          {step === 3 && (
+            <Button variant="ghost" onClick={() => next(true)}>
+              I don't know yet
+            </Button>
+          )}
+          <Button size="lg" onClick={() => next()}>
+            {step === STEPS.length - 1 ? "Start revising" : "Continue"} <ArrowRight />
+          </Button>
+        </div>
       </div>
     </div>
   );

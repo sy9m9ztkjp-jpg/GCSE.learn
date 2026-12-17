@@ -175,8 +175,7 @@
     line-height: 0.95;
     padding-top: 0.06em;
     /* Long lowercase words ("literature", a long name) wrap instead of running off a phone screen. */
-    overflow-wrap: anywhere;
-    hyphens: auto;
+    overflow-wrap: break-word;
     max-width: 100%;
     text-wrap: balance;
   }

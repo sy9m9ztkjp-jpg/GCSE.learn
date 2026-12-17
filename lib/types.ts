@@ -95,7 +95,8 @@ export function inMyCourse(p: Profile, subject: string, topicId: string, group?:
 
 /** Setup is complete only when every required question has an answer. */
 export function isSetUp(p: Profile) {
-  return p.onboarded && !!p.yearGroup && p.subjects.length > 0;
+  const litAnswered = !p.subjects.some((s) => s.id === "english-literature") || p.texts?.["english-literature"] !== undefined;
+  return p.onboarded && !!p.yearGroup && p.subjects.length > 0 && litAnswered;
 }
 
 /** Lightweight subject info that is safe to pass to client components. */
