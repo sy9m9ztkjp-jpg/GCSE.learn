@@ -49,13 +49,217 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "theme-1-investigating-small-business",
+          "name": "Theme 1: Investigating small business",
+          "topics": [
+            {
+              "id": "enterprise-and-entrepreneurship",
+              "title": "Enterprise and entrepreneurship",
+              "draws": [
+                "business-in-the-real-world"
+              ]
+            },
+            {
+              "id": "spotting-a-business-opportunity",
+              "title": "Spotting a business opportunity",
+              "draws": [
+                "marketing",
+                "business-in-the-real-world"
+              ]
+            },
+            {
+              "id": "putting-a-business-idea-into-practice",
+              "title": "Putting a business idea into practice",
+              "draws": [
+                "finance",
+                "business-in-the-real-world"
+              ]
+            },
+            {
+              "id": "making-the-business-effective",
+              "title": "Making the business effective",
+              "draws": [
+                "business-in-the-real-world",
+                "influences-on-business"
+              ]
+            },
+            {
+              "id": "understanding-external-influences-on-business",
+              "title": "Understanding external influences on business",
+              "draws": [
+                "influences-on-business"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theme-2-building-a-business",
+          "name": "Theme 2: Building a business",
+          "topics": [
+            {
+              "id": "growing-the-business",
+              "title": "Growing the business",
+              "draws": [
+                "business-in-the-real-world",
+                "influences-on-business"
+              ]
+            },
+            {
+              "id": "making-marketing-decisions",
+              "title": "Making marketing decisions",
+              "draws": [
+                "marketing"
+              ]
+            },
+            {
+              "id": "making-operational-decisions",
+              "title": "Making operational decisions",
+              "draws": [
+                "business-operations"
+              ]
+            },
+            {
+              "id": "making-financial-decisions",
+              "title": "Making financial decisions",
+              "draws": [
+                "finance"
+              ]
+            },
+            {
+              "id": "making-human-resource-decisions",
+              "title": "Making human resource decisions",
+              "draws": [
+                "human-resources"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1BS0",
+      "examNote": "Theme 1 Investigating small business. Theme 2 Building a business. Each 1 hour 45 minutes."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "business-activity-marketing-and-people",
+          "name": "Business activity, marketing and people",
+          "topics": [
+            {
+              "id": "business-activity",
+              "title": "Business activity",
+              "draws": [
+                "business-in-the-real-world"
+              ]
+            },
+            {
+              "id": "marketing",
+              "title": "Marketing",
+              "draws": [
+                "marketing"
+              ]
+            },
+            {
+              "id": "people",
+              "title": "People",
+              "draws": [
+                "human-resources"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operations-finance-and-influences-on-bus",
+          "name": "Operations, finance and influences on business",
+          "topics": [
+            {
+              "id": "operations",
+              "title": "Operations",
+              "draws": [
+                "business-operations"
+              ]
+            },
+            {
+              "id": "finance",
+              "title": "Finance",
+              "draws": [
+                "finance"
+              ]
+            },
+            {
+              "id": "influences-on-business",
+              "title": "Influences on business",
+              "draws": [
+                "influences-on-business"
+              ]
+            },
+            {
+              "id": "the-interdependent-nature-of-business",
+              "title": "The interdependent nature of business",
+              "draws": [
+                "business-in-the-real-world",
+                "influences-on-business"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J204",
+      "examNote": "Paper 1 Business activity, marketing and people. Paper 2 Operations, finance and influences on business."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "business-dynamics-and-considerations",
+          "name": "Business dynamics and considerations",
+          "topics": [
+            {
+              "id": "business-activity",
+              "title": "Business activity",
+              "draws": [
+                "business-in-the-real-world"
+              ]
+            },
+            {
+              "id": "influences-on-business",
+              "title": "Influences on business",
+              "draws": [
+                "influences-on-business"
+              ]
+            },
+            {
+              "id": "business-operations",
+              "title": "Business operations",
+              "draws": [
+                "business-operations"
+              ]
+            },
+            {
+              "id": "finance",
+              "title": "Finance",
+              "draws": [
+                "finance"
+              ]
+            },
+            {
+              "id": "marketing",
+              "title": "Marketing",
+              "draws": [
+                "marketing"
+              ]
+            },
+            {
+              "id": "human-resources",
+              "title": "Human resources",
+              "draws": [
+                "human-resources"
+              ]
+            }
+          ]
+        }
+      ],
+      "examNote": "Two components: Business dynamics, and Business considerations."
     }
   }
 }

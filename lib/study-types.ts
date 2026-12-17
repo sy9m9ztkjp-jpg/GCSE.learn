@@ -15,6 +15,12 @@ export interface Deck {
   board: string; // a board id, or "all"
   topic: string;
   topicTitle: string;
+  /** Heading the subtopic sits under within its topic, e.g. "Cell structure and transport". */
+  group?: string;
+  /** The deck's own name inside its topic, e.g. "Osmosis". Defaults to the topic title. */
+  subtopic?: string;
+  /** Where the cards came from, e.g. a community Anki deck. */
+  source?: string;
   cards: Flashcard[];
 }
 

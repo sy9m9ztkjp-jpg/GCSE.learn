@@ -17,22 +17,34 @@
             {
               "id": "bio-cell-biology",
               "title": "Cell biology",
-              "specRef": "4.1"
+              "specRef": "4.1",
+              "draws": [
+                "biology/cell-biology"
+              ]
             },
             {
               "id": "bio-organisation",
               "title": "Organisation",
-              "specRef": "4.2"
+              "specRef": "4.2",
+              "draws": [
+                "biology/organisation"
+              ]
             },
             {
               "id": "bio-infection-and-response",
               "title": "Infection and response",
-              "specRef": "4.3"
+              "specRef": "4.3",
+              "draws": [
+                "biology/infection-and-response"
+              ]
             },
             {
               "id": "bio-bioenergetics",
               "title": "Bioenergetics",
-              "specRef": "4.4"
+              "specRef": "4.4",
+              "draws": [
+                "biology/bioenergetics"
+              ]
             }
           ]
         },
@@ -43,17 +55,26 @@
             {
               "id": "bio-homeostasis-and-response",
               "title": "Homeostasis and response",
-              "specRef": "4.5"
+              "specRef": "4.5",
+              "draws": [
+                "biology/homeostasis-and-response"
+              ]
             },
             {
               "id": "bio-inheritance-variation-and-evolution",
               "title": "Inheritance, variation and evolution",
-              "specRef": "4.6"
+              "specRef": "4.6",
+              "draws": [
+                "biology/inheritance-variation-and-evolution"
+              ]
             },
             {
               "id": "bio-ecology",
               "title": "Ecology",
-              "specRef": "4.7"
+              "specRef": "4.7",
+              "draws": [
+                "biology/ecology"
+              ]
             }
           ]
         },
@@ -64,27 +85,42 @@
             {
               "id": "chem-atomic-structure-and-the-periodic-table",
               "title": "Atomic structure and the periodic table",
-              "specRef": "4.1"
+              "specRef": "4.1",
+              "draws": [
+                "chemistry/atomic-structure-and-the-periodic-table"
+              ]
             },
             {
               "id": "chem-bonding-structure-and-the-properties-of-matter",
               "title": "Bonding, structure and the properties of matter",
-              "specRef": "4.2"
+              "specRef": "4.2",
+              "draws": [
+                "chemistry/bonding-structure-and-the-properties-of-matter"
+              ]
             },
             {
               "id": "chem-quantitative-chemistry",
               "title": "Quantitative chemistry",
-              "specRef": "4.3"
+              "specRef": "4.3",
+              "draws": [
+                "chemistry/quantitative-chemistry"
+              ]
             },
             {
               "id": "chem-chemical-changes",
               "title": "Chemical changes",
-              "specRef": "4.4"
+              "specRef": "4.4",
+              "draws": [
+                "chemistry/chemical-changes"
+              ]
             },
             {
               "id": "chem-energy-changes",
               "title": "Energy changes",
-              "specRef": "4.5"
+              "specRef": "4.5",
+              "draws": [
+                "chemistry/energy-changes"
+              ]
             }
           ]
         },
@@ -95,27 +131,42 @@
             {
               "id": "chem-the-rate-and-extent-of-chemical-change",
               "title": "The rate and extent of chemical change",
-              "specRef": "4.6"
+              "specRef": "4.6",
+              "draws": [
+                "chemistry/the-rate-and-extent-of-chemical-change"
+              ]
             },
             {
               "id": "chem-organic-chemistry",
               "title": "Organic chemistry",
-              "specRef": "4.7"
+              "specRef": "4.7",
+              "draws": [
+                "chemistry/organic-chemistry"
+              ]
             },
             {
               "id": "chem-chemical-analysis",
               "title": "Chemical analysis",
-              "specRef": "4.8"
+              "specRef": "4.8",
+              "draws": [
+                "chemistry/chemical-analysis"
+              ]
             },
             {
               "id": "chem-chemistry-of-the-atmosphere",
               "title": "Chemistry of the atmosphere",
-              "specRef": "4.9"
+              "specRef": "4.9",
+              "draws": [
+                "chemistry/chemistry-of-the-atmosphere"
+              ]
             },
             {
               "id": "chem-using-resources",
               "title": "Using resources",
-              "specRef": "4.10"
+              "specRef": "4.10",
+              "draws": [
+                "chemistry/using-resources"
+              ]
             }
           ]
         },
@@ -126,22 +177,34 @@
             {
               "id": "phys-energy",
               "title": "Energy",
-              "specRef": "4.1"
+              "specRef": "4.1",
+              "draws": [
+                "physics/energy"
+              ]
             },
             {
               "id": "phys-electricity",
               "title": "Electricity",
-              "specRef": "4.2"
+              "specRef": "4.2",
+              "draws": [
+                "physics/electricity"
+              ]
             },
             {
               "id": "phys-particle-model-of-matter",
               "title": "Particle model of matter",
-              "specRef": "4.3"
+              "specRef": "4.3",
+              "draws": [
+                "physics/particle-model-of-matter"
+              ]
             },
             {
               "id": "phys-atomic-structure",
               "title": "Atomic structure",
-              "specRef": "4.4"
+              "specRef": "4.4",
+              "draws": [
+                "physics/atomic-structure"
+              ]
             }
           ]
         },
@@ -152,27 +215,692 @@
             {
               "id": "phys-forces",
               "title": "Forces",
-              "specRef": "4.5"
+              "specRef": "4.5",
+              "draws": [
+                "physics/forces"
+              ]
             },
             {
               "id": "phys-waves",
               "title": "Waves",
-              "specRef": "4.6"
+              "specRef": "4.6",
+              "draws": [
+                "physics/waves"
+              ]
             },
             {
               "id": "phys-magnetism-and-electromagnetism",
               "title": "Magnetism and electromagnetism",
-              "specRef": "4.7"
+              "specRef": "4.7",
+              "draws": [
+                "physics/magnetism-and-electromagnetism"
+              ]
             }
           ]
         }
-      ]
+      ],
+      "label": "AQA Trilogy"
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "bio-paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "bio-key-concepts-in-biology",
+              "title": "Key concepts in biology",
+              "draws": [
+                "biology/cell-biology",
+                "biology/bioenergetics"
+              ]
+            },
+            {
+              "id": "bio-cells-and-control",
+              "title": "Cells and control",
+              "draws": [
+                "biology/cell-biology",
+                "biology/homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "bio-genetics",
+              "title": "Genetics",
+              "draws": [
+                "biology/inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "bio-natural-selection-and-genetic-modification",
+              "title": "Natural selection and genetic modification",
+              "draws": [
+                "biology/inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "bio-health-disease-and-the-development-of-medicines",
+              "title": "Health, disease and the development of medicines",
+              "draws": [
+                "biology/infection-and-response",
+                "biology/organisation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio-paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "bio-plant-structures-and-their-functions",
+              "title": "Plant structures and their functions",
+              "draws": [
+                "biology/bioenergetics",
+                "biology/organisation"
+              ]
+            },
+            {
+              "id": "bio-animal-coordination-control-and-homeostasis",
+              "title": "Animal coordination, control and homeostasis",
+              "draws": [
+                "biology/homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "bio-exchange-and-transport-in-animals",
+              "title": "Exchange and transport in animals",
+              "draws": [
+                "biology/organisation",
+                "biology/bioenergetics"
+              ]
+            },
+            {
+              "id": "bio-ecosystems-and-material-cycles",
+              "title": "Ecosystems and material cycles",
+              "draws": [
+                "biology/ecology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "chem-key-concepts-in-chemistry",
+              "title": "Key concepts in chemistry",
+              "draws": [
+                "chemistry/atomic-structure-and-the-periodic-table",
+                "chemistry/bonding-structure-and-the-properties-of-matter",
+                "chemistry/quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "chem-states-of-matter-and-mixtures",
+              "title": "States of matter and mixtures",
+              "draws": [
+                "chemistry/bonding-structure-and-the-properties-of-matter",
+                "chemistry/chemical-analysis"
+              ]
+            },
+            {
+              "id": "chem-chemical-changes",
+              "title": "Chemical changes",
+              "draws": [
+                "chemistry/chemical-changes"
+              ]
+            },
+            {
+              "id": "chem-extracting-metals-and-equilibria",
+              "title": "Extracting metals and equilibria",
+              "draws": [
+                "chemistry/using-resources",
+                "chemistry/the-rate-and-extent-of-chemical-change"
+              ]
+            },
+            {
+              "id": "chem-separate-chemistry-1",
+              "title": "Separate chemistry 1",
+              "draws": [
+                "chemistry/chemical-changes",
+                "chemistry/quantitative-chemistry"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "chem-groups-in-the-periodic-table",
+              "title": "Groups in the periodic table",
+              "draws": [
+                "chemistry/atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "chem-rates-of-reaction-and-energy-changes",
+              "title": "Rates of reaction and energy changes",
+              "draws": [
+                "chemistry/the-rate-and-extent-of-chemical-change",
+                "chemistry/energy-changes"
+              ]
+            },
+            {
+              "id": "chem-fuels-and-earth-science",
+              "title": "Fuels and Earth science",
+              "draws": [
+                "chemistry/organic-chemistry",
+                "chemistry/chemistry-of-the-atmosphere"
+              ]
+            },
+            {
+              "id": "chem-separate-chemistry-2",
+              "title": "Separate chemistry 2",
+              "draws": [
+                "chemistry/organic-chemistry",
+                "chemistry/chemical-analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phys-paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "phys-key-concepts-of-physics",
+              "title": "Key concepts of physics",
+              "draws": [
+                "physics/energy"
+              ]
+            },
+            {
+              "id": "phys-motion",
+              "title": "Motion",
+              "draws": [
+                "physics/forces"
+              ]
+            },
+            {
+              "id": "phys-forces-and-motion",
+              "title": "Forces and motion",
+              "draws": [
+                "physics/forces"
+              ]
+            },
+            {
+              "id": "phys-conservation-of-energy",
+              "title": "Conservation of energy",
+              "draws": [
+                "physics/energy"
+              ]
+            },
+            {
+              "id": "phys-waves",
+              "title": "Waves",
+              "draws": [
+                "physics/waves"
+              ]
+            },
+            {
+              "id": "phys-light-and-the-electromagnetic-spectrum",
+              "title": "Light and the electromagnetic spectrum",
+              "draws": [
+                "physics/waves"
+              ]
+            },
+            {
+              "id": "phys-radioactivity",
+              "title": "Radioactivity",
+              "draws": [
+                "physics/atomic-structure"
+              ]
+            },
+            {
+              "id": "phys-astronomy",
+              "title": "Astronomy",
+              "draws": [
+                "physics/space-physics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phys-paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "phys-energy-forces-doing-work",
+              "title": "Energy: forces doing work",
+              "draws": [
+                "physics/energy",
+                "physics/forces"
+              ]
+            },
+            {
+              "id": "phys-forces-and-their-effects",
+              "title": "Forces and their effects",
+              "draws": [
+                "physics/forces"
+              ]
+            },
+            {
+              "id": "phys-electricity-and-circuits",
+              "title": "Electricity and circuits",
+              "draws": [
+                "physics/electricity"
+              ]
+            },
+            {
+              "id": "phys-static-electricity",
+              "title": "Static electricity",
+              "draws": [
+                "physics/electricity"
+              ]
+            },
+            {
+              "id": "phys-magnetism-and-the-motor-effect",
+              "title": "Magnetism and the motor effect",
+              "draws": [
+                "physics/magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "phys-electromagnetic-induction",
+              "title": "Electromagnetic induction",
+              "draws": [
+                "physics/magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "phys-particle-model",
+              "title": "Particle model",
+              "draws": [
+                "physics/particle-model-of-matter"
+              ]
+            },
+            {
+              "id": "phys-forces-and-matter",
+              "title": "Forces and matter",
+              "draws": [
+                "physics/forces",
+                "physics/particle-model-of-matter"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1SC0",
+      "examNote": "Six papers of 1 hour 10 minutes: two each for biology, chemistry and physics."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "bio-biology-a-topics",
+          "name": "Biology A topics",
+          "topics": [
+            {
+              "id": "bio-cell-level-systems",
+              "title": "Cell level systems",
+              "specRef": "B1",
+              "draws": [
+                "biology/cell-biology",
+                "biology/bioenergetics"
+              ]
+            },
+            {
+              "id": "bio-scaling-up",
+              "title": "Scaling up",
+              "specRef": "B2",
+              "draws": [
+                "biology/organisation",
+                "biology/cell-biology"
+              ]
+            },
+            {
+              "id": "bio-organism-level-systems",
+              "title": "Organism level systems",
+              "specRef": "B3",
+              "draws": [
+                "biology/homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "bio-community-level-systems",
+              "title": "Community level systems",
+              "specRef": "B4",
+              "draws": [
+                "biology/ecology",
+                "biology/bioenergetics"
+              ]
+            },
+            {
+              "id": "bio-genes-inheritance-and-variation",
+              "title": "Genes, inheritance and variation",
+              "specRef": "B5",
+              "draws": [
+                "biology/inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "bio-global-challenges",
+              "title": "Global challenges",
+              "specRef": "B6",
+              "draws": [
+                "biology/infection-and-response",
+                "biology/ecology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-chemistry-a-topics",
+          "name": "Chemistry A topics",
+          "topics": [
+            {
+              "id": "chem-particles",
+              "title": "Particles",
+              "specRef": "C1",
+              "draws": [
+                "chemistry/atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "chem-elements-compounds-and-mixtures",
+              "title": "Elements, compounds and mixtures",
+              "specRef": "C2",
+              "draws": [
+                "chemistry/bonding-structure-and-the-properties-of-matter",
+                "chemistry/quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "chem-chemical-reactions",
+              "title": "Chemical reactions",
+              "specRef": "C3",
+              "draws": [
+                "chemistry/chemical-changes",
+                "chemistry/energy-changes",
+                "chemistry/quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "chem-predicting-and-identifying-reactions-and-products",
+              "title": "Predicting and identifying reactions and products",
+              "specRef": "C4",
+              "draws": [
+                "chemistry/atomic-structure-and-the-periodic-table",
+                "chemistry/chemical-analysis"
+              ]
+            },
+            {
+              "id": "chem-monitoring-and-controlling-chemical-reactions",
+              "title": "Monitoring and controlling chemical reactions",
+              "specRef": "C5",
+              "draws": [
+                "chemistry/the-rate-and-extent-of-chemical-change",
+                "chemistry/quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "chem-global-challenges",
+              "title": "Global challenges",
+              "specRef": "C6",
+              "draws": [
+                "chemistry/organic-chemistry",
+                "chemistry/chemistry-of-the-atmosphere",
+                "chemistry/using-resources"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phys-physics-a-topics",
+          "name": "Physics A topics",
+          "topics": [
+            {
+              "id": "phys-matter",
+              "title": "Matter",
+              "specRef": "P1",
+              "draws": [
+                "physics/particle-model-of-matter",
+                "physics/atomic-structure"
+              ]
+            },
+            {
+              "id": "phys-forces",
+              "title": "Forces",
+              "specRef": "P2",
+              "draws": [
+                "physics/forces"
+              ]
+            },
+            {
+              "id": "phys-electricity-and-magnetism",
+              "title": "Electricity and magnetism",
+              "specRef": "P3",
+              "draws": [
+                "physics/electricity",
+                "physics/magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "phys-waves-and-radioactivity",
+              "title": "Waves and radioactivity",
+              "specRef": "P4",
+              "draws": [
+                "physics/waves",
+                "physics/atomic-structure"
+              ]
+            },
+            {
+              "id": "phys-energy",
+              "title": "Energy",
+              "specRef": "P5",
+              "draws": [
+                "physics/energy"
+              ]
+            },
+            {
+              "id": "phys-global-challenges",
+              "title": "Global challenges",
+              "specRef": "P6",
+              "draws": [
+                "physics/energy",
+                "physics/space-physics"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J250",
+      "label": "OCR A (Gateway)",
+      "examNote": "Six papers of 1 hour 10 minutes at your tier."
+    },
+    "ocr-b": {
+      "papers": [
+        {
+          "id": "bio-biology-b-topics",
+          "name": "Biology B topics",
+          "topics": [
+            {
+              "id": "bio-you-and-your-genes",
+              "title": "You and your genes",
+              "specRef": "B1",
+              "draws": [
+                "biology/inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "bio-keeping-healthy",
+              "title": "Keeping healthy",
+              "specRef": "B2",
+              "draws": [
+                "biology/infection-and-response",
+                "biology/organisation"
+              ]
+            },
+            {
+              "id": "bio-living-together-food-and-ecosystems",
+              "title": "Living together: food and ecosystems",
+              "specRef": "B3",
+              "draws": [
+                "biology/bioenergetics",
+                "biology/ecology"
+              ]
+            },
+            {
+              "id": "bio-using-food-and-controlling-growth",
+              "title": "Using food and controlling growth",
+              "specRef": "B4",
+              "draws": [
+                "biology/bioenergetics",
+                "biology/cell-biology"
+              ]
+            },
+            {
+              "id": "bio-the-human-body-staying-alive",
+              "title": "The human body: staying alive",
+              "specRef": "B5",
+              "draws": [
+                "biology/homeostasis-and-response",
+                "biology/organisation"
+              ]
+            },
+            {
+              "id": "bio-life-on-earth-past-present-and-future",
+              "title": "Life on Earth: past, present and future",
+              "specRef": "B6",
+              "draws": [
+                "biology/inheritance-variation-and-evolution",
+                "biology/ecology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-chemistry-b-topics",
+          "name": "Chemistry B topics",
+          "topics": [
+            {
+              "id": "chem-air-and-water",
+              "title": "Air and water",
+              "specRef": "C1",
+              "draws": [
+                "chemistry/chemistry-of-the-atmosphere",
+                "chemistry/using-resources"
+              ]
+            },
+            {
+              "id": "chem-chemical-patterns",
+              "title": "Chemical patterns",
+              "specRef": "C2",
+              "draws": [
+                "chemistry/atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "chem-chemicals-of-the-natural-environment",
+              "title": "Chemicals of the natural environment",
+              "specRef": "C3",
+              "draws": [
+                "chemistry/bonding-structure-and-the-properties-of-matter",
+                "chemistry/using-resources"
+              ]
+            },
+            {
+              "id": "chem-material-choices",
+              "title": "Material choices",
+              "specRef": "C4",
+              "draws": [
+                "chemistry/bonding-structure-and-the-properties-of-matter",
+                "chemistry/organic-chemistry"
+              ]
+            },
+            {
+              "id": "chem-chemical-analysis",
+              "title": "Chemical analysis",
+              "specRef": "C5",
+              "draws": [
+                "chemistry/chemical-analysis",
+                "chemistry/quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "chem-making-useful-chemicals",
+              "title": "Making useful chemicals",
+              "specRef": "C6",
+              "draws": [
+                "chemistry/the-rate-and-extent-of-chemical-change",
+                "chemistry/energy-changes",
+                "chemistry/chemical-changes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phys-physics-b-topics",
+          "name": "Physics B topics",
+          "topics": [
+            {
+              "id": "phys-radiation-and-waves",
+              "title": "Radiation and waves",
+              "specRef": "P1",
+              "draws": [
+                "physics/waves"
+              ]
+            },
+            {
+              "id": "phys-sustainable-energy",
+              "title": "Sustainable energy",
+              "specRef": "P2",
+              "draws": [
+                "physics/energy"
+              ]
+            },
+            {
+              "id": "phys-electric-circuits",
+              "title": "Electric circuits",
+              "specRef": "P3",
+              "draws": [
+                "physics/electricity",
+                "physics/magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "phys-explaining-motion",
+              "title": "Explaining motion",
+              "specRef": "P4",
+              "draws": [
+                "physics/forces"
+              ]
+            },
+            {
+              "id": "phys-radioactive-materials",
+              "title": "Radioactive materials",
+              "specRef": "P5",
+              "draws": [
+                "physics/atomic-structure"
+              ]
+            },
+            {
+              "id": "phys-matter-models-and-explanations",
+              "title": "Matter: models and explanations",
+              "specRef": "P6",
+              "draws": [
+                "physics/particle-model-of-matter",
+                "physics/space-physics"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J260",
+      "label": "OCR B (21st Century)",
+      "examNote": "Four papers of 1 hour 45 minutes: one per science plus combined science."
     }
   }
 }

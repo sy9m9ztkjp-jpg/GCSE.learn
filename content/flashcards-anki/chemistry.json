@@ -1,0 +1,4986 @@
+[
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Crude oil and fuels",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642530435186",
+"front": "What is crude oil?",
+"back": "A finite resource"
+},
+{
+"id": "anki-chemistry-1642530498171",
+"front": "How is crude oil formed?",
+"back": "Over millions of years from the remains of tiny sea creatures called plankton which are buried in the mud. There remains are turned into crude oils due to high temperatures and pressures."
+},
+{
+"id": "anki-chemistry-1642530526869",
+"front": "What is crude oil a mixture of?",
+"back": "Hydrocarbons"
+},
+{
+"id": "anki-chemistry-1642530576226",
+"front": "What is a hydrocarbon?",
+"back": "A molecule made up of hydrogen and carbon atoms ONLY"
+},
+{
+"id": "anki-chemistry-1642530681539",
+"front": "What is the general formula for Alkanes?",
+"back": "CnH2n+2"
+},
+{
+"id": "anki-chemistry-1642530844993",
+"front": "Why are alkanes saturated molecules?",
+"back": "The carbon atoms are fully bonded to hydrogen atoms\nThey don't have a double carbon bond"
+},
+{
+"id": "anki-chemistry-1642531002699",
+"front": "What is viscosity?",
+"back": "The thickness of a fluid"
+},
+{
+"id": "anki-chemistry-1642531087517",
+"front": "What happens to viscocity as size of hydrocarbons increase?",
+"back": "The viscosity increases"
+},
+{
+"id": "anki-chemistry-1642531129588",
+"front": "What does flammability mean?",
+"back": "How easily a hydrocarbon combusts"
+},
+{
+"id": "anki-chemistry-1642531176974",
+"front": "What happens to the flammability of hydrocarbons as they increase in size?",
+"back": "The molecules become less flammable"
+},
+{
+"id": "anki-chemistry-1642531220910",
+"front": "What happens to boiling point as the length of hydrocarbons increase?",
+"back": "boiling point increases"
+},
+{
+"id": "anki-chemistry-1642531605020",
+"front": "What happens when hydrocarbons are Combusted?",
+"back": "They release energy"
+},
+{
+"id": "anki-chemistry-1642531649864",
+"front": "What happens to the carbon and hydrogen during combustion?",
+"back": "They Oxidise"
+},
+{
+"id": "anki-chemistry-1642531872055",
+"front": "What is the fractional distillation of crude oil?",
+"back": "Crude oil is separated into fractions. Fractions contain hydrocarbons with a similar number of carbon atoms"
+},
+{
+"id": "anki-chemistry-1642531988080",
+"front": "Why is the fractionating column hot at the bottom and cool at the top?",
+"back": "As hydrocarbons Rise they condense at different temperatures"
+},
+{
+"id": "anki-chemistry-1642532053079",
+"front": "What is a feedstock?",
+"back": "A chemical that is used to make other chemicals such as lubricants and polymers"
+},
+{
+"id": "anki-chemistry-1642532139825",
+"front": "Why don't long chain hydrocarbons make good feuls?",
+"back": "Really hard to burn them as they are not very flammable"
+},
+{
+"id": "anki-chemistry-1642533154676",
+"front": "What is cracking?",
+"back": "Breaking down long chain hydrocarbons into shorter chain more useful ones"
+},
+{
+"id": "anki-chemistry-1642533243991",
+"front": "What is catalytic cracking?",
+"back": "We use high temperature and catalyst to speed up the reaction"
+},
+{
+"id": "anki-chemistry-1642533271644",
+"front": "What is steam cracking?",
+"back": "Using high temperature and steam"
+},
+{
+"id": "anki-chemistry-1717186526852",
+"front": "What is equation for Complete Combustion?",
+"back": "Hydrocarbon + Oxygen ---> Carbon Dioxide + Water (vapour)"
+},
+{
+"id": "anki-chemistry-1717188474367",
+"front": "Process of fractional distillation?",
+"back": "Crude oil is heated to {{c1::vaporise}} the hydrocarbons\n\nThey are then pumped into a {{c1::fractionating}} column where it is {{c1::hottest}} at the bottom and {{c1::cooler}} going up\n\nTherefore the gases {{c1::condense}} at different levels\n\nThis is because of their different {{c1::boiling points}}"
+},
+{
+"id": "anki-chemistry-1717188982217",
+"front": "What are the two molecules produced from cracking?",
+"back": "- Shorter chain alkane\n- An alkene"
+},
+{
+"id": "anki-chemistry-1717189503553",
+"front": "What type of reaction is cracking?",
+"back": "It is a thermal decomposition reaction"
+},
+{
+"id": "anki-chemistry-1717943901456",
+"front": "What is carbon monoxide?",
+"back": "A toxic gas that has no colour or smell"
+},
+{
+"id": "anki-chemistry-1717943933111",
+"front": "What is the word equation for incomplete combustion?",
+"back": "Hydrocarbon + Oxygen ---> Carbon Monoxide + Water"
+},
+{
+"id": "anki-chemistry-1717944092742",
+"front": "Why does incomplete combustion occur?",
+"back": "Carbon and hydrogen are oxidised partially to form Carbon Monoxide and Water\n\nThis can happen when the amount of oxygen is reduced and not sufficient enough for the reaction"
+}
+]
+},
+{
+"topic": "bonding-structure-and-the-properties-of-matter",
+"topicTitle": null,
+"group": "Structure and bonding",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638707889160",
+"front": "What are the Drawback of Dot and Cross diagrams?",
+"back": "They dont show the shape of the molecule."
+},
+{
+"id": "anki-chemistry-1638708065842",
+"front": "What are the Drawback of 2D stick diagrams diagrams?",
+"back": "don give accurate shape of molecule.\nYou cant tell which bond came from each diagram."
+},
+{
+"id": "anki-chemistry-1638708200396",
+"front": "What are the Drawback of ball and stick diagrams?",
+"back": "Cant show the packed together atoms.\nInstead we use a space filling diagagram"
+}
+]
+},
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Polymers",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642536172234",
+"front": "What are monomers?",
+"back": "Identical molecules which make up a polymer"
+},
+{
+"id": "anki-chemistry-1642536210023",
+"front": "What are the 2 types of polymer?",
+"back": "Addition polymers\n\nCondensation polymers"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1632572403042",
+"front": "Why would it be difficult to distinguish between lithium chloride and calcium chloride using a flame test?",
+"back": "They are very similar since thay both have a red flame"
+},
+{
+"id": "anki-chemistry-1632572867540",
+"front": "Why cant flame tests be used to identify the metal ions present in a solution containing a mixture of sodium chloride and potassium chloride?",
+"back": "Because the yellow colour of sodium masks the pale lilac colour of potassium."
+},
+{
+"id": "anki-chemistry-1633269196918",
+"front": "Flame tests - their colours",
+"back": "Lithium, Li+ compounds result in a crimson flame\n\nSodium, Na+ compounds result in a yellow flame\n\nPotassium, K+ compounds result in a lilac flame\n\nCalcium, Ca2+ compounds result in an orange-red flame\n\nCopper, Cu2+ compounds result in a green flame."
+},
+{
+"id": "anki-chemistry-1633271426045",
+"front": "Precipitate definition",
+"back": "\"An insoluable solid formed by a reaction taking place in solution\""
+}
+]
+},
+{
+"topic": "chemistry-of-the-atmosphere",
+"topicTitle": null,
+"group": "The earth's atmosphere",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1646162732562",
+"front": "Atmoshphere of the Earth today\n\nWhat percentage of the Atmosphere is Nitrogen?",
+"back": "~78%"
+},
+{
+"id": "anki-chemistry-1646162747229",
+"front": "Atmoshphere of the Earth today\n\nWhat percentage of the Atmosphere is Oxygen?",
+"back": "~21%"
+},
+{
+"id": "anki-chemistry-1646162770480",
+"front": "Atmoshphere of the Earth today\n\nWhat percentage of the Atmosphere is Other gases?",
+"back": "~1%"
+},
+{
+"id": "anki-chemistry-1646162790164",
+"front": "Atmoshphere of the Earth today\n\nWhat percentage of the Atmosphere is CO2?",
+"back": "~0.4%"
+},
+{
+"id": "anki-chemistry-1646163140293",
+"front": "What does this show?",
+"back": "Earths early atmosphere compared to today"
+},
+{
+"id": "anki-chemistry-1646165758985",
+"front": "Why is there a problem with our understanding of climate change?",
+"back": "It is very complex and difficult to model and usually simplified by the media."
+},
+{
+"id": "anki-chemistry-1646165836179",
+"front": "Why is carbon footprint used?",
+"back": "An attempt to measure how much something is contributing to climate change."
+},
+{
+"id": "anki-chemistry-1646166172193",
+"front": "What is a Fuel?",
+"back": "Release energy when they are combusted"
+},
+{
+"id": "anki-chemistry-1646166565094",
+"front": "What is caused by global dimming?",
+"back": "irregular rainfall patterns"
+},
+{
+"id": "anki-chemistry-1646166577403",
+"front": "What is causes global dimming?",
+"back": "particulates"
+},
+{
+"id": "anki-chemistry-1717919750152",
+"front": "How did the early atmosphere develop?",
+"back": "The early atmosphere of Earth developed through intense {{c1::volcanic activity}} that released various gases.\n\nThese gases were primarily {{c1::carbon dioxide}}, along with smaller amounts of nitrogen, water vapor, methane, and ammonia.\n\nAs the Earth cooled, {{c1::water vapor}} condensed to form oceans.\n\nThe formation of oceans allowed carbon dioxide to {{c1::dissolve}} in the water, leading to the formation of {{c1::carbonate precipitates}}, which produced sediments on the seabed and {{c1::reduced}} the carbon dioxide levels in the atmosphere.\n\nThe emergence of algae and plants introduced {{c1::oxygen}} into the atmosphere via {{c1::photosynthesis}}.\n\nThis process further {{c1::decreased}} the carbon dioxide levels and {{c1::increased}} the oxygen levels, shaping the composition of the modern atmosphere."
+},
+{
+"id": "anki-chemistry-1717920121032",
+"front": "How was limestone developed?",
+"back": "Sedimentary rock that is made up of calcium carbonate deposits from the shells and skeletons of marine organisms"
+},
+{
+"id": "anki-chemistry-1717920552862",
+"front": "How was coal developed?",
+"back": "Formed from the {{c1::remains}} of ferns and trees, that hadn't {{c1::decomposed}}.\n\nOver time the plant remains are covered with {{c1::sediment}} and {{c1::compressed}}.\n\nHigh {{c1::temperature}} and {{c1::pressure}} creates coal"
+},
+{
+"id": "anki-chemistry-1717920818789",
+"front": "How was crude oil/natural gas developed?",
+"back": "Formed from {{c1::plankton}}.\n\nWhen these die, they {{c1::settle}} in mud on the {{c1::sea bed}}.\n\nNo {{c1::decomposition}} occurs as oxygen not available.\n\nOvertime time, they are {{c1::compressed}} by sediment.\n\n{{c1::Heat}} and {{c1::pressure}} then convert them into crude oil/natural gas."
+},
+{
+"id": "anki-chemistry-1717921008986",
+"front": "Which hydrocarbon is natural gas?",
+"back": "Mainly Methane"
+},
+{
+"id": "anki-chemistry-1717921132983",
+"front": "What do all fossil fuels contian?",
+"back": "Trapped carbon, that was part of the carbon dioxide taken in by photosynthesis"
+},
+{
+"id": "anki-chemistry-1717939095907",
+"front": "What are the 3 greenhouse gases?",
+"back": "- Carbon dioxide\n- Water vapour\n- Methane"
+},
+{
+"id": "anki-chemistry-1717939192449",
+"front": "Why is the amount of water vapour in the atmosphere variable?",
+"back": "It changes depending on the temperature of the air"
+},
+{
+"id": "anki-chemistry-1717940954939",
+"front": "What is the greenhouse effect?",
+"back": "Energy from the sun to the earth as {{c1::short}} wavelength radiation (e.g ultraviolet and visible light)\n\nSome of this {{c1::short}} wavelength radiation {{c1::reflects}} back into space, but most of it passes through the {{c1::atmosphere}}.\n\nThis is because {{c1::short}} wavelength radiation {{c1::doesn't}} interact strongly with the gas molecules in the atmosphere.\n\nEnergy of the radiation is {{c1::absorbed}} when it reaches the {{c1::surface}} of the earth.\n\nThe surface of the earth now radiates the energy as {{c1::long}} wavelength radiation (e.g infra-red)\n\nSome of the {{c1::long}} wavelength radiation interacts with the {{c1::greenhouse}} gas molecules in the atmosphere. The energy in it is {{c1::absorbed}}.\n\nBecause the energy is {{c1::trapped}} in the atmosphere, this causes the {{c1::temperature}} of the atmosphere to increase."
+},
+{
+"id": "anki-chemistry-1717940992402",
+"front": "Why is the greenhouse effect needed?",
+"back": "It keeps the temperature on earth warm enough to support life.\n\nWithout it, the earth would be too cold for most living organisms to survive."
+},
+{
+"id": "anki-chemistry-1717941478333",
+"front": "Why is levels of carbon dioxide in the atmosphere increasing?",
+"back": "- Burning fossil fuels\n- Deforestation"
+},
+{
+"id": "anki-chemistry-1717941528960",
+"front": "Why is levels of methane in the atmosphere increasing?",
+"back": "- Released in agriculture (rice fields & cows farting)"
+},
+{
+"id": "anki-chemistry-1717941787956",
+"front": "Why is the temperature of the atmosphere rising?",
+"back": "Levels of greenhouses gases in the atmosphere is increasing due to human activity.\n\nLeading to an increased greenhouse effect as more of the energy from the sun is trapped."
+},
+{
+"id": "anki-chemistry-1717942319422",
+"front": "What is a carbon footprint?",
+"back": "The total amount of carbon dioxide and other greenhouse gases emitted over the full life cycle of a product, service or event."
+},
+{
+"id": "anki-chemistry-1717945277316",
+"front": "What is released from the combustion of fossil fuels, due to it containing sulfur impurities?",
+"back": "Sulfur dioxide (SO2)\n\nThis is because the sulfur in the fuel becomes oxidised"
+},
+{
+"id": "anki-chemistry-1717945621439",
+"front": "What toxic gas is produced inside engines of cars?",
+"back": "Oxides of Nitrogen (NOx)\n\nThe high temperatures cause nitrogen and oxygen from the air to react"
+},
+{
+"id": "anki-chemistry-1717945922893",
+"front": "How do sulfur dioxide and oxides of nitrogen affect the enviroment?",
+"back": "Both cause breathing problems in humans\n\nThey dissolve in rain water to form acid rain. This can damage plants and buildings."
+},
+{
+"id": "anki-chemistry-1717946063649",
+"front": "What effect do particulates have on human health?",
+"back": "Can increase the risk of heart disease and lung disease"
+},
+{
+"id": "anki-chemistry-1717946193760",
+"front": "What are particulates?",
+"back": "Particles of carbon (soot) and unburned hydrocarbons"
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "The earth's resources",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649846208719",
+"front": "What do we use resources for?",
+"back": "Provide warmth, shelter, food & transport."
+},
+{
+"id": "anki-chemistry-1649846248733",
+"front": "How are wood & cotton produced?",
+"back": "By agriculture."
+},
+{
+"id": "anki-chemistry-1649846304310",
+"front": "What does modern agriculture do?",
+"back": "Meets the worlds needs of resources."
+},
+{
+"id": "anki-chemistry-1649846335957",
+"front": "What can trees be used as?",
+"back": "Timber & Feuls"
+},
+{
+"id": "anki-chemistry-1649846359511",
+"front": "What do biofuel power stations run off of?",
+"back": "Wood chips"
+},
+{
+"id": "anki-chemistry-1649846408733",
+"front": "Where does natural rubber come from?",
+"back": "The sap of a tree."
+},
+{
+"id": "anki-chemistry-1649846453602",
+"front": "How is synthetic rubber produced?",
+"back": "crude oil."
+},
+{
+"id": "anki-chemistry-1649846505513",
+"front": "What is a finite resource?",
+"back": "A resource that can not be replaced as quickly as it is being used.\n\nIt will run out eventually."
+},
+{
+"id": "anki-chemistry-1649846591343",
+"front": "What will happen to non renewable resources if we continue to use them at the current rate?",
+"back": "They will run out.\nCrude oil,\nMetals"
+},
+{
+"id": "anki-chemistry-1649846639583",
+"front": "What does sustainable mean?",
+"back": "What we do today will meet the needs of people tomorrow."
+},
+{
+"id": "anki-chemistry-1649846677530",
+"front": "What do artificial fertilizers allow?",
+"back": "Grow more food with the land available."
+},
+{
+"id": "anki-chemistry-1717865059092",
+"front": "What is a renewable resource?",
+"back": "A resource that we can replace as quickly as we use them.\n\nThey will never run out."
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "Atomic structure",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638342164675",
+"front": "Why is Hydrogen Not a Metal?",
+"back": "Forms Positive Ions."
+},
+{
+"id": "anki-chemistry-1715876890224",
+"front": "What was the alpha particle scattering experiment?",
+"back": "Ernest Rutherford fired {{c1::positively charged alpha particles}} at an extremely thin sheet of {{c1::gold}}.\n\nMost went {{c1::straight through}}, without {{c1::changing direction}}.\n\nSometimes it was {{c1::deflected}} (changed direction) as it passed through the gold foil.\n\nA small number were {{c1::deflected backwards}}."
+},
+{
+"id": "anki-chemistry-1715878774008",
+"front": "What did Rutherford discover through his experiment?",
+"back": "Most of the atom is {{c1::'empty space'}} - as the majority of alpha particles just {{c1::passed through}}.\n\nThere is a tiny, {{c1::positively charged nucleus}} at the centre, where most of the {{c1::mass is concentrated}} - as when alpha particle came near it they were {{c1::deflected}} and when they were fired {{c1::directly at the nucleus}}, they were deflected backwards.\n\nA 'cloud' of {{c1::negative electrons}} surround the nucleus."
+}
+]
+},
+{
+"topic": "quantitative-chemistry",
+"topicTitle": null,
+"group": "Chemical calculations",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1715458441272",
+"front": "Formula for Percentage by mass of an element in a compound?",
+"back": "\\[\\mathsf{Percentage\\;by\\;mass\\;of\\;an\\;element\\;in\\;a\\;compound\\;=\\frac{A_r\\;x\\;number \\;of\\;atoms\\;of\\;that\\;element}{M_r\\;of\\;the\\;compound}\\;x\\;100}\\]Ar = relative atomic mass\nMr = relative formula mass"
+}
+]
+},
+{
+"topic": "chemical-changes",
+"topicTitle": null,
+"group": "Electrolysis",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1641661527499",
+"front": "Why can't solid ionic compounds conduct electricity?",
+"back": "The ions are locked in place and are not free to move"
+},
+{
+"id": "anki-chemistry-1641661762569",
+"front": "What are electrolytes?",
+"back": "Solutions or liquids of ionic compounds that have been melted or dissolved in water, which allows them to conduct electricity due to ions being free to move"
+},
+{
+"id": "anki-chemistry-1641661823006",
+"front": "What is the cathode?\nWhich terminal is it attached to in a power pack?",
+"back": "Negative electrode\n\nThe negative terminal"
+},
+{
+"id": "anki-chemistry-1641662455677",
+"front": "What is the anode?\nWhich terminal is it connected to in a power pack?",
+"back": "The positive electrode\n\nThe positive terminal"
+},
+{
+"id": "anki-chemistry-1641662551276",
+"front": "Which electrode will the Lead Ions (Pb2+) be attracted to?",
+"back": "The Negatively charged Cathode"
+},
+{
+"id": "anki-chemistry-1641662592811",
+"front": "Which electrode will the Bromide Ions (Br-) be attracted to?",
+"back": "The positively charged anode"
+},
+{
+"id": "anki-chemistry-1641662721425",
+"front": "What will happen when the lead ions (Pb2+) reach the Cathode?\nWhat type of reaction is this?",
+"back": "They gain 2 electrons,\n\nForming lead atoms\n\nA reduction reaction"
+},
+{
+"id": "anki-chemistry-1641662787398",
+"front": "What happens when bromide ions (Br-) reach the anode?\nBromine is a diatomic molecule, so what should the half equation look like?\nWhat type of reaction is this?",
+"back": "Lose electrons,\n\nForming Bromine\n\n2Br- - 2e- ---> Br2\n\nAn oxidation reaction"
+},
+{
+"id": "anki-chemistry-1641662944184",
+"front": "How are elements more reactive than carbon extracted?",
+"back": "Electrolysis"
+},
+{
+"id": "anki-chemistry-1641663257895",
+"front": "What 2 ions does aluminium oxide contain?",
+"back": "Al3+\nO2-"
+},
+{
+"id": "anki-chemistry-1641663298320",
+"front": "What is the melting point of aluminium oxide?",
+"back": "Very high\n2000*C"
+},
+{
+"id": "anki-chemistry-1641663365422",
+"front": "What is cryolite?",
+"back": "Compound which lowers the melting point of aluminium"
+},
+{
+"id": "anki-chemistry-1641663411722",
+"front": "Why do we mix aluminium oxide with cryolite?",
+"back": "Reduces the melting point which therefore reduces the amount of energy needed so saves money"
+},
+{
+"id": "anki-chemistry-1641663481293",
+"front": "Why do we use graphite as the cathode and anode in the electrolysis of Aluminium oxide?",
+"back": "- Very high melting point\n\n- Great conductor of electricity\n\nIt is inert (unreactive)"
+},
+{
+"id": "anki-chemistry-1641663533032",
+"front": "Why is electrolysis carried out on molten solutions?",
+"back": "So the ions are free to flow, therefore meaning the solution can conduct electricity"
+},
+{
+"id": "anki-chemistry-1641663649195",
+"front": "What is the half equation for Aluminium ion (Al3+) at the Cathode?\nWhat type of reaction is this?",
+"back": "Al3+ + 3e- ---> Al\n\nA reduction reaction"
+},
+{
+"id": "anki-chemistry-1641663786988",
+"front": "What is the half equation for Oxygen ion (O2-) at the Anode?\nWhat type of reaction is this?\nWhat is the equation for when carbon reacts with oxygen to form CO2 at the anode?",
+"back": "O2- ----> O + 2e-\n\nAn Oxidation reaction\n\nC + O2 ----> CO2"
+},
+{
+"id": "anki-chemistry-1641663845753",
+"front": "During the electrolysis of Aluminium Oxide, what is the half equation of the oxygen ion (O2-) since it is a diatomic molecule?",
+"back": "2O2- - 4e- ----> O2\n\nSince oxygen bonds with another oxygen"
+},
+{
+"id": "anki-chemistry-1641663902343",
+"front": "Why does the anode have to be replaced regularly?\nWhat happens if it isn't changed?",
+"back": "The oxygen molecules produced at the anode react with the graphite (this is made of carbon), therefore forming carbon dioxide gas.\n\nThis wears away the anode, reducing its size and efficiency\n\nDecreased efficiency and productivity of the anodes and they could release impurities into the electrolyte, affecting the quality of aluminum produced."
+},
+{
+"id": "anki-chemistry-1641664278806",
+"front": "What happens when water molecules ionise (split)?",
+"back": "They form hydrogen ions and hydroxide ions."
+},
+{
+"id": "anki-chemistry-1641664409867",
+"front": "What are the 4 ions present when Copper Sulfate (CuSO4) is dissolved in Water (H2O)?",
+"back": "Cu2+\n\nSO42-\n\nH+\n\nOH-"
+},
+{
+"id": "anki-chemistry-1641664510497",
+"front": "What is the rule of products at the cathode involving hydrogen, when the metal is more reactive than hydrogen?",
+"back": "Hydrogen is produced at the cathode."
+},
+{
+"id": "anki-chemistry-1641664587550",
+"front": "Where will the Cu2+ form?",
+"back": "Cathode"
+},
+{
+"id": "anki-chemistry-1641664644320",
+"front": "Why is platinum and graphite used as electrodes?",
+"back": "They are unreactive (inert)"
+},
+{
+"id": "anki-chemistry-1649669114087",
+"front": "Why does magnesium hydroxide form a solid in water?",
+"back": "It is Insoluable due to the reaction being a precipitation. and is seperated through fitration."
+},
+{
+"id": "anki-chemistry-1715032213684",
+"front": "What is a electrode?\nWhy should they be made out of a inert material?",
+"back": "A metal that conducts electricity and is submerged in the electrolyte\n\nSo they don't react with the electrolyte"
+},
+{
+"id": "anki-chemistry-1715041629709",
+"front": "What is the ore of Aluminium?\nWhat does it contain?",
+"back": "Bauxite\n\nAluminium Oxide"
+},
+{
+"id": "anki-chemistry-1715041742902",
+"front": "How is Aluminium extracted from its ore (Bauxite)?",
+"back": "Through the electrolysis of Aluminium Oxide"
+},
+{
+"id": "anki-chemistry-1715042985644",
+"front": "Which electrode is Aluminium ion (Al3+) attracted to?\nWhat will happen to the ions once it reaches there?",
+"back": "The negatively charged cathode\n\nEach ion gains three electrons and forms an aluminum atom.\n\nThese molten aluminium atoms then sink to the bottom of the electrolysis tank."
+},
+{
+"id": "anki-chemistry-1715043072698",
+"front": "Which electrode is Oxygen ion (O2-) attracted to?\nWhat will happen to the ions once it reaches there?\nWhat will happen to the oxygen atoms?",
+"back": "The positively charged anode\n\nEach ion loses 2 electrons to form an oxygen atom\n\nPair up to give O2"
+},
+{
+"id": "anki-chemistry-1715113556932",
+"front": "Why is Electrolysis expensive?",
+"back": "- Melting the compounds such as aluminium oxide requires a great deal of energy.\n\n- A lot of energy is required to produce the electric current"
+},
+{
+"id": "anki-chemistry-1715115078596",
+"front": "Why is graphite used as the anode in the electrolysis of aluminium oxide?",
+"back": "The graphite is made of carbon, so the oxygen reacts with it to form carbon dioxide gas.\n\nThis allows the oxygen to leave the electrolyte, so only pure molten aluminium is left over."
+},
+{
+"id": "anki-chemistry-1715117784374",
+"front": "What is the rule of products at the cathode involving hydrogen, when the metal is less reactive than hydrogen?",
+"back": "The metal is produced at the cathode.\n\nThe pure metal will coat the cathode"
+},
+{
+"id": "anki-chemistry-1715118502830",
+"front": "What is the half equation at the Cathode with the Copper ions (Cu2+), since it is less reactive than hydrogen?\nWhat type of reaction is this?\n\nThis in the Electrolysis of Copper Sulfate solution",
+"back": "Cu2+ + 2e- ----> Cu\n\nA reduction reaction"
+},
+{
+"id": "anki-chemistry-1715119724330",
+"front": "What is the half equation at the anode with the hydroxide ions (OH-), since there are no halide ions present?\nWhat type of reaction is this?\n\nThis in the Electrolysis of Copper Sulfate solution",
+"back": "4OH- ----> O2 + 2H2O + 4e-\n\nAn oxidation reaction"
+},
+{
+"id": "anki-chemistry-1715119801652",
+"front": "What is produced at the anode of the electrolysis of Copper Sulfate Solution that can be tested for?",
+"back": "Oxygen is produced at the anode as bubbles"
+},
+{
+"id": "anki-chemistry-1715119956170",
+"front": "What does copper do at the cathode in the electrolysis of copper sulfate solution?",
+"back": "Copper metal that is produced, coats the cathode"
+},
+{
+"id": "anki-chemistry-1715120585004",
+"front": "What is the rule for at the anode when the ions present are halogens?\n\nSuch as:\nChloride Cl-\nBromide Br-\nIodide I-",
+"back": "Halogens are produced at the anode"
+},
+{
+"id": "anki-chemistry-1715121238750",
+"front": "What is the rule for at the anode when the ions present are NOT halogens?\n\nSuch as:\nSulfate SO42-\nNitrate NO3-\nCarbonate CO32-",
+"back": "OH- ions from the water will be discharged and Oxygen gas (and water) will be formed"
+},
+{
+"id": "anki-chemistry-1715121875284",
+"front": "At the anode of the electrolysis of Sodium Chloride solution, what is produced and why?\nWhat are the 2 half equations (as Chlorine is a diatomic molecule)?\nWhat type of reaction is this?",
+"back": "Chlorine gas (Cl2) is produced at the anode, because chlorine is a halogen.\n\nCl- ----> Cl + e-\n2Cl- ----> Cl2 + 2e-\n\nAn oxidation reaction"
+},
+{
+"id": "anki-chemistry-1715122099607",
+"front": "At the cathode of the electrolysis of Sodium Chloride solution, what is produced and why?\nWhat are the 2 half equations (as hydrogen is a diatomic molecule)?\nWhat type of reaction is this?",
+"back": "At the cathode, hydrogen gas is produced as Sodium (metal) is more reactive than hydrogen.\n\nH+ + e- ----> H\n2H+ + 2e- ----> H2\n\nA reduction reaction"
+},
+{
+"id": "anki-chemistry-1715124068854",
+"front": "What is the ionic equation for the electrolysis of Sodium chloride solution?",
+"back": "2H+ + 2Cl- ----> H2 + Cl2"
+},
+{
+"id": "anki-chemistry-1715432706664",
+"front": "Which electrode are negative ions attracted to?",
+"back": "The positive electrode (Anode)"
+},
+{
+"id": "anki-chemistry-1715432787289",
+"front": "Which electrode are positive ions attracted to?",
+"back": "The negative electrode (Cathode)"
+},
+{
+"id": "anki-chemistry-1715432908404",
+"front": "What charge do Anions have and which electrode are they attracted to?",
+"back": "Negative charge, attracted to the Anode"
+},
+{
+"id": "anki-chemistry-1715432962613",
+"front": "What charge do Cations have and which electrode are they attracted to?",
+"back": "Positive charge, attracted to Cathode"
+},
+{
+"id": "anki-chemistry-1715433524043",
+"front": "What is a way to remember the charges of the electrodes?",
+"back": "PANIC\n\nPositive (is) Anode\n\nNegative Is Cathode"
+}
+]
+},
+{
+"topic": "energy-changes",
+"topicTitle": null,
+"group": "Energy changes",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1641325862994",
+"front": "What is an exothermic reaction?",
+"back": "Energy is transferred to the surroundings\n\nThis is shown by a rise in temperature"
+},
+{
+"id": "anki-chemistry-1641325889917",
+"front": "Is neutralisation an exothermic reaction?",
+"back": "Yes"
+},
+{
+"id": "anki-chemistry-1641325903565",
+"front": "Is oxidation an exothermic reaction?",
+"back": "Yes"
+},
+{
+"id": "anki-chemistry-1641325938320",
+"front": "What is this?",
+"back": "The reaction profile diagram for an exothermic reaction"
+},
+{
+"id": "anki-chemistry-1641325974025",
+"front": "What is this tell us about an exothermic reaction?",
+"back": "The products have less energy than the reactants"
+},
+{
+"id": "anki-chemistry-1641326072633",
+"front": "What is an endothermic reaction?",
+"back": "They take in energy from the surroundings.\n\nThis is shown by a fall in temperature"
+},
+{
+"id": "anki-chemistry-1641326123800",
+"front": "What does this show?",
+"back": "The reaction profile diagram for an endothermic reaction"
+},
+{
+"id": "anki-chemistry-1641326160904",
+"front": "What dose this tell us about an endothermic reaction?",
+"back": "The products have more energy than the reactants"
+},
+{
+"id": "anki-chemistry-1641326243712",
+"front": "What is activation energy?",
+"back": "Minimum amount of energy that particles must have in order to react"
+},
+{
+"id": "anki-chemistry-1715378352024",
+"front": "What type of reaction is a combustion (burning fuels) reaction?",
+"back": "An exothermic reaction"
+},
+{
+"id": "anki-chemistry-1715378732139",
+"front": "Is bond breaking, endothermic or exothermic reaction?",
+"back": "Endothermic"
+},
+{
+"id": "anki-chemistry-1715428332680",
+"front": "Is bond forming exothermic or endothermic reaction?",
+"back": "Exothermic"
+},
+{
+"id": "anki-chemistry-1715429184276",
+"front": "Why do scientists use Reaction profiles?",
+"back": "They show the relative energies of the reactants and products in a reaction.\n\nAlso how the energy changes over the course of the reaction."
+},
+{
+"id": "anki-chemistry-1715429888120",
+"front": "What are 2 uses of exothermic reactions?",
+"back": "- Hand warmers\n\n- Self heating cans, e.g for food and drink"
+},
+{
+"id": "anki-chemistry-1715430234659",
+"front": "What is a use of Endothermic reactions?",
+"back": "In sport injury packs"
+},
+{
+"id": "anki-chemistry-1715430373943",
+"front": "What is 2 examples of an endothermic reaction?",
+"back": "- Thermal decomposition\n\n- Reaction between citric acid and sodium hydrogencarbonate"
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "The periodic table",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638473406009",
+"front": "What are the columns of the periodic table sorted into?\nAnd what does this tell you?",
+"back": "Groups 1 - 7 and 0\n\nThe number of electrons in the outer shell"
+},
+{
+"id": "anki-chemistry-1638473461841",
+"front": "What are the Rows in the periodic table sorted into?\nAnd what does this tell you?",
+"back": "Periods\n\nEach period represents a full outer shell of electrons"
+},
+{
+"id": "anki-chemistry-1714316575640",
+"front": "What do all elements in a group have?\nAnd why is this?",
+"back": "Similar chemical properties\n\nThey have the same number of electrons in their outer shell"
+},
+{
+"id": "anki-chemistry-1714317661292",
+"front": "Due to the proton not being discovered yet, how had scientists ordered elements?",
+"back": "- By their physical and chemical properties\n\n- By their atomic weight"
+}
+]
+},
+{
+"topic": "chemical-changes",
+"topicTitle": null,
+"group": "Chemical changes",
+"subtopic": "Oxidation and reduction",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1640708991891",
+"front": "What is formed when a metal reacts with oxygen?\nWhat sort of reaction takes place?\nWhat do we say has happened to the metal atoms?",
+"back": "A metal oxide\n\nAn oxidation reaction\n\nThey have been oxidised"
+},
+{
+"id": "anki-chemistry-1640709032017",
+"front": "Which oxide would this form?\nWhat do we say has happened to the iron?",
+"back": "Iron Oxide\n\nThe iron has been oxidised"
+},
+{
+"id": "anki-chemistry-1640709190429",
+"front": "What is the reaction for gaining oxygen?",
+"back": "Oxidation"
+},
+{
+"id": "anki-chemistry-1640709225139",
+"front": "What is the reaction for when oxygen is lost?",
+"back": "Reduction"
+},
+{
+"id": "anki-chemistry-1640709408513",
+"front": "What happens when you react a metal and water?",
+"back": "Produce a metal hydroxide and hydrogen"
+},
+{
+"id": "anki-chemistry-1640720432408",
+"front": "What is Oxidation in terms of electrons?",
+"back": "Loss of electrons"
+},
+{
+"id": "anki-chemistry-1640720463085",
+"front": "What is Reduction in terms of electrons?",
+"back": "Gain of electrons"
+},
+{
+"id": "anki-chemistry-1640720568470",
+"front": "O I L R I G",
+"back": "Oxidation Is Loss (of electrons)\nReduction Is Gain (of electrons)"
+},
+{
+"id": "anki-chemistry-1640720696216",
+"front": "Oxidation or Reduction",
+"back": "Oxidation\n\nloss of electrons"
+},
+{
+"id": "anki-chemistry-1640720750281",
+"front": "Oxidation or Reduction?",
+"back": "Reduction\n\nGain in electrons"
+},
+{
+"id": "anki-chemistry-1640720848443",
+"front": "What are half equations?",
+"back": "Display the loss or gain of electrons\n\nReduction or Oxidation"
+},
+{
+"id": "anki-chemistry-1714531845021",
+"front": "If electrons are transferred, what kind of reaction is it?",
+"back": "A REDOX reaction\n\nREDuction and OXidation"
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "The periodic table",
+"subtopic": "Development of the Periodic Table",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638474405255",
+"front": "How did Dobereiner arrange the periodic table?",
+"back": "He noticed that elements with similar chemical propeties occured in threes.\nCalled Triads.\n\nE.g.\nLithium\nSodium\nPotassium\n(Reactive with water)"
+},
+{
+"id": "anki-chemistry-1638474792715",
+"front": "How did Newland Organise the Periodic Table?",
+"back": "He aranged elements in order of increasing atomic weight, where every eighth element reacts in a similar way.\n\nCalled Octaves."
+},
+{
+"id": "anki-chemistry-1638474931643",
+"front": "How did Demitri Mendeleev arrange his periodic table?",
+"back": "Arranging elements in order of increacing atomic weights.\n\nHe left gaps to make sure that elements with similar propeties stayed in the same group. These gaps were of undiscovered elements.\n\nIf needed he would switch the order of specific elements so they fitted the pattern of properties of other elements in the same group."
+},
+{
+"id": "anki-chemistry-1638475050379",
+"front": "What is the difference between Mendeleev Table and the Modern Day",
+"back": "Mendeleev arranged in order of atomic weighs.\nModern day is arranged in order of protons."
+},
+{
+"id": "anki-chemistry-1714317242470",
+"front": "What is the problem with sorting elements by increasing atomic weight?",
+"back": "Elements are placed in wrong groups due to having different properties"
+},
+{
+"id": "anki-chemistry-1714318765788",
+"front": "What did the gaps in Mendeleev's periodic table allow for him to predict about the undiscovered elements?",
+"back": "Allowed him to predict the properties of the undiscovered elements based on the other elements in the same group."
+},
+{
+"id": "anki-chemistry-1714318981952",
+"front": "Why did scientists accept that Mendeleev's table was correct?",
+"back": "Years later when the missing elements were discovered, their properties matched Mendeleev's predictions."
+},
+{
+"id": "anki-chemistry-1714319376090",
+"front": "What did the discovery of isotopes reveal about Mendeleev's table?\nAnd what features of isotopes justify this?",
+"back": "He was correct to not place elements in a strict order of atomic weight but to also take account of their properties.\n\nIsotopes of the same element have different masses, but have the same chemical properties so occupy the same position on the periodic table."
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "Atomic structure",
+"subtopic": "Atomic Masses and Numbers",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638428666253",
+"front": "What Overall charge does an atom have?",
+"back": "The Number of Protons is equal to the number of Electrons.\nThey cancel each other out.\n\"0\""
+},
+{
+"id": "anki-chemistry-1638429475599",
+"front": "What is the Mass Number?",
+"back": "Total Number of Protons and Neutrons added together"
+},
+{
+"id": "anki-chemistry-1638429547235",
+"front": "What is the Atomic Number?",
+"back": "The number of protons in an element\n\nNumber Of Protons = Number of Electrons"
+},
+{
+"id": "anki-chemistry-1638429652407",
+"front": "What is an Isotope?",
+"back": "Atoms of the same Element with different numbers of Neutrons\nBut the same number of Protons"
+},
+{
+"id": "anki-chemistry-1638430031080",
+"front": "What are the Neutrons of these Chlorine Isotopes",
+"back": "18 Neutrons - 20 Neutrons"
+},
+{
+"id": "anki-chemistry-1638430133176",
+"front": "What are Ions?",
+"back": "Atoms with an Overall Charge.\n\nDue to gaining or losing Electrons"
+},
+{
+"id": "anki-chemistry-1638430633557",
+"front": "What is a Positive Ion?",
+"back": "Lost an Electron"
+},
+{
+"id": "anki-chemistry-1638430666262",
+"front": "What is a Negative Ion?",
+"back": "Gained an Electron"
+},
+{
+"id": "anki-chemistry-1638469461648",
+"front": "What is Relative Atomic Mass?",
+"back": "The total number of Protons & Neutrons within an atom"
+},
+{
+"id": "anki-chemistry-1638469529426",
+"front": "Formula for average Relative Atomic Mass?",
+"back": "\\[\\mathsf{Relative\\;Atomic\\;Mass\\;(A_r)\\;=\\;\\frac{sum\\;of\\;\\left(isotope\\;percentage\\;abundance\\;x\\;isotope\\;mass\\;number\\right)\\;for\\;all\\;isotopes}{100}}\\]\nExample:"
+},
+{
+"id": "anki-chemistry-1638469702410",
+"front": "What do Electrons exist in?",
+"back": "Energy Levels / They Orbits / Shells"
+},
+{
+"id": "anki-chemistry-1638469898829",
+"front": "How many electrons can the shells hold?",
+"back": "(1st) 2, (2nd) 8, (3rd) 8, 8, 8..."
+},
+{
+"id": "anki-chemistry-1638473224774",
+"front": "What does the group number tell you about the an atom,",
+"back": "Number of electrons in the outer shell of an atom."
+},
+{
+"id": "anki-chemistry-1714279417493",
+"front": "What do atoms prefer to have to become stable?",
+"back": "A full outer shell of electrons."
+}
+]
+},
+{
+"topic": "chemical-changes",
+"topicTitle": null,
+"group": "Chemical changes",
+"subtopic": "Reactivity Series",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1640709588928",
+"front": "What does the reactivity of a metal depend on?",
+"back": "Its ability to lose electrons and form positive ions"
+},
+{
+"id": "anki-chemistry-1640709666403",
+"front": "What is the trend?",
+"back": "Metals at the top more readily form positive ions than metals towards the bottom."
+},
+{
+"id": "anki-chemistry-1640709750292",
+"front": "What does a reactivity series show?",
+"back": "The reactivity of different metals compared with each other in order"
+},
+{
+"id": "anki-chemistry-1640709948513",
+"front": "How are iron and copper found within the earth?",
+"back": "As oxide compounds"
+},
+{
+"id": "anki-chemistry-1640710132327",
+"front": "How can we extract iron from iron oxide?",
+"back": "Reacting it with a more reactive element to displace the iron.\n\ne.g"
+},
+{
+"id": "anki-chemistry-1640710188966",
+"front": "In this reaction what has been oxidised and what has been reduced?",
+"back": "Iron has been reduced and magnesium has been oxidised"
+},
+{
+"id": "anki-chemistry-1640710245517",
+"front": "Why do we use carbon to displace iron from iron oxide rather than using other metals?",
+"back": "Other metals are expensive\n\nCarbon is cheaper"
+},
+{
+"id": "anki-chemistry-1640710342243",
+"front": "Which of these reactions isn't possible?",
+"back": "Calcium is more reactive than zinc"
+},
+{
+"id": "anki-chemistry-1714525738657",
+"front": "What will the reactions between metals and water, and metals and acids allow you to construct?",
+"back": "A reactivity series for the metals"
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "Atomic structure",
+"subtopic": "Elements, Compounds and Mixtures",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638255539495",
+"front": "What is an Element?",
+"back": "All the Atoms are of the same type"
+},
+{
+"id": "anki-chemistry-1638255569982",
+"front": "What table shows the Elements?",
+"back": "Periodic Table"
+},
+{
+"id": "anki-chemistry-1638255759888",
+"front": "What is a Compound?",
+"back": "More than one type of element chemically bonded\n\ne.g ammonia, sodium hydroxide"
+},
+{
+"id": "anki-chemistry-1638255869008",
+"front": "How are Compounds Chemically combined?",
+"back": "in a \"Fixed Proportion\""
+},
+{
+"id": "anki-chemistry-1638255945548",
+"front": "How can you separate Compounds?",
+"back": "To separate a chemical Compound you need to use a Chemical Reaction."
+},
+{
+"id": "anki-chemistry-1638256017965",
+"front": "What is a Mixture?",
+"back": "A mix of elements or Compounds NOT Chemically bonded.\n\ne.g air, sea water"
+},
+{
+"id": "anki-chemistry-1638256296895",
+"front": "How can you separtate a mixture?",
+"back": "Through Physical Separation Technique"
+},
+{
+"id": "anki-chemistry-1638256359686",
+"front": "Examples of Physical Separation Techniques (there are 4)",
+"back": "Filtration\n\nCrystallisation\n\nChromatography\n\nDistillation"
+},
+{
+"id": "anki-chemistry-1638256427038",
+"front": "What is a Molecule?",
+"back": "A molecule has any elements chemically bonded even if they are the same element"
+},
+{
+"id": "anki-chemistry-1638256599656",
+"front": "What is an Atom?",
+"back": "The smallest part of an element, which is made up of Electrons (-) Protons (+) Neutrons (0)"
+},
+{
+"id": "anki-chemistry-1714272659160",
+"front": "What are the properties of mixtures like?",
+"back": "Chemical properties of a substance in the mixture remain the same\n\nContains a mixture of physical properties of the separate parts."
+},
+{
+"id": "anki-chemistry-1714272842987",
+"front": "What are the properties of a compound like?",
+"back": "Totally different from the properties of the original elements"
+},
+{
+"id": "anki-chemistry-1714273819824",
+"front": "What is the symbol for Sodium Sulfate?",
+"back": "Na2 SO4"
+},
+{
+"id": "anki-chemistry-1714273910528",
+"front": "What is the symbol for Aluminium Sulfate?",
+"back": "Al2(SO4)3"
+},
+{
+"id": "anki-chemistry-1714273972724",
+"front": "What is the symbol for Calcium Carbonate?",
+"back": "CaCO3"
+},
+{
+"id": "anki-chemistry-1714274124258",
+"front": "What is the symbol for Calcium hydroxide?",
+"back": "Ca(OH)2"
+},
+{
+"id": "anki-chemistry-1714274246864",
+"front": "What is the symbol for Sodium Carbonate?",
+"back": "Na2CO3"
+},
+{
+"id": "anki-chemistry-1714274330703",
+"front": "What is the symbol for Sulfuric Acid?",
+"back": "H2SO4"
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "The periodic table",
+"subtopic": "Metals and Non-Metals",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638476627733",
+"front": "What happens to the electrons when metals react?",
+"back": "They lose electrons to achieve a full outer shell"
+},
+{
+"id": "anki-chemistry-1638476915186",
+"front": "What Ions do metals form?",
+"back": "POSITIVE IONS"
+},
+{
+"id": "anki-chemistry-1638477020599",
+"front": "Why do metals form positive Ions?",
+"back": "Lose electrons"
+},
+{
+"id": "anki-chemistry-1638478883466",
+"front": "Balance this Equation:\nLi + O2 -----> Li2O",
+"back": "4Li + O2 -----> 2Li2O"
+},
+{
+"id": "anki-chemistry-1638622075280",
+"front": "What is special ionically about trasition metals?",
+"back": "They can form Ions with different charges\nE.g\nFe2+\nFe3+\nNi2+\nNi4+"
+},
+{
+"id": "anki-chemistry-1638622220257",
+"front": "What Compound do the Transition Metal ions form?",
+"back": "Coloured Compounds\n\nE.g.\n\nRed"
+},
+{
+"id": "anki-chemistry-1638622260165",
+"front": "Can Transition Metals be used as Catalysts?",
+"back": "Yes"
+},
+{
+"id": "anki-chemistry-1714320072770",
+"front": "Why is it difficult for non-metals to form positive ions?",
+"back": "They either have too many electrons to remove to get a full outer shell OR the outer electrons are closer to the nucleus so have a stronger attraction."
+},
+{
+"id": "anki-chemistry-1714320229473",
+"front": "What name is given to atoms with a full outer shell of electrons?",
+"back": "A stable atom"
+},
+{
+"id": "anki-chemistry-1714324645715",
+"front": "What properties do most metals have?",
+"back": "- Strong (hard to break), but can be bent or hammered into different shapes (malleable)\n- Great at conducting heat and electricity\n- High boiling points and melting points"
+},
+{
+"id": "anki-chemistry-1714324886288",
+"front": "What properties do most non-metals have?",
+"back": "- Dull looking\n- More brittle (hard but breakable)\n- Are not always solids at room temperature\n- Generally poor conductors of heat and electricity\n- Often have a lower density"
+},
+{
+"id": "anki-chemistry-1714325757919",
+"front": "What properties do Transition metals have?",
+"back": "- Hard and strong metals\n- High melting and boiling points\n- High density\n- Much less reactive than group 1 metals (e.g with oxygen, chlorine and water)\n- Shiny\n- Good conductors of heat and electricity"
+},
+{
+"id": "anki-chemistry-1714326005728",
+"front": "How many ions can transition metals have?",
+"back": "More than one.\n\nexample:\n\nCopper forms Cu+ and Cu2+ ions"
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "Atomic structure",
+"subtopic": "History of the Atom",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638427952183",
+"front": "What did John Dalton think of the atom as?",
+"back": "They are tiny spheres that can't be divided"
+},
+{
+"id": "anki-chemistry-1638428033903",
+"front": "What did J.J Thomson discover in 1897 through his experiments on charge and mass of atoms?",
+"back": "Tiny Negative Particles called electrons.\n\nAtoms were no longer to be thought as spheres that cannot be divided, but to have internal structure"
+},
+{
+"id": "anki-chemistry-1638428089325",
+"front": "What model is this ?",
+"back": "Plum Pudding Model"
+},
+{
+"id": "anki-chemistry-1638428336120",
+"front": "What model is this?",
+"back": "Nuclear Model"
+},
+{
+"id": "anki-chemistry-1638428462513",
+"front": "What Did Niels Bohr Discover?",
+"back": "Electrons orbit the nucleus at fixed distances and are not anywhere in between\n\nCalled Energy levels or \"Shells\""
+},
+{
+"id": "anki-chemistry-1638428521166",
+"front": "What did James Chadwick Discover?",
+"back": "Nucleus also has neutrons with a neutral charge"
+},
+{
+"id": "anki-chemistry-1638428725119",
+"front": "What is the radius of an Atom?",
+"back": "0.1nm (1x10-10 m)"
+},
+{
+"id": "anki-chemistry-1638428802929",
+"front": "Radius of Nucleus?",
+"back": "1x10-14 m"
+},
+{
+"id": "anki-chemistry-1638428840639",
+"front": "What is the Relative charge of a Proton?",
+"back": "+1"
+},
+{
+"id": "anki-chemistry-1638428855300",
+"front": "What is the Relative charge of a Neutron?",
+"back": "0"
+},
+{
+"id": "anki-chemistry-1638428864892",
+"front": "What is the Relative charge of a Electron?",
+"back": "-1"
+},
+{
+"id": "anki-chemistry-1638428881998",
+"front": "What is the Relative Mass of a Proton?",
+"back": "1"
+},
+{
+"id": "anki-chemistry-1638428894768",
+"front": "What is the Relative Mass of a Neutron?",
+"back": "1"
+},
+{
+"id": "anki-chemistry-1638428910830",
+"front": "What is the Relative Mass of a Electron?",
+"back": "Very Small"
+},
+{
+"id": "anki-chemistry-1714275070898",
+"front": "Who created the Plum Pudding Model?",
+"back": "J.J Thomson"
+},
+{
+"id": "anki-chemistry-1714275256065",
+"front": "What is the Plum Pudding model?",
+"back": "A ball of positive charge with electrons stuck in it"
+},
+{
+"id": "anki-chemistry-1714275800188",
+"front": "Why was gold used in the alpha particle scattering experiment?",
+"back": "Can be shaped into a very thin foil - just a few atoms thick"
+},
+{
+"id": "anki-chemistry-1714277701786",
+"front": "Why did scientists believe Rutherford's model may not have been correct?",
+"back": "The 'cloud' of (negative) electrons around the positively charged nucleus would be attracted to it, causing the atom to collapse."
+},
+{
+"id": "anki-chemistry-1714278462882",
+"front": "What did Rutherford and others find out later about atoms?",
+"back": "The nucleus could be divided into smaller particles, each of which has the same charge as a hydrogen nucleus."
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "Using our resources",
+"subtopic": "Thermosoftening & Thermosetting Polymers",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1717913817485",
+"front": "What do the properties of a polymer depend on?",
+"back": "Both on the monomer and on the conditions used to make the polymer"
+},
+{
+"id": "anki-chemistry-1717914041106",
+"front": "What do you have to change, to change the properties of a polymer?",
+"back": "- Reaction temperature\n- Reaction pressure\n- Catalyst"
+},
+{
+"id": "anki-chemistry-1717914291918",
+"front": "What is a property of thermosoftening polymers?\nWhat does this allow us to do?",
+"back": "They melt when heated.\n\nAllows us to reshape them while they are soft.\n\nThey then go back to a solid when we cool them back down."
+},
+{
+"id": "anki-chemistry-1717915074548",
+"front": "Why do Thermosoftening polymers become soft when heated and hard when cooled?",
+"back": "If we heat the polymer, the {{c1::intermolecular forces}} break.\n\nIntermolecular forces are {{c1::weak}} forces that can be {{c1::easily overcome}}.\n\nNow the polymer chains can {{c1::separate}} from each other and the polymer {{c1::melts}}.\n\nIf we cool the melted polymer, we reform the {{c1::intermolecular forces}}.\n\nThe polymer goes back to a {{c1::solid}}."
+},
+{
+"id": "anki-chemistry-1717916132250",
+"front": "What are the properties of Thermosetting polymers?",
+"back": "-They don't melt when we heat them\n\n- Have a higher melting point than thermosoftening polymers\n\n- They are strong, hard and rigid"
+},
+{
+"id": "anki-chemistry-1717916732731",
+"front": "Why don't Thermosetting polymers melt when heated?",
+"back": "Polymer chains are held together in a {{c1::solid structure}} by strong {{c1::cross links}} between them.\n\nThe cross links are {{c1::not broken}} by heat due to requiring {{c1::lots of energy}} to overcome.\n\nWhich is why thermosetting polymers {{c1::do not}} melt when heated."
+},
+{
+"id": "anki-chemistry-1717917019955",
+"front": "What are the conditions needed to make low density poly(ethene)?",
+"back": "Made from ethene at a moderate temperature and under a high pressure."
+},
+{
+"id": "anki-chemistry-1717917057673",
+"front": "What are the uses of low density poly(ethene)?",
+"back": "Its flexible and is used for bags and bottles"
+},
+{
+"id": "anki-chemistry-1717917176568",
+"front": "What are the conditions needed to make high density poly(ethene)?",
+"back": "Made from ethene at a lower temperature and pressure but with a catalyst."
+},
+{
+"id": "anki-chemistry-1717917203154",
+"front": "What are the uses of high density poly(ethene)?",
+"back": "Its more rigid and is used for water tanks and drainpipes"
+}
+]
+},
+{
+"topic": "bonding-structure-and-the-properties-of-matter",
+"topicTitle": null,
+"group": "Structure and bonding",
+"subtopic": "States Of Matter",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638625759658",
+"front": "How do you change the state of a substance?",
+"back": "By putting in or taking out energy"
+},
+{
+"id": "anki-chemistry-1638625781965",
+"front": "What happens from Solid to liquid?",
+"back": "Melting"
+},
+{
+"id": "anki-chemistry-1638625800083",
+"front": "What happens from Gas to Liquid?",
+"back": "Condensation"
+},
+{
+"id": "anki-chemistry-1638625814574",
+"front": "What happens from Liquid to Solid?",
+"back": "Freezing"
+},
+{
+"id": "anki-chemistry-1638625899578",
+"front": "What happens when energy is added to a state?",
+"back": "Added energy break forces of attration, taking away builds them"
+},
+{
+"id": "anki-chemistry-1638625957240",
+"front": "What happens when foces are broken?",
+"back": "Solid Becomes liquid, or if you have enough energy it becomes gas."
+},
+{
+"id": "anki-chemistry-1638626033937",
+"front": "Why do you need more energy to break a substance with a high melting point?",
+"back": "They have much stronger molecular forces"
+},
+{
+"id": "anki-chemistry-1638626135492",
+"front": "Liquid to Gas",
+"back": "Boiling same temperature as Condensing"
+},
+{
+"id": "anki-chemistry-1638626163351",
+"front": "Gas to Liquid",
+"back": "Condensing same temperature as Boiling"
+},
+{
+"id": "anki-chemistry-1638626195888",
+"front": "Liquid to Solid",
+"back": "Freezing same temperature as Melting"
+},
+{
+"id": "anki-chemistry-1638626246062",
+"front": "What is this?",
+"back": "Solid"
+},
+{
+"id": "anki-chemistry-1638626276704",
+"front": "What is this?",
+"back": "Liquid"
+},
+{
+"id": "anki-chemistry-1638626294220",
+"front": "What is this?",
+"back": "Gas"
+},
+{
+"id": "anki-chemistry-1638626355734",
+"front": "What is the arrangemnt of Solids?",
+"back": "A fixed pattern and shape, very hard to compress"
+},
+{
+"id": "anki-chemistry-1638653040913",
+"front": "What is the arrangemnt of Liquids?",
+"back": "Hard to compress as particles are close together. But fill container since olecular forces are weaker."
+},
+{
+"id": "anki-chemistry-1638653138324",
+"front": "What dose (aq) mean",
+"back": "Aqueous, Dissolved in water"
+},
+{
+"id": "anki-chemistry-1714355290370",
+"front": "What does the simple particle model assume about all particles?",
+"back": "That they are all solid spheres."
+},
+{
+"id": "anki-chemistry-1714355404444",
+"front": "What does the simple particle model assume about the forces between the particles?",
+"back": "That there are no forces between the particles"
+},
+{
+"id": "anki-chemistry-1714355983341",
+"front": "What are the 3 factors that effect how strong the forces of attraction between the particles of a element are?",
+"back": "- The Material (the structure of the substance and the type of bonds holding the particles together)\n\n- Temperature\n\n- Pressure"
+}
+]
+},
+{
+"topic": "energy-changes",
+"topicTitle": null,
+"group": "Energy changes",
+"subtopic": "Bond Energy",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1641326442086",
+"front": "In what form would you write the amount of energy if bonds are broken (endothermic)?",
+"back": "Positive (+)"
+},
+{
+"id": "anki-chemistry-1641326485206",
+"front": "In what form would you write the amount of energy if bonds are made (exothermic)?",
+"back": "Negative (-)"
+}
+]
+},
+{
+"topic": "energy-changes",
+"topicTitle": null,
+"group": "Energy changes",
+"subtopic": "Practical 4: Temperature Changes",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1641326749228",
+"front": "What is the reaction we are investigating?",
+"back": "The Neutralisation reaction between hydrochloric acid and the alkali sodium hydroxide"
+},
+{
+"id": "anki-chemistry-1641327007615",
+"front": "Temperature Changes Practical\n\nStep 1:\n\nUsing a measuring cylinder how much dilute hydrochloric acid (0.25 mol/dm3) do you measure out?\n\nAnd in a another measuring cylinder how much sodium hydroxide solution do you measure out?\n\nWhat do you then place the two separate liquids into?",
+"back": "30cm3\n\n5cm3\n\nInto separate beakers"
+},
+{
+"id": "anki-chemistry-1641327077387",
+"front": "Temperature Changes Practical\n\nStep 2:\n\nWhat do we place the two beakers into?\nUntil what temperature?",
+"back": "Place both beakers in a water bath set to 25oC, until they are both at that temperature (25oC)."
+},
+{
+"id": "anki-chemistry-1641327138700",
+"front": "Temperature Changes Practical\n\nStep 3:\n\nBefore, how should you set up the apparatus with the polystyrene cup?\n\nThen after the two liquids have reached required temperature, what should you do with them?",
+"back": "Set up a large beaker with the polystyrene cup inside of it, that is then surrounded by cotton wool.\n\nAdd the hydrochloric acid and sodium hydroxide to the polystyrene cup.\n\nThen add a plastic lid with a hole in the middle for a thermometer, on top of the cup."
+},
+{
+"id": "anki-chemistry-1641327193655",
+"front": "Temperature Changes Practical\n\nStep 4:\n\nWhat should be done with the thermometer after setting up all the apparatus?",
+"back": "Gently stir the solution.\n\nThen take the temperature of the mixture every 30 seconds, and record the highest temperature reached."
+},
+{
+"id": "anki-chemistry-1641327277575",
+"front": "Why do we put a lid over the cup and add cotton wool into the beaker?\n\nWhy is a polystyrene cup used?",
+"back": "To reduce any heat losses as they provide insulation\n\nIt is a good thermal insulator"
+},
+{
+"id": "anki-chemistry-1641327322979",
+"front": "Why do we stir the solution?",
+"back": "Speed up reaction"
+},
+{
+"id": "anki-chemistry-1641329485216",
+"front": "Since this is an exothermic reaction what will happen to the solution?",
+"back": "Temperature Increase"
+},
+{
+"id": "anki-chemistry-1641329517007",
+"front": "What do we record when the thermometer temperature stops changing?",
+"back": "Highest Temperature reached"
+},
+{
+"id": "anki-chemistry-1641329809475",
+"front": "At this point why does the temperature decrease?",
+"back": "We've added so much sodium hydroxide there isn't enough hydrochloric acid left to react\n\nEnergy released is now spread out into a greater volume"
+},
+{
+"id": "anki-chemistry-1715374960010",
+"front": "Temperature Changes Practical\n\nStep 5:\n\nHow should you repeat the experiment?",
+"back": "Repeat the whole experiment by increasing the volume of sodium hydroxide by 5cm3 each time until we reach a maxiumum of 40cm3 of sodium hydroxide solution.\n\nAt each volume of sodium hydroxide solution, the test should be carried out twice and a mean highest temperature should be calculated.\n\ne.g at 5cm3 of sodium hydroxide solution two experiments should be carried out at this volume"
+},
+{
+"id": "anki-chemistry-1715375380254",
+"front": "Temperature Changes Practical\n\nStep 6:\n\nAt the end of the experiment how should the results be organised?",
+"back": "Plot a graph of maximum temperature reached (y) over volume of sodium hydroxide solution (x)."
+},
+{
+"id": "anki-chemistry-1715377553769",
+"front": "What is the Independent variable?",
+"back": "The volume of sodium hydroxide"
+},
+{
+"id": "anki-chemistry-1715377600356",
+"front": "What is the Dependent variable?",
+"back": "Maximum temperature reached"
+},
+{
+"id": "anki-chemistry-1715377725266",
+"front": "What are the control variables?",
+"back": "- Volume of hydrochloric acid\n- Concentration of both the hydrochloric acid and the sodium hydroxide solution"
+}
+]
+},
+{
+"topic": "energy-changes",
+"topicTitle": null,
+"group": "Energy changes",
+"subtopic": "Batteries and Cells",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1641142859716",
+"front": "What's a batteries used for?",
+"back": "Powering appliances"
+},
+{
+"id": "anki-chemistry-1641142895300",
+"front": "What happens when you take two different metals and place them into an electrolyte?",
+"back": "You produce electricity"
+},
+{
+"id": "anki-chemistry-1641142959101",
+"front": "What is an electrolyte?",
+"back": "A solution that can conduct electricity\ne.g.\nsolution of an ionic compound"
+},
+{
+"id": "anki-chemistry-1641143051018",
+"front": "What is happening here?",
+"back": "This is a cell\n\nA chemical reaction is occurring between the two metals which creates electricity"
+},
+{
+"id": "anki-chemistry-1641143090633",
+"front": "When does a cell stop producing electricity?",
+"back": "Eventually the chemicals in the cell will run out and the reaction will stop"
+},
+{
+"id": "anki-chemistry-1641143133557",
+"front": "What is the rule when creating cells relating to electricity?",
+"back": "Cells can only produce electricity if we use metals with different reactivities"
+},
+{
+"id": "anki-chemistry-1641143210023",
+"front": "What does this show?",
+"back": "The greater the difference between the reactivity of two metals the greater the potential difference (voltage) produced by a cell"
+},
+{
+"id": "anki-chemistry-1641330719307",
+"front": "What is this?",
+"back": "Hydrogen Fuel Cell"
+},
+{
+"id": "anki-chemistry-1641330878429",
+"front": "What is the half equation for the anode in a hydrogen fuel cell?",
+"back": "2H2 ----> 4H+ + 4e-"
+},
+{
+"id": "anki-chemistry-1641331206677",
+"front": "What is the half equation for the cathode in a hydrogen fuel cell?",
+"back": "O2 + 4H+ + 4e- ----> 2H2O"
+},
+{
+"id": "anki-chemistry-1641331227723",
+"front": "Overall Equation for Hydrogen Fuel Cells?",
+"back": "2H2 + O2 ----> 2H2O"
+},
+{
+"id": "anki-chemistry-1641331260610",
+"front": "What are the advantages of hydrogen fuel cells?",
+"back": "They produce electricity as long as you provide hydrogen\n\nDon't lose efficiency the longer they run\n\nDon't produce as many pollutants as other fuels - only by products are water and heat"
+},
+{
+"id": "anki-chemistry-1641331317495",
+"front": "What are disadvantages of hydrogen fuel cells?",
+"back": "- Hydrogen is explosive gas and hard to store safely\n\n- Produce relatively low potential difference (voltage) so several are needed together"
+},
+{
+"id": "anki-chemistry-1715435311605",
+"front": "What other factor also affects the potential difference (voltage) in a cell?",
+"back": "The electrolyte (identity and/or concentration)"
+},
+{
+"id": "anki-chemistry-1715435696238",
+"front": "What is a battery?",
+"back": "Two or more cells connected in series to produce a greater voltage (potential difference)."
+},
+{
+"id": "anki-chemistry-1715436898197",
+"front": "Why are alkaline batteries non-rechargeable?",
+"back": "Made up of cells that use irreversible reactions.\n\nThe reactants in the batteries become used up and no more electricity is produced."
+},
+{
+"id": "anki-chemistry-1715437153151",
+"front": "Why are rechargeable cells and batteries able to be recharged?",
+"back": "The reaction can be reversed by connecting it to an external electric current."
+},
+{
+"id": "anki-chemistry-1715438902363",
+"front": "What is the difference between electrolysis and fuel cells?",
+"back": "For electrolysis the positive is the anode and the negative is the cathode\n\nFor fuel cells it is the other way around"
+},
+{
+"id": "anki-chemistry-1715439905232",
+"front": "What is a fuel cell?\nAnd what is one type of fuel cell?",
+"back": "An electrical cell that's supplied with a fuel and oxygen and uses energy from the reaction between them to produce electrical energy effieciently.\n\nHydrogen-oxygen fuel cell"
+},
+{
+"id": "anki-chemistry-1715440971924",
+"front": "What are the advantages of rechargeable batteries?",
+"back": "- Can produce a greater potential difference than a hydrogen fuel cell\n\n- No dangerous fuels are required"
+},
+{
+"id": "anki-chemistry-1715441269255",
+"front": "What are the disadvantages of rechargeable batteries?",
+"back": "- They can run out and need to be recharged\n\n- Store less electricity the more charging cycles they go through and eventually need to be replaced"
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "Using our resources",
+"subtopic": "Ceramics & Composites",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649854381914",
+"front": "What do we use Soda lime glass for?",
+"back": "Windows and bottles."
+},
+{
+"id": "anki-chemistry-1649854473896",
+"front": "What are the ingredients for soda lime glass?",
+"back": "Sand, sodium carbonate and limestone."
+},
+{
+"id": "anki-chemistry-1649854596937",
+"front": "What is one property of soda lime glass, that limits its uses?",
+"back": "It has a low melting point"
+},
+{
+"id": "anki-chemistry-1649854644320",
+"front": "What is Borosilicate glass used for?",
+"back": "Objects that require heating.\n\nSuch as kitchenware and labware"
+},
+{
+"id": "anki-chemistry-1649854680449",
+"front": "What are the ingredients for borosilicate glass?",
+"back": "Sand and boron trioxide."
+},
+{
+"id": "anki-chemistry-1649854710727",
+"front": "What are clay ceramics used to make?",
+"back": "Pottery and bricks."
+},
+{
+"id": "anki-chemistry-1649854751266",
+"front": "Where do we find clay?",
+"back": "In the ground as a mineral."
+},
+{
+"id": "anki-chemistry-1649854782417",
+"front": "How do we shape clay?",
+"back": "When it's wet, it can be shaped and it is heated in a furnace to harden."
+},
+{
+"id": "anki-chemistry-1649854818328",
+"front": "What are most composites made by?",
+"back": "Combining two different materials."
+},
+{
+"id": "anki-chemistry-1649854897054",
+"front": "What are the 2 parts of a composite?",
+"back": "The reinforcement (fibres or fragments of one material)\n\nSurrounded by a binder or matrix material"
+},
+{
+"id": "anki-chemistry-1649855023332",
+"front": "What is a composite of reinforced concrete made of?",
+"back": "Steel bars surrounded in concrete."
+},
+{
+"id": "anki-chemistry-1649855059678",
+"front": "Where is reinforced concrete used.",
+"back": "Buildings"
+},
+{
+"id": "anki-chemistry-1717912463885",
+"front": "What property does Borosilicate glass have that makes it different to soda lime glass?",
+"back": "It has a higher melting point"
+},
+{
+"id": "anki-chemistry-1717912608321",
+"front": "What are the two types of ceramics?",
+"back": "-Glass\n-Clay"
+},
+{
+"id": "anki-chemistry-1717913043071",
+"front": "What is the key feature of composites?",
+"back": "They have different properties to the materials in them."
+},
+{
+"id": "anki-chemistry-1717913327367",
+"front": "What is the reinforcement material and matrix binder in the carbon fibre composite?",
+"back": "Reinforcement material are fibres of carbon\n\nMatrix binder is a plastic resin"
+},
+{
+"id": "anki-chemistry-1717913468645",
+"front": "What properties does carbon fibre composite have?\nWhat is it used for?",
+"back": "It is strong and light\n\nUseful in cars or aircraft parts"
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "Using our resources",
+"subtopic": "Alloys",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649853151103",
+"front": "What is an alloy?.",
+"back": "A mixture\nContains a metal blended with other elements."
+},
+{
+"id": "anki-chemistry-1649853197506",
+"front": "How do we make alloys?\nWhat property does it give them?",
+"back": "Adding another metal to a metal.\n\nThis disrupts the layers and stops them from sliding over each other.\n\nTherefore making them harder than pure metals."
+},
+{
+"id": "anki-chemistry-1649853261855",
+"front": "What is bronze an alloy of?",
+"back": "Copper & Tin"
+},
+{
+"id": "anki-chemistry-1649853296878",
+"front": "Why is bronze used in statues?",
+"back": "Extremely hard and tends not to corrode."
+},
+{
+"id": "anki-chemistry-1649853324417",
+"front": "What is brass an alloy of?",
+"back": "Copper & Zinc"
+},
+{
+"id": "anki-chemistry-1649853369662",
+"front": "Why is brass used in musical instruments and door handles?",
+"back": "It isn't as strong as bronze, but is more malleable so can be formed into different shapes."
+},
+{
+"id": "anki-chemistry-1649853434065",
+"front": "What is gold alloyed with to make it harder?",
+"back": "Silver, copper, zinc."
+},
+{
+"id": "anki-chemistry-1649853475115",
+"front": "What is the purity of gold measured in?",
+"back": "Carats\n\n24 carat is 100% pure gold\n\n18 karat is 75% gold (meaning 18 out of 24 parts of the alloy are pure gold)"
+},
+{
+"id": "anki-chemistry-1649853512689",
+"front": "What is steel?",
+"back": "An alloy of iron containing specific amounts of the non-metal carbon.\nIt can also contain other metals."
+},
+{
+"id": "anki-chemistry-1649853586978",
+"front": "What are the properties of high carbon steel?",
+"back": "Extremely hard, but can be broken with a hammer since it is brittle."
+},
+{
+"id": "anki-chemistry-1649853633698",
+"front": "What is high carbon steel used to make?",
+"back": "Blades for cutting tools such as chisels."
+},
+{
+"id": "anki-chemistry-1649853678701",
+"front": "What are the properties of low carbon steel?",
+"back": "Softer and easily shaped than high carbon steel."
+},
+{
+"id": "anki-chemistry-1649853700915",
+"front": "What are low carbon steels used to make?",
+"back": "Car bodies"
+},
+{
+"id": "anki-chemistry-1649853741876",
+"front": "What is stainless steel?",
+"back": "Steel mixed with nickel and chromium, which is resistant to corrosion."
+},
+{
+"id": "anki-chemistry-1649853781127",
+"front": "Why are airplane bodies made of aluminium alloys?",
+"back": "Aluminium alloys are a low density (lightweight) and strong as it has small amounts of other metals."
+},
+{
+"id": "anki-chemistry-1717911715623",
+"front": "What is stainless steel used to make?",
+"back": "Cutlery and containers for corrosive substances"
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "Using our resources",
+"subtopic": "Corrosion",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649852437345",
+"front": "What is corrosion?",
+"back": "The destruction of materials by chemical reactions with substances in the environment."
+},
+{
+"id": "anki-chemistry-1649852466105",
+"front": "What does rusting only apply to?",
+"back": "Iron and alloys of iron (e.g steel)."
+},
+{
+"id": "anki-chemistry-1649852496670",
+"front": "What is the rusting of other metals called?",
+"back": "Corrosion"
+},
+{
+"id": "anki-chemistry-1649852720275",
+"front": "What does rusting require?",
+"back": "Both air (oxygen) and water."
+},
+{
+"id": "anki-chemistry-1649852808103",
+"front": "What are the 3 ways of coating a material to stop corrosion?",
+"back": "Grease\n\nPaint/Coating with plastic\n\nElectroplating (covering a material with a metal)"
+},
+{
+"id": "anki-chemistry-1649852856296",
+"front": "What happens when aluminium corrodes?",
+"back": "The surface of the aluminium reacts with oxygen in the air to form a thin layer of aluminium oxide.\n\nThis layer doesn't flake away and acts as a protective layer for the aluminium below from any further corrosion."
+},
+{
+"id": "anki-chemistry-1649852886878",
+"front": "What is coating a layer of zinc on a metal known as?",
+"back": "Galvanising"
+},
+{
+"id": "anki-chemistry-1649852960234",
+"front": "What is sacrificial protection?",
+"back": "When you coat a less reactive metal with a more reactive metal which reacts with its environment instead."
+},
+{
+"id": "anki-chemistry-1717906631660",
+"front": "How can we stop corrosion?",
+"back": "By using a barrier between the enviroment and the material we want to protect."
+},
+{
+"id": "anki-chemistry-1717907513866",
+"front": "Process for how iron coated with zinc, prevents it from corroding?",
+"back": "The layer of zinc acts as a {{c1::barrier}} against {{c1::air}} (oxygen) and {{c1::water}}.\n\nIf the zinc is {{c1::scratched}} it still prevents corrosion as it is more {{c1::reactive}} than iron.\n\nThis means that the zinc {{c1::corrodes}} instead of the iron.\n\nZinc is the {{c1::sacrificial}} metal."
+},
+{
+"id": "anki-chemistry-1717908422376",
+"front": "Where does corrosion only occur on a material?",
+"back": "On the surface"
+},
+{
+"id": "anki-chemistry-1717909520652",
+"front": "Why doesn't the iron nail rust here?",
+"back": "Water is present but no oxygen is present. So no rust forms.\n\nThe oil is used to stop air (oxygen) getting in.\n\nThe water is boiled so it removes any dissolved air (oxygen)"
+},
+{
+"id": "anki-chemistry-1717909688547",
+"front": "Why doesn't the iron nail rust here?",
+"back": "Air (oxygen) is present but no water is present. So no rust forms.\n\nThe calcium chloride removes any water from the air in the test tube."
+},
+{
+"id": "anki-chemistry-1717909873927",
+"front": "Why does the iron nail rust here?",
+"back": "Both air (oxygen) and water are present. So rust will form."
+},
+{
+"id": "anki-chemistry-1717910059826",
+"front": "What happens to the mass of the iron nail when it rusts?",
+"back": "It increases as the iron atoms in the nail have bonded to oxygen and water molecules, resulting in a compound that is heavier."
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "The earth's resources",
+"subtopic": "Recycling",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649852252069",
+"front": "How do we reduce our need for raw materials?",
+"back": "Recycling."
+},
+{
+"id": "anki-chemistry-1649852284564",
+"front": "What is special about recycling glass?",
+"back": "It can be completely recycled"
+},
+{
+"id": "anki-chemistry-1649852349427",
+"front": "What is so bad about recycling metals?",
+"back": "It requires a lot of energy to separate the compounds."
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "Atomic structure",
+"subtopic": "Physical Separation Techniques",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638342620857",
+"front": "What is Filtration?",
+"back": "Filtraion is used to separate an insoluble solid from a liquid."
+},
+{
+"id": "anki-chemistry-1638342760719",
+"front": "What is Filter Paper used for?",
+"back": "Catches the unsoluble solid reside"
+},
+{
+"id": "anki-chemistry-1638342881502",
+"front": "What is Crystallisation?",
+"back": "Used to separate a soluble solid from a liquid"
+},
+{
+"id": "anki-chemistry-1638386581287",
+"front": "What is Simple Distillation?\n\nWhat makes it work?",
+"back": "Is used to separate a liquid from a solid and keeps the liquid.\nOr a liquid from a solution.\n\nThe substances having very different boiling points."
+},
+{
+"id": "anki-chemistry-1638386623091",
+"front": "What is Fractional Distillation?",
+"back": "Allows us to separate two or more different liquids with different boiling points, from a mixture."
+},
+{
+"id": "anki-chemistry-1638386799119",
+"front": "How does Simple Distillation work?",
+"back": "Evaporate liquid by heating (this creates vapour)\n\nCondense the vapour back to a liquid by cooling"
+},
+{
+"id": "anki-chemistry-1638386892742",
+"front": "What must be different for Fractional Distillation to work?",
+"back": "Boiling Points"
+},
+{
+"id": "anki-chemistry-1714238461322",
+"front": "What does insoluble mean?",
+"back": "Insoluble means the solid can't be dissolved in the liquid"
+},
+{
+"id": "anki-chemistry-1714239099228",
+"front": "What do state symbols tell us?\n\nWhat are the 4 states?",
+"back": "The physical state of a chemical\n\nSolid (s), Liquid (lowercase L), Gas (g), Dissolved in water (aq)"
+},
+{
+"id": "anki-chemistry-1714239501661",
+"front": "What is the filtrate?",
+"back": "The liquid that is in the conical flask after going through the filter paper."
+},
+{
+"id": "anki-chemistry-1714241189894",
+"front": "What is the method for separating soluble salt from something insoluble?",
+"back": "{{c1::Grind the mixture}} to make sure the {{c1::salt crystals are small}} so will dissolve easily.\n\nPut the mixture in {{c1::water}} and {{c1::stir}}. The salt will dissolve, but the other substance won't.\n\n{{c1::Filter}} the mixture. The soluble salt will pass through, whatever is insoluble won't.\n\nUse {{c1::Evaporation}} to form dry crstals or {{c1::Crystallisation}} to form big crystals."
+},
+{
+"id": "anki-chemistry-1714241481253",
+"front": "How can evaporation be used to separate a soluble salt from a solution?",
+"back": "Pour the solution into an {{c1::evaporating dish}}\n\n{{c1::Slowly heat}} the solution (using a bunsen burner or water bath). The solvent will {{c1::evaporate}} and the solution will become {{c1::more concentrated}}. Eventually, {{c1::crystals}} will form.\n\n{{c1::Keep heating}} the evaporating dish until all you have left are {{c1::dry crstals}}."
+},
+{
+"id": "anki-chemistry-1714241908357",
+"front": "When can evaporation not be used to separate a soluble salt from a solution?\n\nWhat method must be used instead?",
+"back": "When the salt breaks down (decomposes) when its heated.\n\nCrystallisation"
+},
+{
+"id": "anki-chemistry-1714242889346",
+"front": "What is the problem with Simple Distillation?",
+"back": "- If the temperature goes higher than the boiling point of the substance with the highest boiling point, the substances will mix together.\n\n- Doesn't work with a mixture of liquids with similar boiling points."
+},
+{
+"id": "anki-chemistry-1714245642963",
+"front": "How does Fractional Distillation work?",
+"back": "You put your mixture in a flask and stick a {{c1::fractionating column}} on top. Then you {{c1::heat}} it.\n\nThe different liquids will all have different {{c1::boiling points}} - so they will evaporate at {{c1::different temperatures}}.\n\nThe liquid with the {{c1::lowest boiling point}} evaporates first. When the temperature on the thermometer {{c1::matches}} the boiling point of this liquid, it will reach the {{c1::top}} of the column.\n\nLiquids with {{c1::higher}} boiling points might also start to evaporate. But the column is {{c1::cooler}} towards the top. So they will only get part of the way up before {{c1::condensing}} and running back down towards the flask.\n\nWhen the first liquid has been collected, you {{c1::raise the temperature}} until the next one reaches the top."
+},
+{
+"id": "anki-chemistry-1714246147949",
+"front": "In Fractional Distillation, what happens while the temperature is rising, before it reaches the second substances boiling point?",
+"back": "Their is a mixture of the (two) chemicals."
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "The earth's resources",
+"subtopic": "Life cycle assessments",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649850892518",
+"front": "What is a life cycle assessment?",
+"back": "An attempt to put a number on the environmental impact of a product."
+},
+{
+"id": "anki-chemistry-1649851334491",
+"front": "What is the 1st stage of assessing a LCA?",
+"back": "The enviromental impact of the extraction and processing of raw materials."
+},
+{
+"id": "anki-chemistry-1649851444858",
+"front": "What is the 2nd stage of the LCA?",
+"back": "The manufacturing of the raw materials to create the desired product.\n\nAlso the packing and the transporting of it."
+},
+{
+"id": "anki-chemistry-1649851518179",
+"front": "What is the 3rd stage of a LCA?",
+"back": "Environmental impact during the products lifetime.\n\nfor example, if it needs batteries."
+},
+{
+"id": "anki-chemistry-1649851567551",
+"front": "What is the 4th stage of an LCA?",
+"back": "The disposal of the product, if it can be recycled or not."
+},
+{
+"id": "anki-chemistry-1649852014119",
+"front": "Why aren't the judgments of LCA's accurate?",
+"back": "They can be biased by advertisers.\n\nWe cannot always be certain how damaging a product is to the enviroment, so we have to use estimates."
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "The earth's resources",
+"subtopic": "Extracting Metals",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649850689430",
+"front": "How do we collect the compounds from bio leaching and phyto mining?",
+"back": "For example, copper can be displaced by iron.\nor Electrolysis"
+},
+{
+"id": "anki-chemistry-1649850728633",
+"front": "Since the Earth's resources of metals is limited, what is so great about this extraction method?",
+"back": "It is economical to extract from low grade ores.\n\nAnd doesn't require the digging, transporting and disposing of large amounts of rock unlike in traditional mining"
+},
+{
+"id": "anki-chemistry-1649850532877",
+"front": "What is bioleaching?",
+"back": "Bacteria are mixed with low grade ores, to produce a leachate."
+},
+{
+"id": "anki-chemistry-1649850618873",
+"front": "What is a leachate?",
+"back": "The solution produced when bacteria reacts with a low grade ore.\n\nThis contains the metal compound we want."
+},
+{
+"id": "anki-chemistry-1649850102777",
+"front": "Why do we extract metal ores through mines?",
+"back": "It is economical (cost effective)."
+},
+{
+"id": "anki-chemistry-1649850139689",
+"front": "What are low grade ores?",
+"back": "Ores that contain a low amount of metal."
+},
+{
+"id": "anki-chemistry-1649850176487",
+"front": "Why are we having to extract metals from low grade ores?",
+"back": "High grade ore metal is running out."
+},
+{
+"id": "anki-chemistry-1649850234817",
+"front": "What is phytomining?",
+"back": "Plants are grown on land containing the metal compound we want."
+},
+{
+"id": "anki-chemistry-1649850295228",
+"front": "What do plants from phytomining do to extract metals?",
+"back": "They absorb the metal compound and they concentrate it in their tissues."
+},
+{
+"id": "anki-chemistry-1649850349507",
+"front": "What is done to the plants from phytomining, to extact the metal?",
+"back": "Burnt into an ash with a high concentration of the metal compound."
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "The earth's resources",
+"subtopic": "Potable water",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1649846831739",
+"front": "What is potable water?",
+"back": "Water that is safe to drink."
+},
+{
+"id": "anki-chemistry-1649846925647",
+"front": "What's the difference between pure and potable water?",
+"back": "Pure water has no dissolved substances in it."
+},
+{
+"id": "anki-chemistry-1649846977575",
+"front": "What dissolved substances are within potable water?",
+"back": "Low levels of sodium chloride (salt) and microbes (bacteria)."
+},
+{
+"id": "anki-chemistry-1649847012478",
+"front": "Where is most of the UK's potable water sourced?",
+"back": "Rainwater collected in reservoirs."
+},
+{
+"id": "anki-chemistry-1649847220530",
+"front": "Since seawater has high levels of dissolved minerals, how do we make it potable?",
+"back": "By Desalination."
+},
+{
+"id": "anki-chemistry-1649847279887",
+"front": "What is Desalination?",
+"back": "Reduces the levels of dissolved minerals down to acceptable level for potable water."
+},
+{
+"id": "anki-chemistry-1649847327833",
+"front": "What are the 2 ways to carry out desalination?",
+"back": "Distillation\n\nReverse osmosis."
+},
+{
+"id": "anki-chemistry-1649847360240",
+"front": "What is reverse osmosis?",
+"back": "Pass water through membranes."
+},
+{
+"id": "anki-chemistry-1649847401479",
+"front": "What makes desalination expensive?",
+"back": "Requires Lots of Energy."
+},
+{
+"id": "anki-chemistry-1649848353003",
+"front": "What organic molecules does sewage water contain?",
+"back": "Faeces\nUrine\nHarmful Microbes"
+},
+{
+"id": "anki-chemistry-1649849078148",
+"front": "What is done with water used in industry which contains harmful chemicals?",
+"back": "Firstly, the chemicals are separated, then the water is added to the sewage treatment system."
+},
+{
+"id": "anki-chemistry-1649849142263",
+"front": "Why doesn't the UK but other countries do make sewage water straight into potable water?",
+"back": "Countries that do this tend to have a deficit of fresh water sources."
+},
+{
+"id": "anki-chemistry-1649849209660",
+"front": "What is the easiest way to produce potable water?",
+"back": "By ground water from aquifers.\n\nIt is usually safe to drink, once it has been treated with chlorine."
+},
+{
+"id": "anki-chemistry-1649849229643",
+"front": "What are aquifers?",
+"back": "Groundwater sources."
+},
+{
+"id": "anki-chemistry-1649849303156",
+"front": "What usually pollutes groundwater sources (aquifers)?",
+"back": "Fertilisers from farming"
+},
+{
+"id": "anki-chemistry-1649849386078",
+"front": "Why don't we tend to produce potable water from wastewater (sewage)?",
+"back": "It requires many purification steps so process requires more energy."
+},
+{
+"id": "anki-chemistry-1717897738598",
+"front": "Process to produce potable water?",
+"back": "First choose a source of {{c1::fresh}} water\n\nThen pass the water through {{c1::filter beds}} (to remove materials and suspended particles).\n\nWater is {{c1::sterilised}} to kill microbes and harmful bacteria.\n\nThis can be done by using {{c1::chlorine}} or {{c1::ozone}} or {{c1::ultraviolet light}}."
+},
+{
+"id": "anki-chemistry-1717900798974",
+"front": "Process of sewage treatment?",
+"back": "First sewage is {{c1::screened}} by passing through a {{c1::mesh}} (this removes solids and pieces of grit).\n\nThen allowed to settle in {{c1::sedimentation}} tanks.\n\nThis produces a liquid {{c1::effluent}} and a semi-solid {{c1::sludge}} which sinks.\n\nSludge is taken away and digested by {{c1::anaerobic}} bacteria.\n\nThis {{c1::anaerobic}} digestion releases {{c1::methane}} gas (biogas) which can be burned for {{c1::electricity}}.\n\nThe digested sludge can be used as {{c1::fertilisers}} for farming.\n\nThe liquid {{c1::effluent}} contains large amounts of organic molecules and harmful {{c1::microorganisms}}.\n\nAir (oxygen) is {{c1::bubbled}} through the liquid {{c1::effluent}}.\n\nThis allows {{c1::aerobic}} bacteria to digest the organic molecules and harmful microorganisms\n\nAfter the liquid effluent can be {{c1::safely discharged}} into nearby rivers or the sea."
+},
+{
+"id": "anki-chemistry-1649847502590",
+"front": "What is the pH of pure water?",
+"back": "7, Neutral"
+},
+{
+"id": "anki-chemistry-1649847542651",
+"front": "What is the pH of potable water?",
+"back": "around 7"
+},
+{
+"id": "anki-chemistry-1649847612001",
+"front": "What do we check about our sample of water before we carry out this experiment?\nAnd how do we do this?\nWhat does this tell us?",
+"back": "Its pH with either:\n\n- Universal indicator paper by placing a small amount onto it. The paper should turn green if the pH is 7 ('pure' water).\n\n- Or with a pH probe\n\nIf pH is not 7 then the water sample contains dissolved acid or alkali and is therefore not pure."
+},
+{
+"id": "anki-chemistry-1649848184858",
+"front": "What is distilled water?",
+"back": "Pure water obtained by distillation.\n\nDoes not contain any dissolved solids/substances"
+},
+{
+"id": "anki-chemistry-1717893961319",
+"front": "Process to test if a sample of water has dissoved solids in it and if the water is pure?",
+"back": "Use a {{c1::balance}} to weigh an empty {{c1::evaporating basin}}\n\nThen fill the {{c1::evaporating basin}} with our water sample and place ontop of a tripod and gauze to heat it with a {{c1::bunsen burner}}.\n\n{{c1::Gently}} heat the water until it has all {{c1::evaporated}}.\n\nThen allow the {{c1::evaporating basin}} to cool and then {{c1::weigh}} it again.\n\nIf the mass of the evaporating basin increased, then this means the water sample {{c1::did contain}} dissolved solids and it definitely was {{c1::not pure}}.\n\nIf the mass of the evaporating basin stayed the same, then this means the water sample {{c1::did not contain}} any dissolved solids and could be {{c1::pure}}."
+},
+{
+"id": "anki-chemistry-1717894246139",
+"front": "Why does the mass of the evaporating basin increase when the water sample did contain dissolved solids?",
+"back": "The water has evaporated but the dissolved solids will have formed crystals on the surface of the evaporating basin."
+},
+{
+"id": "anki-chemistry-1717895222773",
+"front": "Process for purifying water by distillation?",
+"back": "Set up a conical flask containing the water sample above a {{c1::bunsen burner}}.\n\nThe top of the conical flask should be connected to a {{c1::bung}} and {{c1::delivery tube}}, which connects to a test tube that is submerged in a {{c1::beaker}} containing ice and water.\n\n{{c1::Gently}} heat the water using the {{c1::bunsen burner}}.\n\nThe {{c1::water vapour}} produced will travel through the {{c1::delivery tube}} and when it enters the cold test tube it will {{c1::condense}} into liquid water.\n\nThis is {{c1::distilled}} water."
+}
+]
+},
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Organic reactions",
+"subtopic": "Alkenes",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642533316484",
+"front": "What do alkenes have between carbon atoms?",
+"back": "Double bond"
+},
+{
+"id": "anki-chemistry-1642533345900",
+"front": "What are alkenes used to make?",
+"back": "- Chemicals called Polymers\n\n- Used as the starting material for other useful chemicals"
+},
+{
+"id": "anki-chemistry-1642533389913",
+"front": "Which is more reactive alkenes or alkanes?",
+"back": "Alkenes"
+},
+{
+"id": "anki-chemistry-1642533458968",
+"front": "What happens to bromine water if alkenes are present?",
+"back": "Orange to Colourless"
+},
+{
+"id": "anki-chemistry-1642533604892",
+"front": "What is the general formula for alkenes?",
+"back": "CnH2n"
+},
+{
+"id": "anki-chemistry-1642533921077",
+"front": "Why are alkenes unsaturated?",
+"back": "Carbon atoms are not fully bonded to hydrogen atoms. Have two fewer hydrogens.\nThey have a double carbon bond"
+},
+{
+"id": "anki-chemistry-1642534084211",
+"front": "What is a functional group?",
+"back": "The part of the molecule that determines how it reacts"
+},
+{
+"id": "anki-chemistry-1642534114279",
+"front": "What functional group do alkenes have?",
+"back": "Double Carbon Bond\n\nC=C"
+},
+{
+"id": "anki-chemistry-1642534145421",
+"front": "What is a homologous series?",
+"back": "The series of chemicals which are part of the same functional group"
+},
+{
+"id": "anki-chemistry-1642534241890",
+"front": "What happens when we combust alkenes?",
+"back": "Produce carbon dioxide and water but, also unburnt carbon particles due to incomplete combustion"
+},
+{
+"id": "anki-chemistry-1642534281844",
+"front": "What is hydrogenation?",
+"back": "Reaction of alkenes with hydrogen in the presence of a catalyst\nThis forms an alkane\nIt 'opens up' the double bond"
+},
+{
+"id": "anki-chemistry-1642534340034",
+"front": "What happened here?",
+"back": "The double carbon Bond is split to accommodate hydrogen\nThe nickel catalyst speeds up the reaction"
+},
+{
+"id": "anki-chemistry-1642534419117",
+"front": "What is hydration?",
+"back": "The reaction of alkenes and water (in the form of steam)\nThe reaction forms an alcohol\nPhosphoric acid is used as a catalyst"
+},
+{
+"id": "anki-chemistry-1642534659317",
+"front": "What happens when we react alkenes and halogens?",
+"back": "An alkane is formed\nThe double carbon Bond splits to accommodate that halogen"
+},
+{
+"id": "anki-chemistry-1717193146215",
+"front": "When alkenes burn in air what kind of flame do they have?",
+"back": "Smoky, more yellow flame as there is incomplete combustion"
+},
+{
+"id": "anki-chemistry-1717944695613",
+"front": "Why do alkenes release less energy when it is burned as a fuel?",
+"back": "As there is incomplete combustion"
+}
+]
+},
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Organic reactions",
+"subtopic": "Alcohols",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642534779296",
+"front": "What is the functional group for alcohols?",
+"back": "-OH"
+},
+{
+"id": "anki-chemistry-1642535016954",
+"front": "What does fermentation produce?",
+"back": "Ethanol and carbon dioxide"
+},
+{
+"id": "anki-chemistry-1642535064446",
+"front": "What are the conditions for fermentation?",
+"back": "Anaerobic (no oxygen) and 30oC"
+},
+{
+"id": "anki-chemistry-1642535181399",
+"front": "Why do alcohols form neutral solutions?",
+"back": "As they are soluble in water"
+},
+{
+"id": "anki-chemistry-1642535208838",
+"front": "What happens as the number of carbon atoms increases in alcohols?",
+"back": "Their solubility decreases"
+},
+{
+"id": "anki-chemistry-1642535345185",
+"front": "What are the products of reacting an alcohol and sodium?",
+"back": "Sodium ___oxide + Hydrogen\n\nBubbles of hydrogen gas are produced"
+},
+{
+"id": "anki-chemistry-1642535382456",
+"front": "What happens when an alcohol reacts with an oxidising agent?\n\nWhat is this type of reaction called?",
+"back": "Produces a carboxylic acid and water\n\nAn oxidation reaction"
+},
+{
+"id": "anki-chemistry-1642535444534",
+"front": "What happens when you combust alcohols?",
+"back": "They release energy\n\nYou produce carbon dioxide and water"
+},
+{
+"id": "anki-chemistry-1642537635225",
+"front": "What are the monomers of DNA?",
+"back": "Nucleotides"
+},
+{
+"id": "anki-chemistry-1642537696238",
+"front": "What are starch and cellulose polymers of?",
+"back": "Glucose"
+},
+{
+"id": "anki-chemistry-1717194735516",
+"front": "What is the general formula for an alcohol?",
+"back": "CnH2n+1OH"
+},
+{
+"id": "anki-chemistry-1717194810958",
+"front": "What are the uses of alcohols?",
+"back": "- Fuels\n- Solvents\n- Alcoholic drinks"
+},
+{
+"id": "anki-chemistry-1717195132950",
+"front": "What is the advantage of making ethanol by hydrating ethene?",
+"back": "The reaction produces a high yield of ethanol"
+},
+{
+"id": "anki-chemistry-1717195314607",
+"front": "What are the disadvantages of making ethanol by hydrating ethene?",
+"back": "- Reaction requires a high temperature, so a lot of energy is needed\n- Ethene for the reaction comes from crude oil and is non-renewable"
+},
+{
+"id": "anki-chemistry-1717195714087",
+"front": "What are the advantages of making ethanol by fermentation?",
+"back": "- Low temperature means that the reaction does not require a lot of energy\n- Sugar for the reaction comes from plants, so is therefore renewable"
+},
+{
+"id": "anki-chemistry-1717195852178",
+"front": "What is the disadvantage of making ethanol by fermentation?",
+"back": "The product is an aqueous solution of ethanol (dissolved in water)\n\nSo therefore need to be purified by distillation which requires energy"
+},
+{
+"id": "anki-chemistry-1717197335359",
+"front": "What is the flammability like on alcohols?",
+"back": "They are flammable"
+}
+]
+},
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Polymers",
+"subtopic": "Condensation",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642536616525",
+"front": "With Condensation polymers what do we start with?",
+"back": "2 different monomers\n\nEach monomer has two of the same functional groups"
+},
+{
+"id": "anki-chemistry-1642536703019",
+"front": "What do we draw the boxes in place of?",
+"back": "alkene portion"
+},
+{
+"id": "anki-chemistry-1642536816842",
+"front": "How do we form a condensation polymer?",
+"back": "A dicarboxylic acid and a diol"
+},
+{
+"id": "anki-chemistry-1642536862050",
+"front": "What is a diol?",
+"back": "an alcohol group"
+},
+{
+"id": "anki-chemistry-1642536934387",
+"front": "What happens when we react a diol and a dicarboxylic acid together?",
+"back": "A polyester plus water"
+},
+{
+"id": "anki-chemistry-1642536996578",
+"front": "What is a polyester?",
+"back": "A polymer of a diol and dicarboxylic acid (reacted)"
+},
+{
+"id": "anki-chemistry-1642537131933",
+"front": "What is this?",
+"back": "Glycine"
+},
+{
+"id": "anki-chemistry-1642537263331",
+"front": "What are the products of condensation polymers?",
+"back": "Polyester + Water"
+},
+{
+"id": "anki-chemistry-1642537352773",
+"front": "When you react 2 glycine molecules together you get a glycine polyester.\nWhat happens when you add/ react another glycine molecules to that polyester?",
+"back": "it gets bigger"
+},
+{
+"id": "anki-chemistry-1642537399906",
+"front": "Since glycine molecules can be added forever.\nWhat is an easy way of displaying it?",
+"back": "n = nber of molecules"
+},
+{
+"id": "anki-chemistry-1642537439646",
+"front": "Because glycine is made of one monomer what is it called?",
+"back": "a Polypeptide"
+},
+{
+"id": "anki-chemistry-1642537484449",
+"front": "What is a polypeptide?",
+"back": "When a condensation polymer only has one type of amino acid"
+},
+{
+"id": "anki-chemistry-1642537562761",
+"front": "What is a polymer of amino acids called?",
+"back": "Protein"
+},
+{
+"id": "anki-chemistry-1717208287501",
+"front": "When the monomers of a condensation polymer reacts, what is lost?",
+"back": "Small molecules such as water"
+},
+{
+"id": "anki-chemistry-1717208594792",
+"front": "What is condensation polymerisation?",
+"back": "When different monomers that have two of the same functional groups, react together to form a condesation polymer with the loss of a small moleucle such as water."
+},
+{
+"id": "anki-chemistry-1717209500958",
+"front": "What are the 2 different functional groups amino acid molecules have?",
+"back": "- Amine group\n- Carboxylic acid group"
+},
+{
+"id": "anki-chemistry-1717210028035",
+"front": "What is the polymer called when we combine different amino acids into the same chain?",
+"back": "A protein"
+},
+{
+"id": "anki-chemistry-1717210325131",
+"front": "What does DNA consist of?",
+"back": "2 polymer chains made from monomers called nucleotides"
+},
+{
+"id": "anki-chemistry-1717210403839",
+"front": "What are the 4 different nucleotide monomers?",
+"back": "A, T, C, G"
+},
+{
+"id": "anki-chemistry-1717210500907",
+"front": "What structure do the 2 polymer chains create?",
+"back": "2 polymer chains wrap around each other to form a double helix"
+},
+{
+"id": "anki-chemistry-1717210607857",
+"front": "What are the two polymers of glucose?",
+"back": "- Starch\n- Cellulose"
+}
+]
+},
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Polymers",
+"subtopic": "Addition",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642536443474",
+"front": "Why in addition polymers do the repeating units have the same atoms, as the monomer?",
+"back": "No other molecule is formed in the reaction"
+},
+{
+"id": "anki-chemistry-1717206342468",
+"front": "What are polymers?",
+"back": "Long chain molecules formed when lots of small, identical molecules called monomers join together"
+},
+{
+"id": "anki-chemistry-1717206484205",
+"front": "What are the two types of polymers?",
+"back": "- Addition polymers\n- Condensation polymers"
+},
+{
+"id": "anki-chemistry-1717206562828",
+"front": "What are the monomers in addition polymers?",
+"back": "The monomers are alkenes"
+},
+{
+"id": "anki-chemistry-1717206894493",
+"front": "What does the repeating unit not contain?",
+"back": "Does not contain a double bond"
+},
+{
+"id": "anki-chemistry-1717208707991",
+"front": "What is addition polymerisation?",
+"back": "When identical monomers containing C=C bonds (alkenes) are joined together in a polymer chain."
+}
+]
+},
+{
+"topic": "organic-chemistry",
+"topicTitle": null,
+"group": "Organic reactions",
+"subtopic": "Esters + Carboxylic Acids",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1642535676544",
+"front": "What is the functional group for Carboxylic acid?",
+"back": "C=O\n|\nOH"
+},
+{
+"id": "anki-chemistry-1642535737791",
+"front": "Are carboxylic acids weak or strong?",
+"back": "Weak in water"
+},
+{
+"id": "anki-chemistry-1642535819553",
+"front": "What happens when you dissolve carboxylic acids in water?",
+"back": "You get an ethanoate Ion and hydrogen ion"
+},
+{
+"id": "anki-chemistry-1642535846579",
+"front": "Why do carboxylic acids have a higher pH than strong acids?",
+"back": "They are weaker only partially ionise"
+},
+{
+"id": "anki-chemistry-1642535940288",
+"front": "What happens when you react a carboxylic acid with a metal carbonate?",
+"back": "A metal salt, carbon dioxide and water is produced"
+},
+{
+"id": "anki-chemistry-1642535981446",
+"front": "What happens when you react a carboxylic acid and an alcohol?",
+"back": "You create an ester and water"
+},
+{
+"id": "anki-chemistry-1642536008083",
+"front": "Where are esters most commonly used?",
+"back": "In foods, they smell nice"
+},
+{
+"id": "anki-chemistry-1642536087932",
+"front": "What does the reaction of a carboxylic acid and ethanol require?",
+"back": "Sulfuric Acid Catalyst"
+},
+{
+"id": "anki-chemistry-1717208854423",
+"front": "What is the functional group for an ester?",
+"back": "-COO"
+},
+{
+"id": "anki-chemistry-1717209216189",
+"front": "How can carboxylic acids be formed?",
+"back": "By the oxidation of an alcohol"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Practical 7: Identifying Ions",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1645989573049",
+"front": "Compound a produces a Lilac Flame.\nReacted with Silver nitrate and nitric acid to form a yellow precipitate.\nWhat is the compound?",
+"back": "Lilac flame - Potassium ion\nYellow precipitate - iodide ion\nPotassium Iodide"
+},
+{
+"id": "anki-chemistry-1645989765288",
+"front": "Compound A produces a Orange-Red Flame.\nFizzed with HCl and turned limewater cloudy.\nWhat is the compound?",
+"back": "Orange-Red flame - Calcium ion\nFizz HCl & Cloudy - Carbonate ion\nCalcium Carbonate"
+},
+{
+"id": "anki-chemistry-1645989914417",
+"front": "Compound A reacts with NaOH and produces a Blue precipitate.\nProduced a white precipitate when reacting with HCl and Barium Chloride.\nWhat is the compound?",
+"back": "NaOH - Copper (II)\nWhite Precipitate - Sulfate\nCopper (II) Sulfate"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Practical 6: Paper Chromatography",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1633250694867",
+"front": "Solvent front",
+"back": "How high the solvent travels up the paper \"Water\""
+},
+{
+"id": "anki-chemistry-1633250885940",
+"front": "Common mistakes using chromaography (2)",
+"back": "- Using pen to draw the base line - this will also dissolve in the solvent and move up the chromatography paper.\n\n- Starting the solvent above the base line - will cause solutes / dyes to mix with the solvent."
+},
+{
+"id": "anki-chemistry-1633251130525",
+"front": "Formula for Rf value (Retention Factor)",
+"back": "\\[\\mathsf{R_f\\;=\\frac{Distance\\;moved\\;by\\;substance}{Distance\\;moved\\;by\\;solvent}}\\]\n\nE.g \\(\\mathsf{\\frac{8\\;cm}{12\\;cm}=0.66...}\\)"
+},
+{
+"id": "anki-chemistry-1638389904580",
+"front": "What is Paper Chromatography?",
+"back": "Allows us to separate substances based on their different solubilities"
+},
+{
+"id": "anki-chemistry-1638390139509",
+"front": "What will you do when there are two substances with the same Rf value?",
+"back": "Repeat the experiments with different solvents"
+},
+{
+"id": "anki-chemistry-1645983044585",
+"front": "Why do we use pencil at the base line?",
+"back": "Pencil marks are insoluble - won't dissolve in the solvent."
+},
+{
+"id": "anki-chemistry-1645983085658",
+"front": "What is the solvent during chromatoraphy?",
+"back": "Water"
+},
+{
+"id": "anki-chemistry-1645983186091",
+"front": "Why shouldn't the chromatography paper touch the sides of the beaker?",
+"back": "will effect the way the water moves"
+},
+{
+"id": "anki-chemistry-1645983294197",
+"front": "What do we do to narrow down the RF value?",
+"back": "Repeat Experiment"
+},
+{
+"id": "anki-chemistry-1714250872539",
+"front": "What is the Stationary phase?",
+"back": "The Chromatography paper\n\nWhere the molecules can't move."
+},
+{
+"id": "anki-chemistry-1714250934852",
+"front": "What is the Mobile phase?",
+"back": "The solvent\n\nWhere the molecules can move."
+},
+{
+"id": "anki-chemistry-1714251158161",
+"front": "How many spots will a pure substance form in any solvent?",
+"back": "Only one spot"
+},
+{
+"id": "anki-chemistry-1714266394418",
+"front": "What is a feature of a more soluble substance that allows it to travel further, than a substance that is less soluble?",
+"back": "It is more attracted to the mobile phase (solvent)"
+},
+{
+"id": "anki-chemistry-1714266469156",
+"front": "Why does Paper Chromatography work?",
+"back": "Different substances have different solubilities"
+},
+{
+"id": "anki-chemistry-1714266904459",
+"front": "Why would there be no Rf value for a substance?",
+"back": "If this substance has never been analysed before.\nNo Rf value on the data base."
+},
+{
+"id": "anki-chemistry-1714268162740",
+"front": "What is the result of a chromatgraphy analysis called?",
+"back": "A chromatogram"
+},
+{
+"id": "anki-chemistry-1714268304388",
+"front": "How do you work out the distance travelled by the substance?",
+"back": "Distance from the baseline to the centre of the spot"
+},
+{
+"id": "anki-chemistry-1714268715763",
+"front": "How can chromotagraphy be used to test if a certain substance is present in a mixture?",
+"back": "- Run a test with the pure sample of that substance alongside the unknown mixture.\n\n- If the Rf values of the reference and one of the spots in the mixture match, the substance may be present.\n\n- To be more sure that it is present, run more tests with different solvents and if it matches in all solvents, then it is likely the substance is present"
+},
+{
+"id": "anki-chemistry-1714268788405",
+"front": "What is Rf value of a substance affected by?",
+"back": "The solvent used"
+},
+{
+"id": "anki-chemistry-1714269346227",
+"front": "What is a substance called when it remains on the baseline?\nAnd what should be done about it?",
+"back": "It is insoluble in that solvent.\n\nTry to identify it using a different solvent"
+},
+{
+"id": "anki-chemistry-1714269664988",
+"front": "What are the two factors that affect how far a substance travels up the paper?",
+"back": "- How soluble they are in the solvent\n- How attracted they are to the paper"
+},
+{
+"id": "anki-chemistry-1714269822612",
+"front": "Why may the number of spots formed change in different solvents?",
+"back": "The distribuition of the chemical will change depending on the solvent"
+},
+{
+"id": "anki-chemistry-1714270548112",
+"front": "Paper Chromotography Practical\n\nStep 1:\n\nWhat should you draw on the chromatography paper?\n\nWhat should you add to it?\n\nWhere should you place the chromatography paper?\nAnd what with?",
+"back": "A straight horizontal pencil line\n\nAdd a spot of the ink to the line\n\nAttach the sheet to a glass rod using tape\n\nPlace the sheet in a beaker containing the solvent"
+},
+{
+"id": "anki-chemistry-1714272262617",
+"front": "Paper Chromotography Practical\n\nStep 2:\n\nWhat do we place on top of the beaker to stop the solvent evaporating?\n\nAs the solvent seeps up the paper, what does it carry with it?\nWhat is this process called?\n\nWhy do the dyes spread out?\n\nWhen the solvent has reached \\(\\mathsf{\\frac{3}{4}}\\) of the way up the paper what should you do?\n\nWhat is this called?",
+"back": "A lid\n\nThe ink\nCapillary action\n\nEach different dye in the ink will move up the paper at different rates\n\nRemove the paper and draw a horizontal pencil line to mark the point where the solvent has reached.\n\nThe solvent front"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Purity & Formulations",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1633200803580",
+"front": "What's a Formulation?",
+"back": "A formulation is a complex mixture designed as a useful product"
+},
+{
+"id": "anki-chemistry-1633200873923",
+"front": "Formulation examples",
+"back": "Fuels, Alloys, paints, medicines, fertilisers"
+},
+{
+"id": "anki-chemistry-1717212440661",
+"front": "What sort of melting point temperature and boiling point does a pure substance have?",
+"back": "- Specific fixed melting point temperature\n- Specific fixed boiling point"
+},
+{
+"id": "anki-chemistry-1717212654270",
+"front": "What is the temperature of melting and boiling points of impure substances like?",
+"back": "Melt and boil over a range of temperatures"
+},
+{
+"id": "anki-chemistry-1717212985443",
+"front": "Why is the quantity of each component carefully measured in a formulation?",
+"back": "So that the product has the properties we need"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Testing for Gases",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1633251447730",
+"front": "Testing for Hydrogen Gas",
+"back": "A burning splint held at the open end of\na test tube of the gas. Hydrogen burns rapidly with a pop sound."
+},
+{
+"id": "anki-chemistry-1633251645604",
+"front": "Testing for Oxygen",
+"back": "Using a glowing splint inserted into a test tube of\nthe gas. The splint relights in oxygen."
+},
+{
+"id": "anki-chemistry-1633251763155",
+"front": "Testing for Carbon Dioxide",
+"back": "Bubbling carbon dioxide through an aqueous solution of calcium hydroxide (limewater) causes the solution to turn cloudy"
+},
+{
+"id": "anki-chemistry-1633251894340",
+"front": "Testing for Chlorine gas",
+"back": "When damp litmus paper is\nput into chlorine gas the litmus paper is bleached and turns white."
+}
+]
+},
+{
+"topic": "chemical-changes",
+"topicTitle": null,
+"group": "Electrolysis",
+"subtopic": "Practical 3: Electrolysis",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1641674847139",
+"front": "What 2 solutions are we investigating?",
+"back": "- Copper (II) Chloride\n- Sodium Chloride"
+},
+{
+"id": "anki-chemistry-1641675410422",
+"front": "Electrolysis Practical\n\nStep 1:\n\nApproximately how much Copper (II) Chloride solution or Sodium Chloride solution, do we pour into a beaker?",
+"back": "50 cm3"
+},
+{
+"id": "anki-chemistry-1641675493264",
+"front": "Electrolysis Practical\n\nStep 2:\n\nWhy do we place a plastic petri dish with two holes in it, on top of the beaker?",
+"back": "To insert the carbon graphite rods (our electrodes) into each hole"
+},
+{
+"id": "anki-chemistry-1641675528122",
+"front": "What will happen if the two graphite rods are touching?",
+"back": "It would produce a short circuit.\n\nWe don't want them to be touching."
+},
+{
+"id": "anki-chemistry-1641675598309",
+"front": "What will form at the Cathode (negative) electrode, of Copper (II) Chloride?\nAnd why?",
+"back": "Copper metal\n\nCopper is less reactive than hydrogen so is discharged"
+},
+{
+"id": "anki-chemistry-1641675706659",
+"front": "What forms at the Anode (positive) from Copper (II) Chloride?\nAnd why?",
+"back": "Chlorine (Cl2) gas\n\nChlorine is a halogen so is discharged"
+},
+{
+"id": "anki-chemistry-1715125358665",
+"front": "Electrolysis Practical\n\nStep 3:\n\nWhat do we then attach to the rods which connects it to a low voltage power supply?",
+"back": "We attach crocodile leads to the rods and then connect the rods to the terminals of the low voltage power supply."
+},
+{
+"id": "anki-chemistry-1715125685239",
+"front": "Electrolysis Practical\n\nStep 4:\n\nWhat should be done when the power supply (power pack) is connected?\n\nWhat should the person setting up the experiment do after everything is set up?",
+"back": "Switch it on and select 4V (volts)\n\nCarefully observe the two electrodes for any reaction."
+},
+{
+"id": "anki-chemistry-1715126185318",
+"front": "What forms at the Anode (positive) from Sodium Chloride?\nAnd why?",
+"back": "Chlorine (Cl2) gas\n\nSodim chloride contains a chloride ion, which is a halide ion so is discharged"
+},
+{
+"id": "anki-chemistry-1715126399752",
+"front": "What will form at the Cathode (negative) electrode, of Sodium Chloride?\nAnd why?",
+"back": "Hydrogen (H2) gas\n\nSodium is more reactive than hydrogen, so hydrogen is discharged"
+},
+{
+"id": "anki-chemistry-1715126813094",
+"front": "What is Electrolysis?",
+"back": "Using electricity to break down electrolytes to form elements"
+}
+]
+},
+{
+"topic": "bonding-structure-and-the-properties-of-matter",
+"topicTitle": null,
+"group": "Structure and bonding",
+"subtopic": "Ionic Bonding",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638653572951",
+"front": "What is Ionic Bonding?",
+"back": "An electrostatic attraction between oppositely charged ions"
+},
+{
+"id": "anki-chemistry-1638653625064",
+"front": "What is an Ion?",
+"back": "An atom with an overall charge, due to loss or gain of an electron."
+},
+{
+"id": "anki-chemistry-1638653682234",
+"front": "What happens to Group 1 metals during Ionic Bonding?",
+"back": "They lose 1 electron forming a 1+ ion."
+},
+{
+"id": "anki-chemistry-1638653776197",
+"front": "What happens to Group 7 Non-metals during Ionic Bonding?",
+"back": "Gain 1 electron forming a 1- ion."
+},
+{
+"id": "anki-chemistry-1638653837289",
+"front": "Why does Ionic Bonding occur?",
+"back": "For a metal and a non-metal that are part of a reaction to acheive a full outer energy level (like nobel gases)"
+},
+{
+"id": "anki-chemistry-1638654389732",
+"front": "What happens to Group 2 Metals during Ionic Bonding?",
+"back": "They lose 2 electrons forming a 2+ ion."
+},
+{
+"id": "anki-chemistry-1638654456436",
+"front": "What happens to Group 6 Non-metals during Ionic Bonding?",
+"back": "They gain 2 electrons forming a 2- ion."
+},
+{
+"id": "anki-chemistry-1638655826907",
+"front": "What is the arrangement of a Giant Ionic lattice?",
+"back": "Ions form a closely packed regular lattice arrangement with strong electrostatic forces of attraction between oppositiely charged ions, in all directions of the lattice.\n\n3 dimensional structure"
+},
+{
+"id": "anki-chemistry-1638655918812",
+"front": "How are Giant Ionic Lattices held together?",
+"back": "Due to Very strong forces between the Posotive and Negative Ions\nCalled Electrostatic Forces"
+},
+{
+"id": "anki-chemistry-1638655964862",
+"front": "What is an Electrostatic attraction?",
+"back": "The force of attraction between a negatively charged object and a positively charged object"
+},
+{
+"id": "anki-chemistry-1638656085799",
+"front": "Why do Ionic Compounds have high melting and Boiling Points?",
+"back": "Due to strong electrostatic forces requiring great deals of energy to break."
+},
+{
+"id": "anki-chemistry-1638656186396",
+"front": "What state does an Ionic Compound need to be to conduct Electricity?",
+"back": "Liquid (has been melted) or dissolved in water as the Ions can move around freely and therefore carry electric charge"
+},
+{
+"id": "anki-chemistry-1649669221940",
+"front": "Why can't solid ionic compounds conduct electricity?.",
+"back": "The ions are not free to move, so therefore cannot carry electric charge."
+},
+{
+"id": "anki-chemistry-1714358090846",
+"front": "What do Dot and Cross diagrams show us?\nDo they have to include all the energy levels or just the outermost shell?",
+"back": "- How ionic bonds are formed, by allowing us to see the arrangement of electrons in an atom or ion.\n\n- Allows us to see where the electrons are coming from\n\n- Can include either all or just the outermost shell"
+},
+{
+"id": "anki-chemistry-1714358487450",
+"front": "What do Dot and Cross diagrams NOT show about ionic compounds?",
+"back": "- Structure of the compound\n\n- Size of the ions\n\n- How they are arranged"
+},
+{
+"id": "anki-chemistry-1714418096608",
+"front": "What sort of structure do Ionic compounds have?",
+"back": "A giant ionic lattice structure"
+},
+{
+"id": "anki-chemistry-1714418573551",
+"front": "Why does sodium chloride have a high melting point?",
+"back": "Structure made of {{c1::ions}}, which is called a {{c1::giant ionic lattice}}.\n\nThey have strong {{c1::electrostatic forces of attraction}} between {{c1::oppositely charged}} ions.\n\nWhich require a {{c1::lot of energy}} to {{c1::overcome}}."
+},
+{
+"id": "anki-chemistry-1714418993640",
+"front": "How can sodium chloride conduct electricity?",
+"back": "It is a {{c1::ionic compound}}.\n\nSo it can either be in two states, a {{c1::liquid}} (has been melted) or it is {{c1::dissolved in water}}.\n\nIn both states sodium chloride ions are {{c1::free to move}}.\n\nThe ions are also able to {{c1::carry a electric charge}}."
+},
+{
+"id": "anki-chemistry-1714441951008",
+"front": "What is the benefit of ball and stick diagrams?",
+"back": "Clearly see how the ions are arranged in a 3 dimensional way"
+},
+{
+"id": "anki-chemistry-1714442081758",
+"front": "What is a problem with ball and stick diagrams?",
+"back": "The ions are shown as having gaps between them, when in reality they are packed together\n\nOnly shows a tiny part of the giant ionic lattice - give a mistaken impression about the size of these structures"
+},
+{
+"id": "anki-chemistry-1714448471536",
+"front": "Explain why chlorine is a gas at room temperature, but sodium chloride is a solid at room temperature?",
+"back": "Chlorine is a {{c1::simple covalent molecule}}.\n\nWith {{c1::weak intermolecular forces}} between the molecules.\n\nThese forces {{c1::do not require a lot of energy to overcome}}. Therefore {{c1::low}} melting/low boiling point\n\nSodium chloride is a {{c1::giant ionic lattice}}.\n\nWith {{c1::strong electrostatic forces}} between {{c1::oppositely charged}} ions.\n\nThese forces {{c1::require lots of energy to overcome}}. Therefore {{c1::high}} melting/boiling point."
+}
+]
+},
+{
+"topic": "bonding-structure-and-the-properties-of-matter",
+"topicTitle": null,
+"group": "Structure and bonding",
+"subtopic": "Covalent Bonding",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638702146177",
+"front": "What is a covelent bond?",
+"back": "When non-metal atoms bond together. This happens through the sharing of electrons."
+},
+{
+"id": "anki-chemistry-1638702971424",
+"front": "How are Electrons shared in Covalent Bonding?",
+"back": "They share there electrons of their outer energy levels to complete it and be like a noble gas"
+},
+{
+"id": "anki-chemistry-1638703073581",
+"front": "What is a single Covalent Bond?",
+"back": "Where 1 pair of electrons are shared\n\nDrawn as\n\nH - H"
+},
+{
+"id": "anki-chemistry-1638703126787",
+"front": "What is a Double Covalent Bond?",
+"back": "Where 2 pairs of electrons are shared\n\nDrawn as\n\nO = O"
+},
+{
+"id": "anki-chemistry-1638703514743",
+"front": "Why do Small Covalent Molecules have Low Melting and Boiling Points?",
+"back": "Weak intermolecular forces between the molecules which require little energy to overcome."
+},
+{
+"id": "anki-chemistry-1638703645139",
+"front": "Why don't you need alot of energy to break forces of Small Covalent molecules?",
+"back": "They have weak intermolecular forces between the molecules"
+},
+{
+"id": "anki-chemistry-1638703723970",
+"front": "Why don't Simple Covalent molecules conduct electricity?",
+"back": "Do not have any free electrons (or ions) or an overall charge"
+},
+{
+"id": "anki-chemistry-1638703974154",
+"front": "What is a Giant Covalent structure?",
+"back": "Huge numbers of atoms held together by a network of strong covalent bonds."
+},
+{
+"id": "anki-chemistry-1638704005340",
+"front": "What state are Giant Covelent molecules?",
+"back": "Solid, at room temp"
+},
+{
+"id": "anki-chemistry-1638704058559",
+"front": "Why are Giant Covelent structures so strong?",
+"back": "They have many strong Covelent bonds between atoms."
+},
+{
+"id": "anki-chemistry-1638704115124",
+"front": "Why do Giant Covalent structures have high melting and boiling points?",
+"back": "Lots of energy is required to break the strong covalent bonds between the atoms"
+},
+{
+"id": "anki-chemistry-1638704231380",
+"front": "What is the structure of Diamond?\nWhat does this make diamond?",
+"back": "- Giant covalent structure\n- Each carbon atoms is fully bonded to 4 other carbon atoms\n\nVery hard"
+},
+{
+"id": "anki-chemistry-1638704311650",
+"front": "Why can't Diamond or Silicon Dioxide conduct electricity?",
+"back": "It has no free electrons or ions to carry electrical charge."
+},
+{
+"id": "anki-chemistry-1638704389705",
+"front": "What is Silicon Dioxide?",
+"back": "Giant covalent compound, which is what sand is made of."
+},
+{
+"id": "anki-chemistry-1638704662512",
+"front": "What is the structure of Graphite?",
+"back": "- Each carbon atom only forms 3 covalent bonds, this creates sheets of carbon atoms arranged in hexagons.\n- No covalent bonds between the layers - held together by weak intermolecular forces.\n- Each carbon atom has one delocalised (free) electron"
+},
+{
+"id": "anki-chemistry-1638704764949",
+"front": "Why does Graphite, Diamond and Silicon Dioxide have a high melting and Boiling Point?",
+"back": "Due to it having many strong covalent bonds, it takes a great deal of energy to break these"
+},
+{
+"id": "anki-chemistry-1638704854404",
+"front": "Why can the layers of carbon slide?",
+"back": "Due to the hexagonal rings being in layers, and there are no covelent bonds between layers.\n\nthis allows delocalised electrons to flow"
+},
+{
+"id": "anki-chemistry-1638705012487",
+"front": "Why is Graphite such a great conductor of electicity & heat?",
+"back": "Due to there only being 3 bonds the 4th delocalised electron is free to move, being able to conduct electricity and thermal energy."
+},
+{
+"id": "anki-chemistry-1638705256759",
+"front": "What is the structure of Graphene?",
+"back": "- A single layer of Graphite, only 1 atom thick.\n\n- 2 dimensional substance\n\n- Network of covalent bonds\n\n- Contains delocalised electrons"
+},
+{
+"id": "anki-chemistry-1638705376541",
+"front": "What are Fullerenes?",
+"back": "Lab made Carbon molecules with hollow shapes."
+},
+{
+"id": "anki-chemistry-1638705459009",
+"front": "What is the structure of Fullerenes?",
+"back": "Spheres made up of Hexagonal rings of carbon atoms(5) or Pentagonal rings(6) or heptagonal rings(7)"
+},
+{
+"id": "anki-chemistry-1638705551961",
+"front": "What are the 3 uses of Buckminster fullerene (C60)?",
+"back": "To deliver pharmaceuticals drugs inside the body as it can 'cage' other molecules\n\nLubricants in machines which can reduce friction between moving parts\n\nCatalysts - as they have a large surface area"
+},
+{
+"id": "anki-chemistry-1638705603394",
+"front": "What is a Carbon nanotube?",
+"back": "Long tubes of graphene wrapped in a tube"
+},
+{
+"id": "anki-chemistry-1638705750067",
+"front": "What are the 3 uses of Carobon nanotube?",
+"back": "High tensile strength (streached without breaking)\n\nConduct heat & electricity\n\nReinforce materials"
+},
+{
+"id": "anki-chemistry-1638705946358",
+"front": "Why are Polymers solid at room temperature?",
+"back": "They have very strong intermolecular forces between molecules, requiring a lot of energy to overcome"
+},
+{
+"id": "anki-chemistry-1638705998786",
+"front": "What is a Polymer?\nWhat kind of bond do they have?",
+"back": "Long chains of repeating monomers\n\nStrong covalent bonds"
+},
+{
+"id": "anki-chemistry-1638706037383",
+"front": "What is this?",
+"back": "Repeating unit, The short way of drawing the polymer molecule"
+},
+{
+"id": "anki-chemistry-1646664410895",
+"front": "Why can fullerines be used as lubricants?",
+"back": "weak forces between cages can easily slip over each other."
+},
+{
+"id": "anki-chemistry-1714423480216",
+"front": "Why are covalent bonds, strong bonds?",
+"back": "Positively charged nuclei (plural) of the bonded atoms are attracted to the shared pair of electrons by electrostatic forces"
+},
+{
+"id": "anki-chemistry-1714424959390",
+"front": "What is a triple covalent bond?",
+"back": "Where 3 pairs of electrons are shared\n\nDrawn as\n\nN ≡ N"
+},
+{
+"id": "anki-chemistry-1714425794607",
+"front": "When a substance melts or boils, what happens to the intermolecular forces and the covalent bonds?",
+"back": "Weak intermolecular forces that are holding the molecules together break, but the covalent bonds do not break."
+},
+{
+"id": "anki-chemistry-1714425984576",
+"front": "What happens when we increase the size of a covalent molecule? (relating to melting and boiling points)",
+"back": "The strength of the intermolecular forces increases, so more energy is needed to break them, therefore melting and boiling points increase."
+},
+{
+"id": "anki-chemistry-1714427202358",
+"front": "What is the point in drawing out just the repeating unit?",
+"back": "So there is no need to draw out the long chain polymer."
+},
+{
+"id": "anki-chemistry-1714427510157",
+"front": "What is the molecular formula of poly(ethene)?\n\nWrite down the molecular formula of the repeating unit in brackets and put an 'n' outside.",
+"back": "(C2H4)n"
+},
+{
+"id": "anki-chemistry-1714427661840",
+"front": "What is the difference between polymer molecules and simple covalent molecules?",
+"back": "Polymer molecules have larger intermolecular forces between them, so more energy is needed to break them."
+},
+{
+"id": "anki-chemistry-1714427857377",
+"front": "Why do polymers generally have lower boiling points than ionic or giant molecular compounds?",
+"back": "Their intermolecular forces are still weaker than ionic or covalent bonds"
+},
+{
+"id": "anki-chemistry-1714428182627",
+"front": "What are giant covalent structures sometimes referred to as?",
+"back": "Macromolecules"
+},
+{
+"id": "anki-chemistry-1714429308732",
+"front": "What is the structure of Silicon Dioxide (Silica)?\nWhat does it make it?",
+"back": "- Giant Covalent Structure of silicon and oxygen atoms\n- Cotains a huge number of covalent bonds\n\nA hard substance"
+},
+{
+"id": "anki-chemistry-1714431524144",
+"front": "Why is graphite soft and slippery?\nWhat kind of material does it make ideal as?",
+"back": "- No covalent bonds between layers of carbon atoms only weak intermolecular forces\n\n- Therefore the layers can slide over each other\n\nAn ideal lubricating material which reduces friction"
+},
+{
+"id": "anki-chemistry-1714432181489",
+"front": "Why can Graphene conduct electricity?",
+"back": "Contains delocalised electrons, which are free to move and carry electric charge throughout the structure."
+},
+{
+"id": "anki-chemistry-1714432316423",
+"front": "Why is Graphene added to composite materials?",
+"back": "- Graphene is strong (covalent bonds) and light\n\n- Improves their strength without adding much weight"
+},
+{
+"id": "anki-chemistry-1714432465355",
+"front": "What are Allotropes?\nWhat are the Allotropes of Carbon?",
+"back": "Different structural forms of the same element in the same physical state.\n\nDiamond, Graphite, Graphene and Fullerene"
+},
+{
+"id": "anki-chemistry-1714441441518",
+"front": "What is the problem with Stick diagrams?",
+"back": "- Covalent bond is shown as a stick which means we cannot tell which electron in the bond came from which atom.\n\n- 2 dimensional stick diagrams do not give us accurate information on the shape of the molecule\n\n- No info on outer electrons that are not in bonds"
+},
+{
+"id": "anki-chemistry-1714441693063",
+"front": "What is a benefit of Stick diagrams?",
+"back": "- Great way for showing how atoms are connected in large molecules\n\n- 3 dimensional stick diagrams show us the 3D structure of the molecule"
+}
+]
+},
+{
+"topic": "bonding-structure-and-the-properties-of-matter",
+"topicTitle": null,
+"group": "Structure and bonding",
+"subtopic": "Metallic Bonding",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638706443230",
+"front": "Why can metals conduct heat and electricity?",
+"back": "Due to the delocalised electrons being free to move so they can carry electric charge and thermal (heat) energy throught the whole structure."
+},
+{
+"id": "anki-chemistry-1638706591230",
+"front": "Why do metals have high melting and boiling points?",
+"back": "They have strong metallic bonds between the 'sea' of delocalised negative electrons and positive metal ions.\n\nThese bonds require a lot of energy to overcome."
+},
+{
+"id": "anki-chemistry-1638706745347",
+"front": "Why can metals be bent and shaped (malleable)?",
+"back": "Due to the layers of atoms in a metal can slide over each other."
+},
+{
+"id": "anki-chemistry-1638706812512",
+"front": "What is an alloy?",
+"back": "A mixture of metals, which reinforces a metal by making it harder for layers to slide over each other."
+},
+{
+"id": "anki-chemistry-1638706900436",
+"front": "Why do we make alloys?",
+"back": "They are stronger than pure metals because the different sizes of atoms of other elements distorts the layers.\n\nMaking it more difficult for layers to slide over each other"
+},
+{
+"id": "anki-chemistry-1714443923550",
+"front": "What sort of structure do metals have?",
+"back": "A giant structure of atoms arranged in regular layers."
+},
+{
+"id": "anki-chemistry-1714444203288",
+"front": "What is a delocalised electron?",
+"back": "- Electrons that not attached to any individual atom.\n\n- These electrons are free to move through the whole structure\n\n- This means they can carry electrical charge"
+},
+{
+"id": "anki-chemistry-1714445669392",
+"front": "What is Metallic Bonding?",
+"back": "- The {{c1::outer electrons}} of the metal atoms {{c1::separate}} from the atoms and create a 'sea' of {{c1::delocalised}} (free) {{c1::electrons}}, these are {{c1::free to move}} throughout the structure.\n\n- This creates a lattice of {{c1::positive}} metal ions surrounded by a 'sea' of {{c1::delocalised}} (negative) {{c1::electrons}}\n\n- Between them a strong {{c1::electrostatic attraction}} is created which is the {{c1::metallic bond}}.\n\n- It acts like the {{c1::'glue'}} which holds the {{c1::positively charged}} metal ions {{c1::together}}"
+},
+{
+"id": "anki-chemistry-1714447058283",
+"front": "What is a downside of pure metals?\nWhy are they like this?",
+"back": "Too soft, so are not useful\n\nTheir structure of atoms the same size arranged in layers allows for them to slide over each other."
+}
+]
+},
+{
+"topic": "bonding-structure-and-the-properties-of-matter",
+"topicTitle": null,
+"group": "Structure and bonding",
+"subtopic": "Nanoparticles",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638707115274",
+"front": "What is a Nanometer?",
+"back": "1 Billionth of a meter\n1 x 10-9m"
+},
+{
+"id": "anki-chemistry-1638707236835",
+"front": "What are Course Particles?",
+"back": "Contain many thousands of atoms\n\nHave a diameter of between 2.5 x10-6 m (2500 nm) and 1 x 10-5 m (10,000 nm)\n\nPM10 or Dust"
+},
+{
+"id": "anki-chemistry-1638707367238",
+"front": "What are fine particles?",
+"back": "PM2.5\n\nContain several thousand atoms\n\nHave a diameter between 1 x 10-7 m (100 nm) and 2.5 x 10-6 m (2500 nm)\n\n(Bigger than Course Paritcles)"
+},
+{
+"id": "anki-chemistry-1638707457931",
+"front": "What are Nanoparticles?",
+"back": "Contain a few 100 atoms\n\nDiameter of between 1 nm (1 x 10-9 m) - 100 nm (1 x 10-7 m)"
+},
+{
+"id": "anki-chemistry-1638707521355",
+"front": "What happens when the size of a particle decreases by 10x?",
+"back": "The Surface Area : Volume increases by 10x"
+},
+{
+"id": "anki-chemistry-1638707628528",
+"front": "Do Nanoparticles have a large SA:V?",
+"back": "Yes"
+},
+{
+"id": "anki-chemistry-1638707707186",
+"front": "What are some of the uses of Nanoparticles? (6)",
+"back": "Computer chips (conduct electricity)\n\nCatalysts\n\nDeodorants (antibacterial properties)\n\nSuncreams\n\nCosmetics\n\nMedicines"
+},
+{
+"id": "anki-chemistry-1638707776785",
+"front": "What are the risks of nanoparticles?",
+"back": "- They may enter our cells and cause damage.\n\n- We don't know yet the potential long term effects of them on our bodies"
+},
+{
+"id": "anki-chemistry-1714433780074",
+"front": "What are nanotubes?",
+"back": "Fullerenes shaped into long cylinders with a relatively small diameter."
+},
+{
+"id": "anki-chemistry-1714433849839",
+"front": "What is the ratio of length to diameter like on nanotubes?",
+"back": "High length to diameter ratio"
+},
+{
+"id": "anki-chemistry-1714434020010",
+"front": "How strong are nanotubes?",
+"back": "Have a high tensile strength (great deal of stretching force can be applied before it breaks)"
+},
+{
+"id": "anki-chemistry-1714434151542",
+"front": "What makes carbon nanotubes good conductors of electricity?",
+"back": "They have delocalised electrons"
+},
+{
+"id": "anki-chemistry-1714434193542",
+"front": "What else are carbon nanotubes good conductors of?",
+"back": "Thermal energy (heat)"
+},
+{
+"id": "anki-chemistry-1714434467532",
+"front": "What is technology that uses small particles such as nantubes called?",
+"back": "Nanotechnology"
+},
+{
+"id": "anki-chemistry-1714434602354",
+"front": "What are the uses of Carbon Nanotubes?",
+"back": "- In electronics\n\n- Strengthen materials without adding much weight, such as in tennis racket frames."
+},
+{
+"id": "anki-chemistry-1714439726137",
+"front": "Formula for SA:V",
+"back": "\\[\\mathsf{Surface\\;Area\\;to\\;Volume\\;Ratio\\;=\\frac{Surface\\;Area}{Volume}}\\]"
+},
+{
+"id": "anki-chemistry-1714440273196",
+"front": "What quantity size of nanoparticles do we need compared to materials with 'normal' particle size?",
+"back": "Much smaller Quantity\n\nFor example:\n\nYou will often need less of a material that's made up of nanoparticles to work as an effective catalyst compared to a material made up of 'normal' sized particles."
+}
+]
+},
+{
+"topic": "the-rate-and-extent-of-chemical-change",
+"topicTitle": null,
+"group": "Rates and equilibrium",
+"subtopic": "Rates of reaction",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1640182905820",
+"front": "What is happening here?",
+"back": "The reaction is very fast.\nWe are making a lot of product in a short amount of time"
+},
+{
+"id": "anki-chemistry-1640183002713",
+"front": "Why (by the green arrow) is the rate of reaction so fast?",
+"back": "We have a large number of reactant molecules so a lot are reacting and forming the product"
+},
+{
+"id": "anki-chemistry-1640183066739",
+"front": "What is happening to the rate of reaction (by the green arrow)?",
+"back": "It is slowing down the rate of reaction is decreasing"
+},
+{
+"id": "anki-chemistry-1640183126397",
+"front": "Why is the rate of reaction decrease (by the green arrow)?",
+"back": "Because a lot of the reactant molecules already reacted and turn into product."
+},
+{
+"id": "anki-chemistry-1640183165518",
+"front": "Why has the reaction stopped?",
+"back": "There are no more reactants left."
+},
+{
+"id": "anki-chemistry-1640183563174",
+"front": "On a graph how do scientists measure the rate of reaction at any specific point?",
+"back": "Using tangents"
+},
+{
+"id": "anki-chemistry-1640183606623",
+"front": "What does the slope of a tangent indicate?",
+"back": "Speed of a reaction"
+},
+{
+"id": "anki-chemistry-1640183823939",
+"front": "What is collision theory?",
+"back": "Chemical reactions can only take\nplace when the reacting particles\ncollide with each other. The collisions\nmust have sufficient energy"
+},
+{
+"id": "anki-chemistry-1640183870592",
+"front": "What is the rate of reaction determined by?",
+"back": "The frequency of successful collisions"
+},
+{
+"id": "anki-chemistry-1640183962058",
+"front": "Why are reactions initially fast? (Collision theory)",
+"back": "Since there are a lot of reacting molecules to collide"
+},
+{
+"id": "anki-chemistry-1640184010754",
+"front": "Why do reactions slow down over time?",
+"back": "There are less molecules to collide."
+},
+{
+"id": "anki-chemistry-1640184047792",
+"front": "Why do the reactions stop?",
+"back": "There are no more molecules left to collide."
+},
+{
+"id": "anki-chemistry-1640208302922",
+"front": "What does this tell us?",
+"back": "The reaction Goes only in One Direction"
+},
+{
+"id": "anki-chemistry-1640208458066",
+"front": "What does this mean?",
+"back": "The reaction is reversible (change directions)"
+},
+{
+"id": "anki-chemistry-1640208493400",
+"front": "How can we change the direction of reversible reactions?",
+"back": "Change the conditions"
+},
+{
+"id": "anki-chemistry-1640208543641",
+"front": "In this reaction how can we change the direction?",
+"back": "heating or cooling"
+},
+{
+"id": "anki-chemistry-1640208822792",
+"front": "What will the reverse of an endothermic reaction be?",
+"back": "Exothermic"
+},
+{
+"id": "anki-chemistry-1640208843485",
+"front": "What will the reverse of an exothermic reaction be?",
+"back": "Endothermic"
+},
+{
+"id": "anki-chemistry-1640208909596",
+"front": "What is the name for when the reverse and the forward reaction happen at the same rate?",
+"back": "Equilibrium"
+},
+{
+"id": "anki-chemistry-1640209194321",
+"front": "What is Le Chateliers principle stale?",
+"back": "If a system is at Equilibrium and a change made to the conditions then the system responds to counteract the change"
+},
+{
+"id": "anki-chemistry-1640209248759",
+"front": "If a system is at Equilibrium and a change is made to the conditions, what does a system do to respond?",
+"back": "Counteracts the change"
+},
+{
+"id": "anki-chemistry-1717283589869",
+"front": "What is equilibrium?",
+"back": "When the forward and reverse reactions take place at the exactly the same rate, in a closed system"
+},
+{
+"id": "anki-chemistry-1640184183046",
+"front": "What happens if the concentration of particles is doubled?",
+"back": "The rate of reaction is doubled"
+},
+{
+"id": "anki-chemistry-1640184238759",
+"front": "What is the relationship between the rate of reaction and the concentration of particles?",
+"back": "Directly proportional"
+},
+{
+"id": "anki-chemistry-1717256613117",
+"front": "What is the relationship between the rate of reaction and the pressure?",
+"back": "Directly proportional"
+},
+{
+"id": "anki-chemistry-1717256845840",
+"front": "Why does increasing the pressure of a gas increase the rate of reaction?",
+"back": "As when the pressure is increased the same number of particles occupy a smaller space\n\nThis makes collisions between the reactant particles, more frequent"
+},
+{
+"id": "anki-chemistry-1717257025300",
+"front": "Why does increasing the concentration, increase the rate of reaction?",
+"back": "If a solution is more concentrated then there are more particles knocking about in the same volume of solution\n\nMore particles, more frequent collisions"
+},
+{
+"id": "anki-chemistry-1640184617465",
+"front": "What is a hypothesis?",
+"back": "A proposal that could explain a fact or observation"
+},
+{
+"id": "anki-chemistry-1640184710754",
+"front": "Rate of reaction Liquid\n\nWhat happens when these two chemicals react?",
+"back": "Sulfur is created making the solution cloudy"
+},
+{
+"id": "anki-chemistry-1640185184514",
+"front": "Rate of reaction Liquid\n\nWhat is the problem with repeating the experiment with other people?",
+"back": "People may have varying eyesight which may affect if they see the cross"
+},
+{
+"id": "anki-chemistry-1717258758630",
+"front": "What does turbidity mean?",
+"back": "The cloudiness"
+},
+{
+"id": "anki-chemistry-1717259333043",
+"front": "Process for Rate of reaction of liquid practical?",
+"back": "Use a measuring cylinder to put 10cm3 of {{c1::sodium thiosulfate}} solution into a conical flask\n\nPlace a printed {{c1::black cross}} under the flask\n\nThen add 10cm3 of {{c1::hydrochloric acid}} into the flask\n\n{{c1::Swirl}} the solution and start a {{c1::stopwatch}}\n\n{{c1::Observe}} the solution in the flask\n\nWhen the solution turns {{c1::cloudy}} and you can no longer see the cross, {{c1::stop}} the clock.\n\nRepeat the experiment with different {{c1::concentrations}} of either reactant's solutions.\n\nRepeat the whole experiment and calculate {{c1::mean}} values for each concentration"
+},
+{
+"id": "anki-chemistry-1640185335363",
+"front": "Why do we react magnesium and hydrochloric acid to measure what?",
+"back": "It produces hydrogen gas where we can measure the rate of reaction"
+},
+{
+"id": "anki-chemistry-1640186244345",
+"front": "What do these two reactions show us?",
+"back": "The greater the concentration of the chemical reaction, the faster the reaction that takes place"
+},
+{
+"id": "anki-chemistry-1640186283723",
+"front": "What does reproducible measurement mean?",
+"back": "The measurement can be repeated by another person or using a different technique or equipment and still get the same result"
+},
+{
+"id": "anki-chemistry-1717261156146",
+"front": "Process for Rate of reaction of Gas practical using a gas syringe?",
+"back": "Set up a conical flask connected to a {{c1::gas syringe}}, with a {{c1::bung}} in the conical flask\n\nAdd a set volume of dilute {{c1::hyrochloric acid}} to the conical flask\n\nThen add a {{c1::magnesium ribbon}} to the acid and quickly re-attach the bung and gas syringe\n\nThen start a {{c1::stopwatch}} and take readings of the volume of gas in the gas syringe at {{c1::regular}} intervals\n\nRepeat the experiment with different {{c1::concentrations}} of hydrochloric acid\n\nThen repeat the whole expriment again to get {{c1::mean}} values for all the data\n\nPut the results in a {{c1::table}}\n\nThen plot the resuts onto a graph of {{c1::time}} on the x-axis and {{c1::volume of gas produced}} on the y-axis"
+},
+{
+"id": "anki-chemistry-1717261801527",
+"front": "Process for Rate of reaction of Gas practical?",
+"back": "Use a measuring cylinder to place 50cm3 of {{c1::hydrochloric acid}} into a conical flask\n\nAttach the conical flask to a {{c1::bung}} and {{c1::delivery tube}}\n\nNow place the {{c1::delivery tube}} into a container filled with water\n\nThen place an {{c1::upturned}} measuring cylinder also filled with {{c1::water}} over the delivery tube\n\nAdd a 3cm strip of {{c1::magnesium}} to the hydrochloric acid and start the {{c1::stopwatch}}\n\nThe {{c1::hydrogen}} gas produced from the reaction becomes trapped in the measuring cylinder\n\nEvery 10 seconds measure the volume of {{c1::hydrogen}} gas in the measuring cylinder\n\nContinue this until no more {{c1::hydrogen}} is given off\n\nRepeat the experiment with different {{c1::concentrations}} of hydrochloric acid"
+},
+{
+"id": "anki-chemistry-1640206297225",
+"front": "What part of this solid can the reactants only react with?",
+"back": "Only the particles on the surface"
+},
+{
+"id": "anki-chemistry-1640206412364",
+"front": "Which will react faster?",
+"back": "Two blocks,\nThey have a greater surface area to volume ratio so more particles on the surface."
+},
+{
+"id": "anki-chemistry-1640206858770",
+"front": "What happens to the rate of reaction when surface area is increaced?",
+"back": "This means that there are more particles on the surface so there are more collisions per second"
+},
+{
+"id": "anki-chemistry-1640206947094",
+"front": "What will a smaller size block of solid reactant have on the rate of reaction?",
+"back": "A greater surface area to volume ratio meaning there are more particles on the surface so there are more collisions per second"
+},
+{
+"id": "anki-chemistry-1640207101607",
+"front": "What is activation energy?.",
+"back": "The minimum amount of energy that particles must in order to react"
+},
+{
+"id": "anki-chemistry-1640207328365",
+"front": "What does increasing temperature do to a chemical reaction?",
+"back": "Increases the energy of particles"
+},
+{
+"id": "anki-chemistry-1640207384935",
+"front": "What happens when particles have more energy?",
+"back": "They move faster = More Collisions"
+},
+{
+"id": "anki-chemistry-1640207424143",
+"front": "What is the relationship between rate of reaction and temperature?",
+"back": "Directly proportional"
+},
+{
+"id": "anki-chemistry-1640207517692",
+"front": "What is a catalyst?",
+"back": "They Increase the rate of chemical reactions but not used up during the reaction"
+},
+{
+"id": "anki-chemistry-1640207561148",
+"front": "Why do catalysts save money?",
+"back": "Increase the efficiency of chemical reactions.\n\nAs they allow us to carry out reactions quickly without needing to increase the temperature"
+},
+{
+"id": "anki-chemistry-1640207637658",
+"front": "What do catalysts do to the pathway of the reaction?",
+"back": "Increase the rate,\nProviding a different pathway for the particles to collide\nthat has a lower activation energy"
+},
+{
+"id": "anki-chemistry-1640207758169",
+"front": "Why don't we include catalysts in chemical equations for a reaction?",
+"back": "They are not used up in the reaction."
+},
+{
+"id": "anki-chemistry-1640209402880",
+"front": "What happens if you increase the concentration of a system at equilibrium?",
+"back": "The system will no longer be at equilibrium (counteracts the change)"
+},
+{
+"id": "anki-chemistry-1640209488939",
+"front": "What does a system do to counteract to change?",
+"back": "Return to equilibrium by changing the reactants concentration"
+},
+{
+"id": "anki-chemistry-1640209572077",
+"front": "What will happen here to return to equilibrium?",
+"back": "Concentration of all substances made will change, to reach equillibrium"
+},
+{
+"id": "anki-chemistry-1717284590027",
+"front": "What happens if we increase the concentration of products?",
+"back": "More reactants would be formed until equilibrium is reached"
+},
+{
+"id": "anki-chemistry-1717284642526",
+"front": "What happens if we decrease the concentration of products?",
+"back": "More reactants would react to form product until equilibrium is reached"
+},
+{
+"id": "anki-chemistry-1640210066890",
+"front": "What kind of reaction does pressure affect?",
+"back": "Reactions of gases"
+},
+{
+"id": "anki-chemistry-1640210126214",
+"front": "What does the pressure of a gas depend on?",
+"back": "Depends on the number of molecules"
+},
+{
+"id": "anki-chemistry-1640210220456",
+"front": "What happens if you increase the pressure of this reaction?",
+"back": "The reaction will shift to the side with fewer molecules"
+},
+{
+"id": "anki-chemistry-1640210271706",
+"front": "What happens if you decrease the pressure?",
+"back": "The reaction will shift to the side with more molecules"
+},
+{
+"id": "anki-chemistry-1717286385101",
+"front": "What happens to equilibrium if you increase the pressure?",
+"back": "The equilibrium tries to reduce it by shifting in the direction where there are fewer molecules of gas"
+},
+{
+"id": "anki-chemistry-1717286444731",
+"front": "What happens to equilibrium if you decrease the pressure?",
+"back": "The equilibrium tries to increase it by shifting in the direction where there are more molecules of gas"
+},
+{
+"id": "anki-chemistry-1717285955345",
+"front": "What happens to equilibrium if you decrease the temperature?",
+"back": "The equilibrium will shift to the exothermic direction to produce more heat.\n\nThis means you will get more products for the exothermic reaction and fewer products for the endothermic reaction."
+},
+{
+"id": "anki-chemistry-1717286061026",
+"front": "What happens to equilibrium if you increase the temperature?",
+"back": "The equilibrium will shift to the endothermic direction to decrease it.\n\nThis means you will get more products for the endothermic reaction and fewer products for the exothermic reaction."
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "The periodic table",
+"subtopic": "Group 7 Halogens",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638515860665",
+"front": "How many Electrons do group 7 elements have in there outer energy level?",
+"back": "7"
+},
+{
+"id": "anki-chemistry-1638515896825",
+"front": "Why do atoms react?",
+"back": "To Have a complete outer engergy level"
+},
+{
+"id": "anki-chemistry-1638516370332",
+"front": "What happens to the melting and boiling points as you go down group 7?",
+"back": "They both increase"
+},
+{
+"id": "anki-chemistry-1638516412430",
+"front": "What happens to the relative atomic masses of the elements as you move down Group 7?",
+"back": "They get bigger"
+},
+{
+"id": "anki-chemistry-1638621394696",
+"front": "What happens to the reactivity of the Group 7 elements as you move down the group?\nWhy is this the case?",
+"back": "They become less reactive\n\nHarder to gain an extra electron, because the outer shell is further away from the nucleus"
+},
+{
+"id": "anki-chemistry-1638621482280",
+"front": "Why do the reactivities of the Halogens change as you go down the group?",
+"back": "The shielding of the energy levels increase down the group."
+},
+{
+"id": "anki-chemistry-1714352080403",
+"front": "What are the properties of fluorine?",
+"back": "Very reactive, poisonous yellow gas"
+},
+{
+"id": "anki-chemistry-1714352135905",
+"front": "What are the properties of Chlorine?",
+"back": "Fairly reactive, poisonous dense, green gas"
+},
+{
+"id": "anki-chemistry-1714352194073",
+"front": "What are the properties of Bromine?",
+"back": "Dense, poisonous, red-brown volatile liquid"
+},
+{
+"id": "anki-chemistry-1714352260641",
+"front": "What are the properites of Iodine?",
+"back": "Dark grey crystalline solid or a purple vapour"
+},
+{
+"id": "anki-chemistry-1714352404419",
+"front": "What kind of molecules are the halogens?",
+"back": "Diatomic molecules - molecules containing pairs of atoms joined by a covalent bond.\n\ne.g F2 , Cl2 , Br2 I2"
+},
+{
+"id": "anki-chemistry-1714352556666",
+"front": "What sort of structure do compounds that form when halogens react with non-metals have?",
+"back": "Simple molecular structures"
+},
+{
+"id": "anki-chemistry-1714352841880",
+"front": "When Group 7 elements bond with metals what ions do they form?",
+"back": "1- ions called halides\n\ne.g Na+Cl-"
+},
+{
+"id": "anki-chemistry-1714353011370",
+"front": "What will more reactive halogens do to less reactive ones?",
+"back": "Displace them"
+},
+{
+"id": "anki-chemistry-1714353246588",
+"front": "What two reactants can a displacement reaction occur between?",
+"back": "A more reactive halogen and a less reactive halogen from an aqueous solution of its salt."
+},
+{
+"id": "anki-chemistry-1714353621324",
+"front": "What elements do Group 7 elements form covalent compunds with?",
+"back": "When they react with other non-metal elements"
+},
+{
+"id": "anki-chemistry-1714353757607",
+"front": "When halogens react with metals what sort of compounds are formed?",
+"back": "Ionic compounds"
+},
+{
+"id": "anki-chemistry-1714354059647",
+"front": "When the Group 7 elements become ions, what do their names change to?",
+"back": "The name of the halogen now ends with \"ide\"."
+}
+]
+},
+{
+"topic": "chemical-changes",
+"topicTitle": null,
+"group": "Chemical changes",
+"subtopic": "Practical 2: Titration",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1715021371771",
+"front": "What does a titration allow you to find out?",
+"back": "The exact volume of acid needed to neutralise a measured volume of alkali.\n\nThis data can then be used to work out the concentration of the acid or alkali."
+},
+{
+"id": "anki-chemistry-1715021889743",
+"front": "Why do we need to make sure our eye is level with the surface of the liquid, when reading the burrete?\nWhere should we read the burette from?",
+"back": "The surface of the liquid naturally curves this is called the meniscus.\n\nRead the burette at the bottom of the meniscus."
+},
+{
+"id": "anki-chemistry-1715022625775",
+"front": "Titration Practical\n\nStep 1:\n\nWhat should be added to a conical flask and what equipment should you use to do this?",
+"back": "Use a glass volumetric pipette and pipette filler to transfer 25cm3 of sodium hydroxide (alkali) into the conical flask.\n\nThen add 2-3 drops of indicator to the alkali in the flask."
+},
+{
+"id": "anki-chemistry-1715025739463",
+"front": "Titration Practical\n\nStep 2:\n\nWhat should be placed under the conical flask?\nWhy should this be done?",
+"back": "Place a white tile under the conical flask, so we can see a colour change more clearly."
+},
+{
+"id": "anki-chemistry-1715026000025",
+"front": "Titration Practical\n\nStep 3:\n\nWhat should then be poured into a burette?\nHow should this be done?\n\nWhat measurement should then be carried out?",
+"back": "Pour the hydrochloric acid into the burette using a funnel, until the meniscus is exactly on zero.\n\nRecord the initial volume of the acid in the burette."
+},
+{
+"id": "anki-chemistry-1715026708915",
+"front": "Titration Practical\n\nStep 4:\n\nHow should the acid in the burette be added to the alkali in the conical flask?",
+"back": "Use the burette tap to add the acid drop by drop into the alkali until the solution is neutral (a colour change as occured), then turn the tap off.\n\nWhile this is happening the conical flask containing the solution should be swirled to make sure the acid and alkali mix."
+},
+{
+"id": "anki-chemistry-1715027098798",
+"front": "Titration Practical\n\nStep 5:\n\nAfter the indicator has changed colour and the tap has been turned off, what meaurement should be taken?",
+"back": "Record the final volume of acid in the burette, this would be the volume of acid added from the burette which is called the titre."
+},
+{
+"id": "anki-chemistry-1715027540036",
+"front": "Titration Practical\n\nStep 6:\n\nHow should the practical be repeated?\nHow should the mean be calculated?",
+"back": "Repeated several times until you have 2 accurate titration results (within 0.1cm3).\n\nCalculate the mean of the volume added, using 2 concordant results."
+},
+{
+"id": "anki-chemistry-1715027697576",
+"front": "What colour does the indicator Phenolphthalein turn in acids and alkalis?",
+"back": "Colourless in acids\n\nPink in alkalis"
+},
+{
+"id": "anki-chemistry-1715027772310",
+"front": "What colour does the indicator Methyl Orange turn in acids and alkalis?",
+"back": "Red in acids\n\nYellow in alkalis"
+},
+{
+"id": "anki-chemistry-1715027835476",
+"front": "What colour does the indicator Litmus turn in acids and alkalis?",
+"back": "Red in acids\n\nBlue in alkalis"
+},
+{
+"id": "anki-chemistry-1715028041416",
+"front": "Why is a single indicator used in titration instead of Universal indicator?",
+"back": "A single indicator allows you to see a sudden colour change, at the end point.\n\nWhile Universal indicator has a more gradual change in colour."
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "The periodic table",
+"subtopic": "Group 1 Alkali metals",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638478530978",
+"front": "Are Group 1 Metals Soft or Hard?",
+"back": "Soft"
+},
+{
+"id": "anki-chemistry-1638478606502",
+"front": "What happens to the reactivity of group 1 metals down the group?",
+"back": "Become more reactive"
+},
+{
+"id": "anki-chemistry-1638479082439",
+"front": "Why are Group 1 metals more reactive further down the group?",
+"back": "Since the outer electron is further away from the nucleus.\n\nThe outer electron is less attracted to its nucleus, making it easier to lose"
+},
+{
+"id": "anki-chemistry-1638479224213",
+"front": "Predict what will happen when Group 1 metals react with water?",
+"back": "- React vigorously\n\n- FIZZING\n\n- Hydrogen Gas being produced\n\n- Forms metal hydroxides - salts that dissolve in water to produce alkaline solutions"
+},
+{
+"id": "anki-chemistry-1714330435979",
+"front": "What are the 2 other trends for Group 1 metals, going down the group?",
+"back": "- Lower melting and boiling points\n\n- Higher relative atomic mass"
+},
+{
+"id": "anki-chemistry-1714330827451",
+"front": "What are the properties of ionic compounds that form from Group 1 metals?",
+"back": "Usually white solids\n\nCan dissolve in water to form a colourless solution"
+},
+{
+"id": "anki-chemistry-1714331691970",
+"front": "How does 'Shielding' make Group 1 metals more reactive as you go down the group?",
+"back": "Outer electron is repelled by electrons in the internal energy levels.\n\nAs you go down the group the elements have more electrons in internal energy levels.\n\nThis decreases the attraction between the nucleus and the outer electron. Making it more easily lost."
+},
+{
+"id": "anki-chemistry-1714332273394",
+"front": "What is the trend going down group 1 relating to the energy given out when the alkali metal reacts with water?\nHow does this relate to pottasium's reaction?",
+"back": "Amount of energy given out by the reaction increases down the group\n\nReaction with potassium releases enough energy to ignite hydrogen"
+},
+{
+"id": "anki-chemistry-1714332580309",
+"front": "How do Group 1 metals react when heated in chlorine gas?\nWhat product is formed?",
+"back": "React vigorously\n\nWhite metal chloride salts"
+},
+{
+"id": "anki-chemistry-1714332827044",
+"front": "What happens to Group 1 metals when they react with oxygen?",
+"back": "Form a metal oxide\n\nTarnish - Form a dull metal oxide layer"
+},
+{
+"id": "anki-chemistry-1714332926401",
+"front": "What metal oxide does Lithium form?",
+"back": "Lithium oxide\n\nLi2O"
+},
+{
+"id": "anki-chemistry-1714333027390",
+"front": "What metal oxides does Sodium form?",
+"back": "Sodium Oxide (Na2O)\n\nand..\n\nSodium Peroxide (Na2O2)"
+},
+{
+"id": "anki-chemistry-1714333141833",
+"front": "What metal oxides does Potassium form?",
+"back": "Pottasium Oxide (K2O)\n\nPotassium Peroxide (K2O2)\n\nand...\n\nPotassium Superoxide (KO2)"
+}
+]
+},
+{
+"topic": "atomic-structure-and-the-periodic-table",
+"topicTitle": null,
+"group": "The periodic table",
+"subtopic": "Group 0 Noble Gases",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638475624655",
+"front": "Why are all group 0 elements very unreactive?",
+"back": "They have a full outer shell of 8 electrons"
+},
+{
+"id": "anki-chemistry-1638476401010",
+"front": "Why are the Noble Gases Stable atoms?",
+"back": "They have a full outer shell of electrons"
+},
+{
+"id": "anki-chemistry-1638476491108",
+"front": "What increases as you go down group 0?\nAnd why is this?",
+"back": "Boiling Points increase as relative atomic masses increases\n\nAn increase in the number of electrons in each atom leading to greater intermolecular forces between them which needs to be overcome."
+},
+{
+"id": "anki-chemistry-1714326976909",
+"front": "What group did the original periodic table produced by Mendeleev not include?\nAnd why was this the case?",
+"back": "- Group 0\n\n- They were not fully discovered yet, until after Mendeleev developed his table"
+},
+{
+"id": "anki-chemistry-1714330004671",
+"front": "What sort of gases are Noble Gases?",
+"back": "Inert and Colourless"
+}
+]
+},
+{
+"topic": "chemical-changes",
+"topicTitle": null,
+"group": "Chemical changes",
+"subtopic": "Acids, Alkalis & Salts",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1640710019030",
+"front": "What is a displacement reaction?",
+"back": "A more reactive element will displace (detatch) a less reactive element from its compound"
+},
+{
+"id": "anki-chemistry-1640721268718",
+"front": "What is an aqueous solution? (aq)",
+"back": "A solution dissolved in water"
+},
+{
+"id": "anki-chemistry-1640721294495",
+"front": "What is the formula for hydrochloric acid?",
+"back": "HCl"
+},
+{
+"id": "anki-chemistry-1640721320713",
+"front": "What is the formula for sulfuric acid?",
+"back": "H2SO4"
+},
+{
+"id": "anki-chemistry-1640721344839",
+"front": "What is the formula for nitric acid?",
+"back": "HNO3"
+},
+{
+"id": "anki-chemistry-1640721417360",
+"front": "What ions do acids produce in aqueous solutions?",
+"back": "Hydrogen ions (H+)"
+},
+{
+"id": "anki-chemistry-1640721507526",
+"front": "What are bases?",
+"back": "Chemicals which can neutralise acids (or be neutralised by them)"
+},
+{
+"id": "anki-chemistry-1640721536353",
+"front": "What are the products of the reaction between an Acid + Base/Alkali?",
+"back": "Salt and water"
+},
+{
+"id": "anki-chemistry-1640721583868",
+"front": "What tend to be bases?",
+"back": "Metal oxides or Metal hydroxides"
+},
+{
+"id": "anki-chemistry-1640721656906",
+"front": "What are bases soluble in water called?",
+"back": "Alkalis\ne.g"
+},
+{
+"id": "anki-chemistry-1640721731256",
+"front": "What type of ions do alkalis produce in aqueous Solutions?",
+"back": "Hydroxide ions (OH-)"
+},
+{
+"id": "anki-chemistry-1640721777883",
+"front": "What does the pH scale tell us about a solution?",
+"back": "How acidic or alkaline it is\n\nThe concentration of hydrogen ions (H+)"
+},
+{
+"id": "anki-chemistry-1640721834773",
+"front": "What pH number do acids have?",
+"back": "0 - 6"
+},
+{
+"id": "anki-chemistry-1640721893700",
+"front": "What pH number do Alkalis have?",
+"back": "8 - 14"
+},
+{
+"id": "anki-chemistry-1640722033423",
+"front": "What are the 2 ways of identifying the pH of a solution?",
+"back": "- pH probe\n\n- Universal indicator"
+},
+{
+"id": "anki-chemistry-1640722062813",
+"front": "How does a pH probe work?",
+"back": "Determines pH electronically on a pH meter"
+},
+{
+"id": "anki-chemistry-1640722107175",
+"front": "How does universal indicator work?",
+"back": "It is a dye that Changes colour depending on whether a solution is acid, alkali or neutral.\n\nCompare to a pH colour chart to determine pH"
+},
+{
+"id": "anki-chemistry-1640722228664",
+"front": "What happens when we react an Acid and an Alkali?",
+"back": "This is Neutralisation, producing water"
+},
+{
+"id": "anki-chemistry-1640729444143",
+"front": "What do all acids contain?",
+"back": "Hydrogen"
+},
+{
+"id": "anki-chemistry-1640729631902",
+"front": "What type of salt does hydrochloric acid create?",
+"back": "A chloride salt"
+},
+{
+"id": "anki-chemistry-1640729660595",
+"front": "What type of salt does sulfuric acid create?",
+"back": "A sulfate salt"
+},
+{
+"id": "anki-chemistry-1640729804089",
+"front": "Why does magnesium react rapidly with acids?",
+"back": "Magnesium is a lot more reactive than hydrogen, so can easily displace it from acids"
+},
+{
+"id": "anki-chemistry-1640729877488",
+"front": "What salt would this reaction produce?",
+"back": "zinc sulfate"
+},
+{
+"id": "anki-chemistry-1640729936603",
+"front": "Why does zinc react quite rapidly with acids?",
+"back": "Zinc more reactive than hydrogen, so can quite easily displace it from acids"
+},
+{
+"id": "anki-chemistry-1640730086650",
+"front": "What happens in terms of electrons when Magnesium reacts?",
+"back": "Forms a 2+ ion"
+},
+{
+"id": "anki-chemistry-1640730148532",
+"front": "What is oxidation?",
+"back": "When a metal loses electrons"
+},
+{
+"id": "anki-chemistry-1640730171065",
+"front": "What is reduction?",
+"back": "When a metal gains electrons"
+},
+{
+"id": "anki-chemistry-1640730260098",
+"front": "Why does magnesium react very rapidly?",
+"back": "It can easily form Mg2+ ions"
+},
+{
+"id": "anki-chemistry-1640730310733",
+"front": "Why can zinc react quite rapidly?",
+"back": "Quite easily form Zn2+ ions"
+},
+{
+"id": "anki-chemistry-1640730352226",
+"front": "Why does iron react slowly?",
+"back": "Forms Fe2+ ions less easily"
+},
+{
+"id": "anki-chemistry-1640730424594",
+"front": "What are these called?",
+"back": "Bases - Neutralise acids"
+},
+{
+"id": "anki-chemistry-1640730462775",
+"front": "Why is sodium hydroxide Alkali?",
+"back": "it can dissolve in water"
+},
+{
+"id": "anki-chemistry-1640730712785",
+"front": "Where does the positive ion in a Salt come from?",
+"back": "The base or alkali"
+},
+{
+"id": "anki-chemistry-1640730888147",
+"front": "What happens when an acid reacts with a metal carbonate?",
+"back": "salt, water and carbon dioxide are formed"
+},
+{
+"id": "anki-chemistry-1640770043603",
+"front": "What is Ionisation?",
+"back": "When an atom forms a positive or negative ion"
+},
+{
+"id": "anki-chemistry-1640770247455",
+"front": "In a symbol equation what tells you that the acid has fully ionised?",
+"back": "The arrow points in one forward Direction"
+},
+{
+"id": "anki-chemistry-1640770283452",
+"front": "Stong or Weak?",
+"back": "Strong"
+},
+{
+"id": "anki-chemistry-1640770309346",
+"front": "Strong or Weak?",
+"back": "Strong"
+},
+{
+"id": "anki-chemistry-1640770370858",
+"front": "Strong or Weak?",
+"back": "Stong"
+},
+{
+"id": "anki-chemistry-1640770496021",
+"front": "Why is this a weak acid?",
+"back": "Its a reversible reaction"
+},
+{
+"id": "anki-chemistry-1640770539392",
+"front": "What makes a weak acid?",
+"back": "The particles partially ionise in aqueous solutions\n\nOnly a small proportion of acid particles dissociate to release H+ ions"
+},
+{
+"id": "anki-chemistry-1640770598864",
+"front": "What are the 3 weak acids? (we need to know)",
+"back": "carbonic acid\n\nethanoic acid\n\ncitric acid"
+},
+{
+"id": "anki-chemistry-1640771222946",
+"front": "For a given concentration does a strong acid or a weak acid have a lower pH?",
+"back": "Strong acids have a lower pH than weak acids"
+},
+{
+"id": "anki-chemistry-1640772485764",
+"front": "What is a strong acid?",
+"back": "Acid that is completely ionised in aqueous solutions\n\nAll the acid particles dissociate to release H+ ions."
+},
+{
+"id": "anki-chemistry-1640772554881",
+"front": "What are 3 examples of Strong Acids?",
+"back": "Hydrochloric Acid (HCl)\n\nNitric Acid (HNO3)\n\nSulfuric Acid (H2SO4)"
+},
+{
+"id": "anki-chemistry-1640772653826",
+"front": "What happens as the pH scale decreases by one unit?",
+"back": "The concentration of hydrogen ions increases by 10x"
+},
+{
+"id": "anki-chemistry-1640772721904",
+"front": "What is a 10x difference?",
+"back": "One order of magnitude"
+},
+{
+"id": "anki-chemistry-1640772797564",
+"front": "What is an 100x difference",
+"back": "Two orders of Maginitude"
+},
+{
+"id": "anki-chemistry-1640772843600",
+"front": "What does the concentration of an acid tell us?",
+"back": "The amount of acid molecules in a given volume of solution."
+},
+{
+"id": "anki-chemistry-1640772899012",
+"front": "What will a dilute acid have compared to a concentrated acid in a given volume, even if the strength of the acid is the same?",
+"back": "Fewer acid molecules"
+},
+{
+"id": "anki-chemistry-1714516108880",
+"front": "Which elements don't react with water?",
+"back": "Magnesium, Zinc, Iron, Copper"
+},
+{
+"id": "anki-chemistry-1714517040890",
+"front": "How do we compare the reactivity of Magnesium, Zinc, Iron, Copper?",
+"back": "By reacting them with dilute acids"
+},
+{
+"id": "anki-chemistry-1714517656731",
+"front": "Why don't we react metals such as Potassium, Sodium, Lithium and Calcium with acids?",
+"back": "They react too vigorously and this would be dangerous"
+},
+{
+"id": "anki-chemistry-1714523202806",
+"front": "What are the products of the reaction between an Acid + Metal?",
+"back": "Acid + Metal ---> Salt + Hydrogen"
+},
+{
+"id": "anki-chemistry-1714523869259",
+"front": "Why does iron react fairly slowly with acids?",
+"back": "It is only slightly more reactive than hydrogen"
+},
+{
+"id": "anki-chemistry-1714524555902",
+"front": "What is the speed of reaction indicated by when reacting an acid with a metal?",
+"back": "The rate at which bubbles of hydrogen are given off"
+},
+{
+"id": "anki-chemistry-1714858259698",
+"front": "What is a Acid?",
+"back": "A substance that forms an aqueous solution with a pH of less than 7."
+},
+{
+"id": "anki-chemistry-1714859758864",
+"front": "What are the products of the reaction between an Acid + Metal Oxide?",
+"back": "Salt + Water"
+},
+{
+"id": "anki-chemistry-1714859823167",
+"front": "What are the products of the reaction between an Acid + Metal Hydroxide?",
+"back": "Salt + Water"
+},
+{
+"id": "anki-chemistry-1714860213990",
+"front": "What do acids do in aqueous solutions?",
+"back": "Ionise and release hydrogen ions (H+)"
+},
+{
+"id": "anki-chemistry-1714861805814",
+"front": "What happens as the pH scale increases by one unit?",
+"back": "The concentration of hydrogen ions decreases by 10x"
+},
+{
+"id": "anki-chemistry-1640731878960",
+"front": "What is the positive ion in a salt?",
+"back": "The metal ion"
+},
+{
+"id": "anki-chemistry-1640731903791",
+"front": "Why can't we react acids with copper?",
+"back": "Copper isn't reactive enough\n\nHydrogen is more reactive"
+},
+{
+"id": "anki-chemistry-1640731954895",
+"front": "Where does the negative ion in Salt come from?",
+"back": "The Acid"
+},
+{
+"id": "anki-chemistry-1640732244268",
+"front": "What is the limiting reactant in the experiment?",
+"back": "Acid that is going to be used up\ni.e.\nsulfuric acid"
+},
+{
+"id": "anki-chemistry-1640732301340",
+"front": "Making Crystals Practical\n\nStep 1:\n\nWhy do we have to make sure all of our acid has reacted?",
+"back": "If it wasn't, it would contaminate the salt"
+},
+{
+"id": "anki-chemistry-1640732363890",
+"front": "Making Crystals Practical\n\nStep 2:\n\nWhy do we gently heat up the flask of (Sulfuric) Acid?",
+"back": "To increase the rate of reaction."
+},
+{
+"id": "anki-chemistry-1640732487424",
+"front": "Making Crystals Practical\n\nStep 3:\n\nWhat do you then add into the flask?\nAnd what should you do while doing this?\nWhen should you stop adding this in?",
+"back": "Add the insoluble base (Copper Oxide) bit by bit into the flask, making sure to stir while doing this.\n\nStop adding this in when it is in excess.\n\nUntil no more reaction is happening. Excess (Copper oxide) will just sink to the bottom."
+},
+{
+"id": "anki-chemistry-1640732541537",
+"front": "Making Crystals Practical\n\nStep 4:\n\nHow do you remove the unreacted copper oxide?",
+"back": "Filter it out from the solution"
+},
+{
+"id": "anki-chemistry-1640732629961",
+"front": "Making Crystals Practical\n\nStep 5:\n\nHow do you make crystals of the salt?",
+"back": "Gently heat the salt solution in a evaporating basin over a water bath, but not to dryness.\n\nThen allow the salt solution to rest in the evaporating basin - so the water evaporates.\n\nAfter pat dry the crystals."
+},
+{
+"id": "anki-chemistry-1714955209080",
+"front": "What two things to note when asked to make crystals using a Metal Carbonate (e.g Copper Carbonate)?",
+"back": "- No heating of the acid\n\n- When it stops fizzing, the reaction is complete"
+}
+]
+},
+{
+"topic": "quantitative-chemistry",
+"topicTitle": null,
+"group": "Chemical calculations",
+"subtopic": "Chemical Mesurements",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1640875058690",
+"front": "What is the limiting reactant of a chemical reaction?",
+"back": "The reactant that is fully used up"
+},
+{
+"id": "anki-chemistry-1640875104883",
+"front": "What is the excess reactant?",
+"back": "The reactant that is not fully used"
+},
+{
+"id": "anki-chemistry-1640799151893",
+"front": "What is relative atomic mass (Ar)?",
+"back": "The average mass of the isotopes of that element, weighted to take into account the abundance of each isotope."
+},
+{
+"id": "anki-chemistry-1640799370072",
+"front": "What is relative formula mass (Mr)",
+"back": "The sum of the relative atomic masses of the atoms in the formula."
+},
+{
+"id": "anki-chemistry-1640799407480",
+"front": "What is the symbol for relative atomic mass?",
+"back": "Ar"
+},
+{
+"id": "anki-chemistry-1640799427778",
+"front": "What is the symbol for relative Formula mass?",
+"back": "Mr"
+},
+{
+"id": "anki-chemistry-1640799826310",
+"front": "Dose Relative formula mass have units?",
+"back": "No"
+},
+{
+"id": "anki-chemistry-1640799979926",
+"front": "Why is the relative formula mass for this still 16?",
+"back": "We don't work with big numbers\nWe only account for a single molecule"
+},
+{
+"id": "anki-chemistry-1640801521029",
+"front": "What is the mole?",
+"back": "A unit of measurement for an amount of atoms.\n\n1 mole = Avogadros constant\n\n12 grams of Carbon - 12 in one mole of carbon"
+},
+{
+"id": "anki-chemistry-1640802116292",
+"front": "Formula for the number of moles?",
+"back": "or\n\n\\[\\mathsf{Moles\\;=\\frac{Grams}{Rams}}\\]"
+},
+{
+"id": "anki-chemistry-1640867953627",
+"front": "What is Avogadro's constant?",
+"back": "The number of atoms in 1 mole of anything\n\ne.g\n\nCarbon dioxide (CO2) has a Mr of 44 (12 + [2 x 16])\nSo one mole of CO2 weighs exactly 44g"
+},
+{
+"id": "anki-chemistry-1715460869967",
+"front": "Formula for number of moles in a compound?",
+"back": "\\[\\mathsf{Number\\;of\\;moles\\;=\\frac{Mass\\;(g)}{Relative\\;Formula\\;Mass\\;(M_r)}}\\]"
+},
+{
+"id": "anki-chemistry-1640884945609",
+"front": "What is the volume of a mole of gas?",
+"back": "24 dm3 (at room temperature & pressure)"
+},
+{
+"id": "anki-chemistry-1640876262532",
+"front": "What must happen to achieve 100% yield",
+"back": "Every atom in the chemical reaction has to react to make the final product"
+},
+{
+"id": "anki-chemistry-1640876398357",
+"front": "What are the 3 reasons why a 100% yield is not always possible?",
+"back": "Products may be lost when separated from the reaction mixture\n\nReactants react differently to than expected (forming different product)\n\nReversible reaction may not go to completion"
+},
+{
+"id": "anki-chemistry-1640876590118",
+"front": "Why can't we acheive a yield greater than 100%?",
+"back": "That would mean we created atoms"
+},
+{
+"id": "anki-chemistry-1640877097222",
+"front": "What is Atom Economy (atom utilisation)?",
+"back": "A measure of the amount of starting materials that end up as useful products"
+},
+{
+"id": "anki-chemistry-1640877158251",
+"front": "What's the advantage of atom economy",
+"back": "By minimising the production of unwanted products, we save money\n\nWe also increase sustainability by not wasting resources"
+},
+{
+"id": "anki-chemistry-1715547769058",
+"front": "When calculating atom economy what is the one thing you do differently?",
+"back": "You calculate Mr (relative formula mass) with the big number infront of the molecule\n\ne.g\n\n2H2O\n\nMr = 2x[(2x1) + 16] = 36"
+},
+{
+"id": "anki-chemistry-1640875617494",
+"front": "What is meant by concentration?",
+"back": "Concentration tells us the mass of the solute in a given volume of solution"
+},
+{
+"id": "anki-chemistry-1640875657723",
+"front": "What is a solute?",
+"back": "A chemical that is dissolved in a solvent"
+},
+{
+"id": "anki-chemistry-1640875673082",
+"front": "What is a solvent?",
+"back": "A liquid that can dissolve a solute (e.g water)"
+},
+{
+"id": "anki-chemistry-1640875707525",
+"front": "What is the unit for concentration?",
+"back": "g / dm3"
+},
+{
+"id": "anki-chemistry-1640875893008",
+"front": "What if we increase the mass of solute and keep the volume?",
+"back": "This will increase the concentration"
+},
+{
+"id": "anki-chemistry-1640875930301",
+"front": "What if we increase the volume of solution and keep the mass of the solute the same?",
+"back": "We decrease the concentration"
+},
+{
+"id": "anki-chemistry-1640879002081",
+"front": "What's the unit for the concentration of number of moles in a solute?",
+"back": "mol / dm3"
+},
+{
+"id": "anki-chemistry-1640773363748",
+"front": "What is the law of conservation of mass?",
+"back": "No atoms are lost or made during a chemical reaction.\n\nmass of the products = mass of the reactants"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Anion Non-Metal Ion tests",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1645985511323",
+"front": "When testing for sulfate ions, what are the 2 acids we add to sample?",
+"back": "dilute hydrochloric acid (HCl)\n\nBarium Chloride solution"
+},
+{
+"id": "anki-chemistry-1645985569206",
+"front": "If sulfate ions are present, when HCl and Barium chloride are added what will we see?",
+"back": "a white precipitate of barium sulfate will form"
+},
+{
+"id": "anki-chemistry-1645984911059",
+"front": "What are halides?",
+"back": "Halogens"
+},
+{
+"id": "anki-chemistry-1645985145197",
+"front": "What are the 2 solutions?\nWe add to halides?",
+"back": "Dilute Nitric Acid\n\nSilver Nitrate"
+},
+{
+"id": "anki-chemistry-1645985245866",
+"front": "When dilute nitric acid and dilute silver nitrate are added to halides, what do the halides produce?",
+"back": "Precipitate of the silver halide"
+},
+{
+"id": "anki-chemistry-1645985296166",
+"front": "How can we identify the silver halide precipitate?",
+"back": "They are all different colours"
+},
+{
+"id": "anki-chemistry-1645985332552",
+"front": "What color precipitate do Chloride ions produce?",
+"back": "White precipitate of silver chloride"
+},
+{
+"id": "anki-chemistry-1645985381004",
+"front": "What color precipitate do Bromide ions produce?",
+"back": "Cream precipitate of silver bromide"
+},
+{
+"id": "anki-chemistry-1645985401842",
+"front": "What color precipitate do Iodide ions produce?",
+"back": "Yellow precipitate of silver iodide"
+},
+{
+"id": "anki-chemistry-1645985012463",
+"front": "What happens when testing for a carbonate with dilute acid?",
+"back": "- Acid reacts with carbonate to make carbon dioxide gas\n- Effervescence (fizzing) can be seen\n- But this doesn't prove it is CO2 gas"
+},
+{
+"id": "anki-chemistry-1645985052292",
+"front": "How do we test the gas given off by a carbonate when tested with dilute acid is CO2?",
+"back": "Bubble it through limewater and if it turns cloudy, then there is CO2 present"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Cation Flames",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1633274739763",
+"front": "Instrumental Analysis - Advantages",
+"back": "Highly Accurate\n\nQuicker than conventional\n\nInstrumental methods are sensitive. They enable very small samples to be analysed"
+},
+{
+"id": "anki-chemistry-1633274829981",
+"front": "Instrumental Analysis - Disadvantages",
+"back": "Very Expensive\n\nTakes special training to use\n\nGives results that can only be interpreted only by comparison with data from known substances"
+},
+{
+"id": "anki-chemistry-1633275359494",
+"front": "What is Flame Emission Spectresopy?",
+"back": "Flame emission spectroscopy is an example of an instrumental\nmethod used to analyse metal ions in solutions"
+},
+{
+"id": "anki-chemistry-1633355552054",
+"front": "Flame Emission Spectroscopy - uses",
+"back": "Water companies us this to monitor amounts of dangerous chemicals within water"
+},
+{
+"id": "anki-chemistry-1645981705513",
+"front": "What colour flame does Lithium ions (Li+) create?",
+"back": "Crimson"
+},
+{
+"id": "anki-chemistry-1645981722241",
+"front": "What colour flame does Sodium ions (Na+) create?",
+"back": "Yellow"
+},
+{
+"id": "anki-chemistry-1645981732976",
+"front": "What colour flame does Potassium ions (K+) create?",
+"back": "Lilac"
+},
+{
+"id": "anki-chemistry-1645981763156",
+"front": "What colour flame dose Calcium ions (Ca2+) create?",
+"back": "Orange-red"
+},
+{
+"id": "anki-chemistry-1645981783792",
+"front": "What colour flame does Copper ions (Cu2+) create?",
+"back": "Green"
+},
+{
+"id": "anki-chemistry-1645981974915",
+"front": "Why are flame tests unreliable to identify a metal ion?",
+"back": "- Colour of flame can be hard to distinguish especially if there is a low concentration of the metal compound\n\n- Sample can contain a mixture of metal ions which can mask the colour of the flame"
+},
+{
+"id": "anki-chemistry-1717215374765",
+"front": "Process of flame emission spectroscopy?",
+"back": "During flame emission spectroscopy a sample is placed in a flame.\n\nAs the ions heat up, their {{c1::electrons}} become 'excited' (they move to higher energy levels).\n\nWhen the {{c1::electrons}} drop back to their original energy levels, they release {{c1::energy}} as light.\n\nThe light passes through a spectroscope, which can detect different {{c1::wavelengths}} of light to produce a {{c1::line spectrum}}.\n\nThe output is a line spectrum that can be analysed to identify the {{c1::metal ions}} in the solution and measure their {{c1::concentrations}}"
+},
+{
+"id": "anki-chemistry-1717215563191",
+"front": "What is special about the position of the lines on the spectrum?",
+"back": "They are specific for a given metal ion"
+},
+{
+"id": "anki-chemistry-1717215668588",
+"front": "How does the line spectrum tell us the concentrations of the metal ions?",
+"back": "The intensity of the lines"
+},
+{
+"id": "anki-chemistry-1717218917054",
+"front": "What can flame emission spectroscopy identify that flame tests can't?",
+"back": "Identify the different metal ions in mixtures"
+}
+]
+},
+{
+"topic": "chemical-analysis",
+"topicTitle": null,
+"group": "Chemical analysis",
+"subtopic": "Cation Metal Hydroxides",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1645984412907",
+"front": "What happens when you add sodium Hydroxide (NaOH) to these 3 solutions?\n\nSolution of magnesium ions, Mg2+\nSolution of aluminium ions, Al3+\nSolution of calcium ions, Ca2+",
+"back": "They form white precipitates"
+},
+{
+"id": "anki-chemistry-1645984536914",
+"front": "What would happen to the aluminium ion solution if excess sodium hydroxide was added?",
+"back": "Aluminium precipitate redissolves\nIt turns from a white precipitate to a colourless solution"
+},
+{
+"id": "anki-chemistry-1645984677762",
+"front": "What precipitate does copper (II) ions form?",
+"back": "When sodium hydroxide solution is added to the solution of copper (||) ions\n\nBlue precipitate of copper (||) hydroxide"
+},
+{
+"id": "anki-chemistry-1645984742876",
+"front": "What precipitate does Iron (II) ions form?",
+"back": "When sodium hydroxide solution is added to the solution of iron (||) ions\n\nGreen precipitate of iron (||) hydroxide"
+},
+{
+"id": "anki-chemistry-1645984760265",
+"front": "What precipitate dose Iron (III) ions form?",
+"back": "When sodium hydroxide solution is added to the solution of iron (|||) ions\n\nBrown precipitate of iron (|||) hydroxide"
+},
+{
+"id": "anki-chemistry-1717216647382",
+"front": "How would you be able to identify if a white preciptate solution contained calcium ions?",
+"back": "You would need to do a flame test"
+}
+]
+},
+{
+"topic": "using-resources",
+"topicTitle": null,
+"group": "Using our resources",
+"subtopic": "Ammonia",
+"source": "GCSE AQA Chemistry (Triple)",
+"cards": [
+{
+"id": "anki-chemistry-1638964666962",
+"front": "What do we use Ammonia for?",
+"back": "To make Nitrogen-based fertilisers for farming."
+},
+{
+"id": "anki-chemistry-1638964703304",
+"front": "How is Ammonia produced?",
+"back": "By the Haber Process."
+},
+{
+"id": "anki-chemistry-1638964766406",
+"front": "What is the Equation for the Haber Process?\nWhich reaction is exothermic?\nAnd which reaction is endothermic?",
+"back": "Foward reaction is exothermic\nBackward reaction is endothermic"
+},
+{
+"id": "anki-chemistry-1638965088860",
+"front": "How is Nitrogen Sourced?",
+"back": "Extracted from the air"
+},
+{
+"id": "anki-chemistry-1638965141928",
+"front": "How is Hydrogen required in haber process sourced?",
+"back": "By reacting methane (natural gas) with steam"
+},
+{
+"id": "anki-chemistry-1638965202982",
+"front": "What are the conditions for The Haber Process?",
+"back": "- Iron Catalyst\n- 450oC Temperature\n- 200 atmospheres pressure"
+},
+{
+"id": "anki-chemistry-1638966423377",
+"front": "What dose Le Chatelier's principle state?",
+"back": "If a system is at equilibrium and a change is made to any of the conditions, then the system responds to counteract the change"
+},
+{
+"id": "anki-chemistry-1638966706316",
+"front": "What dose the Iron Catalyst do? (Haber Process)",
+"back": "Increaces rate of reaction"
+},
+{
+"id": "anki-chemistry-1638966843384",
+"front": "Where is the percentage yield of ammonia the highest?",
+"back": "At a low temperature and a high pressure"
+},
+{
+"id": "anki-chemistry-1638966933285",
+"front": "Why is 200 atmospheres of pressure chosen as the condition for the haber process?",
+"back": "It is dangerous and expensive to work with any higher pressures"
+},
+{
+"id": "anki-chemistry-1638967067851",
+"front": "Dose the Iron Catalyst Effect the position of Equillibrium?",
+"back": "No effect at all"
+},
+{
+"id": "anki-chemistry-1717952197850",
+"front": "Due to the haber process reaction being a reversible reaction, what does it mean for ammonia?\nWhat do we do to increase the yield of ammonia?",
+"back": "Some of the ammonia gas breaks back down into nitrogen and hydrogen\n\nCondense (cool) the ammonia gas to turn it into a liquid which is removed\n\nThen recycle the unreacted nitrogen and hydrogen back over the catalyst"
+},
+{
+"id": "anki-chemistry-1717953437516",
+"front": "What is the effect of increasing pressure on equilibrium in the haber process?",
+"back": "Shifts equilibrium to the right hand side (products), therefore maximising the percentage yield of ammonia.\n\nIt also increases the rate of reaction."
+},
+{
+"id": "anki-chemistry-1717954563840",
+"front": "Why would the yield of ammonia be greater at lower temperatures? (Haber process)\nWhat is the problem with this?",
+"back": "As the foward reaction is exothermic.\nSo decreasing the temperature would shift equilibrium to the products (ammonia), causing more products to be formed.\n\nAt a lower temperature you have a slower rate of reaction."
+},
+{
+"id": "anki-chemistry-1717954901115",
+"front": "Why is the 450oC temperature a compromise in the Haber process?",
+"back": "It is a compromise between maximum yield of ammonia and speed of the reaction\n\nHigh temperature - Less yield, quicker reaction speed\nLow temperature - Higher yield, slower reaction speed"
+},
+{
+"id": "anki-chemistry-1638966043836",
+"front": "What is Ammonium Nitrate used to make?",
+"back": "NPK Fertilisers"
+},
+{
+"id": "anki-chemistry-1649855492420",
+"front": "What are the purpose of fertilisers?",
+"back": "They replace the elements which have been taken up by plants."
+},
+{
+"id": "anki-chemistry-1649855528904",
+"front": "What are NPK fertilizers made of?",
+"back": "Nitrogen, phosphorus and potassium."
+},
+{
+"id": "anki-chemistry-1649855556176",
+"front": "What do fertilisers do to plants?",
+"back": "Help them grow larger and more rapid."
+},
+{
+"id": "anki-chemistry-1649855601773",
+"front": "What are NPK fertilisers?",
+"back": "Formulations of different salts.\n\nThat contain the required the elements in the percentages needed by the plants"
+},
+{
+"id": "anki-chemistry-1649855676184",
+"front": "What is the main compound of nitrogen in NPK fertilisers?",
+"back": "Ammonium nitrate (NH4NO3)."
+},
+{
+"id": "anki-chemistry-1649855779134",
+"front": "Where is the potassium sourced for NPK fertilisers?",
+"back": "Mined directly from the ground as salts. Can be used directly without any further processing\n\n- Pottasium chloride\n- Pottasium Sulfate"
+},
+{
+"id": "anki-chemistry-1649855873272",
+"front": "Where is the phosphorus sourced for NPK fertilisers?",
+"back": "Phosphate rock is mined from the ground and chemically processed."
+},
+{
+"id": "anki-chemistry-1649855977366",
+"front": "What are the 3 chemicals used to treat phosphate rock?",
+"back": "Nitric acid\n\nSulfuric acid\n\nPhosphoric acid."
+},
+{
+"id": "anki-chemistry-1649856040314",
+"front": "What is produced when you treat phosphate rock with nitric acid?",
+"back": "Phosphoric acid and calcium nitrate."
+},
+{
+"id": "anki-chemistry-1649856107863",
+"front": "How do we take phosphoric acid and neutralise it to be used on plants?",
+"back": "We react it with ammonia, creating ammonium phosphate, which can be used in a NPK fertilizer."
+},
+{
+"id": "anki-chemistry-1649856148939",
+"front": "What is produced when we treat phosphate rock with sulfuric acid?",
+"back": "A mixture of Calcium phosphate and calcium sulfate.\n\nThis mixture is called single superphosphate\n\nThis can be used in NPK fertilisers"
+},
+{
+"id": "anki-chemistry-1649856327810",
+"front": "What is produced when we treat phosphate rock with phosphoric acid?",
+"back": "We make triple superphosphate.\n\nThis can be used in NPK fertilisers"
+},
+{
+"id": "anki-chemistry-1649856700501",
+"front": "What is a batch process?",
+"back": "Producing a chemical in a small amount (school lab)"
+},
+{
+"id": "anki-chemistry-1649856739651",
+"front": "What is a continuous process?",
+"back": "Thousands of kilograms are made easily. Industrial"
+},
+{
+"id": "anki-chemistry-1717956600082",
+"front": "How do you make ammonium nitrate?\nWhat type of reaction is this?",
+"back": "Use ammonia produced by the haber process to make nitric acid.\n\nThen react this nitric acid with ammonia.\n\nA neutralisation reaction"
+},
+{
+"id": "anki-chemistry-1717958329943",
+"front": "How is ammonium nitrate produced at a school lab?",
+"back": "We use {{c1::dilute}} solutions of ammonia and nitric acid.\n\nThis makes them {{c1::safe}} to work with.\n\nWe produce {{c1::crystals}} using a water bath and bunsen burner.\n\nThis requires a lot of {{c1::heat}} energy\n\nWe can only produce a small amount of ammonium nitrate at one go. This is called {{c1::batch}} process."
+},
+{
+"id": "anki-chemistry-1717958567679",
+"front": "How is ammonium nitrate produced in the industry?",
+"back": "Ammonia is used as a gas and nitric acid is {{c1::concentrated}}.\n\nThis is much more dangerous as the reaction is very {{c1::exothermic}}.\n\nThe {{c1::heat}} produced has to be {{c1::safely}} removed.\n\nSome of the energy for evaporation is provided by the {{c1::exothermic}} reaction earlier.\n\nChemical is produced by a {{c1::continous}} process, so large amounts can be produced easily."
+}
+]
+}
+]

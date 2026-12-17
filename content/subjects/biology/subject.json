@@ -170,13 +170,324 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "key-concepts-in-biology",
+              "title": "Key concepts in biology",
+              "draws": [
+                "cell-biology",
+                "bioenergetics"
+              ]
+            },
+            {
+              "id": "cells-and-control",
+              "title": "Cells and control",
+              "draws": [
+                "cell-biology",
+                "homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "genetics",
+              "title": "Genetics",
+              "draws": [
+                "inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "natural-selection-and-genetic-modification",
+              "title": "Natural selection and genetic modification",
+              "draws": [
+                "inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "health-disease-and-the-development-of-medicines",
+              "title": "Health, disease and the development of medicines",
+              "draws": [
+                "infection-and-response",
+                "organisation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "plant-structures-and-their-functions",
+              "title": "Plant structures and their functions",
+              "draws": [
+                "bioenergetics",
+                "organisation"
+              ]
+            },
+            {
+              "id": "animal-coordination-control-and-homeostasis",
+              "title": "Animal coordination, control and homeostasis",
+              "draws": [
+                "homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "exchange-and-transport-in-animals",
+              "title": "Exchange and transport in animals",
+              "draws": [
+                "organisation",
+                "bioenergetics"
+              ]
+            },
+            {
+              "id": "ecosystems-and-material-cycles",
+              "title": "Ecosystems and material cycles",
+              "draws": [
+                "ecology"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1BI0",
+      "examNote": "Two papers of 1 hour 45 minutes, each 50%. Foundation or Higher tier."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "biology-a-topics",
+          "name": "Biology A topics",
+          "topics": [
+            {
+              "id": "cell-level-systems",
+              "title": "Cell level systems",
+              "specRef": "B1",
+              "draws": [
+                "cell-biology",
+                "bioenergetics"
+              ]
+            },
+            {
+              "id": "scaling-up",
+              "title": "Scaling up",
+              "specRef": "B2",
+              "draws": [
+                "organisation",
+                "cell-biology"
+              ]
+            },
+            {
+              "id": "organism-level-systems",
+              "title": "Organism level systems",
+              "specRef": "B3",
+              "draws": [
+                "homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "community-level-systems",
+              "title": "Community level systems",
+              "specRef": "B4",
+              "draws": [
+                "ecology",
+                "bioenergetics"
+              ]
+            },
+            {
+              "id": "genes-inheritance-and-variation",
+              "title": "Genes, inheritance and variation",
+              "specRef": "B5",
+              "draws": [
+                "inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "global-challenges",
+              "title": "Global challenges",
+              "specRef": "B6",
+              "draws": [
+                "infection-and-response",
+                "ecology"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J247",
+      "label": "OCR A (Gateway)",
+      "examNote": "Four papers (two at your tier), each 1 hour 45 minutes."
+    },
+    "ocr-b": {
+      "papers": [
+        {
+          "id": "biology-b-topics",
+          "name": "Biology B topics",
+          "topics": [
+            {
+              "id": "you-and-your-genes",
+              "title": "You and your genes",
+              "specRef": "B1",
+              "draws": [
+                "inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "keeping-healthy",
+              "title": "Keeping healthy",
+              "specRef": "B2",
+              "draws": [
+                "infection-and-response",
+                "organisation"
+              ]
+            },
+            {
+              "id": "living-together-food-and-ecosystems",
+              "title": "Living together: food and ecosystems",
+              "specRef": "B3",
+              "draws": [
+                "bioenergetics",
+                "ecology"
+              ]
+            },
+            {
+              "id": "using-food-and-controlling-growth",
+              "title": "Using food and controlling growth",
+              "specRef": "B4",
+              "draws": [
+                "bioenergetics",
+                "cell-biology"
+              ]
+            },
+            {
+              "id": "the-human-body-staying-alive",
+              "title": "The human body: staying alive",
+              "specRef": "B5",
+              "draws": [
+                "homeostasis-and-response",
+                "organisation"
+              ]
+            },
+            {
+              "id": "life-on-earth-past-present-and-future",
+              "title": "Life on Earth: past, present and future",
+              "specRef": "B6",
+              "draws": [
+                "inheritance-variation-and-evolution",
+                "ecology"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J257",
+      "label": "OCR B (21st Century)",
+      "examNote": "Two papers: Breadth in biology and Depth in biology, each 1 hour 45 minutes."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "cells-and-movement-across-membranes",
+              "title": "Cells and movement across membranes",
+              "draws": [
+                "cell-biology"
+              ]
+            },
+            {
+              "id": "respiration-and-the-respiratory-system-in-humans",
+              "title": "Respiration and the respiratory system in humans",
+              "draws": [
+                "bioenergetics",
+                "organisation"
+              ]
+            },
+            {
+              "id": "digestion-and-the-digestive-system-in-humans",
+              "title": "Digestion and the digestive system in humans",
+              "draws": [
+                "organisation"
+              ]
+            },
+            {
+              "id": "the-circulatory-system-in-humans",
+              "title": "The circulatory system in humans",
+              "draws": [
+                "organisation"
+              ]
+            },
+            {
+              "id": "plants-and-photosynthesis",
+              "title": "Plants and photosynthesis",
+              "draws": [
+                "bioenergetics"
+              ]
+            },
+            {
+              "id": "ecosystems-nutrient-cycles-and-human-impact",
+              "title": "Ecosystems, nutrient cycles and human impact",
+              "draws": [
+                "ecology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "variation-mutation-and-inheritance",
+              "title": "Variation, mutation and inheritance",
+              "draws": [
+                "inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "response-and-regulation",
+              "title": "Response and regulation",
+              "draws": [
+                "homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "kidneys-and-homeostasis",
+              "title": "Kidneys and homeostasis",
+              "draws": [
+                "homeostasis-and-response"
+              ]
+            },
+            {
+              "id": "evolution",
+              "title": "Evolution",
+              "draws": [
+                "inheritance-variation-and-evolution"
+              ]
+            },
+            {
+              "id": "microorganisms-and-their-applications",
+              "title": "Microorganisms and their applications",
+              "draws": [
+                "infection-and-response"
+              ]
+            },
+            {
+              "id": "disease-defence-and-treatment",
+              "title": "Disease, defence and treatment",
+              "draws": [
+                "infection-and-response"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C400QS",
+      "examNote": "Two papers of 1 hour 45 minutes, each 50%, plus a practical-based section."
     }
   }
 }

@@ -1,0 +1,2569 @@
+[
+{
+"topic": "equations",
+"topicTitle": "Equations to learn",
+"group": "Equations",
+"subtopic": "All equations",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1699991726486",
+"front": "How do you calculate weight",
+"back": "weight = mass × gravitational field strength\nW=mg"
+},
+{
+"id": "anki-physics-1699991891041",
+"front": "Equation linking moment of a force, force and distance normal to direction of force",
+"back": "moment of a force = force × distance normal to direction of force\nM=Fd"
+},
+{
+"id": "anki-physics-1699992317845",
+"front": "How do you calculate wave speed using frequency and length?",
+"back": "wave speed = frequency × wavelength\nv=fλ"
+}
+]
+},
+{
+"topic": "required-practicals",
+"topicTitle": "Required practicals and skills",
+"group": "Required practicals",
+"subtopic": "All practicals",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1700502760183",
+"front": "what do you need to investigate how length of a wire at a constant temp affects resistance (6)",
+"back": "1. battery\n2. ammeter\n\n3. voltmeter\n\n4. crocodile clips\n\n5. resistance wire attached to meter ruler\n\n6. connecting leads"
+},
+{
+"id": "anki-physics-1700503005591",
+"front": "how do you investigate how length of a wire at a constant temp affects resistance (7)",
+"back": "1. use circuit diagram to set up and connect the circuit\n\n2. connect a lead from the negative side of the ammeter to the crocodile clip at the zero end of the ruler. connect a lead from the other crocodile clip to the negative side of the battery. Use this lead as a switch to disconnect the battery between readings\n\n3. decide the interval distance (eg 10cm) you will investigate and connect the first distance to be tested between crocodile clips A and B\n\n4. measure the readings on the voltmeter and ammeter at this distance\n\n5. record results in a table- use V= IR to work out resistance\n\n6. move crocodile clip B and record readings for the different lengths of wire -20cm, 30cm\n\n7. plot graph of resistance against wire"
+},
+{
+"id": "anki-physics-1700503115117",
+"front": "what do you need to investigate how the arrangement of resistors in series and parallel affect resistance (7)",
+"back": "1. battery\n2. switch\n\n3. ammeter\n\n4. crocodile clips\n\n5. voltmeter\n\n6. two 10 Ω resistors\n\n7. connecting leads"
+},
+{
+"id": "anki-physics-1700503332983",
+"front": "how do you investigate how the arrangement of resistors in a series and in parallel affect resistance (6)",
+"back": "1. set up using the circuit diagram and connect the two resistors in series\n\n2. switch on and record the readings of the ammeter and voltmeter\n\n3. calculate the total resistance of the series circuit\n\n4. set up the circuit for 2 resistors in parallel- use diagram\n\n5. switch on and record the readings of the ammeter and the voltmeter\n\n6. calculate the total resistance of the parallel circuit"
+},
+{
+"id": "anki-physics-1700503438662",
+"front": "what do you need to investigate the characteristics of a filament bulb (7)",
+"back": "1. ammeter\n2. voltmeter\n\n3. element holders\n\n4. variable resistors\n\n5. battery\n\n6. connecting leads\n\n7. filament bulb"
+},
+{
+"id": "anki-physics-1700503632034",
+"front": "how do you investigate the characteristics of a filament bulb (7)",
+"back": "1. set up using the circuit diagram\n\n2. record using the readings on the ammeter and voltmeter in a suitable table\n\n3. adjust the variable resistor and record the new readings on the ammeter and voltmeter\n\n4. repeat to get several pairs of readings\n\n5. swap the connections on the battery- ammeter now connected to the negative terminal and variable resistor to the positive- ammeter and voltmeter now negative\n\n6. continue to record pairs of current and pd with the battery reversed\n\n7. plot a graph including negative values\n\n-line of best fit through the origin"
+},
+{
+"id": "anki-physics-1700503716270",
+"front": "what do you need to investigate the characteristics of a resistor (7)",
+"back": "1. ammeter\n2. voltmeter\n\n3. element holders\n\n4. variable resistors\n\n5. battery\n\n6. connecting leads\n\n7. resistor"
+},
+{
+"id": "anki-physics-1700503783732",
+"front": "what do you need to investigate the characteristics of a diode (8)",
+"back": "1. voltmeter\n2. extra resistor (P)\n\n3. element holders\n\n4. variable resistors\n\n5. battery\n\n6. connecting leads\n\n7. millimeter\n\n8. diode"
+},
+{
+"id": "anki-physics-1700503988188",
+"front": "how do you investigate the characteristics of a resistor (6)",
+"back": "1. set up circuit as in diagram\n\n2. Record the readings on the ammeter and voltmeter in a suitable table.\n\n3. Adjust the variable resistor and record the new ammeter and voltmeter readings. Repeat this to\nobtain several pairs of readings.\n\n4. Swap the connections on the battery/power supply. Now the ammeter is connected to the\nnegative terminal and variable resistor to the positive terminal.\nThe readings on the ammeter and voltmeter should now be negative.\n\n5. Continue to record pairs of readings of current and potential difference with the battery\nreversed.\n\n6. Plot a graph of current against potential difference.\n\n- You should be able to draw a straight line of best fit through the origin."
+},
+{
+"id": "anki-physics-1700504137509",
+"front": "how do you investigate the characteristics of a diode (11)",
+"back": "1. Set up as in circuit diagram\n\n2. If you can, reduce the battery/power supply potential difference to less than 5 V.\n\n3. Connect the extra resistor labelled P.\n\n4. Replace the ammeter with a milliammeter.\n\n5. put in a diode\n\n6. Record the readings on the milliammeter and voltmeter in a suitable table.\n\n7. Adjust the variable resistor and record the new milliammeter and voltmeter readings.\n\n8. Repeat this to obtain several pairs of readings.\n\n9. Swap the connections on the battery/power supply. Now the milliammeter is connected to the\nnegative terminal and variable resistor to the positive terminal. The readings on the\nmilliammeter and voltmeter should now be negative.\n\n10. Continue to record pairs of readings of current and potential difference with the battery\nreversed.\n11. Plot a graph of current against potential difference.\n\n- You should be able to draw a line of best fit through the origin."
+},
+{
+"id": "anki-physics-1700505418437",
+"front": "what do you use to measure the effect of force on acceleration on a constant mass (8)",
+"back": "1. toy car or trolley\n2. meter ruler\n\n3. pencil, chalk or masking tape to mark intervals\n\n4. bench pulley\n\n5. string\n\n6. small weight stack\n\n7. stopwatch\n\n8. blu-tac"
+},
+{
+"id": "anki-physics-1700505622144",
+"front": "how do you measure the effect of force on acceleration on a constant mass (10)",
+"back": "1. Use the ruler to measure intervals on the bench and draw straight lines or place tape across\nthe bench at these intervals.\n2. Attach the bench pulley to the end of the bench.\n\n3. Tie a length of string to the toy car or trolley. Pass the string over the pulley and attach the\nweight stack to the other end of the string.\n\n4. Make sure the string is horizontal and is in line with the toy car or trolley.\n\n5. Hold the toy car or trolley at the start point.\n\n6. Attach the full weight stack (1.0 N) to the end of the string.\n\n7. Release the toy car or trolley at the same time as you start the stopwatch, press the stop\nwatch (lap mode) at each measured interval on the bench and for the final time at 100 cm.\n\n8. Record the results in the table. - see below\n\n9. Repeat steps 5−8 for decreasing weights on the stack for example, 0.8 N, 0.6 N, 0.4 N, 0.2 N.\n\n10. Make sure you place the masses that you remove from the weight stack onto the top of the car\neach time you decrease the weight."
+},
+{
+"id": "anki-physics-1700505716136",
+"front": "what do you need to measure the effect of mass on acceleration with a constant force",
+"back": "- a toy car (or trolley)\n- a meter ruler\n\n- pencil, chalk or masking tape to mark the intervals\n\n- a bench pulley\n\n-string\n\n-a small weight stack\n\n- stopwatch\n\n- Blu-tac."
+},
+{
+"id": "anki-physics-1700505834419",
+"front": "how do you measure the effect of mass on acceleration with a constant force (8)",
+"back": "1. Setup the bench, pulley, weight stack and car\na) Use the ruler to measure intervals on the bench and draw straight lines or place tape across\nthe bench at these intervals.\n\nb) Attach the bench pulley to the end of the bench.\n\nc) Tie a length of string to the toy car or trolley. Pass the string over the pulley and attach the\nweight stack to the other end of the string.\n\nd) Make sure the string is horizontal and is in line with the toy car or trolley.\n\ne) Hold the toy car or trolley at the start point.\n\n2. Use your results from activity 1 to select a weight for the weight stack that will just accelerate\nthe car along the bench.\n\n3. Put a 200g mass on the car.\n\n4. Hold the car at the start point.\n\n5. Attach your chosen weight stack to the end of the string.\n\n6. Release the car at the same time as you start the stopwatch, press the stopwatch (lap mode)\nat each measured interval on the bench and for the final time at 100 cm.\n\n7. Record the results in the table outline below.\n\n8. Repeat steps 5−8 for increasing more masses on the car."
+},
+{
+"id": "anki-physics-1700505920374",
+"front": "what do you need to investigate the amount of infrared radiation radiated from different surfaces (4)",
+"back": "1. Leslie cube\n2. kettle\n\n3. infrared detector\n\n4. heat proof mat"
+},
+{
+"id": "anki-physics-1700506086069",
+"front": "how do you investigate the amount of IRR radiated from different surfaces",
+"back": "1. put Leslie cube onto the heat-proof mat\n2. fill cube with hot water and put lid on the cube - see diagram\n\n3. use detector to measure amount of IRR from each surface"
+},
+{
+"id": "anki-physics-1700509560027",
+"front": "what do you need to investigate the reflection of light by different surfaces and the refraction of light by different substances (7)",
+"back": "1. ray box\n2. suitable power supply\n\n3. a slit that fits the ray box to make a narrow ray\n\n4. two rectangular transparent blocks of different materials- glass, Perspex\n\n5. 30cm ruler\n\n6. protractor\n\n7. sheets of A3 plain paper"
+},
+{
+"id": "anki-physics-1700509902252",
+"front": "how do you investigate the reflection of light by different surfaces and the refraction of light by different substances (11)",
+"back": "1. place the ruler near the middle of the A3 paper and draw a straight line\n2. use the protractor to draw a second line at right angle to the first line\n\n3. label this line N for normal\n\n4. place you block on the paper below so it is lined up with the ruler line and draw around it\n\n5. set up the ray box and slit so that a narrow ray of light is produced\n\n6 use the ray box to direct a ray of light at the point where the normal meets the block- the ray needs to be at an angle as in the diagram\n\n7. mark the path of the incoming and outgoing rays\n\n8. switch on the room lights, turn off ray box and remove block\n\n9. label the rays with their scientific names\n\n10. use the protractor to measure:\n\n- angle of incidence, angle of reflection, angle of refraction\n\n+ record in table\n\n11. no repeat the method again with other transparent block"
+},
+{
+"id": "anki-physics-1700509976486",
+"front": "what do you need to observe water waves in a ripple tank (5)",
+"back": "1. water\n2. ripple tank\n\n3. lamp\n\n4. meter ruler"
+},
+{
+"id": "anki-physics-1700510274137",
+"front": "how do you observe water waves in a ripple tank (10)",
+"back": "1. set up ripple tank as in diagram, make sure a large sheet of white card or paper on the floor under the tank\n2. pour a depth of 5mm of water into the tank\n\n3. adjust the height of the wooden rod so that it just touches the surface of the water\n\n4. switch on the overhead lamp and the electric motor\n\n5. adjust the speed of the motor to produce low frequency water waves\n\n6. adjust the height of the lamp so that the pattern of the waves can be seen clearly on the white card\n\n7. place a meter ruler at right angles to the waves, measure as many waves as you can then divide by number of waves= wavelength- record in table\n\n8. count the number of waves passing in the pattern over a given time- 10 secs\n\nthen divide the number of waves by 10= frequency- record in table\n\n9. calculate the speed of the waves using the equation\n\nwave speed= frequency x wavelength\n\n10. record in table"
+},
+{
+"id": "anki-physics-1700510392433",
+"front": "what do you need to observe waves in a solid (7)",
+"back": "1. vibration generator\n2. 5 or 6 watt signal generator - power supply\n\n3. a string or piece of elasticated cord\n\n4. a set of 100g masses and hanger\n\n5. a set of 10g masses\n\n6. wooden bridge\n\n7. pulley on a clamp"
+},
+{
+"id": "anki-physics-1700510594918",
+"front": "how do you observe waves in a solid (7)",
+"back": "1. set up as shown in diagram\n2. switch on the vibration generator- sting will start to vibrate\n\n3. to see a clear wave pattern, adjust the tension in the string or move the wooden bridge to adjust length of string- waves should look as though they aren't moving\n\n4. use a meter ruler to measure across as many half wavelengths as possible\n\nthen divide by total number of half waves, multiply by 2 to find wavelength\n\n5. frequency of the waves is the frequency of the signal generator\n\n6. calculate speed using\n\nwave speed= frequency x wavelength\n\n7. repeat 2-6 for different frequencies"
+}
+]
+},
+{
+"topic": "magnetism-and-electromagnetism",
+"topicTitle": null,
+"group": "Electromagnetism",
+"subtopic": "Electromagnetism",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1709392562636",
+"front": "what is a magnetic field",
+"back": "a region where magnetic material (like iron and steel) and current carrying wires experience a force"
+},
+{
+"id": "anki-physics-1709392617718",
+"front": "which way do magnetic field lines go",
+"back": "from North to South- show which way a force would act on a north pole if it was put at that point in the field"
+},
+{
+"id": "anki-physics-1709392654668",
+"front": "what do distance between magnetic field lines mean",
+"back": "the closer the lines, the stronger the magnetic field\nthe further the lines, the weaker the magnetic field"
+},
+{
+"id": "anki-physics-1709392684758",
+"front": "where is the magnetic field strongest",
+"back": "at the poles of the magnet\n- magnetic forces are also strongest at the poles"
+},
+{
+"id": "anki-physics-1709392722328",
+"front": "what happens between a magnet and a magnetic material",
+"back": "always attraction no matter the pole"
+},
+{
+"id": "anki-physics-1709392872472",
+"front": "how do compasses work (3)",
+"back": "1. inside a compass there is a tiny bar magnet (the needle)\n- the N pole of this magnet is attracted to the South pole of any other magnet it is near- the compass needle points in the direction of the magnetic field it is in\n2. you can move a compass around a magnet and trace the needle's position on some paper- shows you the magnetic field\n3. when not near a magnet- compass needle will alway point N- the earth generates its own magnetic field- inside of Earth must be magnetic"
+},
+{
+"id": "anki-physics-1709393011538",
+"front": "what is a permanent magnet",
+"back": "always has a magnetic field"
+},
+{
+"id": "anki-physics-1709393038746",
+"front": "what is an induced magnet (2)",
+"back": "1. material which becomes a magnet when placed in a magnetic field\n2. if you take away the magnetic field, then induced magnets will quickly lose most or all of their magnetism"
+},
+{
+"id": "anki-physics-1709393063769",
+"front": "what are the 4 magnetic materials",
+"back": "iron\nsteel\ncobalt\nnickel"
+},
+{
+"id": "anki-physics-1709393246695",
+"front": "what is the force between permanent and induced magnets",
+"back": "always attraction"
+},
+{
+"id": "anki-physics-1709393361571",
+"front": "what is the right hand thumb rule",
+"back": "using your right hand, point your thumb in the direction of current and curl your fingers\n- the direction of your fingers is the direction of the magnetic field"
+},
+{
+"id": "anki-physics-1709393492697",
+"front": "how does a moving charge create a magnetic field (4)",
+"back": "1. when a current flows through a wire, a magnetic field is created around the wire\n2. the field is made of concentric circles perpendicular to the wire- wire at centre\n3. changing the direction of the current changes the direction of the magnetic field\n4. strength of the magnetic field produced changes with current and distance from the wire\n- the larger the wire or the closer to the wire you are, the stronger the field is"
+},
+{
+"id": "anki-physics-1709393561231",
+"front": "what is the magnetic flux density (3)",
+"back": "1. the number of magnetic field lines per unit area\n2. sympol is B\n3. measured in tesla, T"
+},
+{
+"id": "anki-physics-1709393655216",
+"front": "what is a solenoid",
+"back": "a coil of wire"
+},
+{
+"id": "anki-physics-1709393738746",
+"front": "how can you increase the strength of a wires magnetic field",
+"back": "wrap the wire into a coil- solenoid\n- the field lines around each loop of wire line up with each other- lots of field lines pointing in the same direction that are very close to each other"
+},
+{
+"id": "anki-physics-1709393786682",
+"front": "what is the magnetic field like inside a solenoid",
+"back": "strong and uniform\n- same strength and direction at every point in that region"
+},
+{
+"id": "anki-physics-1709393847764",
+"front": "what is the magnetic field like outside a solenoid",
+"back": "same as a bar magnet"
+},
+{
+"id": "anki-physics-1709393919982",
+"front": "how can you increase the strength of a solenoid (3)",
+"back": "1. increase current\n2. increase coils\n3. add iron core- becomes an induced magnet when current is flowing- now an ELECTROMAGNET- stop the current and magnetic field disappears"
+},
+{
+"id": "anki-physics-1709393954402",
+"front": "what is an electromagnet",
+"back": "a magnet whose magnetic field can be turned on and off with an electric current"
+},
+{
+"id": "anki-physics-1709394176065",
+"front": "how are electromagents used (2)",
+"back": "1. cranes- attract to pick up and turned off when want to drop item\n2. in electric circuits- act as switches- ADD IMAGE-page 161\n- when the switch is closed it turns on the electromagnet which attracts the iron contact on the rocker\n- the rocker pivots and closes the contacts- completes second circuit, turns on motor"
+},
+{
+"id": "anki-physics-1709394311074",
+"front": "what is the motor effect",
+"back": "when a current-carrying wire or any other conductor is put between magnetic poles, the magnetic field around the wire interacts with the magnetic field is has been placed in\n- causes the magnet and the conductor to exert a force on each other\n- can cause the wire to move"
+},
+{
+"id": "anki-physics-1709394439876",
+"front": "should the wire be parallel or perpendicular to experience the full force to the magnets",
+"back": "1. to experience full force- wire has to be at 90o to the magnetic field\n2. if parallel to the MF- no force experinced\nthe force always acts at right angles to the magnetic fiield of magnets and to the direction of current in the wire"
+},
+{
+"id": "anki-physics-1709394520005",
+"front": "how can you increase the effect of the motor effect (3)",
+"back": "1. increase magnetic field strength\n2. increase current\n3. increase coils/ add coils- increases length of the conductor in the magnetic field"
+},
+{
+"id": "anki-physics-1709394623122",
+"front": "how can you find the direction of the force",
+"back": "use Fleming's left hand rule\n1. use left hand, point First finger in the direction of the magnetic field\n2. point second finger in direction of the current- should be at right angles to each other\n3. thumb will point in the direction of the force (motion)"
+},
+{
+"id": "anki-physics-1709394638317",
+"front": "what direction does current flow",
+"back": "positive to negative"
+},
+{
+"id": "anki-physics-1709394661664",
+"front": "what direction do magnetic fields go",
+"back": "North to south"
+},
+{
+"id": "anki-physics-1709395199345",
+"front": "how does a dc motor work (3)",
+"back": "1. coil is on a axel- forces act one up and one down= rotation\n2. split ring commutator- swaps contacts every half turn to keep motor rotating in the same direction- current stays in same direction\n3. direction of the motor can be reversed by swaping polarity of the dc current (reverses current) or swapping the magnetic poles"
+},
+{
+"id": "anki-physics-1709395265293",
+"front": "what is the generator effect",
+"back": "the induction of potential difference (and current if there is a complete circuit) in a wire which is experiencing a change in magnetic field"
+},
+{
+"id": "anki-physics-1709395368525",
+"front": "how can the generator effect be created",
+"back": "moving a magnet in a coil of wire\nOR moving a conductor (wire) in a magnetic field\n- cuts magnetic field lines"
+},
+{
+"id": "anki-physics-1709395741890",
+"front": "how does moving the magnet in a magnetic field create current (3)",
+"back": "1. shifting the magnet from side to side creates little blips of current in the conductor if it's part of a complete circuit- see on ammeter\n2. if you move the magnet (or conductor) in the opposite direction then current/pd is reversed or if polarity of magnet reveresed then current and pd will be reversed asweel\n3. if you keep the magnet moving backwards and forwards you produce a potential difference that keeps changing direction- produces an alternating current"
+},
+{
+"id": "anki-physics-1710080672465",
+"front": "how can rotation cause the generator effect (3)",
+"back": "1. as you turn the magnet, the magnetic field through the coil changes, this change in the magnetic field induces a potential difference, which can make a current flow in the wire\n2. every time the magnet moves through half a turn, the direction of the magnetic field reverses. when this happens, the pd reverses so the current flows in the opposite direction around the coil of wire\n3. if you keep turning the magnet in the same direction- always clockwise, then the Pd will reverse every hald turn so you will get alternating current"
+},
+{
+"id": "anki-physics-1710080852763",
+"front": "how does induced current oppose the change that made it (3)",
+"back": "1. a change in magnetic field can induce a current in a wire- when current flows through a wire, a magnetic field is created around the wire\n2. the magnetic field created by an induced current always acts against the change that made it- whether that is the movement of a wire or a change in the field it is in- tries to return things to the way it was\n3. induced current always opposes the change that made it"
+},
+{
+"id": "anki-physics-1710080903060",
+"front": "how can you change the size of the induced PD (2)",
+"back": "1. increase the speed of the movement- cutting more magnetic field lines in a given time\n2. increase the strength of the magnetic field- more field lines which can be cut"
+},
+{
+"id": "anki-physics-1710274675378",
+"front": "what is an alternator (5)",
+"back": "1. creates alternating current\n2. rotate a coil in a magnetic field\n3. as the coil spins, a current is induced in the coil. this current changed direction every half term\n4. alternators have slip rings and brushes so the contacts don't swap every half turn\n5. produce an alternating pd"
+},
+{
+"id": "anki-physics-1710274777425",
+"front": "what is a dynamo (2)",
+"back": "1. work in same way as alternators but have a split ring commutator\n2. swaps connection every half term to keep current flowing in the same direction\n- direct current and pd"
+},
+{
+"id": "anki-physics-1710274810516",
+"front": "what does an oscilloscope show",
+"back": "how the pd generated in a coil changes over time"
+},
+{
+"id": "anki-physics-1710274881869",
+"front": "what is the oscilloscope trace for ac current",
+"back": "line goes up and down, crossing horizontal axis"
+},
+{
+"id": "anki-physics-1710274959786",
+"front": "what is the oscilloscope trace for dc",
+"back": "for dc the line stays above the axis- pd is always positive"
+},
+{
+"id": "anki-physics-1710274993413",
+"front": "what is the height of the line on a oscilloscope trace",
+"back": "it is the generated pd at that time"
+},
+{
+"id": "anki-physics-1710275051640",
+"front": "what will increasing the frequency of the revolutions to the oscilloscope trace",
+"back": "increases the overall pd but also creates more peaks"
+},
+{
+"id": "anki-physics-1710275273971",
+"front": "how do loudspeakers work (5)",
+"back": "1. an alternating current is sent through a coil of wire attached to the base of a paper cone\n2. coil surrounds one pole of a permanent magnet and is surronded by the other pole so the current causes a force on the coil- causes cone to move\n3. when the current reversed , the force acts in the opposite direction, which causes the cone to move in the opposite direction too\n4. so variations in the current make the cone vibrate- makes the air around the cone vibrate and creates the variations in pressure that cause a sound wave\n5. frequency of the sound wave is the same as the frequency of the ac- can alter frequency"
+},
+{
+"id": "anki-physics-1710275546373",
+"front": "how do microphones work (4)",
+"back": "1. sound waves hit a flexible diaphragm that is attached to a coil of wire, wrapped around a magnet\n2. causes the coil of wire to move in the magnetic field- generates current\n3. movement of the coil depends on the properties of the sound wave- louder sounds make the diaphragm move furthter\n4. microphones can convert the pressure variations of a sound wave into variations in current of an electric circuit\n- creates ac"
+},
+{
+"id": "anki-physics-1710275722306",
+"front": "how do transformers work (5)",
+"back": "1. transformers change the size of the pd of an ac\n2. they all have 2 coils of wire- primary and secondary- joined with an iron core\n3. when an alternating pd is applied across the primary coil, the iron core magnetisies and demagnetises quickly- changing magnetic field induces a alternating pd in the secondary coil\n4. if the 2nd coild is part of a complete circuit- this causes a current to be induced\n5. ratio between the primary and secondary pd is the same as the ratio between the number of turns on the coil"
+},
+{
+"id": "anki-physics-1710275769032",
+"front": "what is a step up transformer",
+"back": "step the pd up\n- more turns on secondary coil than primary coil"
+},
+{
+"id": "anki-physics-1710275801664",
+"front": "what is a step down transformer",
+"back": "reduced pd\n- has more turns on primary coil than secondary coil"
+},
+{
+"id": "anki-physics-1711893001874",
+"front": "Is a battery ac or dc",
+"back": "Always dc"
+}
+]
+},
+{
+"topic": "waves",
+"topicTitle": null,
+"group": "Light",
+"subtopic": "Light",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1698579374126",
+"front": "what is the law of reflection",
+"back": "angle of incidence= angle of reflection"
+},
+{
+"id": "anki-physics-1698579392319",
+"front": "what is the angle of incidence",
+"back": "the angle between the incoming wave and the normal"
+},
+{
+"id": "anki-physics-1698579416529",
+"front": "what is the angle of reflection",
+"back": "the angle between the reflected wave and the normal"
+},
+{
+"id": "anki-physics-1698579469303",
+"front": "what is specular reflection",
+"back": "when a wave is reflected in a single direction by a smooth surface"
+},
+{
+"id": "anki-physics-1698579546385",
+"front": "what is diffuse reflection",
+"back": "when a wave is reflected by a rough surface and the reflected rays are scattered in lots of different directions\n- the normal is different for each incoming wave which means the angle of incidence is difference\n\n- you don't get a clear reflection of objects"
+},
+{
+"id": "anki-physics-1698579576803",
+"front": "what happens when a wave crosses a boundary",
+"back": "it is refracted- changes direction"
+},
+{
+"id": "anki-physics-1698579611130",
+"front": "what does refraction depend on",
+"back": "how much the wave speeds up or slows down- usually depends on density"
+},
+{
+"id": "anki-physics-1698579638936",
+"front": "if an object has a high density what will happen to the wave",
+"back": "it will slow down"
+},
+{
+"id": "anki-physics-1698579777924",
+"front": "when does a wave bend towards and away from the normal",
+"back": "- if it slows down then it will bend towards the normal\n- if it speeds up then it will bend away from the normal"
+},
+{
+"id": "anki-physics-1698579836554",
+"front": "when a wave is refracted what happens to the wavelength and the frequency",
+"back": "wavelength- changes\nfrequency- stays the same"
+},
+{
+"id": "anki-physics-1698579906465",
+"front": "what happens if a wave is travelling along the normal and hits a boundary face on",
+"back": "it will change speed but is not REFRACTED\nit will carry on in the same direction"
+},
+{
+"id": "anki-physics-1698579951518",
+"front": "what happens if a wave meets a different medium at an angle",
+"back": "the wave will change direction- it has been REFRACTED"
+},
+{
+"id": "anki-physics-1698579995388",
+"front": "what is optical density",
+"back": "a measure of how quickly light can travel through it - the higher the optical density the slower light waves travel through it"
+},
+{
+"id": "anki-physics-1698580191596",
+"front": "how do you draw a ray diagram to show refraction",
+"back": "1. first draw the boundary between your two materials and the normal (line at 90 degrees to the boundary)\n2. draw an incident ray that meets the normal at the boundary, the angle between the ray and the normal is the angle of incidence\n\n3. now draw the refracted ray on the other side of the boundary.\n\n- if the second material is optically denser than the first the refracted ray will bend towards the normal- the angle of refraction is smaller than the angle of incidence\n\n- if the second material is less optically dense, the angle of refraction is larger than the angle of incidence"
+},
+{
+"id": "anki-physics-1698580322274",
+"front": "what is a convex lens",
+"back": "bulges outwards\ncauses the rays of light parallel to the axis to be brought together (converge) at the principal focus"
+},
+{
+"id": "anki-physics-1698580379467",
+"front": "what is a concave lens",
+"back": "caves inwards\ncauses rays of light parallel to axis to spread out (diverge)"
+},
+{
+"id": "anki-physics-1698580402341",
+"front": "what is the axis of a lens",
+"back": "a line passing through the middle of the lens"
+},
+{
+"id": "anki-physics-1698580434155",
+"front": "what is the principle focus of a convex lens",
+"back": "where the rays hitting the lens parallel to the axis all meet"
+},
+{
+"id": "anki-physics-1698580477860",
+"front": "what is the principle focus of a concave lens",
+"back": "the point where rays hitting the lens parallel to the axis all appear to come from"
+},
+{
+"id": "anki-physics-1698580512693",
+"front": "what is the distance to from the center of the lens to the principle focus called",
+"back": "the focus length"
+},
+{
+"id": "anki-physics-1698580705620",
+"front": "what are the 3 rules for refraction in a convex lens",
+"back": "1. an incident ray parallel to the axis refracts through the lens and passes through the principle focus on the other side\n2. an incident ray passing through the principle focus refracts through the lens and travels parallel to the axis\n\n3. an incident ray passing through the center of the lens carries on in the same direction"
+},
+{
+"id": "anki-physics-1698580909207",
+"front": "what are the 3 rules for refraction in a concave lens",
+"back": "1. an incident ray parallel to the axis refracts through the lens and travels in line with the principle focus\n2. an incident ray passing through the lens towards the principal focus refracts through the lens and travels parallel to the axis\n\n3. an incident ray passing through the center of the lens carries on in the same direction"
+},
+{
+"id": "anki-physics-1698581212178",
+"front": "what is real image",
+"back": "where light from an object comes together to form an image on a 'screen'"
+},
+{
+"id": "anki-physics-1698581296960",
+"front": "what is a virtual image",
+"back": "when the rays are diverging so the light from the object appears to be coming from a completely different place - mirrors, magnifying lens"
+},
+{
+"id": "anki-physics-1698581349690",
+"front": "how do you describe an image properly (3)",
+"back": "1. how big it is compared to the object\n2. whether it's upright or inverted relative to the object\n\n3. whether it's real or virtual"
+},
+{
+"id": "anki-physics-1698581586393",
+"front": "how do you draw a ray diagram for an image through a convex lens",
+"back": "1. pick a point on the top of the object, draw a ray from the object to the lens parallel to the axis of the lens\n2. draw another ray from the top of the object going right through the middle of the lens\n\n3. the incident ray that's parallel to the axis is refracted through the principal focus (F) on the other side of the lens - draw a refracted ray passing through the principal focus\n\n4. the rays passing through the middle of the lens don't bend\n\n5. mark where the rays meet- top of image\n\n6. repeat process for a point on the bottom of the object. when the bottom of the object is on the axis, the bottom of the image is also on the axis"
+},
+{
+"id": "anki-physics-1698581952545",
+"front": "How do you draw a ray diagram for an image going through a concave lens",
+"back": "1) Pick a point on the top of the object. Draw a ray going from the object to the lens parallel to the axis of the lens.\n2) Draw another ray from the top of the object going right through the middle of the lens.\n\n3) The incident ray that's parallel to the axis is refracted so it appears to have come from the principal focus. Draw a ray from the principal focus. Make it dotted before it reaches the lens.\n\n4) The ray passing through the middle of the lens doesn't bend.\n\n5) Mark where the refracted rays meet. That's the top of the image.\n\n6) Repeat the process for a point on the bottom of the object. When the bottom of the object is on the axis, the bottom of the image is also on the axis."
+},
+{
+"id": "anki-physics-1698582001948",
+"front": "will a concave always produce real or virtual images",
+"back": "virtual\nthe image will be upright, smaller and on the same side of the lens"
+},
+{
+"id": "anki-physics-1698582121145",
+"front": "how do magnifying glasses work",
+"back": "1. the object being magnified must be closer to lens than focal length\n2. since the image produced is a virtual image, the light rays don't actually come from where the image appears to be"
+},
+{
+"id": "anki-physics-1698582158306",
+"front": "how do you work out magnification",
+"back": "magnification= image height/object height"
+},
+{
+"id": "anki-physics-1698582381403",
+"front": "do opaque objects transmit light",
+"back": "no they absorb some of the wavelengths and reflect other\nthe color of opaque objects depends on which wavelengths are most strongly reflected"
+},
+{
+"id": "anki-physics-1698582477429",
+"front": "what are color filters used for",
+"back": "so only certain colors (wavelengths) are transmitted\na primary color filer only transmits that color- white light shine at a blue color filter only blue light let through"
+},
+{
+"id": "anki-physics-1698582533585",
+"front": "what is black",
+"back": "lack of any visible light\n- absorbs all wavelengths of visible light"
+},
+{
+"id": "anki-physics-1698582610671",
+"front": "what do filters that aren't primary colors let through",
+"back": "let through both wavelengths of light for that color and the wavelengths of the primary colors that can be added together to make that color"
+},
+{
+"id": "anki-physics-1698582681510",
+"front": "what are the primary colors of light",
+"back": "green\nred\n\nblue"
+},
+{
+"id": "anki-physics-1698582704619",
+"front": "what are the secondary colors of light",
+"back": "yellow\nmagenta\n\ncyan"
+}
+]
+},
+{
+"topic": "forces",
+"topicTitle": null,
+"group": "Force and Motion",
+"subtopic": "Force and Motion",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1696872280611",
+"front": "what is acceleration",
+"back": "rate of change of velocity"
+},
+{
+"id": "anki-physics-1696875546073",
+"front": "what is acceleration proportional to",
+"back": "resultant force\nthe larger the resultant force acting on the object, the more the object accelerates = the force and acceleration are directly proportional\n\nacceleration is also inversely proportional to the mass of the object- a object with a larger mass will accelerate less than one with a smaller mass (for a fixed resultant force)"
+},
+{
+"id": "anki-physics-1696875711650",
+"front": "what is inertia",
+"back": "the same state of motion\ninertial mass measures how difficult it is to change the velocity of an object\n\ncan be found using F=ma rearranged to m=f/a"
+},
+{
+"id": "anki-physics-1698227872815",
+"front": "how do you calculate uniform acceleration (constant acceleration)",
+"back": "final velocity2 - initial velocity2 = 2 acceleration x distance\nv2 - u2 = 2as"
+},
+{
+"id": "anki-physics-1698228429129",
+"front": "to travel at a steady speed what must be balanced",
+"back": "the driving force and the frictional forces"
+},
+{
+"id": "anki-physics-1698228498465",
+"front": "how do you reduce drag",
+"back": "streamline the shape so the fluid can easily flow over it"
+},
+{
+"id": "anki-physics-1698228522238",
+"front": "does drag increase or decrease when speed increases",
+"back": "increase"
+},
+{
+"id": "anki-physics-1698228719351",
+"front": "why do objects falling through a fluid reach a terminal velocity (4)",
+"back": "1. when falling objects first set off, the force of gravity is much more than the frictional force slowing them down so they accelerate\n2. as speed increases the friction increases\n\n3. this gradually reduces the acceleration until eventually the frictional force is equal to the accelerating force (resultant force is 0)\n\n4. it will have reached its maximum speed to terminal velocity and will fall at a steady sped"
+},
+{
+"id": "anki-physics-1700405221242",
+"front": "what is mass",
+"back": "the amount of 'stuff ' in a object\n- for any given object it will have the same value anywhere in the universe"
+},
+{
+"id": "anki-physics-1700405272214",
+"front": "what is weight",
+"back": "the force acting on an object due to gravity\n- close to earth this force is caused by the gravitational field around the earth"
+},
+{
+"id": "anki-physics-1700405298950",
+"front": "what is gravity",
+"back": "the pull of the gravitational force on the object"
+},
+{
+"id": "anki-physics-1700405350417",
+"front": "what does gravitational field strength vary with",
+"back": "location\n- it's stronger the closer you are to mass causing the field, stronger for larger masses"
+},
+{
+"id": "anki-physics-1700405390367",
+"front": "what does the weight of an object depend on",
+"back": "the strength of the gravitational field at the location of the object\n- weight changes with location"
+},
+{
+"id": "anki-physics-1700405426239",
+"front": "what is weight measured in and with what",
+"back": "Newtons\n- a calibrated spring balance or a newton meter"
+},
+{
+"id": "anki-physics-1700405448573",
+"front": "what is mass measured in and with what",
+"back": "kilograms\nwith a mass balance"
+},
+{
+"id": "anki-physics-1700405496655",
+"front": "how are mass and weight related",
+"back": "they are directly proportional\nincreasing the mass of an object also increases its weight\n\nw=km"
+},
+{
+"id": "anki-physics-1700405530079",
+"front": "how do you work out weight",
+"back": "weight (N) = Mass (kg) x gravitational field strength (N/kg)"
+},
+{
+"id": "anki-physics-1700405709333",
+"front": "what is terminal velocity",
+"back": "the maximum velocity a falling object can reach without any added driving forces. It's the velocity at which the resistive forces (drag) acting on the object match the force due to gravity (weight)"
+},
+{
+"id": "anki-physics-1700405993467",
+"front": "what does terminal velocity depend on",
+"back": "shape and area\n1. the accelerating force acting on all falling objects is gravity and it would make them all fall at the same rate if there were no air resistance\n\nexample: skydiver\n\n- without the parachute he has a small areas and a force of W=mg pulling him down\n\n- he reaches terminal velocity at 120mph\n\n- with the parachute open, more air resistance but same W=mg force pulling him down\n\n- terminal velocity comes down to 15mph - safe to hit the ground"
+},
+{
+"id": "anki-physics-1700406103582",
+"front": "what is stopping distance",
+"back": "thinking distance + braking distance\nthe total distance it takes a car to stop in an emergency"
+},
+{
+"id": "anki-physics-1700406152746",
+"front": "what is thinking distance",
+"back": "how far the car travels during the driver's reaction time\n- time between the driver seeing the hazard and applying the brakes"
+},
+{
+"id": "anki-physics-1700406180330",
+"front": "what is braking distance",
+"back": "the distance taken to stop under the braking force"
+},
+{
+"id": "anki-physics-1700406256839",
+"front": "what affects thinking distance",
+"back": "1. your speed- the faster you're going the further you will travel in the time you take to react\n2. your reaction time- the longer your reaction time, the longer your thinking distance- affected by drugs, alcohol, tiredness, distractions"
+},
+{
+"id": "anki-physics-1700406414259",
+"front": "what is braking distance affected by",
+"back": "1. your speed- for a given braking force, the faster a vehicle travels the longer it takes to stop\n2. the weather or road surface- wet + icy+ leaves + oil- less grip so less friction between the tires and the road- skidding\n\n3. condition of the tyres- if they are bald then they can't get rid of water- skidding\n\n4. how good the brakes are- if they are worn or faulty- they won't be able to apply as much force as well maintained brakes"
+},
+{
+"id": "anki-physics-1700406618193",
+"front": "what does braking rely on (4)",
+"back": "friction between the brakes and the wheels\n1. when the brake pedal is pushed, this causes brake pads to be pressed onto wheels- contact causes friction which causes work to be done\n\n2. the work done between the brakes and wheels transfers energy from the kinetic energy store the wheels to the thermal energy store of the brakes- brakes increase in temp\n\n3. the faster a vehicle is going the more energy in the kinetic energy store- more work needs to be done to stop it - greater braking force to stop in a certain distance\n\n4. a larger braking force means a larger deceleration- can be dangerous if brakes overheat"
+},
+{
+"id": "anki-physics-1700406805349",
+"front": "why are speed limits important",
+"back": "because speed affects stopping distance so much"
+},
+{
+"id": "anki-physics-1700406967804",
+"front": "does speed affect braking distance or thinking distance more",
+"back": "braking distance\n- as a car speeds up the thinking distance increases at the same rate a speed\n\n- braking distance increases faster the more you speed up, as speed doubles the kinetic energy increases 4 fold so the work done to stop the car increases 4-fold"
+},
+{
+"id": "anki-physics-1700407958627",
+"front": "what is momentum",
+"back": "a property of a moving object that is the product of its mass and velocity"
+},
+{
+"id": "anki-physics-1700407990596",
+"front": "is momentum a vector or scalar quantity",
+"back": "vector- has direction and magnitude"
+},
+{
+"id": "anki-physics-1700408018598",
+"front": "how can you work out momentum",
+"back": "p=mv\nmomentum (kg m/s) = mass (kg) x velocity (m/s)"
+},
+{
+"id": "anki-physics-1700408080900",
+"front": "what is the conservation of momentum",
+"back": "in a closed system, the total momentum before an event is the same as after the event"
+},
+{
+"id": "anki-physics-1700408098863",
+"front": "what is a closed system",
+"back": "no external forces act"
+},
+{
+"id": "anki-physics-1700408321712",
+"front": "Misha fires a paintball gun. A 3g paintball is fired at a velocity of 90m/s. Calculate the velocity at which the paintball gun recoils if it has a mass of 1.5kg\nMomentum is conserved",
+"back": "p=mv\np=0.003 x 90= 0.27 kg m/s\n\nmomentum before= momentum after\n\n0=0.27 + (1.5 x v)\n\nv= -(0.27/v)\n\nv= -0.18 m/s"
+},
+{
+"id": "anki-physics-1712046337273",
+"front": "how can we make cars safer (4)",
+"back": "1. seat belts- decelerating force decreased- takes longer to stop- spreads force out\n2. airbags- spreads the force of the im[act across the upper part of a person's body, increases impact time so effect of force is less\n3. crumple zones- increases impact time\n4. side impact bars- increases impact time therefore lessen the force of the impact"
+},
+{
+"id": "anki-physics-1712046460093",
+"front": "what is impact time",
+"back": "the time the force acts on an object\n-the shorter the time the greater the force per second\n- increase impact time decreases the impact force"
+},
+{
+"id": "anki-physics-1712046531430",
+"front": "what is elastic deformation",
+"back": "when you apply a force, it changes shape and when you remove the force the object springs back to its original shape"
+},
+{
+"id": "anki-physics-1712046575449",
+"front": "what is plastic deformation",
+"back": "an applied force deforms an object permanently\n- remove the force, the object does not return to the original state"
+},
+{
+"id": "anki-physics-1712046616193",
+"front": "what is Hooke's law",
+"back": "the extension of a spring is directly proportional to the force applied provided its limits of proportionality isn't exceeded"
+},
+{
+"id": "anki-physics-1712046640954",
+"front": "what is collision",
+"back": "A hits B and they both travel off together"
+},
+{
+"id": "anki-physics-1712046652806",
+"front": "what is an explosion",
+"back": "A and B push off each other"
+},
+{
+"id": "anki-physics-1712046783616",
+"front": "equation for impact force",
+"back": "F=M△v/△ t\nforce= change in momentum/ change in time\nm△v= kg m/s\nif the change in momentum is going to stay the same (travelling at certain speeds) then we increase the time value- the force decreases"
+},
+{
+"id": "anki-physics-1712046873154",
+"front": "is force directly or inversely proportional to impact time",
+"back": "inversely as time increases force decreases"
+}
+]
+},
+{
+"topic": "waves",
+"topicTitle": null,
+"group": "Wave properties",
+"subtopic": "Wave properties",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1699090072693",
+"front": "what is amplitude",
+"back": "the maximum displacement of a point on the wave from its undisturbed position"
+},
+{
+"id": "anki-physics-1699090103102",
+"front": "what is wavelength",
+"back": "the distance between the same point on two adjacent waves\n- trough to trough"
+},
+{
+"id": "anki-physics-1699090151278",
+"front": "what is frequency",
+"back": "the number of complete waves passing a certain point per second\nmeasured in Hertz (Hz)\n\n1 Hz is 1 wave per second"
+},
+{
+"id": "anki-physics-1699090183757",
+"front": "how can you work out frequency",
+"back": "T= 1/f\ntime (s) = 1/ frequency (Hz)"
+},
+{
+"id": "anki-physics-1699090250269",
+"front": "what is a transverse wave",
+"back": "the oscillations are perpendicular to the direction of energy transfer\n- electromagnetic waves\n\n- ripples + waves in water\n\n- a wave and a string"
+},
+{
+"id": "anki-physics-1699090320733",
+"front": "what is a longitudinal wave",
+"back": "the oscillations are parallel to the direction of energy transfer\n- sound waves in air, ultrasound\n\n- shock wave- seismic waves"
+},
+{
+"id": "anki-physics-1699090375431",
+"front": "how can you work out wave speed",
+"back": "v=fλ\nwave speed (m/s) = frequency (Hz) x wavelength (m)"
+},
+{
+"id": "anki-physics-1699090433217",
+"front": "what is wave speed",
+"back": "the speed at which energy is being transferred (or the speed the wave is moving at)\napplies to all waves"
+},
+{
+"id": "anki-physics-1699090552062",
+"front": "a radio wave has a frequency of 12.0x106 Hz\nfind its wavelength\n\nspeed of radio waves in air= 3.0 x108 m/s",
+"back": "v=fλ\n\nλ= v/f\n\n(3.0 x 10^8) / 12.0x10^6= 25 m"
+},
+{
+"id": "anki-physics-1699091112254",
+"front": "how can you measure the speed of water ripples using a lamp (RP) (4)",
+"back": "1. dim lights and turn on lamp- you will see a wave pattern made by the shadows of the wave crests on the screen below the tank\n2. the distance between each shadow line is equal to one wavelength. Measure the distance between shadow lines that are 10 wavelengths apart, then divide the distance by 10 to find the average wavelength\n\n3. if struggling to measure the distance, you could take a photo of the shadow and the ruler to find the wavelength from the photo instead\n\n4. use v= fλ to calculate the speed of the waves"
+},
+{
+"id": "anki-physics-1699091371885",
+"front": "how can you use an oscilloscope to measure the speed of sound",
+"back": "1. set up the oscilloscope so the detected waves at each microphone are shown as separate waves\n2. start with the microphone both next the speaker, then slowly move one away until the 2 waves are aligned on the display, but have moved exactly one wavelength apart\n\n3. measure the distance between the microphones to find one wavelength\n\n4. you can then use the formula v=fλ to find the speed of of the sound waves passing through the air- frequency is whatever you set the signal generator to\n\nsound of air is around 330m/s so check your results roughly agree with this"
+},
+{
+"id": "anki-physics-1699091569254",
+"front": "what are sound waves (5)",
+"back": "1. caused by vibrating objects, vibrations pass through the medium as compressions and rarefaction\n2. they are longitudinal waves\n\n3. travel fastest in solid then liquid then gases slowest\n\n4. when travelling through a solid it causes the particles to vibrate\n\n5. can't travel in space as no particles"
+},
+{
+"id": "anki-physics-1699091711025",
+"front": "how do we use our ear drums to hear",
+"back": "1. sound waves that reach the ear drum cause it to vibrate\n2. these vibrations are passed on to tiny bones in your ear called ossicles, through the semicircular canal and then to the cochlea\n\n3. the cochlea turns these vibrations to electrical signals which get sent to the brain\n\n4. different materials can convert different frequencies of sound waves into vibrations\n\n5. human hearing limited by size and shape of the ear drum"
+},
+{
+"id": "anki-physics-1699091728016",
+"front": "what is the human hearing range",
+"back": "20Hz - 20kHz"
+},
+{
+"id": "anki-physics-1699091813640",
+"front": "can sound waves be refracted and reflected",
+"back": "YES\n- can be reflected by hard surfaces- echoes are reflected sound waves\n\n- they will also refract as they enter different media\n\n- denser material- speed up"
+},
+{
+"id": "anki-physics-1699091873981",
+"front": "what is ultrasound",
+"back": "a sound with frequencies higher than 20,000Hz\nbeyond human hearing range"
+},
+{
+"id": "anki-physics-1699091939133",
+"front": "what is used to make ultrasound waves",
+"back": "electrical devices can be made which produce electrical oscillations of any frequency\nthese can be converted into mechanical vibrations to produce sound waves beyond the human hearing range"
+},
+{
+"id": "anki-physics-1699092089363",
+"front": "what happens to ultrasound waves at boundaries (3)",
+"back": "1. when the wave passes from one medium to another some of the wave is reflected off the boundary and some is transmitted (and refracted) - partial reflection\n2. so you can point a pulse of ultrasound at an object and wherever there are boundaries between one substance and another some of the ultrasound gets reflected back\n\n3. the time it takes for the reflections to reach a detector can be used to measure how far away the boundary is"
+},
+{
+"id": "anki-physics-1699092274501",
+"front": "what are the medical uses of ultrasound",
+"back": "1. fetal monitoring - no radiation so less chance of genes being damaged\n- the ultrasound waves can pass through the body but whenever they reach a boundary between 2 different mediums (like fluid in the womb and skin of the foetus) some of the wave is reflected back\n\n- the exact timing and distribution of theses echoes are processed by a computer to produce a video image of the foetus"
+},
+{
+"id": "anki-physics-1699092363833",
+"front": "what are the industrial uses of ultrasound",
+"back": "1. find faults or cracks in objects such as pipes, wood, metal\n- ultrasound waves will usually be reflected by the far side of the material\n\n- if a crack inside the wave will be reflected sooner"
+},
+{
+"id": "anki-physics-1699101657780",
+"front": "how can ultrasound be used in underwater exploration",
+"back": "echo sounding uses high frequency sound waves\nit is used by boats and submarines to find out the depth of the water or to locate objects in the deep water"
+},
+{
+"id": "anki-physics-1699101836907",
+"front": "a pulse of an ultrasound takes 4.5 seconds to travel from a submarine to the seabed and back again\nif the speed of sound in seawater is 1520m/s how far away is the submarine from the sea bed?",
+"back": "formula= distance= speed x time\n1520 x 4.5= 6840\n\nbut because we got given the time there and back we need to divide by 2\n\nso 6840/2= 3420m"
+},
+{
+"id": "anki-physics-1699101972952",
+"front": "why can waves be used to detect and explore",
+"back": "1. waves have different properties depending on the material they're travelling through\n2. when a wave arrives at a boundary\n\n- it can completely reflect or partially reflected\n\n- could travel in the same direction at a different speed\n\n- be refracted\n\n- absorbed\n\nby seeing how many waves get reflected back we can tell what properties the structure you can't see has"
+},
+{
+"id": "anki-physics-1699102130883",
+"front": "calculate how long it takes an ultrasound pulse to return to a submarine if the speed of sound in sea water is 1520m/s and the submarine is 2500m above the sea bed (2s.f)",
+"back": "t=s/v\ntime taken to reach sea bed- 2500/1520= 1.64...\n\ntime taken to return- 1.64.. x 2= 3.3s (2s.f)"
+},
+{
+"id": "anki-physics-1699102258947",
+"front": "what happens when there is an earthquake",
+"back": "it produces seismic waves which travel out through the Earth\n- detected by seismometers\n\n- seismologist work out the time it takes for the shock waves to reach is seismometer + note which areas don't receive any wave"
+},
+{
+"id": "anki-physics-1699102489494",
+"front": "what happens when a seismic wave reaches a boundary",
+"back": "some of the waves will be absorbed and some will be refracted\n- most of the time if the waves are refracted they change speed gradually resulting in a curved path however when the properties change suddenly the wave speed changes abruptly and the path has a kink"
+},
+{
+"id": "anki-physics-1699102617866",
+"front": "how do seismic waves provide evidence for the Earth's structure",
+"back": "by observing when seismic waves are absorbed or refracted, scientist can work out where the properties of the earth change dramatically\ncurrent understanding of earth's internal structure based on seismic waves"
+},
+{
+"id": "anki-physics-1699102678059",
+"front": "what are P-waves",
+"back": "longitudinal\ntravel through solids and liquids- so can go through Earths core\n\ntravel faster than S waves"
+},
+{
+"id": "anki-physics-1699102715464",
+"front": "what are S-waves",
+"back": "transverse\ncan't travel through liquids or gases\n\nslower than P-waves"
+}
+]
+},
+{
+"topic": "waves",
+"topicTitle": null,
+"group": "Electromagnetic waves",
+"subtopic": "Electromagnetic waves",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1699801962054",
+"front": "what is the electromagnetic spectrum (1)",
+"back": "1. a continuous spectrum of all the possible wavelengths of electromagnetic waves"
+},
+{
+"id": "anki-physics-1699802034194",
+"front": "what are electromagnetic waves",
+"back": "transverse waves that transfer energy from a source to an absorber\nall EM waves travel at the same speed through air or a vacuum ."
+},
+{
+"id": "anki-physics-1699802171514",
+"front": "what are the 7 basic types of EM waves",
+"back": "Radio waves - 1m-104 m\nMicro waves- 10-2m\n\nInfra red- 10-5m\n\nVisible light- 10- 7m\n\nultra violet- 10-8\n\nX-rays- 10-10m\n\nGamma rays- 10-15\n\nincreasing frequency and decreasing wavelength\n\nRMIVUXG"
+},
+{
+"id": "anki-physics-1699802317441",
+"front": "what part of the EM spectrum can we see",
+"back": "Visible light\n10-7 m"
+},
+{
+"id": "anki-physics-1699802350510",
+"front": "what are EM waves made up of",
+"back": "oscillating electric and magnetic fields"
+},
+{
+"id": "anki-physics-1699802468523",
+"front": "what is the frequency of the waves = to",
+"back": "the frequency of the alternating current\n\nac are made up of oscillating charges. As the charges oscillate they produce oscillating electric and magnetic fields- i.e. electromagnetic waves"
+},
+{
+"id": "anki-physics-1699802698268",
+"front": "how can you produce radio waves using an alternating current (5)",
+"back": "1. the object in which charges (electrons) oscillate to create the radio waves is called a transmitter\n2. when the transmitted waves reach a receiver, the radio waves are absorbed\n\n3. the energy transferred by the waves is transferred to the electrons in the material of the receiver\n\n4. this energy causes the electrons to oscillate and if the receiver is part of a complete electrical circuit, it generates alternating current\n\n5. this current has the same frequency as the radio waves which generated it"
+},
+{
+"id": "anki-physics-1699802768406",
+"front": "what are radio waves",
+"back": "EM radiation with wavelengths longer than about 10cm"
+},
+{
+"id": "anki-physics-1699802980266",
+"front": "what are long radio waves and what can they do",
+"back": "wavelengths of 1-10km\ncan be transmitted from e.g. London, and be received halfway around the world\n\nthis is because long wavelengths diffract around the curved surface of the earth\n\nthey can also diffract around tunnels, hills\n\nPossible for radio signals to be received even if receiver isn't in line of sight of the transmitter"
+},
+{
+"id": "anki-physics-1699803048149",
+"front": "what are short radio waves and what can they do",
+"back": "wavelengths of 10m-100m\ncan be reflected from the ionosphere\n\nused by Bluetooth"
+},
+{
+"id": "anki-physics-1699803161803",
+"front": "what are medium wave signals",
+"back": "they can be reflected from the ionosphere- dependent on atmospheric conditions and time of day"
+},
+{
+"id": "anki-physics-1699803247120",
+"front": "why must radio waves used for Tv and FM radio must be in direct sight",
+"back": "because they have very short wavelengths\nto get reception you must be in direct sight of the transmitter- signal doesn't bed or travel far though buildings"
+},
+{
+"id": "anki-physics-1699803369592",
+"front": "what EM waves are used by satellites",
+"back": "Micro waves\n10-2m"
+},
+{
+"id": "anki-physics-1699803437285",
+"front": "what can changes in the atom and nuclei result in",
+"back": "electromagnetic waves being generated or absorbed over a wide frequency range\nGamma rays- from changes in the nucleus of an atom"
+},
+{
+"id": "anki-physics-1699803584963",
+"front": "how do microwaves in microwave ovens work",
+"back": "the microwaves are absorbed by water molecules in food\n1. the microwaves penetrate up to a few cm into the food before being absorbed and transferring the energy they are carrying to the water molecules in the food, causing the water to heat up\n\n2. the water molecules then transfer this energy to the rest of the molecules in the food by heating- cooks the food quickly"
+},
+{
+"id": "anki-physics-1699803615608",
+"front": "what are radio waves used for",
+"back": "tv and radio"
+},
+{
+"id": "anki-physics-1699803751235",
+"front": "how can infrared radiation be used to monitor temp",
+"back": "IR radiation is given out by all objects\n- the hotter the object the more IR radiation it gives out\n\nIR cameras can be used to detect IR radiation and monitor temp\n\nthe camera detects the IR radiation and turns it into an electrical signal which is displayed as a picture\n\nthe brighter it appears= the hotter it is"
+},
+{
+"id": "anki-physics-1699803887188",
+"front": "How can IR radiation increase temp (3)",
+"back": "1. absorbing IR causes object to get hotter\n2. food can be cooked using IR radiation- temp of food increases when it absorbs IR radiation- toasters\n\n3. electric heaters- have a long wire which heats up when current flows through it, the wire emits lots of IRR, the IRR is absorbed by objects + air"
+},
+{
+"id": "anki-physics-1699804073283",
+"front": "What are fibre optic cables (3)",
+"back": "1. thin glass or plastic fibres which can carry data over long distances as pulses of visible light\n2. they work because of reflection- Light rays are bounced back and forth until the end of the fibre\n\n3. light is not easily absorbed or scattered as it travels along the fibre"
+},
+{
+"id": "anki-physics-1699804242688",
+"front": "what can ultraviolent radiation do",
+"back": "1. Sun tanning, energy efficient lights, security pens\n2. fluorescence is a property of certain chemicals UV radiation is absorbed and visible light emitted\n\n3. fluorescent lights generate UVR - absorbed and re-emitted as visible light by phosphor- energy efficient\n\n4. can be dangerous if overexposed"
+},
+{
+"id": "anki-physics-1699804421639",
+"front": "what are X-rays and gamma rays used for",
+"back": "1. medical imaging and treatments\n2. X-ray photographs- X-rays pass easily through flesh but not easily through denser materials like bones or metal\n\n3. used to treat cancer- high doses kill all living cells - directed at cancer cells\n\n4. medical tracers- gamma rays can pass out body\n\n5. Both harmful to people- exposure needs to be kept to a minimum"
+},
+{
+"id": "anki-physics-1699805904799",
+"front": "what is 1 Sievert in millisieverts",
+"back": "1 Sv= 1000 mSv"
+},
+{
+"id": "anki-physics-1699806036361",
+"front": "what can ultraviolet waves do to the skin",
+"back": "cause premature aging and increase the risk of skin cancer"
+},
+{
+"id": "anki-physics-1699806081996",
+"front": "what do X-rays and gamma rays do the body",
+"back": "ionizing radiation that can cause mutation of genes and cause cancer"
+},
+{
+"id": "anki-physics-1699806265670",
+"front": "do all object emit and absorb IRR",
+"back": "Yes, no matter what the temp\nthe hotter the body= more IRR it radiates in a given time"
+},
+{
+"id": "anki-physics-1699806336908",
+"front": "what is a perfect blackbody",
+"back": "an object which absorbs all the EM radiation that hits it\nbest possible emitter of radiation"
+},
+{
+"id": "anki-physics-1699806401277",
+"front": "what happens if an object is hotter or cooler than its surroundings",
+"back": "hotter- it will emit more IRR that it absorbs as it cools down\ncooler- it will absorb more IRR than it emits"
+},
+{
+"id": "anki-physics-1699806439841",
+"front": "what happens if an object is at a constant temp",
+"back": "it is emitting and absorbing IRR at the same rate"
+},
+{
+"id": "anki-physics-1699806561861",
+"front": "what colors are best at emitting and absorbing",
+"back": "black surface better than white surface\nmatt surface better than shiny one"
+},
+{
+"id": "anki-physics-1699806664506",
+"front": "what does the temp of the Earth depend on",
+"back": "rates of absorbing and emission of radiation\nreflection of radiation into space"
+},
+{
+"id": "anki-physics-1699806898152",
+"front": "what does the intensity and distribution of the wavelengths depend on of an object",
+"back": "the objects temp"
+},
+{
+"id": "anki-physics-1699807041541",
+"front": "does the Earths temp change a lot",
+"back": "no it's fairly constant\nduring the day- lots of radiation is transferred from the Sun and absorbed- increase in local temp\n\nat night- less radiation than emitted- decrease in local temp"
+},
+{
+"id": "anki-physics-1699807119186",
+"front": "how can changes to the atmosphere affect the earths temp",
+"back": "if the atmosphere absorbs more radiation without emitting the same amount then the overall temp will rise until absorption and emission are equal"
+},
+{
+"id": "anki-physics-1700072132667",
+"front": "What is intensity",
+"back": "Power per unit area"
+}
+]
+},
+{
+"topic": "forces",
+"topicTitle": null,
+"group": "Forces in balance",
+"subtopic": "Forces in balance",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1696872009855",
+"front": "what is newtons 3rd law",
+"back": "every action has an equal and opposite reaction\nif 2 objects interact, they will exert equal but opposite forces on each other"
+},
+{
+"id": "anki-physics-1696872073269",
+"front": "what is a resultant force",
+"back": "a single force which represents all other forces present\n- if 2 forces are in the same direction, we can add them together\n\n- if they are in opposite directions, they can cancel each other out, or the bigger force minus the smaller force"
+},
+{
+"id": "anki-physics-1696872177473",
+"front": "what are balanced forces",
+"back": "when there is zero resultant force then there is no motion- no acceleration\n- for a stationary object this means it will stay still\n\n- for a moving object this means it will keep moving at the same speed in the same direction\n\n- these forces are balanced, equal in size but opposite in direction"
+},
+{
+"id": "anki-physics-1696872266681",
+"front": "how can you have a constant speed but still be accelerating",
+"back": "acceleration- rate of change of velocity\nvelocity has direction so if direction changes, velocity changes and therefore acceleration changes but speed stays constant"
+},
+{
+"id": "anki-physics-1696872295000",
+"front": "what is a moment",
+"back": "turning effect of the force"
+},
+{
+"id": "anki-physics-1696872437131",
+"front": "what is the principle of moments",
+"back": "if an object is in equilibrium- the sum of the clockwise moment= the sum of the anti-clockwise moment"
+},
+{
+"id": "anki-physics-1696872482872",
+"front": "what are gears",
+"back": "Circular discs with teeth around edge\nTeeth interlock so that the turning one causes another to turn in the opposite direction\n\nDifferent sizes gears can be used to change the moment of a the force\n\nA force to a larger gear will cause a bigger moment\n\nSo the larger gear will turn slower than the smaller gear"
+},
+{
+"id": "anki-physics-1696872535760",
+"front": "where is the center of mass on a symmetrical object",
+"back": "where the lines of symmetry cross\nthe point at which the mass of an object is thought to be concentrated"
+},
+{
+"id": "anki-physics-1696872647829",
+"front": "what happens if an object is suspended from a point so it can swing freely",
+"back": "it comes to rest so that the COM is directly under the point of suspension\nthis means there is no perpendicular distance between the line of action of the force and the pivot therefore has no turning effect\n\nif it does get moved away from the equilibrium position, then a turning effect will send it back"
+},
+{
+"id": "anki-physics-1696872671976",
+"front": "how do you increase stability",
+"back": "lower center of mass\nwider base"
+},
+{
+"id": "anki-physics-1696873050953",
+"front": "what do levers do",
+"back": "increase the distance from the pivot at which the force is applied\nmake the work easier"
+},
+{
+"id": "anki-physics-1696875410650",
+"front": "formula of newtons 2nd law",
+"back": "F= ma\nresultant force (N) = mass (Kg) x acceleration (m/s2)"
+},
+{
+"id": "anki-physics-1696875821910",
+"front": "example of newtons 3rd law in an equilibrium state",
+"back": "a man pushing against a wall. as the man pushes against the wall there is a normal contact force acting back on him. these two forces are the same size\nas the man applies a force and pushes the wall, the wall 'pushes back' on him with an equal force"
+},
+{
+"id": "anki-physics-1696876055666",
+"front": "finding COM of an irregular shape (6) + how to check (2)",
+"back": "1. two holes are made in the card with each hole near to the edge\n2. the pin is put through one of the holes and held in the boss\n\n3. the weight is tied to a string and then the string is hung from the pin\n\n4. a line is drawn on the card marking the position of the string\n\n5. this is repeated using the other hole\n\n6. the center of mass is where the lines cross on the card\n\nTo check:\n\n1. use a third hole and draw another line and check it crosses in the same place\n\n2. try to balance the object on that point"
+},
+{
+"id": "anki-physics-1696876242420",
+"front": "what is a parallelogram of forces",
+"back": "a scale diagram of two force vectors\nthe parallelogram is used to find the resultant of two forces that do not act along the same line\n\nthe resultant is the diagonal of the parallelogram that starts at the origin of the two forces\n\nNEED- protractor, compass, sharp pencil"
+},
+{
+"id": "anki-physics-1696876354783",
+"front": "what is resolving a force",
+"back": "finding perpendicular components that have a resultant force that is equal to the force\nto resolve a force in 2 perpendicular directions, draw a rectangle with adjacent sides along the two direction so that the diagonal represents the force vector\n\nfor an object in equilibrium, the resultant force is zero"
+}
+]
+},
+{
+"topic": "energy",
+"topicTitle": null,
+"group": "Conservation and dissipation of energy",
+"subtopic": "Conservation and dissipation of energy",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1708969314259",
+"front": "what are the 8 energy stores",
+"back": "1. thermal energy stores\n2. kinetic energy stores\n3. gravitational potential energy stores\n4. elastic potential energy stores\n5. chemical energy stores\n6. magnetic energy stores\n7. electrostatic energy stores\n8. nuclear energy stores"
+},
+{
+"id": "anki-physics-1708969364606",
+"front": "how is energy transferred",
+"back": "energy is transferred mechanically- a force doing work\nelectrical- work done by moving charges, heating or radiation"
+},
+{
+"id": "anki-physics-1708969386614",
+"front": "what is a system",
+"back": "a single object or group of objects"
+},
+{
+"id": "anki-physics-1708969432133",
+"front": "what happens when a system changes",
+"back": "energy is transferred- into or away from the system\n- between different objects in the system or between different types of energy stores"
+},
+{
+"id": "anki-physics-1708969484748",
+"front": "what is a closed system",
+"back": "systems where no matter or energy can enter or leave\n- net change in the total energy of a closed system is always 0"
+},
+{
+"id": "anki-physics-1708969605475",
+"front": "how can energy be transferred by heating in a kettle (2)",
+"back": "1. energy is transferred to the water from the kettle's heating element by heating into the water's thermal energy store- causes temp of water to rise\n2. electrical energy --> thermal of kettle's heating element --> thermal store of water"
+},
+{
+"id": "anki-physics-1708969639701",
+"front": "what is work done",
+"back": "energy transfered"
+},
+{
+"id": "anki-physics-1708969766752",
+"front": "what happens when a ball is dropped",
+"back": "when a ball is dropped from a height it's accelerated by gravity- the gravitational force does work\nas it falls, energy from the object's gravitational potential energy (g.p.e) store is transferred to its kinetic energy store\nwhen no air resistance:\nenergy lost from GPE store= energy gained in kinetic energy store"
+},
+{
+"id": "anki-physics-1708969854438",
+"front": "what does the energy in the kinetic energy store depend on",
+"back": "the objects mass and speed\n- the greater its mass and the faster it's going the more energy there will be in it's kinetic energy store"
+},
+{
+"id": "anki-physics-1708969949002",
+"front": "what is the formula to calculate kinetic energy",
+"back": "KE= 1/2 x m x v2\nkinetic energy= 1/2 x mass (kg) x speed2 (m/s)2"
+},
+{
+"id": "anki-physics-1708970045019",
+"front": "what does gravitational energy depend on",
+"back": "the height the object is lifted to\n- the higher the object is, the more energy is transferred to this store\nmass\nstrength of gravitational field"
+},
+{
+"id": "anki-physics-1708970099551",
+"front": "what is the formula to calculate GPE",
+"back": "GPE= mgh\ngravitational potential energy (J) = mass (kg) x gravitational field strength (N/kg) x height (m)"
+},
+{
+"id": "anki-physics-1708970192700",
+"front": "what is the formula to calculate elastic potential energy",
+"back": "EP= 1/2 x k x e2\nelastic potential energy (J) = 1/2 x spring constant (N/m) x extension2 (m)"
+},
+{
+"id": "anki-physics-1708970247204",
+"front": "what is the conservation of energy",
+"back": "energy can be transferred useful, stored or dissipated but can never be created or destroyed"
+},
+{
+"id": "anki-physics-1708970314811",
+"front": "what is power",
+"back": "rate of energy transfer or rate of doing work\n- measured in watts\n1 watt= 1 J transferred per second"
+},
+{
+"id": "anki-physics-1708970374711",
+"front": "how do you calculate power",
+"back": "P= E/t\npower (W) = energy transferred (J)/ time (s)\nOR\nP= W/t\npower (W) = work done (J)/ time (s)"
+},
+{
+"id": "anki-physics-1708970403018",
+"front": "what is a powerful machine",
+"back": "a machine which transfers a lot of energy in a short space of time"
+},
+{
+"id": "anki-physics-1708970641584",
+"front": "what is useful energy",
+"back": "energy which is used for the desired intention"
+},
+{
+"id": "anki-physics-1708970701020",
+"front": "are energy transferred 100% efficient",
+"back": "no some of the input energy is wasted by being trransferred to a useless energy store\n- the less energy that is 'wasted' on this energy store, the more efficient the device is"
+},
+{
+"id": "anki-physics-1708970757565",
+"front": "how can you calculate efficiency",
+"back": "efficiency= useful output energy transfer/ total input energy transfer\nOR\nefficiency= useful power output/ total power input"
+},
+{
+"id": "anki-physics-1708970790738",
+"front": "how can you improve efficiency",
+"back": "insulate object, lubricate objects, make more streamlined"
+},
+{
+"id": "anki-physics-1708970856560",
+"front": "what are the exception to no object is 100% efficient",
+"back": "electric heaters- all the energy in the electrical energy store (electrostatic) is transferred to the thermal energy store of the surrondings"
+}
+]
+},
+{
+"topic": "energy",
+"topicTitle": null,
+"group": "Energy transfer by heating",
+"subtopic": "Energy transfer by heating",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1709055236776",
+"front": "what is specific heat capacity",
+"back": "the amout of energy needed to raise the temperature of 1kg of a substance by 1o C"
+},
+{
+"id": "anki-physics-1709055404517",
+"front": "formula for change in thermal energy",
+"back": "change in thermal energy (J) = mass (kg) x specific heat capacity (J/kgoC) x temp change (oC)"
+},
+{
+"id": "anki-physics-1709055599682",
+"front": "find the final temp of 5 kg of heater at an initial temp of 5 degrees C, after 50kJ of energy has been transferred to it\nspecific heat capacity of water is 4200 J/kgoC",
+"back": "rearrange\nE/mxc= temp change\n50x1000= 50,000 J\n50,000/ 5x 4200= 2.380\n2.380 + 5= 7.380oC"
+},
+{
+"id": "anki-physics-1709056092907",
+"front": "how do you investigate specific heat capacity (8) required practical",
+"back": "1. block of material with 2 holes for heater + thermometer, use ammeter\n2. measure mass of block then wrap insulating layer- reduces unwanted energy transfers to the surroundings\n3. measure temp + set pd of power supply to 10V. turn on and start stopwatch\n4. when power turned on the current does work on the heaters electrical store --> thermal store of heater--> materials thermal store by heating - causing materials temp to inccrease\n5. measure temp every min- current shouldn't change\n6. collect 10 readings\n7. use current and pd to work out power P=IV then use to calculate how much energy has been transferred to the heater at each reading E=Pt\n8. then use\nrearranged\nto work out SHC of material"
+},
+{
+"id": "anki-physics-1709056194809",
+"front": "what is conduction",
+"back": "the process where vibrating particles transfer energy to neighbouring particles\n- occurs mainly in solids"
+},
+{
+"id": "anki-physics-1709056319007",
+"front": "how does conduction work (2)",
+"back": "1. particles in part of object which is being heated vibrate more + collide with each other, these collisions cause energy to be transferred between particles' kinetic energy stores\n2. continues throughout the object until the energy is transferred to the other side of the object, then usually transferred to thermal energy store of the surroundings"
+},
+{
+"id": "anki-physics-1709056351750",
+"front": "what is thermal conductivity",
+"back": "a measure of how quickly energy is transferred through a material"
+},
+{
+"id": "anki-physics-1709056422337",
+"front": "do materials with a high or low thermal conductivity transfer energy quickly",
+"back": "materials with a high thermal conductivity tranfer energy through their particles quickly"
+},
+{
+"id": "anki-physics-1709056483077",
+"front": "why are metals good conductors",
+"back": "they have free electrons which transfer heat quickly"
+},
+{
+"id": "anki-physics-1709056555766",
+"front": "what is convection",
+"back": "when particles with a lot of heat energy in a liquid or gas move and take the place of particles with less heat energy"
+},
+{
+"id": "anki-physics-1709056813776",
+"front": "how does convection work (4)",
+"back": "1. energy is transferred by heating to the thermal store of the liquid or gas, this energy is shared across the kinetic energy stores of the gas or liquids particles\n2. particles in liquids and gases are able to move. when you heat a region of a fluid, the particles move faster and the space between individual particles increases.\n3. causes density of the region being heated to decrease\n4. in fluids the warmer and less dense regions will rise above the denser cooler regions. if there is a constant heat source, a convection current can be created"
+},
+{
+"id": "anki-physics-1709056981969",
+"front": "how do radiators create convection currents (5)",
+"back": "1. energy is transferred from the radiator to the nearby air particles by conduction (air particles collide with radiator surface)\n2. the air by the radiator becomes warmer and less dense (particles move quicker)\n3. warm air rises and is replaced by cooler air. the cooler air is then heated\n4. at the same time the previously heated air transfers energy to the surroundings (walls + contents of the room). it cools, becomes denser and sinks\n5. cycle repeats, causing a flow of air to circulate around the room- convection currents"
+},
+{
+"id": "anki-physics-1709057120690",
+"front": "how does lubrication reduce frictional forces (3)",
+"back": "1. whenever something moves, there's usually at least 1 frictional force against it, causes some energy in the system to be dissipated\n2. for objects that are being rubbed together, lubricants can be used to reduce the friction between the objects' surface when they move\n3. lubricants- usually liquids- oil- can flow easily between objects and coat them"
+},
+{
+"id": "anki-physics-1709057354673",
+"front": "how can you prevent heat loss through heating in a house (5)",
+"back": "1. have thick walls that are made from a material with low thermal conductivity - thicker and lower thermal conductivity= slower rate of energy transfer\n2. cavity walls- inner and outer wall- air gap in the middle- reduces the amount of energy transferred by conduction through the walls or where the gap is filled with foam- reduces energy transfer by convection\n3. loft insulation- fibreglass wool- has pockets of trapped air, reduces energy loss by conduction, also prevents convection currents being created\n4. double glazed windows- air gap to reduced conduction\n5. draught excluders- reduce energy transfers by convection"
+},
+{
+"id": "anki-physics-1709057541535",
+"front": "how can you investigate the effectivness of different insulators (7) required practical",
+"back": "1. boil water in kettle, pour some water into a sealable container to 3cm below top\n2. use a thermometer to measure initial temp\n3. seal the container + leave for 5 mins, measure using a stopwatch\n4. remove the lid and measure final temp of the water\n5. pour away the water + allow container to cool to room temp\n6. repeat the experiment but wrap the containers in different materirals (foil, newspaper) once it has been sealed, use same water level each time\n7. the temp difference (so energy transferred) is reduced by wrapping the container in thermally insualting materials"
+}
+]
+},
+{
+"topic": "energy",
+"topicTitle": null,
+"group": "Energy resources",
+"subtopic": "Energy resources",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1710879528492",
+"front": "what are non-renewable energy sources",
+"back": "sources of fuel with will run out,\n- all do damage to the environment but are reliable\n- fossil fuels and nuclear fuel (uranium and plutonium)"
+},
+{
+"id": "anki-physics-1710879554234",
+"front": "what are the 3 main fossil fuels",
+"back": "1. coal\n2. oil\n3. natural gas"
+},
+{
+"id": "anki-physics-1710879634589",
+"front": "what are renewable energy sources",
+"back": "will never run out\nmost damage environment but in a less bad way than non renewables\ndon't provide as much energy and some are unreliable because they depend on the weather"
+},
+{
+"id": "anki-physics-1710879679759",
+"front": "what are the 7 renewable energy sources",
+"back": "1. solar\n2. wind\n3. water waves\n4. hydro-electric\n5. bio-fuel\n6. tides\n7. geothermal"
+},
+{
+"id": "anki-physics-1710879747469",
+"front": "how are non renewables used in transport",
+"back": "1. petrol and diesel powered vehicles use fuel\n2. coal- used in some old fashioned steam trains to boil water to produce steam"
+},
+{
+"id": "anki-physics-1710879790774",
+"front": "how are renewables used for transport",
+"back": "some vehicles run on pure bio-fuels or a mix of a bio-fuel and petrol or diesel"
+},
+{
+"id": "anki-physics-1710879863265",
+"front": "how are non renwables used for heating (3)",
+"back": "1. natural gas, gas used to heat water which is them pumped into radiators\n2. coal burnt in fire places\n3. electric heaters- uses electricity generated from non-renewable energy resources"
+},
+{
+"id": "anki-physics-1710879954637",
+"front": "how are renwables used for heating (3)",
+"back": "1. geothermal- heat pump uses geothermal enegy resources to heat buildings\n2. solar water heaters- work by using the sun to heat water which is then pumped into radiators in the buildings\n3. burning bio-fuel or using electricity generated from renewable resources can also be used for heating"
+},
+{
+"id": "anki-physics-1710880158630",
+"front": "how do wind turbines work (7)",
+"back": "1. lots of wind turbines- up in exposed places like on moors or round coasts\n2. each turbing has a generator inside it- the rotating blades turn the generator and produce electricity\n3. no polloution (other than manufacturing)\n4. spoil view- need about 1500 wind turbines to replace 1 coal fired power station- cover lots of ground\n5. stop spinning when wind stops or if wind is too strong- impossible to increase supply if there's extra demand\n6. only produce electricity 70-85% of the time\n7. initial costs high but no fuel and minimal running costs\n8. no permant damage to landscape"
+},
+{
+"id": "anki-physics-1710880354454",
+"front": "how do solar cells work (8)",
+"back": "1. generate electric current directly from sunlight\n2. solar cells are often the best source of energy to charge batteries\n3. often used in remote places- power road signs and satellites\n4. no pollutions (some pollution during manufacturing)\n5. in sunny countries- solar is reliable source but only in the day, solar powr can still be cost-effective in cloudy countries like the UK\n6. can't increase power output\n7. intial costs high but after energy is free\n8. usually used to generate electricity on a relatively small scale"
+},
+{
+"id": "anki-physics-1710880493561",
+"front": "how does geothermal power work (5)",
+"back": "1. uses energy from underground thermal energy stores\n2. only possible in volcanic areas where hot rocks lie quite near to the surface- much of the energy is the slow decay of various radioactive element inside the earth\n3. free energy which is reliable\n4. can be used to generate electricity or heat buildings directly\n5. main drawbacks- not many suitable locations for power plants ans cost of building is often high to the amount of energy it produces"
+},
+{
+"id": "anki-physics-1710880687915",
+"front": "how does hydro-electric power work (7)",
+"back": "1. transfers energy from the kinetic store of the falling water\n2. usually requires the flooding of a valley by big dam, rainwater caught and allowed through turbines, no pollutions\n3. big impact on environment- flooding of valley (rotting vegetatitons releases methane and CO2) and possible loss of habitats for some species, look ugly when they dry up\n4. provide immediate response to an increased demand for electricity\n5. no problem with reliablity unless in a drought\n6. inital costs high- no fuel costs and minimal running costs\n7. useful way to generate electricity on a small scale in remote areas"
+},
+{
+"id": "anki-physics-1710880827669",
+"front": "how does wave power work (6)",
+"back": "1. lots of small wave-powered turbines located around the coast - connected to a generator\n2. no pollution\n3. main issues- disturbing the seabed and the habitats of marine animals, spoil view and hazard to boats\n4. unreliable- waves decrease when wind drops\n5. inital costs high but no fuel costs and minimal running costs\n6. wave power unlikely to provide energy on a large scale but useful on small islands"
+},
+{
+"id": "anki-physics-1710881091970",
+"front": "how do tidal barrages work (7)",
+"back": "1. use the sun and moon's gravity- what tides are produced by\n2. tidal barrages are big dams built across river estuaries with turbines in them - as the tide comes in it fills up the estuary, the water is then allowed through the turbines at a controlled speed\n3. no pollution\n4. main issues- preventing free access by boat, spoil view, change habitat for wildlife, height of the tide is variable- lower tides provide lots less enrgy than the bigger tides - don't work when the water lvel is the smae either side of the barrage\n5. reliable- happen 2x a day without fail and always near to predicted height\n6. inital costs high- no fuel costs + minimal running costs\n7. has potential for producing significant amount of energy"
+},
+{
+"id": "anki-physics-1710881140039",
+"front": "how do bio fuels work (3)",
+"back": "1. made from plants and waste\n2. can be solid, liquid or fase\n3. can be burnt to produce electricity or run cars in the same way as FF"
+},
+{
+"id": "anki-physics-1710881212953",
+"front": "pros of bio fuels (2)",
+"back": "1. carbon neutral - only true if growing plants at the rate of burning\n2. reliable- crops take short time to grow and different crops can be grown all year round- can't respond to immediate energy demands"
+},
+{
+"id": "anki-physics-1710881301718",
+"front": "cons of bio fuels (4)",
+"back": "1. cost to refine bio-fules so they are suitable for use is very high\n2. may not be space or water to meet demand for crops that are grown for food\n3. in some areas, large areas of forest cleared to grow bio-fuels- loss of species habitats\n4. decay- relasing methane and CO2"
+},
+{
+"id": "anki-physics-1710881395299",
+"front": "how are non renewables reliable (2)",
+"back": "1. enough FF and nuclear F to meet current demand, extracted from the earth at a fast enough rate that power plants always have fuel in stock\n2. can respond quickly to changes in demand"
+},
+{
+"id": "anki-physics-1710881617387",
+"front": "how do non renewables create environmental problems (7)",
+"back": "1. Coal, oil and gas release CO2 when burned- increases greenhouse effect therefore contributees to global warming\n2. burning coal and oil releases sulfur dioxide- causes acid rain- harmful and can have far-reaching effects ( can be reduced by taking out sulfur before the fuel is burned)\n3. spoil views + coal mining makes mess of landscape\n4. oil spills- affect mammals and birds that live in/ aroudn the sea\n5. nuclear power- clean but nuclear waste very dangerous + hard to dispose off\n6. nuclear fuel cheap but overall cost is high due to cost of the power plant and final decommisioning\n7. nuclear- carries very large risks"
+},
+{
+"id": "anki-physics-1710881680373",
+"front": "what do we currently depend on",
+"back": "fossil fules- over the 20th century usage greatly increases as pop grew\nsince 21st century- usage slowly decreasing as appliances more efficient"
+},
+{
+"id": "anki-physics-1710881835433",
+"front": "why are we aiming to increase renewable energy use (4)",
+"back": "1. burning FF very damaging\n2. people becoming more aware that non renewables will run out\n3. pressure from other countries + public - gov introduced targets- pressures energy providers to build new plants that use renewables\n4. car companies- electrics and hybrids increasing in popularity"
+},
+{
+"id": "anki-physics-1710882016514",
+"front": "why is the use of renewables limited (6)",
+"back": "1. scientists can only advise\n2. very expensive to convert/ build new power statiosn- some energy providers reluctant- FF very cost effective- cost will have to be paid- taxes or price increasees\n3. where to put new plants- people don't want to live near wind farms\n4. not as reliable- have to use combination of different power plants\n5. research on improving reliablity + cost\n6. personal changes expensive aswell- hybrid cars typically more expensive thatn petrol equivalants - cost slowly decreasing but still expensive"
+}
+]
+},
+{
+"topic": "forces",
+"topicTitle": null,
+"group": "Motion",
+"subtopic": "Motion",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1698227029978",
+"front": "what is distance",
+"back": "how far an object has moved + doesn't matter what direction\nscalar quantity"
+},
+{
+"id": "anki-physics-1698227222987",
+"front": "what is displacement",
+"back": "distance and direction in a straight line from an object's starting point to its finishing point\nvector quantity"
+},
+{
+"id": "anki-physics-1698227546902",
+"front": "what is speed",
+"back": "how fast you are going\nscalar quantity"
+},
+{
+"id": "anki-physics-1698227561375",
+"front": "what is velocity",
+"back": "speed in a given direction"
+},
+{
+"id": "anki-physics-1698227665939",
+"front": "a sprinter runs 200m in 25 s\ncalculate his speed",
+"back": "8m/s"
+},
+{
+"id": "anki-physics-1698227684694",
+"front": "what is acceleration",
+"back": "change in velocity in a certain time"
+},
+{
+"id": "anki-physics-1698227768993",
+"front": "what is deceleration",
+"back": "negative acceleration"
+},
+{
+"id": "anki-physics-1698227945675",
+"front": "what is a distance time graph",
+"back": "if an object moves in a straight line then you can plot a distance time graph"
+},
+{
+"id": "anki-physics-1698228114160",
+"front": "how does the shape of a distance time graph show how the object is moving",
+"back": "gradient= speed- steeper = faster\nflat sections- object stationary\n\nstraight uphill sections- travelling at a constant speed\n\ncurves- acceleration or deceleration\n\nsteepening curve= acceleration\n\nlevelling off curve= slowing down\n\nif the object is changing speed, you can find its speed at a point by finding the gradient of the tangent at that point"
+},
+{
+"id": "anki-physics-1698228218605",
+"front": "what is a velocity time graph",
+"back": "shows velocity on the y axis\ntime on the x axis"
+},
+{
+"id": "anki-physics-1698228359590",
+"front": "what does the shape of a velocity time graph show us",
+"back": "gradient= acceleration\nflat sections- travelling at a steady speed\n\nsteeper graph- greater acceleration or deceleration\n\nuphill section (/) are acceleration\n\ndownhill section (\\) are deceleration\n\ncurve= changing acceleration\n\narea under the graph= distance travelled"
+},
+{
+"id": "anki-physics-1698228401657",
+"front": "what is friction",
+"back": "slows something down\nacts in the opposite direction to movement"
+},
+{
+"id": "anki-physics-1698228465943",
+"front": "what is drag",
+"back": "resistance that you get in a fluid (gas or liquid)\nair resistance is a type of drag"
+}
+]
+},
+{
+"topic": "particle-model-of-matter",
+"topicTitle": null,
+"group": "Molecules and matter",
+"subtopic": "Molecules and matter",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1711202672121",
+"front": "what is a solid (3)",
+"back": "1. solid forces of attraction hold the particles close together in a fixed, regular arrangement\n2. don't have much energy so can only vibrate around their fixed positions\n3. density is generally highest in this state as particles are closest together"
+},
+{
+"id": "anki-physics-1711202773803",
+"front": "what is a liquid (5)",
+"back": "1. weaker forces of attraction between particles\n2. particles close together but can move past each other, form irregular arrangements\n3. for any substance, in the liquid state its particles will have more energy than in the solid state but less than gas\n4. move in random directions at low speeds\n5. generally less dense than solids"
+},
+{
+"id": "anki-physics-1711202835573",
+"front": "what is a gas (4)",
+"back": "1. almost no forces of attraction between the particles\n2. will have more energy than the solid and liquid state\n3. free to move and travel in random directions at high speeds\n4. low densities"
+},
+{
+"id": "anki-physics-1711202892741",
+"front": "what is density",
+"back": "a substance's mass per unit volume"
+},
+{
+"id": "anki-physics-1711202971444",
+"front": "what does density depend on",
+"back": "how tightly the particles are packed together- less dense= more spread out particles"
+},
+{
+"id": "anki-physics-1711203015090",
+"front": "what happens if you compress a material",
+"back": "the particles would move closer toghether and it would become more dense- mass wouldn't change but volume would decrease"
+},
+{
+"id": "anki-physics-1711203146535",
+"front": "how do you find the density of a solid object (5)",
+"back": "1. use a balance to measure its mass\n2. for some solids- find volume using formula (regular shapes)\n3. for irregular shapes- find its volume by submerging it in a eureka can filled with water- the water displaced by the object will be transferred to the measuring cylinder\n4. record the volume of water in the measuring cylinder- volume of object\n5. put measurements into equation to find the density"
+},
+{
+"id": "anki-physics-1711203287517",
+"front": "how do you find the density of a liquid (5)",
+"back": "1. place a measuring cylinder on a balance and zero\n2. pour 10ml of the liquid into the measuring cylinder and record the liquid's mass\n3. pour another 10ml into the measuring cylinder and record the total voume and mass. repeat until the measuring cylinder is full\n4. for each measurement use the formula to find the density (1ml=1cm3)\n5. work out an average of the calculated densities to get an accurate value for the density of the liquid"
+},
+{
+"id": "anki-physics-1711203780978",
+"front": "what is internal energy",
+"back": "the total energy that a system's particles have in their kinetic and potential energy stores"
+},
+{
+"id": "anki-physics-1711203930762",
+"front": "how does heating change particles (3)",
+"back": "1. it transfers energy to its particles (they gain energy in their kinetic energy stores and move faster) increasing the internal energy\n2. this leads to a change in temp or a change in state. if the the temp changes, the size of the change depends on the mass of the substance, its SHC, and the energy input\n3. change in state occurs if the substance is heated enough- the particles will have enough energy in their kinetic energy store to break the bonds holding them together"
+},
+{
+"id": "anki-physics-1711203967859",
+"front": "what is a change of state",
+"back": "a physical change- same substance just different form\ncan be reveresed\nmass is conserved"
+},
+{
+"id": "anki-physics-1711204019494",
+"front": "what is specific latent heat",
+"back": "the amount of energy needed to change 1kg of a substance from one state to another without changing its temperature"
+},
+{
+"id": "anki-physics-1711204162662",
+"front": "what does a change of state require (3)",
+"back": "1. energy\n2. when a substance is melting or boiling, you're putting in energy so increasing the internal energy but the energy's used for breaking bonds between particles rather than raising the temperature\n3. when a substance is condensing or freezing, bonds are forming between particles, which releases energy. this means the internal energy decreases but the temp doesn't decrease until all of the substance has changed to solid or liquid"
+},
+{
+"id": "anki-physics-1711204230110",
+"front": "what is the specific latent heat called for solid to liquid",
+"back": "specific latent heat of fusion"
+},
+{
+"id": "anki-physics-1711204256346",
+"front": "what is the specific latent heat called for liquid to gas",
+"back": "specific latent heat of vaporisation"
+},
+{
+"id": "anki-physics-1711204291355",
+"front": "formula to work out specific latent heat",
+"back": "energy (J) = mass (kg) x Specific latent heat (J/kg)"
+},
+{
+"id": "anki-physics-1711204383795",
+"front": "what happens to speed of particles if increase in temp",
+"back": "increase in speed"
+},
+{
+"id": "anki-physics-1711204579766",
+"front": "what creates pressure",
+"back": "1. when gas particles move about at high speeds, they collide with each other\n2. when they collide with something, the exert a force on it\n3. in a sealed container, the outward gas pressure is the total force exerted by all of the particles in the gas on a unit area of the container walls\n4. faster particles and more frequent collisions both lead to an increase in net force and so gas pressure\n5. if you heat particles, the speed up- if volume is kept constant then increasing temp will increase the speed so therefore the pressure\n6. pressure and volume are inversely proportional"
+},
+{
+"id": "anki-physics-1711204634715",
+"front": "what is the equation for a gas of fixed mass and constant temp",
+"back": "pv= constant\nPressure (pascals, Pa) x volume (m3) = constant"
+},
+{
+"id": "anki-physics-1711204790276",
+"front": "how can a change in pressure cause a change in volume (3)",
+"back": "1. the pressure of a gas causes a net outwards force at right angles to the surface of its container\n2. there is also a force on the outside of the container due to the pressure of the gas around it\n3. if a container can easily change its size then any change to these pressures will cause the container to compress or expand due to overall force"
+},
+{
+"id": "anki-physics-1711204916292",
+"front": "how can doing work on a gas increase temp (3)",
+"back": "1. if you transfer energy by applying a force, then you do work. doing work on a gas increasses its internal energy which can increase temp\n2. you can do work on a gas mechanically- bike pump- the gas applies pressure to the plunger of the pump and so exerts a force on it- work has to be done against the force to push down the plunger\n3. this transfers energy to the kinetic energy stores of the gas particles, increasing temp"
+}
+]
+},
+{
+"topic": "atomic-structure",
+"topicTitle": null,
+"group": "Radioactivity",
+"subtopic": "Radioactivity",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1711299328392",
+"front": "what was the original model of the atom replaced by",
+"back": "the nuclear model- JJ Thomson- discovered electrons that could be removed from atoms around 100 yrs later"
+},
+{
+"id": "anki-physics-1711299471426",
+"front": "what was the plum pudidng model replaced by",
+"back": "1909- nuclear model- Rutherford's lab tried firing a beam of alpha particles at thin gold foil- alpha scattering experiement\n- from the PP model they expected the particles to pass straight through or be slightly deflected\n- most went straight however some deflected more and a few deflected completely back- PP didn't explain\n- scientists realised that most of the mass is concentrated in a nucleus- must have a positve charge and that most of the atom is empty space"
+},
+{
+"id": "anki-physics-1711299514709",
+"front": "who refined Rutherford's nuclear model",
+"back": "Bohr- said that the electrons orbiting the nucleus do so at certain distances- energy levels"
+},
+{
+"id": "anki-physics-1711299554812",
+"front": "when were neutrons discovered",
+"back": "1932- james Chadwick- explained the imbalance between the atomic and mass numbers"
+},
+{
+"id": "anki-physics-1711299636386",
+"front": "what are the charges and mass of the subatomic particles",
+"back": "electron- 1- charge, mass- negligible\nneutron- no charge, mass- 1\nproton- 1+ charge, mass 1"
+},
+{
+"id": "anki-physics-1711299644877",
+"front": "what is an ion",
+"back": "a charged particle"
+},
+{
+"id": "anki-physics-1711299744183",
+"front": "what is an isotope",
+"back": "a version of an element with the same number of protons but different number of neutrons"
+},
+{
+"id": "anki-physics-1711299830683",
+"front": "are all isotopes stable",
+"back": "no usually 1 or 2 stable ones per element\n- th other unstable isotopes decay into other elements and give out radiation as they try to become more stable- radioactive decay"
+},
+{
+"id": "anki-physics-1711299865636",
+"front": "what is radioactive decay",
+"back": "the random process of a radioactive substance giving out radiation from the nuclei of its atom"
+},
+{
+"id": "anki-physics-1711299912451",
+"front": "what is a radioactive substance",
+"back": "a substance that spontaneously gives out radiation from the nuclei of its atoms"
+},
+{
+"id": "anki-physics-1711299971506",
+"front": "what is activity",
+"back": "the rate at which a source of unstable nuclei decays\n- measured in becquerels (Bq)"
+},
+{
+"id": "anki-physics-1711300020362",
+"front": "why is radiation so dangerous (4)",
+"back": "1. causes ionisation\n2. fragments can be dangerous\n3. kills cells by punching holes in them\n4. increased risk of mutation- cancer"
+},
+{
+"id": "anki-physics-1711300152002",
+"front": "what is an alpha radiation (4)",
+"back": "1. when an alpha particle is emitted from the nucleus- 2 neutrons and 2 protons (helium nucleus)\n2. don't penetrate far into materials\n3. can be stopped quickly and easily- only travel few cm in air and absorbed by sheet of paper\n4. strongly ionising= most dangerous"
+},
+{
+"id": "anki-physics-1711300206979",
+"front": "when is alpha radiation used",
+"back": "smoke detectors- ionises the air particles, causing a current to flow\nif smoke in the air, it binds to the ions- current stops and the alarm sounds"
+},
+{
+"id": "anki-physics-1711300466608",
+"front": "what are beta particles",
+"back": "a high speed electron ejected from the nucleus as a neutron turns into a proton"
+},
+{
+"id": "anki-physics-1711300593960",
+"front": "what is beta radiation (4)",
+"back": "1. moderately ionising\n2. for every beta particles emitted, a neutron in the nucleus has turned into a proton\n3. penetrate moderately far into materials before colliding and have a range of a few m in air\n4. absorbed by a sheet of aluminium- 5mm thick"
+},
+{
+"id": "anki-physics-1711300724915",
+"front": "when is beta radiaton used",
+"back": "used to measure the thickness of sheets of metals, as the particles are not immediately absorbed by the material and don't penetrate as far as gamma\n- if too thick- amount of radiation reaching detector decreases\n- if too thin- amount increase\ncomputer program run"
+},
+{
+"id": "anki-physics-1711300834458",
+"front": "what is a gamma ray (4)",
+"back": "1. electromagnetic radiation released by the nucleus\n2. penetrate far into materials without being stopped and will travel long distances through air\n3. weakly ionising because they tend to pass through rather than collide with atoms\n4. can be absorbed by thick sheets of lead to metres of concrete"
+},
+{
+"id": "anki-physics-1711301022564",
+"front": "what is the decay equation for beta decay",
+"back": "the number of protons increases by 1- increases positive charge of the nucleus (atomic number)\nthe nucleus has lost a neutron but gained a proton therefore mass number doesn't change"
+},
+{
+"id": "anki-physics-1711301072394",
+"front": "what is the decay equation for gamma radiation",
+"back": "no decay equation because the emmision of a gamma ray doesn't change the mass or charge of the nuclei"
+},
+{
+"id": "anki-physics-1711301229186",
+"front": "what is gamma radiation used for (2)",
+"back": "1. medical tracers- used to trace the flow of a substance through an organ, tracer contains radioactive isotope that emits gamma radiation- only one that can leave the body, least ionising, use radioactive isotope with short half life\n2. gamma camera- takes internal images of organs, inject patient with gamma emitter source . organs take up solutions so emmit gamma, place gamma camera in front of organ, builds a picture of where isotopes are in the organ- short half life isotope"
+},
+{
+"id": "anki-physics-1711301277324",
+"front": "what is half life",
+"back": "the amount of time taken for the radioactive nuclei in an isotope to halve"
+},
+{
+"id": "anki-physics-1711301331518",
+"front": "is radioactive decay regular or random",
+"back": "random- you can't predict which nuclues will decay next or when any of then will decay"
+},
+{
+"id": "anki-physics-1711301409824",
+"front": "what happens to the radiation over time",
+"back": "1. each time a radioactive nucleus decays to become stable, the activity decreases as a whole (older sources emit less radiation)\n2. for some isotopes this takes just a few hours others will last millions of years\n3. activity never reaches 0"
+},
+{
+"id": "anki-physics-1711301474511",
+"front": "what does a short half life mean",
+"back": "activity falls quickly- nuclei are very unstable and rapidly decay- can be dangerous because of the high amount of radiation they emit at the start but quickly become safe"
+},
+{
+"id": "anki-physics-1711301553718",
+"front": "what does a long half life mean",
+"back": "activity falls slower because most of the nuclei don't decay for a long time- small amount of radiation relased for a long time\ncan be dangerous because nearby areas exposed to radiation for (millions of) years"
+},
+{
+"id": "anki-physics-1711301659332",
+"front": "how can you calculate final activity",
+"back": "1. find activity after each half life\n2. now divide final activity by the inital activity, them multiply by 100 to make a %"
+},
+{
+"id": "anki-physics-1711301743553",
+"front": "the initial activity of a sample is 640 Bq. calculate the final activity as a % of the inital activity after 2 half lives",
+"back": "1 half life: 640/2= 320\n2 half lives: 320/2= 160\n160/640 x 100= 25%"
+},
+{
+"id": "anki-physics-1711795864975",
+"front": "what is background radiation",
+"back": "the radiation which surrounds us at all times- man made sources but also natural"
+},
+{
+"id": "anki-physics-1711796926567",
+"front": "what does background radiation come from (3)",
+"back": "1. naturally occuring isotopes- air, food, building materials, rocks\n2. radiation from space- cosmic rays- mostly from the sun, the atmosphere protects us from much of this radiation\n3. human waste- fallout from nucleur explosions or nuclear waste"
+},
+{
+"id": "anki-physics-1711796976152",
+"front": "what does radiation dose tell you",
+"back": "the risk of harm to body tissue\n- sieverts (Sv)\nmillisieverts often used- 1Sv=1000mSv"
+},
+{
+"id": "anki-physics-1711797026802",
+"front": "what is irradiation",
+"back": "exposure to radiation"
+},
+{
+"id": "anki-physics-1711797043860",
+"front": "what does irradiation do",
+"back": "it doesn't make it radioactive"
+},
+{
+"id": "anki-physics-1711797083502",
+"front": "how can we reduce irradiation",
+"back": "keep sources in lead-lined boxes\nstand behind barriers\ndifferent room and using remote controlled arms"
+},
+{
+"id": "anki-physics-1711797185118",
+"front": "what is contamination",
+"back": "the presence of unwanted radioactive atoms on or inside an object"
+},
+{
+"id": "anki-physics-1711797232312",
+"front": "what can contamination cause",
+"back": "the contaminating atoms may decay, releasing radiation which could cause harm\nespecially dangerous if radioactive particles get inside your body"
+},
+{
+"id": "anki-physics-1711797249944",
+"front": "how should we reduce contamination",
+"back": "use gloves and tongs\nprotective suits"
+},
+{
+"id": "anki-physics-1711797313914",
+"front": "what is the most dangerous radiation outside the body",
+"back": "beta and gamma- can penetrate the body and damage organs\nalpha- less dangerous as can't penetrate the skin and easily blocked by a small air gap"
+},
+{
+"id": "anki-physics-1711797398220",
+"front": "what is most dangerous radiation source inside the body",
+"back": "alpha- damge in very localised area- contamination is main concern rather than irradiation\nbeta- less damaging as radiation absorbed over a wider area and some passes out\ngamma- least dangerous- mostly pass straight out- lowest ioning power"
+},
+{
+"id": "anki-physics-1711797536920",
+"front": "how is radiation used to treat cancer (3)",
+"back": "1. gamma rays are directed carefully at correct dosage to kill the cancer cells without damaging too many normal cells\n2. radiation emmitting implants (beta emmitters) can be place next to or inside tumours\n3. damage is done to normal cells= patient feels very ill"
+},
+{
+"id": "anki-physics-1711797618415",
+"front": "what are the risks to using radiation (3)",
+"back": "1. radiation can enter living cells and ionise atoms and molecules in them= tissue damage\n2. lower doses tend to cause minor damage without killing the cells- rise to mutant cells which divide uncontrollable= cancer\n3. higher doses tend to kill cells completely causing radiation sickness"
+},
+{
+"id": "anki-physics-1711797658895",
+"front": "what is percieved risk",
+"back": "how risky a person thinks something is rather than the actual risk\n- vary from person to person"
+},
+{
+"id": "anki-physics-1711797734678",
+"front": "what is nuclear fission",
+"back": "when an atomic nucleus splits to form 2 smaller nuclei\n- releases energy"
+},
+{
+"id": "anki-physics-1711797800331",
+"front": "how does spontaneous fission occur",
+"back": "rare because usually a nucleus has to absorb a neutron before it will split"
+},
+{
+"id": "anki-physics-1711798016483",
+"front": "what happens when the atom splits in nuclear fission (4)",
+"back": "1. forms 2 lighter elements that are roughly the same size\n2. 2 or 3 neutrons also released - if any of these neutrons are moving slow enough to be absorbed by another nucleus this can cause more fission to occur- chain reaction\n3. gamma rays released- energy not transferred to kinetic stores is carried by gamma rays\n4. kinetic energy of products can be used to heat water- making steam to turn turbines and generators"
+},
+{
+"id": "anki-physics-1711798092901",
+"front": "what is the amount of energy produced in fission controlled by",
+"back": "changing how quickly a chain reaction can occur- use control rods which when lowered and raised inside a nuclear reactor absorbs neutrons- slows down chain reaction and controls energy released"
+},
+{
+"id": "anki-physics-1711798116893",
+"front": "what do uncontrolled reactions lead to",
+"back": "lots of energy being released as an explosion- nuclear weapons"
+},
+{
+"id": "anki-physics-1711798172608",
+"front": "what is nuclear fusion",
+"back": "when 2 lighter nuclei join to create a heavier nucleus"
+},
+{
+"id": "anki-physics-1711798281407",
+"front": "what does nuclear fusion form",
+"back": "heavier nucleus- not as much mass as the 2 seperate nuclei did- some mass converted to energy and released\nlots of energy released- scientist haven't found way of using fusion to generate energy for use- the temps and pressure are so high that fusion reactors are really hard + £££ to build"
+},
+{
+"id": "anki-physics-1711798292729",
+"front": "where does nuclear fusion happen",
+"back": "the sun"
+}
+]
+},
+{
+"topic": "forces",
+"topicTitle": null,
+"group": "Force and pressure",
+"subtopic": "Force and pressure",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1712047149817",
+"front": "what is pressure",
+"back": "the force per unit area exerted on a surface"
+},
+{
+"id": "anki-physics-1712047206026",
+"front": "how can you calculate pressure at a surface of a fluid",
+"back": "P= F/A\npressure (Pa)= Force normal to a surface (N)/ area of the surface (m2)"
+},
+{
+"id": "anki-physics-1712047244185",
+"front": "what is density",
+"back": "a substance's mass per unit volume"
+},
+{
+"id": "anki-physics-1712047287603",
+"front": "if an liquid is more dense what does that mean",
+"back": "it has more particles in a certain space- more particles able to collide so the pressure is higher"
+},
+{
+"id": "anki-physics-1712047335444",
+"front": "how does depth affect pressure",
+"back": "the number of particles above that point increases. the weight of theses particles adds to the pressure\nliquid pressure increases with depth"
+},
+{
+"id": "anki-physics-1712047464238",
+"front": "how can you calculate pressure at a certain depth",
+"back": "p=hρg\npressure (Pa) = height of the column of liquid (m) x density of the liquid (kg/m3) x gravitational field strength (N/Kg)"
+},
+{
+"id": "anki-physics-1712047631388",
+"front": "calculate the change in pressure between a point 25 m below the surface of water and a point 45m below the surface. the density of water is 1000kg/m3",
+"back": "1. calculate the pressure cuased by the water at a depth of 25m\n2. do the same for 45m\n3. take away the pressure at 25m from the pressure at 45m\np= 25x1000x9.8= 245000\np= 45x1000x9.8=441000\n441000-245000= 196000 Pa"
+},
+{
+"id": "anki-physics-1712047707189",
+"front": "calculate the force exerted on a 10m2 area by a pressure of 200 kPa",
+"back": "200kPa= 20,000\n20,000 x 10 = 2,000,000 N"
+},
+{
+"id": "anki-physics-1712047858460",
+"front": "at a point 5cm below the surface of a jug of olive old, the pressure due to the oil is 450 Pa\ncalculate the density of the oil\ng= 9.8 N/kg\n2sf",
+"back": "450=9.8 x0.05 x ρ\n450/9.8x0.05= ρ\n918.367....kg/m3\n= 920 kg/m3"
+},
+{
+"id": "anki-physics-1712047922141",
+"front": "what is upthrust",
+"back": "the resultant force acting upwards on an object submerged in a liquid due to the pressure of the liquid being greater at the bottom of the object than the top"
+},
+{
+"id": "anki-physics-1712047955543",
+"front": "what is upthrust = to",
+"back": "the weight of the fluid that has been displaced by the object"
+},
+{
+"id": "anki-physics-1712048013511",
+"front": "if upthrust is equal to the weight of the object what happens",
+"back": "the forces balance and the object floats"
+},
+{
+"id": "anki-physics-1712048041702",
+"front": "what happens if an objects weight is more than the upthrust",
+"back": "the object will sink because the resultant force will be downwards"
+},
+{
+"id": "anki-physics-1712048163622",
+"front": "what happens when an object is less dense than the fluid it is placed in",
+"back": "it weighs less than the equivalent volume of fluid - displaces a volume of fluid that is equal to its weight before its completely submerged\n- at this point the objects weight is equal to the upthrust so floats"
+},
+{
+"id": "anki-physics-1712048250718",
+"front": "what happens when an object is denser than the fluid it is in",
+"back": "it is unable to displace enough fluid to equal is weight- the weight is always larger than so it sinks"
+},
+{
+"id": "anki-physics-1712048346253",
+"front": "how do submarines use upthrust",
+"back": "to sink, large tanks are filled with water to increase the weight so it is more than the upthrust\nto rise to the surface the tanks are fileld with compressed air to reduce the weight so its less than the upthrust"
+},
+{
+"id": "anki-physics-1712048394646",
+"front": "what is the atmosphere",
+"back": "layer of air that surrounds the earth"
+},
+{
+"id": "anki-physics-1712048415719",
+"front": "what is atmospheric pressure",
+"back": "created on a surface by air molecules colliding with the surface"
+},
+{
+"id": "anki-physics-1712048538707",
+"front": "what happens to atmospheric pressure as altitude increases (2)",
+"back": "1. atmospheric pressure decreases because as altitude increases, the atmosphere gets less dense so there are fewer air molecules that are able to collide with the surface\n2. there are also fewer air molecules above a surface as the height increases. the weight of air above it decreases with altitude"
+}
+]
+},
+{
+"topic": "space-physics",
+"topicTitle": null,
+"group": "Space",
+"subtopic": "Space",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1714829639332",
+"front": "what is a nebula",
+"back": "a cloud of dust and gas"
+},
+{
+"id": "anki-physics-1714829661942",
+"front": "what comes after a nebula",
+"back": "a protostar- force of gravity pulls all the dust"
+},
+{
+"id": "anki-physics-1714830512893",
+"front": "what happens for a star to be born (3)",
+"back": "1. star gets denser- the temp rises and more particles collide with each other\n2. when temp gets high enough, hydrogen nuclei undergo nuclear fusion to form helium nuclei\n3. gives out lots of energy- keeps core hot"
+},
+{
+"id": "anki-physics-1714830676254",
+"front": "when does a star enter a stable period",
+"back": "1. where the outward pressure of nuclear fusion - radiation pressure (tries to expand the star) balances the force of gravity (pulling everything inwards)\n2. it is now a main sequence star"
+},
+{
+"id": "anki-physics-1714830699995",
+"front": "how long does a main sequence star last",
+"back": "several billion years- the sun is in the middle of this stable period"
+},
+{
+"id": "anki-physics-1714830772925",
+"front": "what happens when the hydrogen runs out",
+"back": "the star swells into a red giant (if small star) or a red super giant (if large star)- becomes red because the surface cools\n- fusion of helium and other elements occurs\n- heavier elements up to iron are created in the core of the star"
+},
+{
+"id": "anki-physics-1714830957193",
+"front": "what happens after a red giant",
+"back": "it becomes unstable and then ejects outer layer of dust and gas- leaves a dense hot solid core- white dwarf"
+},
+{
+"id": "anki-physics-1714831001729",
+"front": "what happens to a white dwarf",
+"back": "as it cools down, it emits less and less energy- when it no longer emits a significant amount- black dwarf"
+},
+{
+"id": "anki-physics-1714831453339",
+"front": "what happens to a red super giant",
+"back": "1. start to glow brightly again as they undergo more fusion and expand and contract several times- form heavy elements as heavy as iron\n2. explode into a supernova"
+},
+{
+"id": "anki-physics-1714831511153",
+"front": "what happens in a supernova",
+"back": "explodes into a supernova forming elements heavier than iron and ejecting them into the universe to form new planets and stars"
+},
+{
+"id": "anki-physics-1714831567808",
+"front": "what happens after a supernova",
+"back": "1. exploding supernova throws the outer layers of dust and gas into space- very dense core- neutron star\n2. if star is massive enough- black hole"
+},
+{
+"id": "anki-physics-1714831582796",
+"front": "what is a black hole",
+"back": "super dense point in space that not even light can escape from"
+},
+{
+"id": "anki-physics-1714831624922",
+"front": "what is the order of the planets",
+"back": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune"
+},
+{
+"id": "anki-physics-1714831687316",
+"front": "what is a planet",
+"back": "large objects that orbit a star- 8 in our solar system\nhave to be large enough to have cleared their neighbourhoods - gravity strong enough to have pulled in any nearby objects apart from their satellites"
+},
+{
+"id": "anki-physics-1714831723298",
+"front": "what are dwarf planets",
+"back": "e.g. Pluto\n- planet like objects that orbit stars but don't meet all the rules for being a plane"
+},
+{
+"id": "anki-physics-1714831737009",
+"front": "what are moons",
+"back": "orbit planets- natural setellite"
+},
+{
+"id": "anki-physics-1714831770811",
+"front": "what are artificial satellites",
+"back": "satellites humans have built- generally orbit the earth"
+},
+{
+"id": "anki-physics-1717145991157",
+"front": "describe how a massive star (at least 5 times bigger than the sun) will change at the end of the main stable period",
+"back": "turns/expands into a red giant\ncontracts and explodes or becomes a supernove\nmay form a dense neutron star or if enough mass shrinks to form a black hole"
+},
+{
+"id": "anki-physics-1717146039526",
+"front": "describe the big bang theory (2 marks)",
+"back": "all matter compressed to/ starts/ comes from single point\nmassive explosion sends matter outwards"
+},
+{
+"id": "anki-physics-1717146133665",
+"front": "explain how gravity causes planets to travel in circular orbits",
+"back": "1. the gravitational force from the sun acts always at right angles to the velocity of the planet\n2. this force causes the planet to accelerate towards the sun\n3. the planet's speed does not increase but it changes direction\n4. resulting in circular motion around the sun"
+},
+{
+"id": "anki-physics-1717146191222",
+"front": "Prior to the observation of supernova, what was believed about the rate of expansion of the universe and why",
+"back": "1. the rate of expansion was expected to occur at an even slower rate\n2. it was thought that gravitational forces would cause this slowing down"
+},
+{
+"id": "anki-physics-1717146237951",
+"front": "explain how stars produce energy",
+"back": "nuclei/ atoms of light elements fuse\neach fusion reaction releases energy\nlots of reactions occur"
+},
+{
+"id": "anki-physics-1717146340096",
+"front": "the light spectrum from a distant galaxy shows a red shift\nwhat is meant by red shift and what does it tell us about distant galaxies",
+"back": "longer wavelength waves or light moved towards red end of spectrum\ngalaxy moving from the earth or space is expanding or the galaxy and earth are moving apart"
+},
+{
+"id": "anki-physics-1717146368127",
+"front": "what is dark energy",
+"back": "dark energy- thought to be responsible for the accelerated expansion of the universe"
+},
+{
+"id": "anki-physics-1717146402810",
+"front": "what is dark matter",
+"back": "thought to be the unknown substanve which holds galaxies together but does not emit any electromagnetic radiation"
+},
+{
+"id": "anki-physics-1717146428138",
+"front": "what is red shift",
+"back": "an observed increases in the wavelenght of light from distant galaxies"
+},
+{
+"id": "anki-physics-1717146583997",
+"front": "what is the doppler effect",
+"back": "the apparent change in frequency of a wave caused by relative motion between the wave's source and the observer"
+},
+{
+"id": "anki-physics-1717146677061",
+"front": "what happens when the source is moving away",
+"back": "1. waves stretched\n2. effect on sound- decreased frequency, decreased pitch\n3. effect on light- increases wavelength, shifts towards red end"
+},
+{
+"id": "anki-physics-1717146721112",
+"front": "what happens when the source is coming towards",
+"back": "1. waves squashed\n2. effect on sound- increases frequency, increases pitch\n3. effect on light- decreases wavelenght, shift towards blue end"
+},
+{
+"id": "anki-physics-1717146752732",
+"front": "what is CMBR",
+"back": "cosmic microwave background radiation\n- can't get rid\n- isotopic"
+},
+{
+"id": "anki-physics-1717146800296",
+"front": "what is centripetal force",
+"back": "always acts in towards the centre of the circle- constantly changing the direction of the object in circular motion so it accelerates"
+},
+{
+"id": "anki-physics-1717146842696",
+"front": "what happens is low orbit",
+"back": "polar satellites\n1. more gravity\n2. faster\n3. less distance covered\n4. shorter orbital times\n5. ideal for weathe/ spy type satellites"
+},
+{
+"id": "anki-physics-1717146854709",
+"front": "wha happens in high orbit",
+"back": "geostationary\n1. less gravity\n2. slower motion\n3. more distance\n4. longer orbital times- geostatitonary orbit is 24 hrs\n5. ideal for communications as satellites always above same place"
+}
+]
+},
+{
+"topic": "electricity",
+"topicTitle": null,
+"group": "Electricity in the home",
+"subtopic": "Electricity in the home",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1698159023181",
+"front": "what is ac",
+"back": "alternating current\nconstantly changing direction"
+},
+{
+"id": "anki-physics-1698159060489",
+"front": "what is the UK mains supply",
+"back": "ac supply at around 230 V, 50 Hz"
+},
+{
+"id": "anki-physics-1698159117088",
+"front": "what is dc",
+"back": "direct current\nalways flowing in the same direction"
+},
+{
+"id": "anki-physics-1698159182944",
+"front": "what does a blue wire in plug show",
+"back": "neutral wire\ncompletes the circuit- when appliance is operating normally, current flows through the live wire and neutral wire, around 0V"
+},
+{
+"id": "anki-physics-1698159234784",
+"front": "what does a brown wire in a plug show",
+"back": "live wire\nprovides alternating potential difference from the mains supply- about 230V"
+},
+{
+"id": "anki-physics-1698159342520",
+"front": "what does a green and yellow wire in a plug show",
+"back": "earth wire\nprotecting the wiring and for safety- stops appliance from becoming live\n\ndoesn't usually carry a current- only when there is a fault"
+},
+{
+"id": "anki-physics-1698159412256",
+"front": "what happens if you touch the live wire",
+"back": "large pd is produced across your body and a current flow through you\ncould cause a large electric shock"
+},
+{
+"id": "anki-physics-1698159641897",
+"front": "what do kettles do",
+"back": "transfer electrical energy from the mains ac supply to the thermal energy store of the heating element inside the kettle"
+},
+{
+"id": "anki-physics-1698159704959",
+"front": "what do fans do",
+"back": "energy is transferred electrically from the battery of a handheld fan to the kinetic energy store of the fan's motor"
+},
+{
+"id": "anki-physics-1698159755878",
+"front": "are appliances 100% efficient",
+"back": "NO\n- the higher the current, the more energy transferred to the thermal energy stores of the component and then the surroundings"
+},
+{
+"id": "anki-physics-1698159817589",
+"front": "what is the power of an appliance",
+"back": "the energy that is transfers per second"
+},
+{
+"id": "anki-physics-1698159926109",
+"front": "an appliance transfers 6000J of energy in 30s\ncalculate its power",
+"back": "200 W"
+},
+{
+"id": "anki-physics-1698160135181",
+"front": "calculate the difference in the amount of energy transferred by a 250W Tv and a 375 W Tv when they are both used for 2 hours",
+"back": "2x 60x 60= 7200s\n250 tv\n\n250 x 7200 = 1,800,000\n\n375 tv\n\n375 x 7200= 2,700,000\n\n2,700,000- 1,800,000= 900,000 J"
+},
+{
+"id": "anki-physics-1698161618552",
+"front": "equation linking energy transferred, charge flow and potential differnce",
+"back": "E (J) = Q (C) x V (V)"
+},
+{
+"id": "anki-physics-1698161692258",
+"front": "the motor of electric toothbrush is attached to a 3V battery. 140 C of charge passes through a circuit as it is used\ncalculate the energy transferred",
+"back": "140 x 3= 420 J"
+},
+{
+"id": "anki-physics-1698161810901",
+"front": "a 1.0 kW hairdryer is connected to a 230 V supply\ncalculate the current through the hair dryer to 2 sf",
+"back": "I= P/V\n1 kW= 1000 w\n\n1000/230= 4.34...\n\n= 4.3 A"
+},
+{
+"id": "anki-physics-1698161939069",
+"front": "what is the national grid",
+"back": "a giant system of cables and transformers that covers the UK and connects power station to consumers\nhas to meet demand- most used in the morning, evenings, winter, popular events"
+},
+{
+"id": "anki-physics-1698162038081",
+"front": "does the national grid use a high or low current and pd",
+"back": "High pd\nlow current\n\nif current was high- loss of lots of energy as they heat up\n\nincreasing the pd decreases the current which decreases the energy lost\n\nmakes more efficient"
+},
+{
+"id": "anki-physics-1698162125947",
+"front": "how is pd changed in the national grid",
+"back": "using a transformer - step up the pd for transmission and bring back to safe, usable levels as the other end\nstep up transformer--> step down transformer\n\nalmost 100% efficient"
+}
+]
+},
+{
+"topic": "electricity",
+"topicTitle": null,
+"group": "Electrical circuits",
+"subtopic": "Electrical circuits",
+"source": "AQA GCSE Physics",
+"cards": [
+{
+"id": "anki-physics-1697991082974",
+"front": "what is current",
+"back": "rate of flow of charge"
+},
+{
+"id": "anki-physics-1697991136565",
+"front": "what is potential difference",
+"back": "energy transfer per unit charge (C) Coulomb"
+},
+{
+"id": "anki-physics-1697991201811",
+"front": "what does directedly proportional mean",
+"back": "if you double 1 value, you double the other\nHalf one, half the other\n\nstraight line through the origin on a graph"
+},
+{
+"id": "anki-physics-1697991254819",
+"front": "what happens as current flows through a wire",
+"back": "the temp increases which increases the resistance\nthe warmer the metal the more the ions vibrate\n\nlower resistance when cold\n\nvibrating ions get in the way of electrons trying to pass"
+},
+{
+"id": "anki-physics-1697991418419",
+"front": "equation linking current, resistance and potential difference",
+"back": "V= IR\nV= volts\n\nI = amps\n\nR= Ohms\n\nPd= current x resistance"
+},
+{
+"id": "anki-physics-1697991475301",
+"front": "how do you work out the potential difference across a component",
+"back": "V= W/Q\npd across component = work done/ charge\n\nQ= coulombs\n\nV= volts\n\nW= Joules"
+},
+{
+"id": "anki-physics-1697991525368",
+"front": "what is ohms law",
+"back": "current and pd are directly proportional to each other as long as temp stays the same"
+},
+{
+"id": "anki-physics-1697991538861",
+"front": "what is resistance",
+"back": "a measure of how much current is limited by a circuit"
+},
+{
+"id": "anki-physics-1697991606690",
+"front": "Atom vs ion",
+"back": "atom\n- electrically neutral - same number of protons and electrons - number of protons determines element\n\nIon\n\n- electrically charged - different number of protons and electrons - may contain 1 or more atoms"
+},
+{
+"id": "anki-physics-1697991658434",
+"front": "a charge of 10 C passes through a bulb in 20s\nwhat is the current",
+"back": "0.5 A"
+},
+{
+"id": "anki-physics-1697991716011",
+"front": "how long would it take for 840 C of charge to flow through\na) 20 A bulb\n\nb) 30 A bulb\n\nc) 70 A oven",
+"back": "a) 42 s\nb) 28 s\n\nc) 12 s"
+},
+{
+"id": "anki-physics-1697991738214",
+"front": "2 A running through a component for 3 mins\nhow much charge in that time",
+"back": "360 C"
+},
+{
+"id": "anki-physics-1698052840764",
+"front": "what is a cell",
+"back": "it pushes electrons around a completed circuit"
+},
+{
+"id": "anki-physics-1698052850838",
+"front": "what is a battery",
+"back": "a group of cells"
+},
+{
+"id": "anki-physics-1698052877875",
+"front": "what is a bulb",
+"back": "transfers light energy to surroundings"
+},
+{
+"id": "anki-physics-1698052894386",
+"front": "what is an ammeter",
+"back": "used to measure electrical current"
+},
+{
+"id": "anki-physics-1698052913149",
+"front": "what is voltmeter",
+"back": "used to measure potential difference"
+},
+{
+"id": "anki-physics-1698052926663",
+"front": "what is a resistor",
+"back": "limits current in a circuit"
+},
+{
+"id": "anki-physics-1698052941682",
+"front": "what is a fuse",
+"back": "if current is to great it breaks"
+},
+{
+"id": "anki-physics-1698052975261",
+"front": "what is a variable resistor",
+"back": "allows resisted current value to be adjusted/ varied"
+},
+{
+"id": "anki-physics-1698053014384",
+"front": "what is a temperature dependent resistor",
+"back": "changing resistance with changing temp"
+},
+{
+"id": "anki-physics-1698053030493",
+"front": "what is a heater",
+"back": "transfers heat energy to surroundings"
+},
+{
+"id": "anki-physics-1698053048087",
+"front": "what is a switch",
+"back": "allows current to be turned on and off"
+},
+{
+"id": "anki-physics-1698053067427",
+"front": "what is a diode",
+"back": "only allows current to go in one direction"
+},
+{
+"id": "anki-physics-1698053090853",
+"front": "what is a light emitting diode",
+"back": "a light is emitted when current passes through"
+},
+{
+"id": "anki-physics-1698053160878",
+"front": "Current rules in a series circuit",
+"back": "current is the same all the way round a series circuit\n\nthe more components you add the lower the current as the resistance increase"
+},
+{
+"id": "anki-physics-1698053218154",
+"front": "potential difference rules in a series circuit",
+"back": "Cell PD is shared amongst the components in a circuit\nadding cells will increase cell PD unless they are in opposite directions"
+},
+{
+"id": "anki-physics-1698053247976",
+"front": "resistance rules in a series circuit",
+"back": "adding resistors increases resistance\nR1 + R2 = RT"
+},
+{
+"id": "anki-physics-1698053276034",
+"front": "what is a parallel circuit",
+"back": "more than 1 route for the current to flow through"
+},
+{
+"id": "anki-physics-1698053316330",
+"front": "current rules in a parallel circuit",
+"back": "current entering a junction must equal the current leaving it\nA= B+ C = D"
+},
+{
+"id": "anki-physics-1698053402305",
+"front": "potential difference rules in a parallel circuit",
+"back": "each branch gets total cell pd\na parallel circuit with 2 bulbs will drain cell quicker than a 2 bulb series circuit- bulb brighter in PC\nif one bulb blows everything on branch won't work but other branches unaffected"
+},
+{
+"id": "anki-physics-1698053449489",
+"front": "resistance rules in a parallel circuit",
+"back": "gets less if you add another branch\nTR is always lower than the lowest branch resistance"
+},
+{
+"id": "anki-physics-1698053520934",
+"front": "what happens when you rub 2 insulators together",
+"back": "the insulators electrons are transferred from one of the materials to the other\nso these objects become charged\n\none is negatively charged and the other is positively charged"
+},
+{
+"id": "anki-physics-1698053731342",
+"front": "what does an IV graph for a wire at a constant temp look like",
+"back": "Wire- constant temp\n\nDirectly proportional\n\nStraight line = constant resistance\n\nOhmic conductor"
+},
+{
+"id": "anki-physics-1698053871611",
+"front": "What does an IV graph for a filament bulb look like",
+"back": "Middle section acts as an ohmic conductor\n\nWhen the light is cold- low resistance\n\nWhen light gets hot - lots of resistance\n\nNon ohmic"
+},
+{
+"id": "anki-physics-1698053961907",
+"front": "What does an IV graph look like for a diode",
+"back": "At start very high resistance= no current flows\n\nWhen it rises = low resistance current flows"
+},
+{
+"id": "anki-physics-1698054045294",
+"front": "What does and IV graph look look for a thermistor",
+"back": "Temp increase= resistance decrease\n\nCold =high resistance\n\nWarm = low resistance"
+},
+{
+"id": "anki-physics-1698054117731",
+"front": "What does an IV graph look like for a LDR",
+"back": "Low R in light\n\nHigh R when dark"
+},
+{
+"id": "anki-physics-1698054289396",
+"front": "equation linking charge current and time",
+"back": "Q= It\ncurrent= I, Amperes (A)\n\ncharge= Q, Coulombs (C)\n\ntime= t, seconds (s)"
+}
+]
+}
+]

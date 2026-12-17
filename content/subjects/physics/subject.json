@@ -201,13 +201,411 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "key-concepts-of-physics",
+              "title": "Key concepts of physics",
+              "draws": [
+                "energy"
+              ]
+            },
+            {
+              "id": "motion",
+              "title": "Motion",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "forces-and-motion",
+              "title": "Forces and motion",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "conservation-of-energy",
+              "title": "Conservation of energy",
+              "draws": [
+                "energy"
+              ]
+            },
+            {
+              "id": "waves",
+              "title": "Waves",
+              "draws": [
+                "waves"
+              ]
+            },
+            {
+              "id": "light-and-the-electromagnetic-spectrum",
+              "title": "Light and the electromagnetic spectrum",
+              "draws": [
+                "waves"
+              ]
+            },
+            {
+              "id": "radioactivity",
+              "title": "Radioactivity",
+              "draws": [
+                "atomic-structure"
+              ]
+            },
+            {
+              "id": "astronomy",
+              "title": "Astronomy",
+              "draws": [
+                "space-physics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "energy-forces-doing-work",
+              "title": "Energy: forces doing work",
+              "draws": [
+                "energy",
+                "forces"
+              ]
+            },
+            {
+              "id": "forces-and-their-effects",
+              "title": "Forces and their effects",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "electricity-and-circuits",
+              "title": "Electricity and circuits",
+              "draws": [
+                "electricity"
+              ]
+            },
+            {
+              "id": "static-electricity",
+              "title": "Static electricity",
+              "draws": [
+                "electricity"
+              ]
+            },
+            {
+              "id": "magnetism-and-the-motor-effect",
+              "title": "Magnetism and the motor effect",
+              "draws": [
+                "magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "electromagnetic-induction",
+              "title": "Electromagnetic induction",
+              "draws": [
+                "magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "particle-model",
+              "title": "Particle model",
+              "draws": [
+                "particle-model-of-matter"
+              ]
+            },
+            {
+              "id": "forces-and-matter",
+              "title": "Forces and matter",
+              "draws": [
+                "forces",
+                "particle-model-of-matter"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1PH0",
+      "examNote": "Two papers of 1 hour 45 minutes, each 50%."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "physics-a-topics",
+          "name": "Physics A topics",
+          "topics": [
+            {
+              "id": "matter",
+              "title": "Matter",
+              "specRef": "P1",
+              "draws": [
+                "particle-model-of-matter",
+                "atomic-structure"
+              ]
+            },
+            {
+              "id": "forces",
+              "title": "Forces",
+              "specRef": "P2",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "electricity-and-magnetism",
+              "title": "Electricity and magnetism",
+              "specRef": "P3",
+              "draws": [
+                "electricity",
+                "magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "waves-and-radioactivity",
+              "title": "Waves and radioactivity",
+              "specRef": "P4",
+              "draws": [
+                "waves",
+                "atomic-structure"
+              ]
+            },
+            {
+              "id": "energy",
+              "title": "Energy",
+              "specRef": "P5",
+              "draws": [
+                "energy"
+              ]
+            },
+            {
+              "id": "global-challenges",
+              "title": "Global challenges",
+              "specRef": "P6",
+              "draws": [
+                "energy",
+                "space-physics"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J249",
+      "label": "OCR A (Gateway)",
+      "examNote": "Four papers (two at your tier), each 1 hour 45 minutes."
+    },
+    "ocr-b": {
+      "papers": [
+        {
+          "id": "physics-b-topics",
+          "name": "Physics B topics",
+          "topics": [
+            {
+              "id": "radiation-and-waves",
+              "title": "Radiation and waves",
+              "specRef": "P1",
+              "draws": [
+                "waves"
+              ]
+            },
+            {
+              "id": "sustainable-energy",
+              "title": "Sustainable energy",
+              "specRef": "P2",
+              "draws": [
+                "energy"
+              ]
+            },
+            {
+              "id": "electric-circuits",
+              "title": "Electric circuits",
+              "specRef": "P3",
+              "draws": [
+                "electricity",
+                "magnetism-and-electromagnetism"
+              ]
+            },
+            {
+              "id": "explaining-motion",
+              "title": "Explaining motion",
+              "specRef": "P4",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "radioactive-materials",
+              "title": "Radioactive materials",
+              "specRef": "P5",
+              "draws": [
+                "atomic-structure"
+              ]
+            },
+            {
+              "id": "matter-models-and-explanations",
+              "title": "Matter: models and explanations",
+              "specRef": "P6",
+              "draws": [
+                "particle-model-of-matter",
+                "space-physics"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J259",
+      "label": "OCR B (21st Century)",
+      "examNote": "Two papers: Breadth in physics and Depth in physics."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "electric-circuits",
+              "title": "Electric circuits",
+              "draws": [
+                "electricity"
+              ]
+            },
+            {
+              "id": "generating-electricity",
+              "title": "Generating electricity",
+              "draws": [
+                "energy",
+                "electricity"
+              ]
+            },
+            {
+              "id": "making-use-of-energy",
+              "title": "Making use of energy",
+              "draws": [
+                "energy",
+                "particle-model-of-matter"
+              ]
+            },
+            {
+              "id": "domestic-electricity",
+              "title": "Domestic electricity",
+              "draws": [
+                "electricity"
+              ]
+            },
+            {
+              "id": "features-of-waves",
+              "title": "Features of waves",
+              "draws": [
+                "waves"
+              ]
+            },
+            {
+              "id": "the-total-internal-reflection-of-waves",
+              "title": "The total internal reflection of waves",
+              "draws": [
+                "waves"
+              ]
+            },
+            {
+              "id": "seismic-waves",
+              "title": "Seismic waves",
+              "draws": [
+                "waves"
+              ]
+            },
+            {
+              "id": "kinetic-theory",
+              "title": "Kinetic theory",
+              "draws": [
+                "particle-model-of-matter"
+              ]
+            },
+            {
+              "id": "electromagnetism",
+              "title": "Electromagnetism",
+              "draws": [
+                "magnetism-and-electromagnetism"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "distance-speed-and-acceleration",
+              "title": "Distance, speed and acceleration",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "newtons-laws",
+              "title": "Newton's laws",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "work-and-energy",
+              "title": "Work and energy",
+              "draws": [
+                "energy",
+                "forces"
+              ]
+            },
+            {
+              "id": "further-motion-concepts",
+              "title": "Further motion concepts",
+              "draws": [
+                "forces"
+              ]
+            },
+            {
+              "id": "stars-and-planets",
+              "title": "Stars and planets",
+              "draws": [
+                "space-physics"
+              ]
+            },
+            {
+              "id": "the-universe",
+              "title": "The Universe",
+              "draws": [
+                "space-physics"
+              ]
+            },
+            {
+              "id": "types-of-radiation",
+              "title": "Types of radiation",
+              "draws": [
+                "atomic-structure"
+              ]
+            },
+            {
+              "id": "half-life",
+              "title": "Half-life",
+              "draws": [
+                "atomic-structure"
+              ]
+            },
+            {
+              "id": "nuclear-decay-and-nuclear-energy",
+              "title": "Nuclear decay and nuclear energy",
+              "draws": [
+                "atomic-structure"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C420QS",
+      "examNote": "Two papers of 1 hour 45 minutes, each 50%."
     }
   }
 }

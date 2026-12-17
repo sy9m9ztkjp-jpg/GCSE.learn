@@ -80,13 +80,327 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1-thematic-study",
+          "name": "Paper 1: Thematic study",
+          "topics": [
+            {
+              "id": "medicine-in-britain-c1250-to-present",
+              "title": "Medicine in Britain, c1250 to present",
+              "draws": [
+                "britain-health-and-the-people-c1000-to-the-present-day"
+              ]
+            },
+            {
+              "id": "crime-and-punishment-in-britain-c1000-to-present",
+              "title": "Crime and punishment in Britain, c1000 to present",
+              "draws": [
+                "crime-and-punishment-in-britain"
+              ]
+            },
+            {
+              "id": "warfare-and-british-society-c1250-to-present",
+              "title": "Warfare and British society, c1250 to present"
+            }
+          ]
+        },
+        {
+          "id": "paper-2-period-and-british-depth-studies",
+          "name": "Paper 2: Period and British depth studies",
+          "topics": [
+            {
+              "id": "superpower-relations-and-the-cold-war-1941-91",
+              "title": "Superpower relations and the Cold War, 1941-91",
+              "draws": [
+                "conflict-and-tension-between-east-and-west-1945-1972"
+              ]
+            },
+            {
+              "id": "early-elizabethan-england-1558-88",
+              "title": "Early Elizabethan England, 1558-88",
+              "draws": [
+                "elizabethan-england-c1568-1603"
+              ]
+            },
+            {
+              "id": "anglo-saxon-and-norman-england-c1060-88",
+              "title": "Anglo-Saxon and Norman England, c1060-88",
+              "draws": [
+                "norman-england-c1066-c1100"
+              ]
+            },
+            {
+              "id": "henry-viii-and-his-ministers-1509-40",
+              "title": "Henry VIII and his ministers, 1509-40"
+            },
+            {
+              "id": "the-american-west-c1835-c1895",
+              "title": "The American West, c1835-c1895"
+            }
+          ]
+        },
+        {
+          "id": "paper-3-modern-depth-study",
+          "name": "Paper 3: Modern depth study",
+          "topics": [
+            {
+              "id": "weimar-and-nazi-germany-1918-39",
+              "title": "Weimar and Nazi Germany, 1918-39",
+              "draws": [
+                "germany-1890-1945-democracy-and-dictatorship"
+              ]
+            },
+            {
+              "id": "russia-and-the-soviet-union-1917-41",
+              "title": "Russia and the Soviet Union, 1917-41",
+              "draws": [
+                "russia-1894-1945-tsardom-and-communism"
+              ]
+            },
+            {
+              "id": "the-usa-1954-75-conflict-at-home-and-abroad",
+              "title": "The USA, 1954-75: conflict at home and abroad",
+              "draws": [
+                "america-1920-1973-opportunity-and-inequality"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1HI0",
+      "examNote": "Three papers: a thematic study with historic environment, a period and British depth study, and a modern depth study. Your school picks the options."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "international-relations-and-depth-studie",
+          "name": "International relations and depth studies",
+          "topics": [
+            {
+              "id": "international-relations-the-changing-international-order-1918-1975",
+              "title": "International relations: the changing international order 1918-1975",
+              "draws": [
+                "conflict-and-tension-1918-1939",
+                "conflict-and-tension-between-east-and-west-1945-1972"
+              ]
+            },
+            {
+              "id": "germany-1925-1955-the-people-and-the-state",
+              "title": "Germany 1925-1955: the people and the state",
+              "draws": [
+                "germany-1890-1945-democracy-and-dictatorship"
+              ]
+            },
+            {
+              "id": "the-usa-1919-1948-the-people-and-the-state",
+              "title": "The USA 1919-1948: the people and the state",
+              "draws": [
+                "america-1920-1973-opportunity-and-inequality"
+              ]
+            },
+            {
+              "id": "russia-1917-1953-optional-depth-study",
+              "title": "Russia 1917-1953 (optional depth study)",
+              "draws": [
+                "russia-1894-1945-tsardom-and-communism"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "british-thematic-and-depth-studies",
+          "name": "British thematic and depth studies",
+          "topics": [
+            {
+              "id": "migration-to-britain-c1000-c2010",
+              "title": "Migration to Britain c1000-c2010",
+              "draws": [
+                "britain-migration-empires-and-the-people-c790-to-the-present-day"
+              ]
+            },
+            {
+              "id": "power-monarchy-and-democracy-in-britain-c1000-2014",
+              "title": "Power: monarchy and democracy in Britain c1000-2014",
+              "draws": [
+                "britain-power-and-the-people-c1170-to-the-present-day"
+              ]
+            },
+            {
+              "id": "war-and-british-society-c790-c2010",
+              "title": "War and British society c790-c2010"
+            },
+            {
+              "id": "the-elizabethans-1580-1603",
+              "title": "The Elizabethans, 1580-1603",
+              "draws": [
+                "elizabethan-england-c1568-1603"
+              ]
+            },
+            {
+              "id": "the-norman-conquest-1065-1087",
+              "title": "The Norman Conquest, 1065-1087",
+              "draws": [
+                "norman-england-c1066-c1100"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J410",
+      "label": "OCR A (Modern World)",
+      "examNote": "Three papers: international relations with a non-British depth study, a British thematic study with depth study, and a history around us site study."
+    },
+    "ocr-b": {
+      "papers": [
+        {
+          "id": "british-history",
+          "name": "British history",
+          "topics": [
+            {
+              "id": "the-peoples-health-c1250-to-present",
+              "title": "The People's Health c1250 to present",
+              "draws": [
+                "britain-health-and-the-people-c1000-to-the-present-day"
+              ]
+            },
+            {
+              "id": "crime-and-punishment-c1250-to-present",
+              "title": "Crime and Punishment c1250 to present",
+              "draws": [
+                "crime-and-punishment-in-britain"
+              ]
+            },
+            {
+              "id": "migrants-to-britain-c1250-to-present",
+              "title": "Migrants to Britain c1250 to present",
+              "draws": [
+                "britain-migration-empires-and-the-people-c790-to-the-present-day"
+              ]
+            },
+            {
+              "id": "the-norman-conquest-1065-1087",
+              "title": "The Norman Conquest 1065-1087",
+              "draws": [
+                "norman-england-c1066-c1100"
+              ]
+            },
+            {
+              "id": "the-elizabethans-1580-1603",
+              "title": "The Elizabethans 1580-1603",
+              "draws": [
+                "elizabethan-england-c1568-1603"
+              ]
+            },
+            {
+              "id": "britain-in-peace-and-war-1900-1918",
+              "title": "Britain in Peace and War 1900-1918",
+              "draws": [
+                "conflict-and-tension-1894-1918"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world-history",
+          "name": "World history",
+          "topics": [
+            {
+              "id": "living-under-nazi-rule-1933-1945",
+              "title": "Living under Nazi Rule 1933-1945",
+              "draws": [
+                "germany-1890-1945-democracy-and-dictatorship"
+              ]
+            },
+            {
+              "id": "the-making-of-america-1789-1900",
+              "title": "The Making of America 1789-1900"
+            },
+            {
+              "id": "aztecs-and-the-spanish-conquest-1519-1535",
+              "title": "Aztecs and the Spanish Conquest 1519-1535"
+            },
+            {
+              "id": "the-mughal-empire-1526-1707",
+              "title": "The Mughal Empire 1526-1707"
+            }
+          ]
+        },
+        {
+          "id": "history-around-us",
+          "name": "History around us",
+          "topics": [
+            {
+              "id": "history-around-us-site-study",
+              "title": "History Around Us: site study"
+            }
+          ]
+        }
+      ],
+      "specCode": "J411",
+      "label": "OCR B (Schools History Project)",
+      "examNote": "Three papers: British history, history around us, and world history. Your school picks one option from each group."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "studies-in-depth",
+          "name": "Studies in depth",
+          "topics": [
+            {
+              "id": "the-elizabethan-age-1558-1603",
+              "title": "The Elizabethan Age, 1558-1603",
+              "draws": [
+                "elizabethan-england-c1568-1603"
+              ]
+            },
+            {
+              "id": "germany-in-transition-1919-1939",
+              "title": "Germany in transition, 1919-1939",
+              "draws": [
+                "germany-1890-1945-democracy-and-dictatorship"
+              ]
+            },
+            {
+              "id": "the-development-of-the-usa-1929-2000",
+              "title": "The development of the USA, 1929-2000",
+              "draws": [
+                "america-1920-1973-opportunity-and-inequality"
+              ]
+            },
+            {
+              "id": "austerity-affluence-and-discontent-britain-1951-1979",
+              "title": "Austerity, affluence and discontent: Britain 1951-1979"
+            }
+          ]
+        },
+        {
+          "id": "thematic-and-period-studies",
+          "name": "Thematic and period studies",
+          "topics": [
+            {
+              "id": "changes-in-health-and-medicine-c500-to-present-day",
+              "title": "Changes in health and medicine, c500 to present day",
+              "draws": [
+                "britain-health-and-the-people-c1000-to-the-present-day"
+              ]
+            },
+            {
+              "id": "changes-in-crime-and-punishment-c500-to-present-day",
+              "title": "Changes in crime and punishment, c500 to present day",
+              "draws": [
+                "crime-and-punishment-in-britain"
+              ]
+            },
+            {
+              "id": "the-development-of-warfare-c1250-to-present-day",
+              "title": "The development of warfare, c1250 to present day"
+            }
+          ]
+        }
+      ],
+      "specCode": "C100QS",
+      "examNote": "Four components: British study in depth, non-British study in depth, thematic study, and a period study."
     }
   }
 }

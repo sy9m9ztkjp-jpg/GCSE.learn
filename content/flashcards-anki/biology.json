@@ -1,0 +1,6169 @@
+[
+{
+"topic": "required-practicals",
+"topicTitle": "Required practicals and skills",
+"group": "Experimental know-how",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1651673161482",
+"front": "What are the two types of experimental error?",
+"back": "Random & Systematic"
+},
+{
+"id": "anki-biology-1651673190016",
+"front": "How do you reduce Systematic error?",
+"back": "Callibration"
+},
+{
+"id": "anki-biology-1651673232176",
+"front": "How do you minimise random error?",
+"back": "Repeating and finding average"
+},
+{
+"id": "anki-biology-1651673337116",
+"front": "Why should you repeated an experiment?",
+"back": "To reduce the effect of random error"
+},
+{
+"id": "anki-biology-1651673376649",
+"front": "What is random error?",
+"back": "super minute variables like manufacturing"
+},
+{
+"id": "anki-biology-1651673477126",
+"front": "What is callibration?",
+"back": "using standard sources such as density of water"
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell structure and transport",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1637507298450",
+"front": "When was the first microscope created?",
+"back": "The First light microscopes were developed in the mid-17th century. There development has contiued ever since"
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Organising animals and plants",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1651850191725",
+"front": "How does water enter the plant?",
+"back": "Osmosis not Active Transport in the rootz"
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Genetics and Evolution",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1638972999354",
+"front": "What is a Fossil?",
+"back": "Remains of organisms from millions of years ago which are found in rocks."
+},
+{
+"id": "anki-biology-1638973154196",
+"front": "How do Fossils Form? (oxygen)",
+"back": "When Parts of fossils have not decayed, and are preserved by a lack of Oxygen"
+},
+{
+"id": "anki-biology-1638973232466",
+"front": "How do Fossils Form? (Temperature)",
+"back": "When there is a cold enough temperature fossils can be preseved in ice."
+},
+{
+"id": "anki-biology-1638973341599",
+"front": "How do Fossils Form? (water)",
+"back": "Fossils can be preseved in a lack of water blocking bacterial growth."
+},
+{
+"id": "anki-biology-1638973406038",
+"front": "What are the 3 ways of Fossilisation due to decay?",
+"back": "Temperatures are too cold\nLack of water\nLack of Oxygen"
+},
+{
+"id": "anki-biology-1638973632774",
+"front": "What are the 3 types of Fossilisation?",
+"back": "When parts of an organsim hasnt fully decayed (Cold) (lack O2) (lack H2O)\n\nIf parts of the organism are replaced by Minerals during decay\n\ncan be traces of Organisms (Footprints, Burrows)"
+},
+{
+"id": "anki-biology-1638973768185",
+"front": "What is wrong with fossils?",
+"back": "Early forms of life were soft boby organisms, so they didnt really fossilise"
+},
+{
+"id": "anki-biology-1638973847118",
+"front": "Why cant Scientsts understand the origins of life?",
+"back": "The first organisms were soft body organisms which didnt really fossilise."
+},
+{
+"id": "anki-biology-1638973935152",
+"front": "What is Extinction?",
+"back": "Where there are no longer individuals of a species still alive."
+},
+{
+"id": "anki-biology-1638973970681",
+"front": "How dose the Earth destroy Fossils?",
+"back": "Due to changes in the Earths Crust."
+},
+{
+"id": "anki-biology-1638974194836",
+"front": "What are the 4 ways a Species can become Extinct?",
+"back": "Astroid\n\nEnvironmental Changes\n\nNew predator\n\nCompetition"
+}
+]
+},
+{
+"topic": "ecology",
+"topicTitle": null,
+"group": "Adaptations, Interdependence + Comp",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1650299359315",
+"front": "What is a habitat?",
+"back": "The environment in which an Organism lives."
+},
+{
+"id": "anki-biology-1650299404931",
+"front": "What is a population?",
+"back": "The total number of organisms of the same species living in the same geographical area."
+},
+{
+"id": "anki-biology-1650299445356",
+"front": "What is a community?",
+"back": "The populations of all the different species that live in the same habitat."
+},
+{
+"id": "anki-biology-1650299468018",
+"front": "What does Biotic mean?",
+"back": "Living."
+},
+{
+"id": "anki-biology-1650299490609",
+"front": "What are the nonliving parts of an environment called?",
+"back": "Abiotic."
+},
+{
+"id": "anki-biology-1650299530073",
+"front": "What is an Ecosystem?",
+"back": "Both the biotic and abiotic parts of an environment and how they interact."
+},
+{
+"id": "anki-biology-1650299580126",
+"front": "Since resources in our environment are in short supplies, what do organisms have to do?",
+"back": "Compete with each other."
+},
+{
+"id": "anki-biology-1650299610325",
+"front": "What 4 things do plants compete for?",
+"back": "Light\n\nSpace\n\nWater\n\nMineral Ions"
+},
+{
+"id": "anki-biology-1650299662134",
+"front": "What, 4 things that animals compete for?",
+"back": "Food\n\nWater\n\nMating partners\n\nTerritory."
+},
+{
+"id": "anki-biology-1650299703990",
+"front": "What is interdependence?.",
+"back": "Where organisms within a community rely on each other to survive."
+},
+{
+"id": "anki-biology-1650299781693",
+"front": "What is a stable community?",
+"back": "The populations of organisms are in balance with each other and the abiotic resources."
+},
+{
+"id": "anki-biology-1650299866684",
+"front": "What are the 4 different biotic factors?",
+"back": "Food\n\nNew Predetors\n\nCompetition\n\nNew Pathogens"
+},
+{
+"id": "anki-biology-1650300097331",
+"front": "What are the 7 different abiotic factors?",
+"back": "Light Intencity\n\nTemperature\n\nWater\n\npH of soil\n\nMineral Content of soil\n\nWind Intencity and direction\n\nCarbon Dioxide and Oxygen"
+},
+{
+"id": "anki-biology-1650300136473",
+"front": "What happens to a community if the number of food falls?",
+"back": "The number of the community will fall."
+},
+{
+"id": "anki-biology-1650300178950",
+"front": "What happens if a new predator arrives in a community?",
+"back": "Will change and fluctuate food."
+},
+{
+"id": "anki-biology-1650300219577",
+"front": "What happens if new competition enters a community?",
+"back": "Other species may be out competed, and their population may fall."
+},
+{
+"id": "anki-biology-1650300265324",
+"front": "What happens if an infectious disease emerges and spreads within a community?",
+"back": "Can wipe out a population of a species."
+},
+{
+"id": "anki-biology-1650300342879",
+"front": "What happens if light intensity is too low in an area?",
+"back": "Plants will grow more slowly. Which will reduce the amount of food for others."
+},
+{
+"id": "anki-biology-1650300401003",
+"front": "What happens if temperature changes within a community?",
+"back": "This may change the distribution of species in an area."
+},
+{
+"id": "anki-biology-1650300439675",
+"front": "What happens if water is scarce in a community?",
+"back": "Animals may die out due to dehydration."
+},
+{
+"id": "anki-biology-1650300491955",
+"front": "Why is pH content of soil important factor for plants?",
+"back": "Plants cannot grow on too acidic or too alkali soil."
+},
+{
+"id": "anki-biology-1650300520417",
+"front": "What happens if there aren't many minerals in soil?",
+"back": "Plants will suffer mineral deficiencies."
+},
+{
+"id": "anki-biology-1650300559917",
+"front": "What happens if wind is too strong in a community?",
+"back": "Plants may lose water by transpiration too quickly and may die out."
+},
+{
+"id": "anki-biology-1650300607584",
+"front": "What happens if levels of carbon dioxide decrease?",
+"back": "Plants won't be able to photosynthesise."
+},
+{
+"id": "anki-biology-1650300624649",
+"front": "What happens if levels of oxygen decrease?",
+"back": "Animals wont be able to respire"
+},
+{
+"id": "anki-biology-1650300700897",
+"front": "What does every food chain start with?",
+"back": "A Producer"
+},
+{
+"id": "anki-biology-1650300772332",
+"front": "Why are producers important in food chains?",
+"back": "They sythesisise complex molecules for energy."
+},
+{
+"id": "anki-biology-1650300804661",
+"front": "What are molecules such as glucose produced by a plant known as?",
+"back": "Biomass"
+},
+{
+"id": "anki-biology-1650300840000",
+"front": "What is the biomass of a comunity?",
+"back": "the producers"
+},
+{
+"id": "anki-biology-1650300860310",
+"front": "What are primary consumers?",
+"back": "They eat producers."
+},
+{
+"id": "anki-biology-1650300883796",
+"front": "What are secondary consumers?",
+"back": "They eat primary consumers."
+},
+{
+"id": "anki-biology-1650300940649",
+"front": "What are consumers that kill and eat other animals?",
+"back": "Predators"
+},
+{
+"id": "anki-biology-1650300987473",
+"front": "What does this show?",
+"back": "The populations of species rise and fall throughout the year."
+}
+]
+},
+{
+"topic": "ecology",
+"topicTitle": null,
+"group": "Organising an ecosystem",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1650301181219",
+"front": "Where dose the carbon cycle begin?",
+"back": "As carbon dioxide within the atmosphere."
+},
+{
+"id": "anki-biology-1650301211188",
+"front": "How does carbon dioxide enter the carbon cycle?",
+"back": "Photosynthesis."
+},
+{
+"id": "anki-biology-1650301247898",
+"front": "How does carbon dioxide return back into the atmosphere?",
+"back": "Through aerobic respiration."
+},
+{
+"id": "anki-biology-1650301356250",
+"front": "How is the carbon stored within animals cycled to other members of the community?",
+"back": "Animals feed on plants and algae."
+},
+{
+"id": "anki-biology-1650301405008",
+"front": "Where does the carbon go when animals excrete feces and die?",
+"back": "Broken down by decomposers and released as CO2 back into atmosphere."
+},
+{
+"id": "anki-biology-1650301482303",
+"front": "What does this show?",
+"back": "The Carbon Cycle"
+},
+{
+"id": "anki-biology-1650301524478",
+"front": "What do Decomposers do?",
+"back": "They cycle materials through an ecosystem."
+},
+{
+"id": "anki-biology-1650301598565",
+"front": "What happens to animal feces when they have a lack of oxygen or water?",
+"back": "They will slowly turn into fossil fuels, which are burnt by humans and added back into the atmosphere."
+},
+{
+"id": "anki-biology-1650301671139",
+"front": "What happens when water evaporated from the oceans? Condenses.",
+"back": "It clouds"
+},
+{
+"id": "anki-biology-1650301712090",
+"front": "What do all forms of precipitation contain?",
+"back": "Fresh water."
+},
+{
+"id": "anki-biology-1650301785517",
+"front": "Explain the water cycle in detail.",
+"back": "Water is evaporated from the ocean, condenses, clouds precipitates as rain.Infiltrates the ground and goes into groundwater, goes into rivers and it also respired by cows, and his transpired by plants."
+}
+]
+},
+{
+"topic": "ecology",
+"topicTitle": null,
+"group": "Biodiversity and Ecosystems",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1650302013779",
+"front": "What will happen to decomposition in higher temperatures?",
+"back": "It will happen to faster rate."
+},
+{
+"id": "anki-biology-1650302057183",
+"front": "Why will decomposition happen faster at higher temperatures?",
+"back": "The enzymes which breakdown the materials work faster in warmer conditions."
+},
+{
+"id": "anki-biology-1650302092824",
+"front": "Why are compost heaps warm?",
+"back": "anaerobic respiration releases energy"
+},
+{
+"id": "anki-biology-1650302117529",
+"front": "What happens if compost heaps get too hot?",
+"back": "The enzymes will denature."
+},
+{
+"id": "anki-biology-1650302162826",
+"front": "What will happen if there is an abundance of water in a compost heap?",
+"back": "chemical reactions whith heap will happen faster."
+},
+{
+"id": "anki-biology-1650302251963",
+"front": "Why do farmers mix their compost heaps about?",
+"back": "To allow more Oxygen to reach decomposers."
+},
+{
+"id": "anki-biology-1650302300140",
+"front": "What happens if there is no oxygen for decomposers?",
+"back": "They carry out anaerobic decay, which releases methane."
+},
+{
+"id": "anki-biology-1650302326515",
+"front": "What is bio gas?",
+"back": "The gas released by anaerobic decomposition."
+},
+{
+"id": "anki-biology-1650302980482",
+"front": "What percentage of bio mass is transferred from one trophic level to the next?",
+"back": "10%"
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Non / Communicable diseases",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1639995316868",
+"front": "What is a communicable disease?",
+"back": "Communicable diseases can be spread from person to person"
+},
+{
+"id": "anki-biology-1639995358741",
+"front": "How are communicable diseases spread?",
+"back": "By pathogens such as bacteria or viruses."
+},
+{
+"id": "anki-biology-1639995429946",
+"front": "What are non-communicable diseases?",
+"back": "Cannot be passed from person to person\n(Cancer, Heart Disease)"
+},
+{
+"id": "anki-biology-1639995481165",
+"front": "What is the definition for health?",
+"back": "The state of physical and mental well-being."
+},
+{
+"id": "anki-biology-1639995549666",
+"front": "What can communicable and non-communicable diseases cause?",
+"back": "Ill health or bad"
+},
+{
+"id": "anki-biology-1639995608066",
+"front": "What can poor diet and high levels of stress cause?",
+"back": "Ill health."
+},
+{
+"id": "anki-biology-1639995823917",
+"front": "What is tuberculosis (TB)?",
+"back": "Is a communicable lung disease, can be fatal"
+},
+{
+"id": "anki-biology-1639995911722",
+"front": "What is a defective immune system?",
+"back": "HIV, immune system is more likely to suffer from infectious diseases."
+},
+{
+"id": "anki-biology-1639996006894",
+"front": "What can human papilloma virus (HPV) cause?",
+"back": "In most people it is essentially harmless but in some people it can cause cervical cancer"
+},
+{
+"id": "anki-biology-1639996072063",
+"front": "How is cervical cancer caused?",
+"back": "The HPV virus infect the cells of the cervix"
+},
+{
+"id": "anki-biology-1639996120188",
+"front": "What can arthritis lead to in terms of mental health?",
+"back": "Arthritis can lead to depression"
+},
+{
+"id": "anki-biology-1639996211407",
+"front": "What is depression?",
+"back": "A mental illness which is caused by onset trauma."
+}
+]
+},
+{
+"topic": "bioenergetics",
+"topicTitle": null,
+"group": "Photosynthesis",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1641808643927",
+"front": "What reaction do plants use to trap light energy?",
+"back": "Photosynthesis"
+},
+{
+"id": "anki-biology-1641808688564",
+"front": "What type of reaction is photosynthesis?",
+"back": "Endothermic"
+},
+{
+"id": "anki-biology-1641808726014",
+"front": "What part of the plant does photosynthesis occur?",
+"back": "Leaves"
+},
+{
+"id": "anki-biology-1641808760042",
+"front": "What do leaves contain for photosynthesis? (green)",
+"back": "Chlorophyll"
+},
+{
+"id": "anki-biology-1641808785394",
+"front": "What can chlorophyll absorb?",
+"back": "Light Energy"
+},
+{
+"id": "anki-biology-1641808827874",
+"front": "What 2 chemicals does the plant need for photosynthesis to occur?",
+"back": "Carbon Dioxide\nWater"
+},
+{
+"id": "anki-biology-1641810662006",
+"front": "What dose this show?",
+"back": "When the light intensity is 0 the rate of photosynthesis is 0"
+},
+{
+"id": "anki-biology-1641810728067",
+"front": "What dose this show?",
+"back": "When you increase light intensity the rate of photosynthesis increases,\nto a point."
+},
+{
+"id": "anki-biology-1641810805010",
+"front": "WHat dose this show?",
+"back": "Light intensity is a limiting factor so something else is limiyting i.e CO2"
+},
+{
+"id": "anki-biology-1641810851422",
+"front": "What does this show?",
+"back": "When you increase the concentration of carbon dioxide the rate of photosynthesis increases"
+},
+{
+"id": "anki-biology-1641810918100",
+"front": "In terms of chlorophyll, which will affect the rate of photosynthesis?",
+"back": "Amount of Chlorophyll in a leaf"
+},
+{
+"id": "anki-biology-1641810976367",
+"front": "What does this show?",
+"back": "Increase temperature the rate of photosynthesis increases,\n\nto a point"
+},
+{
+"id": "anki-biology-1641811019935",
+"front": "What happens if temperature is too high?",
+"back": "Enzymes will Denature"
+},
+{
+"id": "anki-biology-1641811112976",
+"front": "What do mitochondria in plants absorb from photosynthesis?",
+"back": "Gloucose"
+},
+{
+"id": "anki-biology-1641811163602",
+"front": "Why do mitochondria absorb glucose?",
+"back": "For Respiration"
+},
+{
+"id": "anki-biology-1641811873103",
+"front": "How is glucose stored from photosynthesis?",
+"back": "As Starch\n(olive oil)"
+},
+{
+"id": "anki-biology-1641811942285",
+"front": "What is the cell wall made of?",
+"back": "Cellulouse"
+},
+{
+"id": "anki-biology-1641811985641",
+"front": "What is cellulose made of?",
+"back": "Gloucose produced by photosynthesis"
+},
+{
+"id": "anki-biology-1641812035911",
+"front": "What do nitrate ions and glucose make?",
+"back": "Amino Acids"
+},
+{
+"id": "anki-biology-1641812065650",
+"front": "Where do plants get nitrate ions from?",
+"back": "The soil"
+},
+{
+"id": "anki-biology-1641814275776",
+"front": "What are the 4 limiting factors of photosynthesis?",
+"back": "Light Intencity\n\nCO2\n\nTemperature\n\nAmount of Chlorophyll"
+},
+{
+"id": "anki-biology-1641814313974",
+"front": "What is this show?",
+"back": "Carbon dioxide was the limiting factor"
+},
+{
+"id": "anki-biology-1641814370811",
+"front": "What dose this show?",
+"back": "Temperature was the limiting factor to CO2"
+},
+{
+"id": "anki-biology-1641814412740",
+"front": "How can we exploit the rates of limiting factors?",
+"back": "Use Greenhouses"
+},
+{
+"id": "anki-biology-1641814471366",
+"front": "Why do farmers light and heat and add carbon dioxide to greenhouses?",
+"back": "increace rate of Photosythesis, increacing yeild"
+},
+{
+"id": "anki-biology-1641814515133",
+"front": "Why do some farmers use oil burners in greenhouses?",
+"back": "They produce heat and carbon dioxide,\nsaving money"
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Reproduction",
+"subtopic": "Key ideas",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1635922409324",
+"front": "How many chromosomes dose a human cell contain?",
+"back": "46 chromosomes 23 pairs"
+},
+{
+"id": "anki-biology-1635922553734",
+"front": "Where in a cell are human chromosomes stored?",
+"back": "Nucleus"
+},
+{
+"id": "anki-biology-1635922621532",
+"front": "What is MITosis?",
+"back": "Making Identical Two"
+},
+{
+"id": "anki-biology-1635922726760",
+"front": "what is a cell where chromosmes arn't paired?",
+"back": "Gametes\ne.g\nSperm cells\nEgg cells\n(Human)"
+},
+{
+"id": "anki-biology-1635922810551",
+"front": "how many chromosomes do Gametes contain?",
+"back": "23 single sets"
+},
+{
+"id": "anki-biology-1635922867516",
+"front": "How are gametes made?",
+"back": "cell division called MEiosis"
+},
+{
+"id": "anki-biology-1635923008327",
+"front": "What is MEiosis",
+"back": "Making Eggs (NON-IDENTICAL)"
+},
+{
+"id": "anki-biology-1635923075325",
+"front": "What is sexual reproduction?",
+"back": "Involves the fusion of male and female gametes\n\nFusion = Joining"
+},
+{
+"id": "anki-biology-1635923345816",
+"front": "Asexual reproduction\nMiosis or Mitosis",
+"back": "MITosis\nMaking Identical Two\nA clone"
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Preventing and treating disease",
+"subtopic": "Testing Medicines",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640035129965",
+"front": "Where did new medicines come from in the past?",
+"back": "Extracted from plants,\ne.g\nAsprin - Willow Tree"
+},
+{
+"id": "anki-biology-1640035216126",
+"front": "Which drug was extracted from the mould penicillium?",
+"back": "Penecillin"
+},
+{
+"id": "anki-biology-1640035270793",
+"front": "How are drugs discovered nowadays?",
+"back": "Synthesised by chemists working for pharmaceutical companies."
+},
+{
+"id": "anki-biology-1640035313003",
+"front": "Why do we test the toxicity of a drug?",
+"back": "To see whether it is safe for humans"
+},
+{
+"id": "anki-biology-1640035353286",
+"front": "Why do we check that the drug is effective?",
+"back": "To see if it treats the disease where looking at."
+},
+{
+"id": "anki-biology-1640035417208",
+"front": "What is the first stage of drug testing?",
+"back": "Preclinical testing\n\nCells\nTissues\nLive animals"
+},
+{
+"id": "anki-biology-1640035476744",
+"front": "What is preclinical testing?",
+"back": "This is carried out on cells tissues or live animals to test if it is safe for humans"
+},
+{
+"id": "anki-biology-1640035512492",
+"front": "why do we carry out preclinical testing?",
+"back": "The drug could be extremely toxic to humans."
+},
+{
+"id": "anki-biology-1640035741964",
+"front": "What is the second stage of drug testing?",
+"back": "Clinical Testing"
+},
+{
+"id": "anki-biology-1640035787554",
+"front": "What is Clinical testing?",
+"back": "Very low doses of the drug is tested to healthy volunteers"
+},
+{
+"id": "anki-biology-1640035853851",
+"front": "What is a placebo?",
+"back": "is a tablet or injection with no active drug in it.\nIts all phsycological"
+},
+{
+"id": "anki-biology-1640035958207",
+"front": "What is Double-blind trialing?",
+"back": "A test group receive the active drug.\n\nThe (control) group receive a dummy drug"
+},
+{
+"id": "anki-biology-1640036030459",
+"front": "Why dose nobody, not even doctors know who has taken the pacebo?",
+"back": "Stops bias, incase doctors focus on people receiving active drug."
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell division",
+"subtopic": "Stem Cells",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1649606644803",
+"front": "What is the process of cell specialization called?",
+"back": "Differenciation"
+},
+{
+"id": "anki-biology-1649606674662",
+"front": "What is differentiation?",
+"back": "The process in which cells specalise"
+},
+{
+"id": "anki-biology-1649606725160",
+"front": "What are embryonic stem cells?",
+"back": "Cells of an embryo which haven't differentiated yet."
+},
+{
+"id": "anki-biology-1649606780075",
+"front": "What is a stem cell?",
+"back": "Undifferentiated cell, which can give rise to more cells of the same type and can differentiate to form other types of cells."
+},
+{
+"id": "anki-biology-1649606806582",
+"front": "Where can we find stem cells in adults?",
+"back": "Bone Marrow"
+},
+{
+"id": "anki-biology-1649606844173",
+"front": "What are the only cells? Bone marrow stem cells can differentiate into.",
+"back": "Blood Cells"
+},
+{
+"id": "anki-biology-1649606876152",
+"front": "What is leukemia?",
+"back": "Cancer of bone marrow."
+},
+{
+"id": "anki-biology-1649606926744",
+"front": "How is leukemia treated?",
+"back": "Using radiation, the existing patients, bone marrow is destroyed. The patient receives a transplant of bone marrow from a donor."
+},
+{
+"id": "anki-biology-1649606977809",
+"front": "What has to be the same between the two patients to carry out a bone marrow transplant?",
+"back": "Same Blood Type"
+},
+{
+"id": "anki-biology-1649607008185",
+"front": "What can be accidentally injected into a patient during a bone marrow transplant?",
+"back": "Viruses."
+},
+{
+"id": "anki-biology-1649607074216",
+"front": "What is therapeutic cloning?",
+"back": "Where an embryo is produced with the same genes as the patient, stem cells from the embryo can be transplanted into a patient, without being rejected."
+},
+{
+"id": "anki-biology-1649607136326",
+"front": "What conditions can therapeutic cloning treat?",
+"back": "Diabetes & paralysis"
+},
+{
+"id": "anki-biology-1649607195934",
+"front": "Why do people object to therapeutic cloning?",
+"back": "They believe it is unethical or religion."
+},
+{
+"id": "anki-biology-1649607239963",
+"front": "What is Meristem tissue?",
+"back": "Stem cells within plants."
+},
+{
+"id": "anki-biology-1649607271343",
+"front": "Where is Meristem tissue found in plants?",
+"back": "The growing and root tips."
+},
+{
+"id": "anki-biology-1649607327061",
+"front": "What is the difference between plant and animal stem cells?",
+"back": "Plant stem cells can differentiate their entire life, while animal cannot."
+},
+{
+"id": "anki-biology-1649607360047",
+"front": "What do we use meristem tissue for?",
+"back": "Rapidly produce clones of plants that could go extinct."
+},
+{
+"id": "anki-biology-1649607422353",
+"front": "How are Meristem tissues used in genetic engineering?",
+"back": "Used to clone plants which have desired characteristics."
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Preventing and treating disease",
+"subtopic": "Lifestyle",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640086467836",
+"front": "What can a diet high in fat and low in vegetables lead to?",
+"back": "An increase in certain types of cholesterol in the blood"
+},
+{
+"id": "anki-biology-1640086573564",
+"front": "What does high cholesterol in the blood lead to?",
+"back": "This increases the rate of fatty materials building up in arteries"
+},
+{
+"id": "anki-biology-1640086622129",
+"front": "What can a high salt diet lead to?",
+"back": "An increase in blood pressure"
+},
+{
+"id": "anki-biology-1640086641074",
+"front": "What can high blood pressure lead to?",
+"back": "Cardiovascular diseases"
+},
+{
+"id": "anki-biology-1640086708392",
+"front": "What can smoking lead to from a cardiovascular standpoint?",
+"back": "Cardiovascular diseases."
+},
+{
+"id": "anki-biology-1640086747407",
+"front": "What type of cancer can smoking lead to?",
+"back": "Lung cancer"
+},
+{
+"id": "anki-biology-1640086820053",
+"front": "What is the most deadly type of cancer in the UK?",
+"back": "Lung Cancer (most deaths)"
+},
+{
+"id": "anki-biology-1640086836623",
+"front": "What chemicals do cigarettes contain which trigger cancer?",
+"back": "Carcinogens"
+},
+{
+"id": "anki-biology-1640086885355",
+"front": "What are carcinogens?",
+"back": "Chemicals which trigger cancer."
+},
+{
+"id": "anki-biology-1640086965279",
+"front": "How can you decrease your chance of cardiovascular disease?",
+"back": "Regular exercise."
+},
+{
+"id": "anki-biology-1640087030817",
+"front": "What can smoking do when pregnant?",
+"back": "Increase the risk of miscarriage and premature birth."
+},
+{
+"id": "anki-biology-1640087081478",
+"front": "What can drinking alcohol when pregnant lead to?",
+"back": "Fetal alcohol syndrome"
+},
+{
+"id": "anki-biology-1640087131377",
+"front": "What does fetal alcohol syndrome do?",
+"back": "Lead to a baby having learning difficulties and other mental or physical problems"
+},
+{
+"id": "anki-biology-1640087173685",
+"front": "What can excessive alcohol consumption lead to?",
+"back": "Liver cirrhosis and liver cancer"
+},
+{
+"id": "anki-biology-1640087223473",
+"front": "What can alcohol consumption do to the brain?",
+"back": "Addiction and memory loss."
+},
+{
+"id": "anki-biology-1640087273974",
+"front": "What can type 2 diabetes lead to?",
+"back": "Blindness or amputation of a limb."
+},
+{
+"id": "anki-biology-1640087320673",
+"front": "What are you at risk of when being obese?",
+"back": "Type 2 diabetes"
+},
+{
+"id": "anki-biology-1640087353311",
+"front": "What are risk factors?",
+"back": "A person's risk of having a certain disease"
+},
+{
+"id": "anki-biology-1640087404330",
+"front": "What can radioactive gas increase? (Radon)",
+"back": "Risk of developing lung cancer"
+},
+{
+"id": "anki-biology-1640094698023",
+"front": "What is epidemiology",
+"back": "Studying the patterns of disease."
+},
+{
+"id": "anki-biology-1640094749566",
+"front": "Where is Lung Cancer more common?",
+"back": "In Smoakers"
+},
+{
+"id": "anki-biology-1640094785639",
+"front": "What is correlation?",
+"back": "A link between lifestyle and disease"
+},
+{
+"id": "anki-biology-1640094879960",
+"front": "Is positive correlation?",
+"back": "Suggest that smoking may linked to lung cancer"
+},
+{
+"id": "anki-biology-1640094944819",
+"front": "Instead of sampling the whole population what do scientists do in tests?",
+"back": "Instead they sample a group of people and then try draw conclusions about the whole population."
+},
+{
+"id": "anki-biology-1640095008342",
+"front": "What do scientists do to avoid bias when sampling?",
+"back": "Take as large a sample as possible."
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Non / Communicable diseases",
+"subtopic": "Cancer",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640090558508",
+"front": "What is a tumor?",
+"back": "An uncontrolled growth of mitosis due to changes in genes"
+},
+{
+"id": "anki-biology-1640090596797",
+"front": "How is mitosis controlled?",
+"back": "Very Tightly,\nBy the nucleus of a cell."
+},
+{
+"id": "anki-biology-1640090665192",
+"front": "What happens when changes take place in the genes controlling mitosis?",
+"back": "Leads to uncontrolled growth in mitosis forming a tumour"
+},
+{
+"id": "anki-biology-1640090697405",
+"front": "What are the two types of tumor?",
+"back": "Benign and Malignant"
+},
+{
+"id": "anki-biology-1640090774406",
+"front": "What are benign tumors?",
+"back": "Growths of abnormal cells which are found in one area"
+},
+{
+"id": "anki-biology-1640090833515",
+"front": "How are benign tumors incased?",
+"back": "In a membrane"
+},
+{
+"id": "anki-biology-1640090874300",
+"front": "Do benign tumours invade other parts of the body?",
+"back": "No they stay in one place"
+},
+{
+"id": "anki-biology-1640091184042",
+"front": "What do malignant tumors do?",
+"back": "invade neighbouring tissues and move into bloodstream"
+},
+{
+"id": "anki-biology-1640091218733",
+"front": "What are malignant tumours classed as?",
+"back": "Cancer cells"
+},
+{
+"id": "anki-biology-1640091266907",
+"front": "How do malignant tumors spread?",
+"back": "Through the blood stream to different parts of the body"
+},
+{
+"id": "anki-biology-1640091318368",
+"front": "What do malignant tumors do when reached other parts of the body?",
+"back": "Form new tumours called secondary tumours."
+},
+{
+"id": "anki-biology-1640091405879",
+"front": "Can certain types of cancer increase your risk due to genetics?",
+"back": "Yes"
+},
+{
+"id": "anki-biology-1640091443482",
+"front": "What can smoking lead to?",
+"back": "Lung Cancer."
+},
+{
+"id": "anki-biology-1640091473561",
+"front": "what can exposure to ultraviolet light lead to?",
+"back": "Skin cancer"
+},
+{
+"id": "anki-biology-1640091510746",
+"front": "What are mouth and throat cancer linked to?",
+"back": "Alcohol"
+},
+{
+"id": "anki-biology-1640091559844",
+"front": "What can Radon gas do?",
+"back": "Releases ionising radiation which damages your DNA increasing your risk of lung cancer"
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Digestive system & Enzymes",
+"subtopic": "The Digestive System",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640167461682",
+"front": "What is a tissue?",
+"back": "A group of cells with a similar structure and function"
+},
+{
+"id": "anki-biology-1640167543913",
+"front": "What is an organ?",
+"back": "group of tissues working together to form of specific function\ne.g.\nStomach"
+},
+{
+"id": "anki-biology-1640167590442",
+"front": "What is an organ system?",
+"back": "A group of organs working together making up an organism."
+},
+{
+"id": "anki-biology-1640167655530",
+"front": "What are the 3 main nutrients of foods?",
+"back": "Carbohydrates (starch)\n\nProtein\n\nLipids (fats)"
+},
+{
+"id": "anki-biology-1640167726279",
+"front": "Why can't the 3 main nutrients be absorbed by the blood stream?",
+"back": "too large"
+},
+{
+"id": "anki-biology-1640167776069",
+"front": "What does digestion do?",
+"back": "Breaks down large food molecules to be absorbed by Blood"
+},
+{
+"id": "anki-biology-1640167828892",
+"front": "What in the mouth digest starch?",
+"back": "Saliva enzymes"
+},
+{
+"id": "anki-biology-1640167885829",
+"front": "What is the mouth?",
+"back": "Food is chewed and starch is broken down by saliva"
+},
+{
+"id": "anki-biology-1640168457909",
+"front": "What is the purpose of the oesophagus?",
+"back": "This channels the food down to the stomach."
+},
+{
+"id": "anki-biology-1640168525805",
+"front": "How does the stomach digest food?",
+"back": "Enzymes digest proteins"
+},
+{
+"id": "anki-biology-1640168547531",
+"front": "What does hydrochloric acid in the stomach help with?",
+"back": "Helps enzymes digest proteins"
+},
+{
+"id": "anki-biology-1640168597894",
+"front": "What does the churning action of the stomach muscle turn the food into?",
+"back": "Into a fluid increasing the surface area for the enzymes to digest"
+},
+{
+"id": "anki-biology-1640168632534",
+"front": "What does turning food into a fluid increase?",
+"back": "The surface area for the enzymes to digest food."
+},
+{
+"id": "anki-biology-1640168709349",
+"front": "What happens when the (fluid) food enters the small intestine?",
+"back": "Chemicals from the pancreas and liver are released into the small intestine"
+},
+{
+"id": "anki-biology-1640168764014",
+"front": "What do the digestion enzymes released by the pancreas do?",
+"back": "Continue the digestion of starch and protein and start the digestion of lipids."
+},
+{
+"id": "anki-biology-1640168787565",
+"front": "What does the Liver release?",
+"back": "Bile"
+},
+{
+"id": "anki-biology-1640168837371",
+"front": "What does Bile do?",
+"back": "Speeds up the digestion of lipids"
+},
+{
+"id": "anki-biology-1640168869755",
+"front": "What does Bile neutralize?",
+"back": "Acid released from the stomach"
+},
+{
+"id": "anki-biology-1640168918299",
+"front": "What do the walls of the small intestine release?",
+"back": "Enzymes to continue the digestion of proteins and lipids"
+},
+{
+"id": "anki-biology-1640169137363",
+"front": "In the small intestine how are the small food molecules absorbed into the bloodstream?",
+"back": "By diffusion or active transport"
+},
+{
+"id": "anki-biology-1640169179898",
+"front": "In what part of the body is water absorbed from food?",
+"back": "The large intestine"
+},
+{
+"id": "anki-biology-1640169209394",
+"front": "Where is the faeces released from the body?",
+"back": "Poo pipe or pp"
+},
+{
+"id": "anki-biology-1640169248991",
+"front": "What are the products of digestion absorbed into?",
+"back": "The bloodstream."
+},
+{
+"id": "anki-biology-1640249511660",
+"front": "In terms of length how is the small intestine adapted to absorb food?",
+"back": "it is 7 meters long = large surface area"
+},
+{
+"id": "anki-biology-1640249576963",
+"front": "What is the small intestine lined with?",
+"back": "Villi"
+},
+{
+"id": "anki-biology-1640249610228",
+"front": "What do villi do in terms of size?",
+"back": "Massively increase the surface area for absorption of molecules"
+},
+{
+"id": "anki-biology-1640249696643",
+"front": "What cover the surface of villi?",
+"back": "Microvilli increasing surface area"
+},
+{
+"id": "anki-biology-1640249752828",
+"front": "What do villi have to increased blood supply?",
+"back": "They are full of capillaries"
+},
+{
+"id": "anki-biology-1640249811863",
+"front": "What does villi having a good blood blood supply do",
+"back": "Increases concentration gradient"
+},
+{
+"id": "anki-biology-1640249846741",
+"front": "In Villi What increases the rate of diffusion?",
+"back": "Have a very thin membrane"
+},
+{
+"id": "anki-biology-1640249899312",
+"front": "How are molecules absorbed if not by diffusion?",
+"back": "Active Transport"
+},
+{
+"id": "anki-biology-1648637095095",
+"front": "What enzyme digests fats?",
+"back": "liphase"
+},
+{
+"id": "anki-biology-1648637121741",
+"front": "Where is liphase produced?",
+"back": "Pancreas and Small Intestine"
+},
+{
+"id": "anki-biology-1648637161997",
+"front": "What enzyme digests Proteins?",
+"back": "Protease"
+},
+{
+"id": "anki-biology-1648637188604",
+"front": "Where is Protease produced?",
+"back": "Stomach, Pancreas & Small Intestine"
+},
+{
+"id": "anki-biology-1648637231582",
+"front": "What enzyme breaks down Carbohydrates?",
+"back": "Carbohydrase"
+},
+{
+"id": "anki-biology-1648637278216",
+"front": "What enzyme breaks down Starch?",
+"back": "Amalayse"
+},
+{
+"id": "anki-biology-1648637298007",
+"front": "Where is Amlayse produced?",
+"back": "slavery glands, Small Intesine, Pancreas"
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Digestive system & Enzymes",
+"subtopic": "Enzymes",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640169370533",
+"front": "What do enzymes do?",
+"back": "catalyse (speed up) chemical reactions"
+},
+{
+"id": "anki-biology-1640169425670",
+"front": "What are enzymes?",
+"back": "Large protein molecules and have a groove on their surface called an active site"
+},
+{
+"id": "anki-biology-1640169463065",
+"front": "What does the substrate attach to?",
+"back": "The active site"
+},
+{
+"id": "anki-biology-1640169570265",
+"front": "What does the active site do?",
+"back": "Breaks down a substrate."
+},
+{
+"id": "anki-biology-1640169630638",
+"front": "What is a substrate?",
+"back": "A food chemical\nLiphids\nProteins\nCarbohydrates"
+},
+{
+"id": "anki-biology-1640169691757",
+"front": "What happen if a substrate cannot fit an active site?",
+"back": "That specific enzyme cannot break down that substrate"
+},
+{
+"id": "anki-biology-1640169756713",
+"front": "Why must a substrate fit perfectly into an active site?",
+"back": "Enzymes are specific (lock and key theory)"
+},
+{
+"id": "anki-biology-1640169868603",
+"front": "What is the Lock and Key Theory?",
+"back": "An Active Site and a substrate have to match perfectly\n\nNO\n\nYES"
+},
+{
+"id": "anki-biology-1640169912944",
+"front": "What enzymes are proteins broken down by?",
+"back": "Proteases"
+},
+{
+"id": "anki-biology-1640169945414",
+"front": "What do protease break down?",
+"back": "Proteins"
+},
+{
+"id": "anki-biology-1640170033583",
+"front": "What are proteins made up of?",
+"back": "Long chains of chemicals called amino acids"
+},
+{
+"id": "anki-biology-1640170068418",
+"front": "What are amino acids?",
+"back": "Long chain protein molecules"
+},
+{
+"id": "anki-biology-1640170153093",
+"front": "What does protease convert long chain amino acids into?",
+"back": "Back into an individual amino acids"
+},
+{
+"id": "anki-biology-1640170944789",
+"front": "Where are the individual amino acids then absorbed into?",
+"back": "The bloodstream"
+},
+{
+"id": "anki-biology-1640170981381",
+"front": "When amino acids are absorbed into the body cells what happens?",
+"back": "They are rearranged to be useful."
+},
+{
+"id": "anki-biology-1640171020414",
+"front": "What are carbohydrates broken down by?",
+"back": "Carbohydrase enzymes"
+},
+{
+"id": "anki-biology-1640171086256",
+"front": "What is the specific enzyme which breaks down starch?",
+"back": "Amylase"
+},
+{
+"id": "anki-biology-1640171121421",
+"front": "What happens when starch is broken down by amylase?",
+"back": "Long chain carbohydrates are broken down into simple sugars."
+},
+{
+"id": "anki-biology-1640171147684",
+"front": "Where is amylase found in the body?",
+"back": "Saliva and pancreatic fluid"
+},
+{
+"id": "anki-biology-1640171253617",
+"front": "What does a lipid molecule consist of?",
+"back": "Molecule of glycerol attached to 3 molecules of fatty acids"
+},
+{
+"id": "anki-biology-1640171332758",
+"front": "What does the enzyme lipase break down?",
+"back": "Liphids"
+},
+{
+"id": "anki-biology-1640171516702",
+"front": "What does lipase break down lipids into?",
+"back": "Glycerol and fatty acids"
+},
+{
+"id": "anki-biology-1640171606378",
+"front": "Where is bile stored?",
+"back": "Gall Blader"
+},
+{
+"id": "anki-biology-1640171660236",
+"front": "What does bile convert large Liphid droplets into?",
+"back": "Smaller droplets"
+},
+{
+"id": "anki-biology-1640171720622",
+"front": "What increases the liphid breakdown by lipase?",
+"back": "Bile making small droplets increasing surface area"
+},
+{
+"id": "anki-biology-1640171758567",
+"front": "How can bile neutralize stomach acid?",
+"back": "Bile is alkaline"
+},
+{
+"id": "anki-biology-1640171944995",
+"front": "What happens to the rate of Enzyme action when we increase temperature?",
+"back": "The activity of the enzyme increases"
+},
+{
+"id": "anki-biology-1640172004838",
+"front": "What is the optimum temperature?",
+"back": "The fastest possible rate that an enzyme can work at."
+},
+{
+"id": "anki-biology-1640172039753",
+"front": "What is the temperature for optimum activity? (humans)",
+"back": "37.5*C"
+},
+{
+"id": "anki-biology-1640172109440",
+"front": "What happens to the active site of an enzyme if the temperature is too high?",
+"back": "The active site will begin to vibrate which changes the active site"
+},
+{
+"id": "anki-biology-1640172182554",
+"front": "What happens when the optimum temperature is surpassed?",
+"back": "Enzyme denatures."
+},
+{
+"id": "anki-biology-1640172214578",
+"front": "What happens to an enzyme when it can no longer catalyze",
+"back": "The enzyme has denatured"
+},
+{
+"id": "anki-biology-1640172285375",
+"front": "What happens to enzyme activity if the pH is too acidic or too alkaline?",
+"back": "The active site denatures"
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell structure and transport",
+"subtopic": "Microscopy",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1637507367465",
+"front": "When was the Electron microscope invented?",
+"back": "1930's"
+},
+{
+"id": "anki-biology-1637507446490",
+"front": "What can an electron microscope? (in comarison)",
+"back": "Allowed Biologists to see and understand subcellular structures inside cells."
+},
+{
+"id": "anki-biology-1637507570940",
+"front": "What is the Magnifycation of an electron microscope?",
+"back": "x 2 000 000 with\nvery high resolution\n2D Images"
+},
+{
+"id": "anki-biology-1637510784748",
+"front": "Electron microscope drawbacks?",
+"back": "Very Expensive $$$.\n3D images are lower resolution and magnifycation.\nHave to keep at a special temperature and humidity."
+},
+{
+"id": "anki-biology-1637511202917",
+"front": "How to calcuate Magnification? Without equation.",
+"back": "Multiplying 'magnification of the Eyepeice lens'\nby the 'magnification of the Objective lens'\n\nE.g.\nIf your eyepeice lens is x4 and your objective lens is x10, your overall magnification is:\n\n4 x 10 = x40"
+},
+{
+"id": "anki-biology-1637511413338",
+"front": "What is resolving power?",
+"back": "Resolving power - how much detail a microscope can show."
+},
+{
+"id": "anki-biology-1637511551604",
+"front": "How to calculate Magnifycation? (triangle)",
+"back": "Magnification\n=\n__size of image__\nsize of real object"
+},
+{
+"id": "anki-biology-1637511618426",
+"front": "How to calculate Size of real object? (triangle)",
+"back": "Size of real object\n=\nsize of image\nMagnification"
+},
+{
+"id": "anki-biology-1637511666618",
+"front": "How to calculate Size of Image? (triangle)",
+"back": "size of image = Magnifycation x size of real object"
+},
+{
+"id": "anki-biology-1639915912337",
+"front": "What is the part of the microscope where we place the slide?",
+"back": "This is called the stage."
+},
+{
+"id": "anki-biology-1639915939002",
+"front": "What are the clips on the stage for?",
+"back": "Holding the slide in place"
+},
+{
+"id": "anki-biology-1639916019612",
+"front": "What is the purpose of the Lamp in an optical microscope?",
+"back": "This Illuminates the slide"
+},
+{
+"id": "anki-biology-1639916066239",
+"front": "What are the objective lenses?",
+"back": "These hold the magnification"
+},
+{
+"id": "anki-biology-1639916111426",
+"front": "What is the eyepiece?",
+"back": "This is the part of the microscope we look through."
+},
+{
+"id": "anki-biology-1639916162342",
+"front": "What is the magnification of the eyepiece lens?",
+"back": "10 X"
+},
+{
+"id": "anki-biology-1639916318715",
+"front": "What are the magnifications of the 3 objective lenses?",
+"back": "Usually 5 x, 10 x, 40 x"
+},
+{
+"id": "anki-biology-1639916549296",
+"front": "What is the first step in preparing a slide?",
+"back": "Placing the slide on the clips, then using the optical lens with the lowest magnification."
+},
+{
+"id": "anki-biology-1639916647169",
+"front": "What do we use the course focusing dial for?",
+"back": "Adjusting the position of the slide (up and down) to have a clearer image."
+},
+{
+"id": "anki-biology-1639916749156",
+"front": "What do we use the fine focusing dial for?",
+"back": "Very fine adjustments to the stage to create an even clearer image"
+},
+{
+"id": "anki-biology-1639916917697",
+"front": "What is the overall magnification when using an optical Microscope?",
+"back": "Magnification of the eyepiece lens X magnification of the optical lens"
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Digestive system & Enzymes",
+"subtopic": "Practical 4: Food tests",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640174124675",
+"front": "Step 1:\nHow do we grind the food sample into a paste?",
+"back": "Using a mortar and pestle with distilled water"
+},
+{
+"id": "anki-biology-1640174196748",
+"front": "Step 2:\nWhy do we add more distilled water in a beaker to the paste?",
+"back": "So the chemicals in the food dissolves in the water"
+},
+{
+"id": "anki-biology-1640174223012",
+"front": "Step 3:\nWhy do we filter the solution?",
+"back": "Remove any suspended food particles"
+},
+{
+"id": "anki-biology-1640174364464",
+"front": "Testing for starch:\nWhat solution do we add to the 2 cm cubed of the starch solution?",
+"back": "Iodine solution which is orange"
+},
+{
+"id": "anki-biology-1640174437525",
+"front": "Testing for starch:\nWhat colour will the iodine solution turn if starch is present?",
+"back": "Blue-Black"
+},
+{
+"id": "anki-biology-1640174491632",
+"front": "Testing for starch:\nWhat does a blue black solution indicate?",
+"back": "Starch is present"
+},
+{
+"id": "anki-biology-1640174551840",
+"front": "Testing for starch:\nWhat colour will the solution turn if starch is not present?",
+"back": "Stays Orange (colour of Iodine)"
+},
+{
+"id": "anki-biology-1640174664327",
+"front": "Testing for glucose:\nWhat solution do we add to 2 cm cubed of glucose solution?",
+"back": "10 drops Benedict's solution"
+},
+{
+"id": "anki-biology-1640174738319",
+"front": "Testing for glucose:\nWhat colour is initial Benedict's solution?",
+"back": "Blue"
+},
+{
+"id": "anki-biology-1640174963042",
+"front": "Testing for glucose:\nWhat do we place the Benedict's solution in to?",
+"back": "Boiling water\n(speeds up results)"
+},
+{
+"id": "anki-biology-1640175055328",
+"front": "Testing for glucose:\nWhat does a green colour tell us?",
+"back": "Small amount of sugar"
+},
+{
+"id": "anki-biology-1640175098732",
+"front": "Testing for glucose:\nWhat does a yellow colour tell us?",
+"back": "Moderate amount of sugar present"
+},
+{
+"id": "anki-biology-1640175167572",
+"front": "Testing for glucose:\nWhat does a Brick-red colour tell us?",
+"back": "Lots of sugar present"
+},
+{
+"id": "anki-biology-1640175219942",
+"front": "Will Benedict's solution work on a solution like sucrose?",
+"back": "No, only reducing sugars e.g glucose"
+},
+{
+"id": "anki-biology-1640175273560",
+"front": "What are reducing sugars?",
+"back": "Sugars which can be indicated by Benedict's solution\nE.g.\nglucose"
+},
+{
+"id": "anki-biology-1640182204667",
+"front": "Testing for proteins:\nWhat do we add to 2 cm cubed of a food solution to find proteins?",
+"back": "2 cm cubed of biuret solution"
+},
+{
+"id": "anki-biology-1640182287309",
+"front": "Testing for proteins:\nWhat colour will the Biuret solution turn to?",
+"back": "Blue to purple"
+},
+{
+"id": "anki-biology-1640182360657",
+"front": "Testing for liphids:\nWhy don't we filter the food solution when testing for lipids?",
+"back": "The Liphids can stick to the filter paper"
+},
+{
+"id": "anki-biology-1640182431443",
+"front": "Testing for liphids:\nWhat 2 Solutions do we add to the 2 cm cubed of food solution",
+"back": "Distilled water and ethanol"
+},
+{
+"id": "anki-biology-1640182475623",
+"front": "Testing for liphids:\nWhat in the food solution will change if liphids are present?",
+"back": "Food solution will go from clear to cloudy"
+},
+{
+"id": "anki-biology-1640182525827",
+"front": "Testing for liphids:\nHow do we mix the solution of ethanol distilled water and food?",
+"back": "Gently shake it"
+},
+{
+"id": "anki-biology-1648636769139",
+"front": "What is Biuret reagent used for?",
+"back": "Testing for proteins"
+},
+{
+"id": "anki-biology-1648636816870",
+"front": "What colour is Biuret reagent?",
+"back": "Blue turns Purple"
+},
+{
+"id": "anki-biology-1648636854840",
+"front": "What colour dose Biuret reagent turn if protein is present?",
+"back": "Purple\nfrom\nBlue"
+},
+{
+"id": "anki-biology-1648636896568",
+"front": "What do you use Ethanol to test for?",
+"back": "Presence of liphids"
+},
+{
+"id": "anki-biology-1648636939324",
+"front": "What is used to test for liphids?",
+"back": "ethanol"
+},
+{
+"id": "anki-biology-1648636966853",
+"front": "What will happen to ethanol if liphids are present?",
+"back": "Solution will turn cloudy from clear"
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Digestive system & Enzymes",
+"subtopic": "Practical 5: Effect of pH on Amylase",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640247015408",
+"front": "What does amylase break down?",
+"back": "Starch, Carbohydrates"
+},
+{
+"id": "anki-biology-1640247089847",
+"front": "What do we use to test for starch?",
+"back": "Iodine solution"
+},
+{
+"id": "anki-biology-1640247120994",
+"front": "What do we use iodine solution to test?",
+"back": "The presence of starch"
+},
+{
+"id": "anki-biology-1640247149629",
+"front": "What colour will iodine solution turn if starch is present?",
+"back": "Blue black"
+},
+{
+"id": "anki-biology-1640247190887",
+"front": "What does a buffer solution do?",
+"back": "Used to control the pH"
+},
+{
+"id": "anki-biology-1640247275869",
+"front": "Step 1:\nWhat are the 3 Solutions we used to test? (SAB)",
+"back": "Starch\n\nAmaylase\n\nBuffer"
+},
+{
+"id": "anki-biology-1640247393456",
+"front": "Step 2:\nWhy do we leave all 3 Solutions in a 30*C water bath for 10 minutes",
+"back": "To allow the solutions to reach the correct temperature"
+},
+{
+"id": "anki-biology-1640247497626",
+"front": "Step 3\nWhat do we do to all 3 Solutions?",
+"back": "We return all Solutions into one test tube,\nMixing with a stirring rod"
+},
+{
+"id": "anki-biology-1640247537027",
+"front": "Step 4:\nAfter how long do you leave the mixed solution in a water bath?",
+"back": "After 30 seconds"
+},
+{
+"id": "anki-biology-1640247644576",
+"front": "Step 5:\nWhat do we transfer one drop of the solution to?",
+"back": "A dimple dish"
+},
+{
+"id": "anki-biology-1640247761343",
+"front": "Why does the iodine stay orange after 210 seconds?",
+"back": "Starch is no longer present the chemical reaction has completed."
+},
+{
+"id": "anki-biology-1640247826405",
+"front": "How do we repeat this experiment?",
+"back": "Using different pH buffers for example pH 6 7 and 8"
+},
+{
+"id": "anki-biology-1640247872364",
+"front": "Why do we only have an approximate time for the reaction to complete?",
+"back": "We measure it every 30 seconds not every second."
+},
+{
+"id": "anki-biology-1640247933126",
+"front": "Why is it difficult to see if the spotting tile is blue black or Orange?",
+"back": "People have different eye sights"
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Non / Communicable diseases",
+"subtopic": "Pathogens",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1639996429575",
+"front": "What are pathogens?",
+"back": "Pathogens are microorganisms that can cause infectious disease."
+},
+{
+"id": "anki-biology-1639996490940",
+"front": "What are the 4 types of pathogen?",
+"back": "Bacteria\n\nViruses\n\nProtists\n\nFungi"
+},
+{
+"id": "anki-biology-1639999509486",
+"front": "What are the three ways pathogens can spread?",
+"back": "In the Air\n\nWater\n\nDirect Contact"
+},
+{
+"id": "anki-biology-1639999534754",
+"front": "How is influenza spread?",
+"back": "In the air"
+},
+{
+"id": "anki-biology-1639999572721",
+"front": "How is cholera spread?",
+"back": "In Water"
+},
+{
+"id": "anki-biology-1639999616678",
+"front": "How is HIV spread?",
+"back": "Direct contact (sex)"
+},
+{
+"id": "anki-biology-1639999676316",
+"front": "How can you reduce the spread of pathogens through sex?",
+"back": "Wearing condoms or using contraceptives"
+},
+{
+"id": "anki-biology-1639999707671",
+"front": "How can you reduce the spread of pathogens in water?",
+"back": "Sterilise water using chlorine which kills microbes"
+},
+{
+"id": "anki-biology-1639999774696",
+"front": "How can you reduce the spread of infectious pathogens? (COVID-19)",
+"back": "Isolate a person"
+},
+{
+"id": "anki-biology-1639999854841",
+"front": "What is the most basic things you can do to reduce the spread of pathogens?",
+"back": "\"Wash your hands you detty pig!\""
+},
+{
+"id": "anki-biology-1640006505017",
+"front": "How many deaths a year does malaria cause?",
+"back": "400,000 a year"
+},
+{
+"id": "anki-biology-1640006553116",
+"front": "What is malaria?",
+"back": "Malaria is a communicable disease.\nSpread by a Pathogen."
+},
+{
+"id": "anki-biology-1640006718540",
+"front": "What is a vector?",
+"back": "Mosquito, this carries a pathogen from person to person."
+},
+{
+"id": "anki-biology-1640029903432",
+"front": "What are the 2 main ways of stopping the spread of malaria?",
+"back": "Stop the mosquito (vector) from breeding\n\nPrevent mosquitoes from biting humans"
+},
+{
+"id": "anki-biology-1640029952905",
+"front": "How can we stop the mosquito (vector) from breeding",
+"back": "Drain areas of still water where mosquitoes breed"
+},
+{
+"id": "anki-biology-1640029996277",
+"front": "How can we prevent mosquitoes from biting humans?",
+"back": "Using a mosquito net"
+},
+{
+"id": "anki-biology-1639997890364",
+"front": "How can viruses reproduce?",
+"back": "they cannot reproduce by themselves they can only reproduce inside a host cell"
+},
+{
+"id": "anki-biology-1639997996239",
+"front": "What is the first stage of a virus entering the body?",
+"back": "They Invade the Cell."
+},
+{
+"id": "anki-biology-1639998055351",
+"front": "What happens when the virus enters the Host cell?",
+"back": "Now the virus can reproduce"
+},
+{
+"id": "anki-biology-1639999412558",
+"front": "What happens after the virus has reproduced inside a host cell?",
+"back": "The virus can now leave the cell with an army by its side to attack the rest of the body"
+},
+{
+"id": "anki-biology-1640000020303",
+"front": "Can viruses be killed by antibiotics?",
+"back": "No"
+},
+{
+"id": "anki-biology-1640000077859",
+"front": "What is measles?",
+"back": "A highly infectious disease."
+},
+{
+"id": "anki-biology-1640000101265",
+"front": "What is the first symptom of measles?",
+"back": "A fever"
+},
+{
+"id": "anki-biology-1640000163218",
+"front": "What do you developed after around 3 days of having measles?",
+"back": "A red skin rash"
+},
+{
+"id": "anki-biology-1640000199369",
+"front": "How is measles spread?",
+"back": "Spreads in droplets when a highly infectious person coughs or sneezes."
+},
+{
+"id": "anki-biology-1640000236392",
+"front": "How can you contract measles?",
+"back": "By inhaling infected droplets"
+},
+{
+"id": "anki-biology-1640000296524",
+"front": "What complications can measles cause?",
+"back": "Problems with the brain and problems with breathing."
+},
+{
+"id": "anki-biology-1640000319008",
+"front": "How can we reduce the spread of measles?",
+"back": "Vaccinations"
+},
+{
+"id": "anki-biology-1640000381914",
+"front": "What is the first symptom of HIV?",
+"back": "A flu-like illness which dissapears in 1-2 weeks"
+},
+{
+"id": "anki-biology-1640000439788",
+"front": "What dose HIV do to a humans immune system?",
+"back": "Attacks the cells of the immune system and overtime become severely damaged"
+},
+{
+"id": "anki-biology-1640000494933",
+"front": "What does a distraught immune system lead to?",
+"back": "An inability to fight off other infectious diseases."
+},
+{
+"id": "anki-biology-1640000594743",
+"front": "What non-communicable diseases can HIV lead to?",
+"back": "Cancer"
+},
+{
+"id": "anki-biology-1640000637824",
+"front": "What are antiretroviral drugs?",
+"back": "These stop viruses from multiplying inside a patient"
+},
+{
+"id": "anki-biology-1640000692687",
+"front": "How can HIV be treated?",
+"back": "Using retroviral drugs"
+},
+{
+"id": "anki-biology-1639997609015",
+"front": "What happens when bacteria enter the human body?",
+"back": "They reproduce very quickly releasing harmful toxins"
+},
+{
+"id": "anki-biology-1639997660722",
+"front": "Why do bacteria reproduce very quickly in the human body?",
+"back": "The human body has the ideal conditions for bacteria to reproduce"
+},
+{
+"id": "anki-biology-1639997748388",
+"front": "What do toxins do?",
+"back": "Damage tissues and make us feel ill"
+},
+{
+"id": "anki-biology-1639997794988",
+"front": "What advantage do bacteria have over viruses?",
+"back": "Bacteria can reproduce by themselves."
+},
+{
+"id": "anki-biology-1640000865562",
+"front": "Can bacteria be killed by antibiotics?",
+"back": "Yes"
+},
+{
+"id": "anki-biology-1640000971472",
+"front": "How is Salmonella Spread?",
+"back": "Spread by ingesting food."
+},
+{
+"id": "anki-biology-1640001007161",
+"front": "Where does salmonella come from?",
+"back": "Raw chicken"
+},
+{
+"id": "anki-biology-1640001067687",
+"front": "What do the toxins secreted by salmonella cause?",
+"back": "Fever, abdominal cramps, vomiting and diarrhoea."
+},
+{
+"id": "anki-biology-1640001230790",
+"front": "How how can you reduce the spread of Salmonella?",
+"back": "Vaccinating chickens."
+},
+{
+"id": "anki-biology-1640001278662",
+"front": "What is Gonorrhea?",
+"back": "A sexually transmitted disease (STD)"
+},
+{
+"id": "anki-biology-1640006168103",
+"front": "What is the discharge symptom from gonorrhea?",
+"back": "Big Yellow / green discharge from the pp or vijj"
+},
+{
+"id": "anki-biology-1640006209667",
+"front": "what is the symptom when urinating from gonorrhea?",
+"back": "It is painful."
+},
+{
+"id": "anki-biology-1640006260382",
+"front": "What is the one problem with treating gonorrhea with antibiotics?",
+"back": "Develop antibiotic resistant bacteria."
+},
+{
+"id": "anki-biology-1640006286779",
+"front": "Which antibiotic was gonorrhea treated with?",
+"back": "Penicillin"
+},
+{
+"id": "anki-biology-1640006350385",
+"front": "What are the 2 ways to prevent spread of gonorrhea?",
+"back": "Condoms\n\nGetting Tested"
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Non / Communicable diseases",
+"subtopic": "Plant Disease",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640033121601",
+"front": "What is tobacco mosaic virus? (TMV)",
+"back": "Causes the leaves of plants to discolour in a mosaic pattern"
+},
+{
+"id": "anki-biology-1640033172105",
+"front": "What does tobacco mosaic virus affect?",
+"back": "Rate of photosynthesis"
+},
+{
+"id": "anki-biology-1640033299698",
+"front": "how does TMV spread?",
+"back": "Very very infectious plant disease by direct contact"
+},
+{
+"id": "anki-biology-1640033366699",
+"front": "How is Rose black spot transmitted?",
+"back": "Caused by a fungus, through water & wind"
+},
+{
+"id": "anki-biology-1640033443675",
+"front": "What does Rose black spot do?",
+"back": "Causes the leaves to develop purple or black spots.\nTurn yellow and fall off."
+},
+{
+"id": "anki-biology-1640033733472",
+"front": "How can you treat Rose black spot by spraying?",
+"back": "Using fungicides."
+},
+{
+"id": "anki-biology-1640033758681",
+"front": "What are fungicides?",
+"back": "Chemicals which kill fungi"
+},
+{
+"id": "anki-biology-1640033801482",
+"front": "What is another way you can cure Rose black spot?",
+"back": "By removing the infected leaves."
+},
+{
+"id": "anki-biology-1640084324574",
+"front": "How can insects contract diseases to plants?",
+"back": "Insects can carry diseases and transmit them when eating the plant"
+},
+{
+"id": "anki-biology-1640084478926",
+"front": "are the 6 ways of identifying a diseased plant?",
+"back": "Discolouration,\n\nspots on leaves,\n\nstunted growth,\n\ndecay / rot,\n\ngrowths,\n\nmalformed stems or leaves."
+},
+{
+"id": "anki-biology-1640084588194",
+"front": "What are the 3 ways we can test for infected plants?",
+"back": "Garden manual or a website\n\nLab to identify the pathogen\n\nUse testing kit containing monoclonal antibodies"
+},
+{
+"id": "anki-biology-1640084671648",
+"front": "A lack in which ion leads to stunted growth?",
+"back": "Lack in nitrate ion"
+},
+{
+"id": "anki-biology-1640084752905",
+"front": "Why does a lack a nitrate ion lead to stunted growth?",
+"back": "Nitrate is needed for protein synthesis and therefore growth."
+},
+{
+"id": "anki-biology-1640084817606",
+"front": "Which ion deficiency leads to chlorosis?",
+"back": "A magnesium ion deficiency."
+},
+{
+"id": "anki-biology-1640084853692",
+"front": "Why does a lack in magnesium lead to chlorosis?",
+"back": "Magnesium is required to produce chlorophyll"
+},
+{
+"id": "anki-biology-1640084892254",
+"front": "Why do magnesium deficient leaves lose their colour?",
+"back": "They are not producing chlorophyll."
+},
+{
+"id": "anki-biology-1640085419637",
+"front": "What are the 3 types of plant responses to attack?",
+"back": "Physical\n\nChemical\n\nMechanical"
+},
+{
+"id": "anki-biology-1640085501227",
+"front": "What 2 types of microorganism can plants be attacked by?",
+"back": "Virus\n\nFungi"
+},
+{
+"id": "anki-biology-1640085590307",
+"front": "What is the purpose of the cellulose cell wall?",
+"back": "This is difficult for microorganisms such as bacteria to penetrate?"
+},
+{
+"id": "anki-biology-1640085691575",
+"front": "What is the waxy cuticle?",
+"back": "A thin oily layer to prevent attacks from microorganisms."
+},
+{
+"id": "anki-biology-1640085739985",
+"front": "What is bark?",
+"back": "A barrier to entry by microorganisms"
+},
+{
+"id": "anki-biology-1640085796098",
+"front": "What is bark made of?",
+"back": "Dead tree cells."
+},
+{
+"id": "anki-biology-1640085872563",
+"front": "What do chemical responses do?",
+"back": "Plants can produce antibacterial chemicals which kill bacteria and prevent them from attacking"
+},
+{
+"id": "anki-biology-1640085948206",
+"front": "How can plants stop herbivores from grazing on the plant? (Chemical)",
+"back": "They can release poisons to deter herbivores."
+},
+{
+"id": "anki-biology-1640086030882",
+"front": "What are thorns?",
+"back": "A mechanical defence system to directly protect the plant from herbivores"
+},
+{
+"id": "anki-biology-1640086065839",
+"front": "What do plants have to irritate the mouth of herbivores making them difficult to eat?",
+"back": "Little hairs which irritate the mouth."
+},
+{
+"id": "anki-biology-1640086142479",
+"front": "Why do some plants curl up as a defence mechanism?",
+"back": "This might scare herbivores as they are not used to plants that move like this."
+},
+{
+"id": "anki-biology-1640086273303",
+"front": "How can mimicry defend a plant?",
+"back": "If a plant disguises itself as (for example) a stinging nettle they are less likely to be eaten."
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Non / Communicable diseases",
+"subtopic": "Animal Disease",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640030574962",
+"front": "What are the 2 types of human defence system?",
+"back": "Non-specific defence system and immune system"
+},
+{
+"id": "anki-biology-1640030679197",
+"front": "What is the job of the non-specific defence system?",
+"back": "prevent pathogens from entering the human body"
+},
+{
+"id": "anki-biology-1640030740057",
+"front": "What does the skin provide for the human body?",
+"back": "A protective layer covering the body."
+},
+{
+"id": "anki-biology-1640030798631",
+"front": "What does the outer layer of skin consist of? (think dust)",
+"back": "Dead skin cells and is difficult for pathogens to penetrate"
+},
+{
+"id": "anki-biology-1640030838264",
+"front": "What is sebum?",
+"back": "An oily layer on the skin which kills bacteria"
+},
+{
+"id": "anki-biology-1640030933985",
+"front": "What does the skin do when you cut yourself?",
+"back": "The skin scabs over preventing pathogens from entering"
+},
+{
+"id": "anki-biology-1640030977028",
+"front": "What other parts of the body other than the skin can pathogens enter?",
+"back": "The holes"
+},
+{
+"id": "anki-biology-1640031034848",
+"front": "What do your nostrils contain to stop pathogens from entering.",
+"back": "Little hairs and mucus"
+},
+{
+"id": "anki-biology-1640031089407",
+"front": "What are the bronkie and trachea covered in to stop pathogens?",
+"back": "Tiny hairs called cilia"
+},
+{
+"id": "anki-biology-1640031171714",
+"front": "How do cilia trap pathogens?",
+"back": "They are covered in mucus which trap pathogens."
+},
+{
+"id": "anki-biology-1640031271180",
+"front": "How does the stomach protect us from pathogens?",
+"back": "Hydrochloric acid (HCl) is within the stomach which destroys any pathogens\n\nSalmonella"
+},
+{
+"id": "anki-biology-1640031629938",
+"front": "When does the immune system get involved?",
+"back": "When the non-specific defence system is bypassed"
+},
+{
+"id": "anki-biology-1640031691539",
+"front": "What does the immune system destroy?",
+"back": "Pathogens and toxins."
+},
+{
+"id": "anki-biology-1640031797807",
+"front": "What happens if the same pathogen attacks our body again?",
+"back": "Our immune system creates a memory cell, incase of future invasion"
+},
+{
+"id": "anki-biology-1640031864474",
+"front": "What is the role of a white blood cell?",
+"back": "To ingest and destroy pathogens"
+},
+{
+"id": "anki-biology-1640031948228",
+"front": "What is Phagocytosis?",
+"back": "Where a white blood cell Engulfs a Pathogen."
+},
+{
+"id": "anki-biology-1640032037298",
+"front": "How does a white blood cell detect a pathogen?",
+"back": "They detect chemicals from the pathogen and move towards it."
+},
+{
+"id": "anki-biology-1640032159904",
+"front": "What does the white blood cell do when it's close enough to the pathogen?",
+"back": "The white blood cell engulfs the pathogen."
+},
+{
+"id": "anki-biology-1640032219350",
+"front": "What happens after the pathogen is engulfed?",
+"back": "Enzymes are used to destroy the pathogen"
+},
+{
+"id": "anki-biology-1640032291291",
+"front": "What are antibodies?",
+"back": "Protein molecules produced by white blood cells to fight off disease"
+},
+{
+"id": "anki-biology-1640032333744",
+"front": "Where are antibodies created?",
+"back": "In a white blood cell"
+},
+{
+"id": "anki-biology-1640032382830",
+"front": "Why are antibodies released by a white blood cell?",
+"back": "So they can go and fight off a pathogen themselves"
+},
+{
+"id": "anki-biology-1640032467636",
+"front": "Why are antibodies extremely specific?",
+"back": "They are designed to fight off one Pathogen only"
+},
+{
+"id": "anki-biology-1640032521585",
+"front": "What are the advantages of antibodies?",
+"back": "They are released whenever the same pathogen enters the body"
+},
+{
+"id": "anki-biology-1640032593702",
+"front": "What do antitoxins do?",
+"back": "Stick to a toxin molecule and prevent them from damaging cells"
+},
+{
+"id": "anki-biology-1640095140830",
+"front": "What are cardiovascular diseases?",
+"back": "A form of non-communicable disease of the heart and blood vessels."
+},
+{
+"id": "anki-biology-1640095248880",
+"front": "What is coronary heart disease?",
+"back": "Layers of fat build-up in the culinary arteries of the heart.\nThis causes arteries to narrow."
+},
+{
+"id": "anki-biology-1640095315485",
+"front": "What does build up of fat in the arteries lead to?",
+"back": "Lack of oxygen, for the heart Muscle."
+},
+{
+"id": "anki-biology-1640095349062",
+"front": "What in extreme cases can coronary heart disease lead to?",
+"back": "A heart attack"
+},
+{
+"id": "anki-biology-1640095377219",
+"front": "How does a heart attack work?",
+"back": "The heart is starved of oxygen"
+},
+{
+"id": "anki-biology-1640095460507",
+"front": "Which drug reduces cholesterol in blood?",
+"back": "Statins"
+},
+{
+"id": "anki-biology-1640095494034",
+"front": "What are statins?",
+"back": "Drugs that reduce the levels of cholesterol in the blood"
+},
+{
+"id": "anki-biology-1640095538135",
+"front": "What does a decrease in cholesterol lead to?",
+"back": "Slows down the rate that fatty material build-up in the arteries"
+},
+{
+"id": "anki-biology-1640095574036",
+"front": "Are the side effects of statins?",
+"back": "Can lead to liver problems"
+},
+{
+"id": "anki-biology-1640095628689",
+"front": "What does a stent do?",
+"back": "A tube which is inserted into the culinary artery to keep it open."
+},
+{
+"id": "anki-biology-1640095668691",
+"front": "What do heart stents do?",
+"back": "Allow blood to flow normally through an artery."
+},
+{
+"id": "anki-biology-1640096766548",
+"front": "What does the heart have to do if its valves don't fully open?",
+"back": "The Heart has to pump extra hard to get the blood through.\nThis enlarges the heart."
+},
+{
+"id": "anki-biology-1640096806020",
+"front": "What does a leaky heart lead to the patient feeling?",
+"back": "weak and tired"
+},
+{
+"id": "anki-biology-1640096893640",
+"front": "What can we replace faulty heart valves with?",
+"back": "A mechanical valve\n\na valve from a animal, pig"
+},
+{
+"id": "anki-biology-1640096985714",
+"front": "How long can mechanical valves last?",
+"back": "A life time"
+},
+{
+"id": "anki-biology-1640097002039",
+"front": "What do mechanical valves increase the risk of?",
+"back": "Blood Clots"
+},
+{
+"id": "anki-biology-1640097057939",
+"front": "What drug reduces the risk of blood clots?",
+"back": "Anti clotting drugs"
+},
+{
+"id": "anki-biology-1640097116770",
+"front": "How long do valves from an animal last?",
+"back": "Not long they need to be replaced but don't require drugs"
+},
+{
+"id": "anki-biology-1640097240604",
+"front": "What is heart failure?",
+"back": "When the heart cannot pump enough blood around the body."
+},
+{
+"id": "anki-biology-1640097269459",
+"front": "What are patients with heart failure given?",
+"back": "Either an artificial heart or a donated heart"
+},
+{
+"id": "anki-biology-1640097321958",
+"front": "Why are donated hearts less common?",
+"back": "There are not enough donated hearts available to treat every patient"
+},
+{
+"id": "anki-biology-1640097359595",
+"front": "Why do patients with donated hearts take drugs?",
+"back": "To stop the immune system from rejecting it."
+},
+{
+"id": "anki-biology-1640097396755",
+"front": "What is a temporary solution for heart failure?",
+"back": "An Artificial heart."
+},
+{
+"id": "anki-biology-1640097427288",
+"front": "what do you artificial hearts increase the risk of?",
+"back": "Blood clotting."
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Reproduction",
+"subtopic": "Sexual & Asexual",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640975967028",
+"front": "What happens in MITosis?",
+"back": "1 cell is copied into 2 identical Cells"
+},
+{
+"id": "anki-biology-1640976056511",
+"front": "What cell is where the chromosomes are not paired?",
+"back": "Gametes"
+},
+{
+"id": "anki-biology-1640976103115",
+"front": "How are gametes made?.",
+"back": "MEosis"
+},
+{
+"id": "anki-biology-1640976145412",
+"front": "What does meiosis produce?",
+"back": "Non Identical Cells"
+},
+{
+"id": "anki-biology-1640976163168",
+"front": "What are the gametes in plants? (2)",
+"back": "Pollen & Egg"
+},
+{
+"id": "anki-biology-1640977389457",
+"front": "What is required for sexual reproduction?",
+"back": "The Fusion of gametes\ne.g."
+},
+{
+"id": "anki-biology-1640977436055",
+"front": "What happens to genetic information during sexual reproduction?",
+"back": "There is mixing of genetic information"
+},
+{
+"id": "anki-biology-1640977461300",
+"front": "What does difference in offspring mean?",
+"back": "Variation"
+},
+{
+"id": "anki-biology-1640977508870",
+"front": "What does this show?",
+"back": "Asexual reproduction"
+},
+{
+"id": "anki-biology-1640977538729",
+"front": "Does Asexual reproduction involve gametes?",
+"back": "No"
+},
+{
+"id": "anki-biology-1640977584314",
+"front": "Is there mixing of genetic information during asexual reproduction?",
+"back": "No,\nOffspring are identical"
+},
+{
+"id": "anki-biology-1640977609987",
+"front": "What are clones?",
+"back": "Offspring identical to parent"
+},
+{
+"id": "anki-biology-1640977642739",
+"front": "What does asexual reproduction involve?",
+"back": "MITosis"
+},
+{
+"id": "anki-biology-1640978036779",
+"front": "What are the only places where MEosis takes place? (Humans)",
+"back": "ONLY Human reproductive organs"
+},
+{
+"id": "anki-biology-1640978186031",
+"front": "Stage 1:\nWhat happens in the first stage of meiosis?",
+"back": "Using energy all the chromosomes are copied"
+},
+{
+"id": "anki-biology-1640978260944",
+"front": "Stage 2:\nWhat happens here?",
+"back": "(Using energy) Cell divides into 2"
+},
+{
+"id": "anki-biology-1640978299054",
+"front": "Stage 3:\nWhat happens here?",
+"back": "Cell Divides again"
+},
+{
+"id": "anki-biology-1640978328870",
+"front": "What does meiosis halve?",
+"back": "Number of chromosomes"
+},
+{
+"id": "anki-biology-1640978371819",
+"front": "How many gametes does meiosis produce from one original cell?",
+"back": "4\nhalve then halve again"
+},
+{
+"id": "anki-biology-1640978461520",
+"front": "What is happening here?",
+"back": "Fertilisation"
+},
+{
+"id": "anki-biology-1640978524844",
+"front": "What happens to the number of chromosomes during fertilization?",
+"back": "Full number of chromosomes restored (46)"
+},
+{
+"id": "anki-biology-1640978616196",
+"front": "What happens after fertilisation?",
+"back": "The new fertilised cell divides by MITosis producing your clump of identical cells"
+},
+{
+"id": "anki-biology-1640978658627",
+"front": "What happens to the embryo when it develops?",
+"back": "The cells differentiate forming different cell types."
+},
+{
+"id": "anki-biology-1640991823617",
+"front": "What's the advantage of variation?",
+"back": "Survival of the fittest, If al were the same some may die"
+},
+{
+"id": "anki-biology-1640991859496",
+"front": "What does variation lead to?",
+"back": "Natural selection"
+},
+{
+"id": "anki-biology-1640991907303",
+"front": "What does sexual reproduction give a species?",
+"back": "A greater chance of survival if conditions become challenging"
+},
+{
+"id": "anki-biology-1640991962111",
+"front": "What is asexual reproduction more efficient with?",
+"back": "Time and energy"
+},
+{
+"id": "anki-biology-1640991990573",
+"front": "Which is faster asexual or sexual?",
+"back": "Asexual"
+},
+{
+"id": "anki-biology-1640992036721",
+"front": "Why is asexual reproduction risky?",
+"back": "All offspring may die if conditions change"
+},
+{
+"id": "anki-biology-1640992108030",
+"front": "How does malaria reproduce asexually?",
+"back": "Within a human host"
+},
+{
+"id": "anki-biology-1640992151094",
+"front": "How does malaria reproduce sexually?",
+"back": "Within a Mosquito Vector"
+},
+{
+"id": "anki-biology-1640992223298",
+"front": "How do fungi reproduce asexually?",
+"back": "By producing spores"
+},
+{
+"id": "anki-biology-1640992257771",
+"front": "How do fungi reproduce sexually?",
+"back": "I don't know, but they produce variation"
+},
+{
+"id": "anki-biology-1640992292887",
+"front": "How can flowering plant reproduce sexually?",
+"back": "Making seeds"
+},
+{
+"id": "anki-biology-1640992357599",
+"front": "How does a strawberry plant reproduce asexually?",
+"back": "Sending runners which develop in new soil creating a clone"
+},
+{
+"id": "anki-biology-1640992415134",
+"front": "How do daffodils reproduce asexually?",
+"back": "Bulb division"
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Reproduction",
+"subtopic": "DNA & Genome",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640992553853",
+"front": "What does DNA consist of?",
+"back": "New polymer strands wrapping around each other to form a Double-Helix"
+},
+{
+"id": "anki-biology-1640992588277",
+"front": "Where is DNA found?",
+"back": "Chromosomes"
+},
+{
+"id": "anki-biology-1640992635212",
+"front": "What is a gene? (chromosome)",
+"back": "A small section of DNA on the chromosome\n\ne.g blood type"
+},
+{
+"id": "anki-biology-1640992704786",
+"front": "What do genes encode?",
+"back": "The sequence of amino acids for protein synthesis"
+},
+{
+"id": "anki-biology-1640992756707",
+"front": "What is the genome?",
+"back": "The entire genetic material of an organism"
+},
+{
+"id": "anki-biology-1640992869721",
+"front": "What is the 3 benefits of studying the entire human genome?",
+"back": "Trace human migration patterns\n\nUnderstand and treat inherited disorders\n\nSearch for genes linked to disease"
+},
+{
+"id": "anki-biology-1640992952260",
+"front": "What is DNA a polymer of?",
+"back": "Molecules called nucleotides"
+},
+{
+"id": "anki-biology-1640992995723",
+"front": "What does the circle represent?",
+"back": "Phosphate group"
+},
+{
+"id": "anki-biology-1640993026597",
+"front": "What is the pentagon?",
+"back": "Sugar Molecule"
+},
+{
+"id": "anki-biology-1640993080207",
+"front": "What is the sugar molecule attached to? (square)",
+"back": "A base"
+},
+{
+"id": "anki-biology-1640993117269",
+"front": "What are the four bases?",
+"back": "A, C, G and T"
+},
+{
+"id": "anki-biology-1640993211533",
+"front": "What is complementary about DNA strands?",
+"back": "The same bases always pair with the opposite strands"
+},
+{
+"id": "anki-biology-1640993239735",
+"front": "What base is A linked to?",
+"back": "T"
+},
+{
+"id": "anki-biology-1640993259940",
+"front": "What Strand is G linked to?",
+"back": "C"
+},
+{
+"id": "anki-biology-1640993357994",
+"front": "How many different amino acids are there in humans?",
+"back": "20"
+},
+{
+"id": "anki-biology-1640993391800",
+"front": "What is the shape of a protein determine?",
+"back": "it's function"
+},
+{
+"id": "anki-biology-1640993450756",
+"front": "What is the order of amino acids that determined by?",
+"back": "Sequence of bases in the Gene"
+},
+{
+"id": "anki-biology-1640993598156",
+"front": "Stage 1:\nWhat is Transcription?",
+"back": "The base sequence of the Gene is copied into a complementary template molecule (mRMA)"
+},
+{
+"id": "anki-biology-1640993642693",
+"front": "What is the template molecule?",
+"back": "Messenger RNA (mRNA)"
+},
+{
+"id": "anki-biology-1640993711721",
+"front": "Stage 2:\nWhat does mRNA attach to in the cytoplasm?",
+"back": "A ribosome"
+},
+{
+"id": "anki-biology-1640993765392",
+"front": "What is brought to the ribosome attached to the mRNA?",
+"back": "Amino acids"
+},
+{
+"id": "anki-biology-1640993792643",
+"front": "What is tRNA?",
+"back": "Transport RNA"
+},
+{
+"id": "anki-biology-1640993849405",
+"front": "Stage 3:\nWhat does the ribosome do to the amino acids?",
+"back": "Orders them into a protein"
+},
+{
+"id": "anki-biology-1640993998851",
+"front": "Stage 4:\nWhat happens when the protein molecule is complete?",
+"back": "Folds into a shape to enable its job."
+},
+{
+"id": "anki-biology-1640994109067",
+"front": "What is a mutation?",
+"back": "A change to a base in DNA"
+},
+{
+"id": "anki-biology-1640994192220",
+"front": "What happens if a mutation occurs but nothing happens to the Protein?",
+"back": "Different base triplets can sometimes in code for the same amino acid ,\nMeaning no effect."
+},
+{
+"id": "anki-biology-1640994248201",
+"front": "What can a mutation lead to? (enzymes)",
+"back": "The active site of an enzyme can no longer attached to the substrate"
+},
+{
+"id": "anki-biology-1640994332586",
+"front": "What do the non-coding parts of DNA do?",
+"back": "Is regions switch a gene on and off."
+},
+{
+"id": "anki-biology-1640994384649",
+"front": "What can a mutation in the on and off regions lead to?",
+"back": "Uncontrolled growth of cancer cells\nMay be on when it's supposed to be off"
+},
+{
+"id": "anki-biology-1641997942801",
+"front": "What do family trees show?",
+"back": "The dominant and recessive alleles across a family"
+},
+{
+"id": "anki-biology-1641131524305",
+"front": "What is cystic fibrosis a disorder of?",
+"back": "Cell Membranes"
+},
+{
+"id": "anki-biology-1641131570459",
+"front": "What is cystic fibrosis controlled by?",
+"back": "One Gene with 2 alleles"
+},
+{
+"id": "anki-biology-1641131680919",
+"front": "What do you have to have in order to get cystic fibrosis?",
+"back": "Two copies of the defected allele"
+},
+{
+"id": "anki-biology-1641131982551",
+"front": "What dose this show?",
+"back": "1:1 Ratio\n1 - carriers\n1 - unaffected"
+},
+{
+"id": "anki-biology-1641132048833",
+"front": "What dose this show?",
+"back": "25% unnaffected\n50% carriers\n25% affected\n1:2:1 Ratio"
+},
+{
+"id": "anki-biology-1641132406798",
+"front": "What is polydactyly caused by?",
+"back": "Dominant Allele"
+},
+{
+"id": "anki-biology-1641132445318",
+"front": "What do people with polydactyl have?",
+"back": "Extra Fingers and Toes"
+},
+{
+"id": "anki-biology-1641132539074",
+"front": "What is embryo screening?",
+"back": "Embryos are tested to see if they have inherited disorders."
+},
+{
+"id": "anki-biology-1641132595917",
+"front": "Why do they think that money should be spent elsewhere in the Health Service?",
+"back": "Embryo screening is expensive"
+},
+{
+"id": "anki-biology-1641132626116",
+"front": "What is unethical about embryo screening?",
+"back": "unused embryos are thrown away"
+},
+{
+"id": "anki-biology-1641132685288",
+"front": "What is gene therapy?",
+"back": "Correcting faulty Alleles to treat inherited disorders"
+},
+{
+"id": "anki-biology-1642505250544",
+"front": "What is embryo screening?",
+"back": "Embryos are tested to see if they have the alleles for inherited disorders"
+},
+{
+"id": "anki-biology-1642505322005",
+"front": "What are done with the embryos which do not have the defected alleles?",
+"back": "They are implanted into a woman"
+},
+{
+"id": "anki-biology-1642505366829",
+"front": "Why do people think that embryo screening is a waste of money?",
+"back": "It is expensive and could be spent elsewhere"
+},
+{
+"id": "anki-biology-1642505400565",
+"front": "Why is embryo screening unethical?",
+"back": "Often a large number of embryos are created but most are destroyed"
+},
+{
+"id": "anki-biology-1642505480439",
+"front": "What could future embryo screening lead to?",
+"back": "Create offspring with desirable features\ne.g taller or more intelligent offsprings"
+},
+{
+"id": "anki-biology-1640994550552",
+"front": "How are most characteristics controlled?",
+"back": "Buy many genes acting together"
+},
+{
+"id": "anki-biology-1640994591439",
+"front": "what are Alleles?",
+"back": "Different versions of Genes"
+},
+{
+"id": "anki-biology-1640994741397",
+"front": "What does the genotype of a person mean",
+"back": "Alleles present\ne.g\n\n2 copies of dry earwax"
+},
+{
+"id": "anki-biology-1640994782683",
+"front": "What does homozygous mean?",
+"back": "When a person has two copies of the same Allele."
+},
+{
+"id": "anki-biology-1640994874161",
+"front": "What does heterozygous mean?",
+"back": "Two different Alleles\n\ne.g\nDry (E)\n&\nWet (e)\nEarwax"
+},
+{
+"id": "anki-biology-1640994940257",
+"front": "What is dominant Allele?",
+"back": "This is the allele which will show in the phenotype\nEven if only one copy"
+},
+{
+"id": "anki-biology-1640995026699",
+"front": "What is the recessive allele?",
+"back": "Will only show if the phenotype has two copies present (and no dominant)"
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Preventing and treating disease",
+"subtopic": "Vaccination",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1639999896885",
+"front": "What do vaccines do?",
+"back": "Reduce the spread of pathogens."
+},
+{
+"id": "anki-biology-1640034022544",
+"front": "What is the role of a vaccine?",
+"back": "To prevent spread of pathogens"
+},
+{
+"id": "anki-biology-1640034190974",
+"front": "How does a vaccine work?",
+"back": "Involves introducing small quantities of dead or inactive forms of a pathogen into the body."
+},
+{
+"id": "anki-biology-1640034237593",
+"front": "Why are the pathogens injected dead or inactive?",
+"back": "So they don't lead to the patient getting sick"
+},
+{
+"id": "anki-biology-1640034355343",
+"front": "What happens when the dead or inactive cell is injected?",
+"back": "The white blood cell detects the pathogen and divides by mitosis.\nTo make copies of itself."
+},
+{
+"id": "anki-biology-1640034410228",
+"front": "Why are vaccines so great?",
+"back": "They make people immune to certain disease."
+},
+{
+"id": "anki-biology-1640034521233",
+"front": "What is Herd Immunity?",
+"back": "Where unvaccinated people are protected by vaccinated."
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Preventing and treating disease",
+"subtopic": "Antibiotics",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640034626975",
+"front": "What was the first antibiotic?",
+"back": "Around the 1940s scientists discovered Penicillin"
+},
+{
+"id": "anki-biology-1640034694215",
+"front": "What do antibiotics do?",
+"back": "Kill infected bacteria inside the human body, without harming body."
+},
+{
+"id": "anki-biology-1640034735137",
+"front": "What lead to antibiotic resistant bacteria?",
+"back": "Overuse of antibiotics"
+},
+{
+"id": "anki-biology-1640034788837",
+"front": "What is an antibiotic resistant bacteria?",
+"back": "A bacteria which has evolved so that they were no longer killed by an antibiotic."
+},
+{
+"id": "anki-biology-1640034832534",
+"front": "Can antibiotics kill viruses?",
+"back": "No"
+},
+{
+"id": "anki-biology-1640034894702",
+"front": "What does a painkiller do?",
+"back": "Treat the symptoms of a disease by relieving pain."
+},
+{
+"id": "anki-biology-1640034916285",
+"front": "Do painkillers kill pathogens?",
+"back": "No"
+},
+{
+"id": "anki-biology-1640034975812",
+"front": "Why is it difficult to develop drugs to kill viruses?",
+"back": "Since they live and reproduce inside human cells"
+}
+]
+},
+{
+"topic": "bioenergetics",
+"topicTitle": null,
+"group": "Photosynthesis",
+"subtopic": "Practical 6: Photosynthesis",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1641812183851",
+"front": "Step 1:\nWhy do we use an LED light source?",
+"back": "Produce little heat"
+},
+{
+"id": "anki-biology-1641813299119",
+"front": "If we use a light bulb in this experiment what will you need to place between the light bulb and the solution?",
+"back": "Beaker of water to absorb the heat energy"
+},
+{
+"id": "anki-biology-1641813367160",
+"front": "Why do we fill a test tube with sodium hydrogen carbonate solution?",
+"back": "This produces carbon dioxide for the plant"
+},
+{
+"id": "anki-biology-1641813403745",
+"front": "Step 2:\nWhat plant do we use for this experiment?",
+"back": "Pondweed (in solution)"
+},
+{
+"id": "anki-biology-1641813459298",
+"front": "What do we let the pondweed do while in the solution?",
+"back": "Climatise for a few minutes"
+},
+{
+"id": "anki-biology-1641813496990",
+"front": "Step 3:\nWhen we switch the light on what will the pondweed produce",
+"back": "Oxygen"
+},
+{
+"id": "anki-biology-1641813559416",
+"front": "Step 4:\nWhen starting a 1 MINUTE stopwatch what do we count?",
+"back": "NUMBER OF BUBBLES"
+},
+{
+"id": "anki-biology-1641813600920",
+"front": "Why do we do this experiment more than once?",
+"back": "To calculate a Mean"
+},
+{
+"id": "anki-biology-1641813662139",
+"front": "Step 5:\nHow do we repeat this experiment?",
+"back": "Placing the Test Tube different distances from the light source"
+},
+{
+"id": "anki-biology-1641813691965",
+"front": "What is the problem with Counting bubbles?",
+"back": "inaccurate"
+},
+{
+"id": "anki-biology-1641813754046",
+"front": "Why do we use this setup instead of counting bubbles?",
+"back": "We measure the volume of oxygen produced.\nMore Accurate"
+},
+{
+"id": "anki-biology-1641813824383",
+"front": "What dose this show?",
+"back": "Decreasing distance number of bubbles produced Quaters."
+},
+{
+"id": "anki-biology-1641813915859",
+"front": "What is the inverse square law?",
+"back": "Changin the distance by a factor of 10 will quarter the rate"
+}
+]
+},
+{
+"topic": "bioenergetics",
+"topicTitle": null,
+"group": "Respiration",
+"subtopic": "Respiration",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1641814620124",
+"front": "What type of reaction is respiration?",
+"back": "Exothermic, releases energy"
+},
+{
+"id": "anki-biology-1641814909084",
+"front": "Why does anaerobic respiration occur?",
+"back": "When there is a lack of oxygen"
+},
+{
+"id": "anki-biology-1641815047939",
+"front": "Why does anaerobic respiration release less energy than aerobic respiration",
+"back": "Oxidation of glucose is incomplete"
+},
+{
+"id": "anki-biology-1641815138970",
+"front": "What is the anaerobic respiration of yeast called?",
+"back": "Fermentaion"
+},
+{
+"id": "anki-biology-1641815247498",
+"front": "When exercising why does your breathing rate increase?",
+"back": "To provide more oxygen for aerobic respiration"
+},
+{
+"id": "anki-biology-1641815302112",
+"front": "Why does heart rate increase during exercise?",
+"back": "To pump more blood (oxygen) around the body"
+},
+{
+"id": "anki-biology-1641815339617",
+"front": "What does lactic acid lead to in the muscles?",
+"back": "Fategue"
+},
+{
+"id": "anki-biology-1641815385250",
+"front": "Where does the oxygen debt reaction take place?",
+"back": "Liver"
+},
+{
+"id": "anki-biology-1641815446465",
+"front": "Why do people begin to breathe rapidly after exercise?",
+"back": "To make up for the oxygen dept to break down lactic acid"
+},
+{
+"id": "anki-biology-1641815635814",
+"front": "What is the word equation for oxygen debt?",
+"back": "Lactic Acid + Oxygen = CO2 + Water"
+},
+{
+"id": "anki-biology-1641815690103",
+"front": "What is metabolism?",
+"back": "The Sum Of All chemical reactions in the cell or body"
+},
+{
+"id": "anki-biology-1641815742848",
+"front": "What is glycogen?",
+"back": "A storage form of glucose"
+},
+{
+"id": "anki-biology-1641815784189",
+"front": "What does this reaction create?",
+"back": "A liphid"
+},
+{
+"id": "anki-biology-1641815807358",
+"front": "Where are Liphids found?",
+"back": "Cell Membrane"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "The human nervous system",
+"subtopic": "Homeostasis",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642364203090",
+"front": "What do Cells and Enzymes require in order to work?",
+"back": "Very stable conditions"
+},
+{
+"id": "anki-biology-1642364293747",
+"front": "What is Homeostasis?",
+"back": "The regulation of the internal conditions of the organism to maintain optimum conditions of function in response to internal and external changes"
+},
+{
+"id": "anki-biology-1642364421031",
+"front": "Where happens when the body uses Glucose for energy?",
+"back": "Your blood glucose level will fall,\nBody temperature will rise,\nloose water through sweating"
+},
+{
+"id": "anki-biology-1642364501685",
+"front": "What is homeostasis used for in human body?",
+"back": "Regulating body temperature\n\nControlling blood glucose levels\n\nreducing water loss"
+},
+{
+"id": "anki-biology-1642364817916",
+"front": "What do receptor cells do?",
+"back": "Detect stimuli in the environment (Internal or External)"
+},
+{
+"id": "anki-biology-1642365081365",
+"front": "What is a stimulus?",
+"back": "A change in the Internal or External Environment"
+},
+{
+"id": "anki-biology-1642365253455",
+"front": "What do the receptor cells pass?",
+"back": "Information of stimulus to a coordination Centre"
+},
+{
+"id": "anki-biology-1642365295247",
+"front": "What is a coordination Centre?",
+"back": "The brain"
+},
+{
+"id": "anki-biology-1642365328260",
+"front": "What does a coordination centre do?",
+"back": "Process information from receptor cells"
+},
+{
+"id": "anki-biology-1642365392589",
+"front": "What does the coordination centre do with the receptor cell information?",
+"back": "Send signals to effector,\nmuscle or gland"
+},
+{
+"id": "anki-biology-1642365427399",
+"front": "What does the effector do?",
+"back": "Carry out a response to stimuli"
+},
+{
+"id": "anki-biology-1642434529878",
+"front": "Where is your body temperature monitored?",
+"back": "The Brain"
+},
+{
+"id": "anki-biology-1642434574984",
+"front": "What are thermoregulatory sensors?",
+"back": "Skin heat sensors"
+},
+{
+"id": "anki-biology-1642434654918",
+"front": "What happens to the skin when your body temperature gets too high?",
+"back": "Sweat glands release sweat on the surface of the skin, which evapourates taking energy from body"
+},
+{
+"id": "anki-biology-1642434722897",
+"front": "How can flushing cool the body down?",
+"back": "Blood capillaries supplying blood close to the surface of the skin dilate, getting hot releasing energy"
+},
+{
+"id": "anki-biology-1642434755086",
+"front": "What is vasodilation?",
+"back": "blood capillaries Under the Skin widening, to release energy"
+},
+{
+"id": "anki-biology-1642434811029",
+"front": "What is vasoconstriction?",
+"back": "Blood vessels constricting becoming narrower reducing energy"
+},
+{
+"id": "anki-biology-1642435279083",
+"front": "What happens when we shiver?",
+"back": "Skeletal muscles contract increasing the rate of respiration generating heat"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "The human nervous system",
+"subtopic": "CNS",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642365581874",
+"front": "What do all automatic control systems have?",
+"back": "A stimulus, a receptor, a coordination centre, an effector and a response"
+},
+{
+"id": "anki-biology-1642365665575",
+"front": "What are the 2 parts of the nervous system?",
+"back": "CNS (central nervous system) (brain + spinal chord)\n\nOther nerves running to and from the nervous system"
+},
+{
+"id": "anki-biology-1642365689758",
+"front": "What are the 2 parts of the central nervous system?",
+"back": "Brain\nSpinal Chord"
+},
+{
+"id": "anki-biology-1642365778323",
+"front": "What do receptor cells send in the nervous system?",
+"back": "Electrical impulses\nAcross Neurons"
+},
+{
+"id": "anki-biology-1642365841792",
+"front": "Where do electrical impulses sent from receptor cells end up?",
+"back": "At coordination centre (CNS) (Brain)"
+},
+{
+"id": "anki-biology-1642365897353",
+"front": "What does the coordination centre CNS send?",
+"back": "Electrical impulses\nacross neurons\nto effector"
+},
+{
+"id": "anki-biology-1642365950105",
+"front": "What responses does the effector create?",
+"back": "Muscle contractions\nGland secretions"
+},
+{
+"id": "anki-biology-1642366066276",
+"front": "Stage 1:\nWhat happens here?",
+"back": "The heat receptors in our fingers, react (sense) to the stimuli"
+},
+{
+"id": "anki-biology-1642366153669",
+"front": "Stage 2:\nWhat dose the receptor send?",
+"back": "An electrical impulse down the sensory neuron"
+},
+{
+"id": "anki-biology-1642366198413",
+"front": "What are sensory Neurons?",
+"back": "Neurons connected to receptors"
+},
+{
+"id": "anki-biology-1642366252266",
+"front": "What are the junctions at the end of neurons?",
+"back": "Synapses"
+},
+{
+"id": "anki-biology-1642366368186",
+"front": "What is released at a synapse junction to meet another synapse?",
+"back": "A chemical which diffuses across to a relay neuron"
+},
+{
+"id": "anki-biology-1642366472338",
+"front": "What is a relay neuron?",
+"back": "A junction which can change the direction of an electrical impulse"
+},
+{
+"id": "anki-biology-1642366515899",
+"front": "What happens at the end of a relay neurone?",
+"back": "It is met at a junction (synapse) to the motor neuron"
+},
+{
+"id": "anki-biology-1642366569679",
+"front": "What is a motor neuron?",
+"back": "The neuron connected to an effector\ni.e muscle"
+},
+{
+"id": "anki-biology-1642366617147",
+"front": "What does the motor neuron do once it reaches the muscle?",
+"back": "Contracts the muscle, pulling it away from the response"
+},
+{
+"id": "anki-biology-1642366672223",
+"front": "What makes reflexes automatic and rapid?",
+"back": "The electrical impulses don't pass into the concious brain"
+},
+{
+"id": "anki-biology-1642427860762",
+"front": "What does the brain control?",
+"back": "Complex behaviour"
+},
+{
+"id": "anki-biology-1642427903998",
+"front": "What does the brain contain?",
+"back": "Billions of interconnected Neurons"
+},
+{
+"id": "anki-biology-1642427969271",
+"front": "What is this?",
+"back": "Cerebral Cortex"
+},
+{
+"id": "anki-biology-1642427997791",
+"front": "What is this?",
+"back": "Cerebellum"
+},
+{
+"id": "anki-biology-1642428040710",
+"front": "What is this?",
+"back": "Medulla"
+},
+{
+"id": "anki-biology-1642428100448",
+"front": "What does the cerebral cortex control?",
+"back": "Language, memory and consciousness"
+},
+{
+"id": "anki-biology-1642428138186",
+"front": "What does the cerebellum control?",
+"back": "Balance and coordinates our movements"
+},
+{
+"id": "anki-biology-1642428201261",
+"front": "What does the medulla control?",
+"back": "Our heart rate and our breathing rate"
+},
+{
+"id": "anki-biology-1642428235698",
+"front": "Why is the brain very tricky to acces?",
+"back": "It's protected by the skull"
+},
+{
+"id": "anki-biology-1642428264584",
+"front": "Why is the brain easy to damage?",
+"back": "It is extremely delicate"
+},
+{
+"id": "anki-biology-1642428385300",
+"front": "Why do scientists look at patients who have suffered brain damage?",
+"back": "By looking at where the damage is taken place and linking that's to function."
+},
+{
+"id": "anki-biology-1642430135821",
+"front": "Why do we electrically stimulate the brain in research?",
+"back": "Look at the effects on the person's behaviour"
+},
+{
+"id": "anki-biology-1642430226388",
+"front": "What does MRI scaning do?",
+"back": "Magnetic Resonance Imaging\nLook at which parts of the brain are most active during different activities"
+},
+{
+"id": "anki-biology-1642430342721",
+"front": "What part of the eye do light rays pass through?",
+"back": "Cornea"
+},
+{
+"id": "anki-biology-1642430372621",
+"front": "What is the job of the cornea?",
+"back": "To start focusing the light rays"
+},
+{
+"id": "anki-biology-1642430504641",
+"front": "what does the lens do?",
+"back": "Focus light rays to back of the eye"
+},
+{
+"id": "anki-biology-1642430534883",
+"front": "What is the key feature of the lens?",
+"back": "It can change its shape?"
+},
+{
+"id": "anki-biology-1642430576664",
+"front": "What does the change in the lens shape do?",
+"back": "Can focus near or far objects"
+},
+{
+"id": "anki-biology-1642430625532",
+"front": "At the back of the eye where are the light rays?",
+"back": "The retina"
+},
+{
+"id": "anki-biology-1642430668559",
+"front": "What is the retina made up of?",
+"back": "Light receptor cells"
+},
+{
+"id": "anki-biology-1642430724118",
+"front": "What do Light receptor cells do?",
+"back": "allow us to detect light intensity and Colour"
+},
+{
+"id": "anki-biology-1642430775019",
+"front": "What is the point of the optic nerve?",
+"back": "Carry electrical impulses from retina to the brain"
+},
+{
+"id": "anki-biology-1642430851980",
+"front": "What is the sclera?",
+"back": "Outer structure to protect the eye"
+},
+{
+"id": "anki-biology-1642430899654",
+"front": "What do the ciliary muscles and suspensory ligaments allow us to do?",
+"back": "Focus on near or far objects"
+},
+{
+"id": "anki-biology-1642430963079",
+"front": "What is the job of the iris?",
+"back": "To enlarge or dilate the pupil"
+},
+{
+"id": "anki-biology-1642431073278",
+"front": "What would happen if you enter a dark room?",
+"back": "The retina will send electrical signals to the brain will tell the iris muscles to contract and increace the size of the pupil"
+},
+{
+"id": "anki-biology-1642431143652",
+"front": "What happens when you enter a really bright room?",
+"back": "The Iris muscles will contract due to a nerve impulse and the Pupil will decrease in size"
+},
+{
+"id": "anki-biology-1642432143374",
+"front": "What is accommodation?",
+"back": "The ability to change the shape of the lens to focus on near or distance objects."
+},
+{
+"id": "anki-biology-1642432304635",
+"front": "What is the lens surrounded by?",
+"back": "Surrounded by a circular muscle called the ciliary muscle, connected to lens by fibres called suspensory ligaments"
+},
+{
+"id": "anki-biology-1642432480015",
+"front": "What happens when the ciliary muscle contracts? (bright)",
+"back": "The suspensory ligaments loosen, The lens is now thicker and refracts light waves more strongly"
+},
+{
+"id": "anki-biology-1642432546996",
+"front": "What happens when the ciliary muscle relaxes? (dark)",
+"back": "Suspensory ligaments are pulled tight,\nThis pulls the lens thin and slightly refracts light"
+},
+{
+"id": "anki-biology-1642432694108",
+"front": "Since distant objects only have a small amount of light what happens to the lens?",
+"back": "Cilary Muscle contracts suspensory ligaments pulled tight and Iris is pulled thin, slightly refracting light"
+},
+{
+"id": "anki-biology-1642432835600",
+"front": "Since near objects only have a large amount of light what happens to the lens?",
+"back": "Ciliary muscle relaxes suspensory ligaments loosen lens become thicker"
+},
+{
+"id": "anki-biology-1642432937355",
+"front": "What is hyperopia?",
+"back": "Called Longsight"
+},
+{
+"id": "anki-biology-1642433067166",
+"front": "What do with hyperopia suffer from?",
+"back": "They struggle to see near objects"
+},
+{
+"id": "anki-biology-1642433133239",
+"front": "What do with Myopia suffer from?",
+"back": "Struggle to see distant objects"
+},
+{
+"id": "anki-biology-1642433307115",
+"front": "What do convex lenses do?",
+"back": "Thick so refract the light, closer"
+},
+{
+"id": "anki-biology-1642433344999",
+"front": "What do concave lenses do?",
+"back": "Partially unfocus the light before it enters the eye"
+},
+{
+"id": "anki-biology-1642433400674",
+"front": "How can a lens being too thick, cause Myopia?",
+"back": "The light is focused in front of the retina"
+},
+{
+"id": "anki-biology-1642433440662",
+"front": "How can old age cause hypomia?",
+"back": "The ciliary muscles wear out"
+},
+{
+"id": "anki-biology-1642433472683",
+"front": "What do contact lenses do?",
+"back": "sit on eye"
+},
+{
+"id": "anki-biology-1642433503813",
+"front": "What does laser eye surgery do?",
+"back": "Change the shape of the cornea so it refract the light to a Greater or lesser extent"
+},
+{
+"id": "anki-biology-1642433542303",
+"front": "How can the lenses inside the eye be replaced?",
+"back": "with an artificial lens"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "The human nervous system",
+"subtopic": "Practical 7: Reaction Time",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642426577767",
+"front": "Who measures the reaction time?",
+"back": "Person 2"
+},
+{
+"id": "anki-biology-1642426598701",
+"front": "Which arm do we use to catch ruler?",
+"back": "Dominant"
+},
+{
+"id": "anki-biology-1642426682517",
+"front": "What does this show?",
+"back": "The 0 cm line being between the person's finger and thumb"
+},
+{
+"id": "anki-biology-1642426720786",
+"front": "Why does person one drop the ruler at a random time?",
+"back": "To measure the reaction time at random"
+},
+{
+"id": "anki-biology-1642426780342",
+"front": "What do we measure?",
+"back": "the cm up th ruler"
+},
+{
+"id": "anki-biology-1642426812159",
+"front": "What is the dependent variable?",
+"back": "Reaction time"
+},
+{
+"id": "anki-biology-1642426842947",
+"front": "What is the Independent variable?",
+"back": "The person being tested"
+},
+{
+"id": "anki-biology-1642426886102",
+"front": "What is the Control variable?",
+"back": "Starting distance between the thumb and first finger"
+},
+{
+"id": "anki-biology-1642426927770",
+"front": "How could practice affect this experiment?",
+"back": "The more times / number of tries made change the results"
+},
+{
+"id": "anki-biology-1642426963230",
+"front": "Why will reaction time be shorter with dominant hand?",
+"back": "We use it more"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "Hormonal Coordination",
+"subtopic": "The Endocrine System",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642435543961",
+"front": "What dose the endocrine system consist of?",
+"back": "A number of glands which secrete hormones"
+},
+{
+"id": "anki-biology-1642435589897",
+"front": "What carries hormones around the body?",
+"back": "The bloodstream"
+},
+{
+"id": "anki-biology-1642436121597",
+"front": "What is the role of the pancreas?",
+"back": "Control the levels of glucose in the blood"
+},
+{
+"id": "anki-biology-1642436187166",
+"front": "What are the roles of the testes and ovaries?",
+"back": "Growth and reproduction"
+},
+{
+"id": "anki-biology-1642436244104",
+"front": "What's the role of the thyroid?",
+"back": "The controls the metabolic rate"
+},
+{
+"id": "anki-biology-1642436270680",
+"front": "What are the adrenal glands?",
+"back": "Release adrenaline when the body is stressed"
+},
+{
+"id": "anki-biology-1642436366190",
+"front": "What is the role of the pituitary gland?",
+"back": "Master gland controls all the other glands"
+},
+{
+"id": "anki-biology-1642436695171",
+"front": "What is the blood glucose monitored by?",
+"back": "Pancreas"
+},
+{
+"id": "anki-biology-1642436727205",
+"front": "What happens when you eat a meal high in carbohydrates?",
+"back": "There is a high level of blood glucose"
+},
+{
+"id": "anki-biology-1642436811414",
+"front": "What does insulin do?",
+"back": "Signals to part of the body to store glycogen"
+},
+{
+"id": "anki-biology-1642442283234",
+"front": "What is type 1 diabetes?",
+"back": "Where the pancreas doesn't produce enough insulin"
+},
+{
+"id": "anki-biology-1642442339002",
+"front": "Why is this like this?",
+"back": "The person with diabetes cannot produce enough insulin to lower their blood glucose level"
+},
+{
+"id": "anki-biology-1642442381968",
+"front": "What do people with type 1 diabetes inject themselves with if blood glucose is too high?",
+"back": "Insulin"
+},
+{
+"id": "anki-biology-1642442431141",
+"front": "Why does this happen after taking insulin injection?",
+"back": "The insulin can reduce the amount of blood glucose"
+},
+{
+"id": "anki-biology-1642442472845",
+"front": "What happens in type 2 diabetes?",
+"back": "Body cells stop responding to insulin produced by the pancreas"
+},
+{
+"id": "anki-biology-1642442519883",
+"front": "How is type 2 diabetes treated?",
+"back": "With a diet containing controlled levels of carbohydrates"
+},
+{
+"id": "anki-biology-1642442559542",
+"front": "Why do people with type 2 diabetes control their carbohydrate intake?",
+"back": "To reduce the blood glucose level"
+},
+{
+"id": "anki-biology-1642442601147",
+"front": "Why do people with type 2 diabetes advised to take exercise?",
+"back": "To burn off excess blood glucose"
+},
+{
+"id": "anki-biology-1642442624550",
+"front": "What is a major risk Factor for Type 2?",
+"back": "Obecety"
+},
+{
+"id": "anki-biology-1642442688388",
+"front": "What happens if the blood glucose levels are too low?",
+"back": "The pancreas releases the hormone glucagon into the bloodstream"
+},
+{
+"id": "anki-biology-1642442737357",
+"front": "What is the role of glucagon?",
+"back": "(hormone) Triggers the Liver to convert glycogen stores black back into glucose"
+},
+{
+"id": "anki-biology-1642442790993",
+"front": "What dose this show?",
+"back": "How insulin and glucagon work together to maintain a person's blood glucose levels"
+},
+{
+"id": "anki-biology-1642442833804",
+"front": "What are insulin and glucagon an example of?",
+"back": "Negative Feedback loop"
+},
+{
+"id": "anki-biology-1642453420790",
+"front": "What happens during times of Fear or stress?",
+"back": "Adrenaline is released from adrenal gland"
+},
+{
+"id": "anki-biology-1642453462911",
+"front": "What does adrenaline do to heart rate?",
+"back": "increace, of blood suppy and gloucose around the body"
+},
+{
+"id": "anki-biology-1642453529618",
+"front": "What is fight or flight?",
+"back": "The two circumstances adrenaline prepares the body for"
+},
+{
+"id": "anki-biology-1642453579776",
+"front": "What does thyroxine stimulate?",
+"back": "The body's basal metabolic rate, makes metabolism faster"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "Homeostasis in action",
+"subtopic": "Kidney",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642443644348",
+"front": "What are the 3 ways we lose water?",
+"back": "Exhaling\nPeeing\nSweating"
+},
+{
+"id": "anki-biology-1642443716250",
+"front": "Why can't the body control how much water, ions or urea Lost by sweating?",
+"back": "It isn't controlled by the hormone system it is controlled by the thermal regulatory system"
+},
+{
+"id": "anki-biology-1642443771291",
+"front": "Where is urea found?",
+"back": "In the Blood"
+},
+{
+"id": "anki-biology-1642443799363",
+"front": "How is urea transported into the kidney?",
+"back": "Through an artery"
+},
+{
+"id": "anki-biology-1642443835918",
+"front": "What does the kidney do to the urea in the blood?",
+"back": "Removes the urea (filtering it)"
+},
+{
+"id": "anki-biology-1642443962805",
+"front": "What is urine?",
+"back": "The waste products of blood and Urea and water"
+},
+{
+"id": "anki-biology-1642444006680",
+"front": "Why doesn't the level of glucose change?",
+"back": "Kidneys don't filter out glucose they reabsorb it"
+},
+{
+"id": "anki-biology-1642444049043",
+"front": "Why the lower concentrations of ions?",
+"back": "The kidneys balance the levels of ions depending on what the body needs"
+},
+{
+"id": "anki-biology-1642444130959",
+"front": "Why is there next to no urine left?",
+"back": "This is a full waste product"
+},
+{
+"id": "anki-biology-1642444180617",
+"front": "What chemical are excess amino acids broken down into?",
+"back": "Ammonia"
+},
+{
+"id": "anki-biology-1642444213724",
+"front": "What is deamination?",
+"back": "The breakdown of amino acids into Ammonia"
+},
+{
+"id": "anki-biology-1642444257642",
+"front": "Why does the Liver quickly convert the ammonia into urea?",
+"back": "Ammonia is a very toxic chemical"
+},
+{
+"id": "anki-biology-1642444389824",
+"front": "What happens when the level of water in the blood falls?",
+"back": "The pituitary gland releases ADH"
+},
+{
+"id": "anki-biology-1642444424995",
+"front": "To what part of the body does the hormone ADH travel to?",
+"back": "Kidney"
+},
+{
+"id": "anki-biology-1642444497092",
+"front": "What does ADH cause?",
+"back": "The kidney tubules to be more permeable to water?"
+},
+{
+"id": "anki-biology-1642444549464",
+"front": "What does this show",
+"back": "How the capillaries diffuse the waste product of blood into the kidney tubules"
+},
+{
+"id": "anki-biology-1642444630376",
+"front": "Why is less urine produced due to ADH?",
+"back": "Causes more water to be reabsorbed back into the blood from the kidneys"
+},
+{
+"id": "anki-biology-1642447043556",
+"front": "What is the release of ADH an example of?",
+"back": "Negative Feedback loop"
+},
+{
+"id": "anki-biology-1642447090031",
+"front": "What happens when somebody drinks too much water?",
+"back": "ADH is not produced and the urine becomes very dilute"
+},
+{
+"id": "anki-biology-1642447137746",
+"front": "What is kidney dialysis?",
+"back": "operating faulty kidneys with a machine"
+},
+{
+"id": "anki-biology-1642447233162",
+"front": "What will happen if you have kidney failure?",
+"back": "You will have a higher concentration of water, ions and urea in the blood"
+},
+{
+"id": "anki-biology-1642447310371",
+"front": "Why does a patient's blood pass over a semi permeable membrane in dialysis?",
+"back": "To filter out the urea and ions"
+},
+{
+"id": "anki-biology-1642447347738",
+"front": "What is on the opposite side of the semi-permeable membrane?",
+"back": "The correct concentrations for the patient"
+},
+{
+"id": "anki-biology-1642447427488",
+"front": "During dialysis how dose the patients blood return to normal?",
+"back": "It travels across a concentration gradient"
+},
+{
+"id": "anki-biology-1642447477783",
+"front": "Why is dialysis inconvinent?",
+"back": "Patients have to visit hospitals several times a week and the operation takes many hours"
+},
+{
+"id": "anki-biology-1642447511195",
+"front": "Why do dialysis patients have to follow a strict diet?",
+"back": "To reduce the amount of urea in the body"
+},
+{
+"id": "anki-biology-1642447835316",
+"front": "What happens in a kidney transplant?",
+"back": "The diseased kidney is replaced with a healthy donors kidney"
+},
+{
+"id": "anki-biology-1642447878541",
+"front": "Why is dialysis better than kidney transplant?",
+"back": "There is no shortage of dialysis machines but a shortage of kidney donors"
+},
+{
+"id": "anki-biology-1642447924031",
+"front": "Why do dialysis machines suck compared to kidney transplants?",
+"back": "Require frequent treatments kidney transplants allows patient to live normally"
+},
+{
+"id": "anki-biology-1642447960233",
+"front": "What drugs do kidney transplant patients need to take?",
+"back": "Anti-rejection"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "Hormonal Coordination",
+"subtopic": "Reproduction",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642450345489",
+"front": "What happens during puberty?",
+"back": "Reproductive hormones cause secondary sexual characteristics to develop"
+},
+{
+"id": "anki-biology-1642450408466",
+"front": "What happens during puberty to a male?",
+"back": "Testes produce testosterone to produce sperm"
+},
+{
+"id": "anki-biology-1642450444997",
+"front": "What happens during puberty to a female?",
+"back": "Ovaries produce oestrogen which mature eggs in the ovary"
+},
+{
+"id": "anki-biology-1642450480695",
+"front": "How often are eggs released by females?",
+"back": "Every 28 days"
+},
+{
+"id": "anki-biology-1642450556053",
+"front": "What is ovulation?",
+"back": "The release of a mature egg every 28 days"
+},
+{
+"id": "anki-biology-1642450600984",
+"front": "Why does the uterus lining become thick and spongy?",
+"back": "To prepare for the matured egg"
+},
+{
+"id": "anki-biology-1642450662272",
+"front": "What happens to the egg if it is fertilized by sperm?",
+"back": "It will implant in the uterus wall and develop a baby"
+},
+{
+"id": "anki-biology-1642450720151",
+"front": "What happens if the egg does not get fertilised?",
+"back": "Both the egg and uterus lining are released, Period"
+},
+{
+"id": "anki-biology-1642450759878",
+"front": "What is a period?",
+"back": "Where an unfertilized egg and lining of the uterus are released from the vagina"
+},
+{
+"id": "anki-biology-1642450818713",
+"front": "What does follicle stimulating hormone (FSH) do?",
+"back": "Causes an egg to mature in the ovaries"
+},
+{
+"id": "anki-biology-1642450870476",
+"front": "What does Luteinizing hormone (LH) do?",
+"back": "Causes egg to be released, ovulation"
+},
+{
+"id": "anki-biology-1642450956692",
+"front": "What dose oestrogen do?",
+"back": "Maintaining the uterus lining"
+},
+{
+"id": "anki-biology-1642451030524",
+"front": "Where is FSH released from?",
+"back": "The Pituitary gland, causing egg to mature"
+},
+{
+"id": "anki-biology-1642451179611",
+"front": "What does FSH trigger?",
+"back": "The production of oestrogen,\nto maintain the uterus lining"
+},
+{
+"id": "anki-biology-1642451235009",
+"front": "What does progesterone do?",
+"back": "Maintain the uterus lining incase fertilised egg"
+},
+{
+"id": "anki-biology-1642451281805",
+"front": "What does oestrogen stop the pituitary gland from releasing?",
+"back": "FSH"
+},
+{
+"id": "anki-biology-1642451355951",
+"front": "What does LH Trigger?",
+"back": "Ovulation"
+},
+{
+"id": "anki-biology-1642451408220",
+"front": "What happens when the ovary releases its egg?",
+"back": "It produces progesterone"
+},
+{
+"id": "anki-biology-1642451467863",
+"front": "What does progesterone do?",
+"back": "Stop production of FSH and LH to stop other eggs from being released\nKeeps the lining of the uterus thick in case of fertilised egg"
+},
+{
+"id": "anki-biology-1642451523467",
+"front": "What dose this show?",
+"back": "The changes in hormone activity during the menstrual cycle"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "Hormonal Coordination",
+"subtopic": "Contraception",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642451661896",
+"front": "What is contraception?",
+"back": "Preventing fertilization"
+},
+{
+"id": "anki-biology-1642452308072",
+"front": "What does the pill contain contraception?",
+"back": "Hormones which prevents the body from producing FSH,\nStopping egg from maturing"
+},
+{
+"id": "anki-biology-1642452403378",
+"front": "What is the disadvantage of contraceptive pills?",
+"back": "Have to be taken every day otherwise the lady will become pregnant"
+},
+{
+"id": "anki-biology-1642452445115",
+"front": "What are the side effects of the pill?",
+"back": "Blood clots and breast cancer"
+},
+{
+"id": "anki-biology-1642452536986",
+"front": "What do implants, skin patches and injections contain?",
+"back": "Progesterone which stops eggs from maturing or being released"
+},
+{
+"id": "anki-biology-1642452564330",
+"front": "How long does a implant contraceptive last?",
+"back": "3 years"
+},
+{
+"id": "anki-biology-1642452607779",
+"front": "What don't hormonal forms of contraception protect us from?",
+"back": "STD's"
+},
+{
+"id": "anki-biology-1642452654596",
+"front": "What are the 2 types of barrier method?",
+"back": "Condom or diaphragm"
+},
+{
+"id": "anki-biology-1642452684777",
+"front": "What do barrier methods do?",
+"back": "Prevent sperm from entering the egg"
+},
+{
+"id": "anki-biology-1642452708777",
+"front": "Do barrier methods have side effects?",
+"back": "No"
+},
+{
+"id": "anki-biology-1642452746989",
+"front": "What are the disadvantages of Condoms?",
+"back": "brake or slip off"
+},
+{
+"id": "anki-biology-1642452772205",
+"front": "What does a spermicide gel do?",
+"back": "Kill Sperm"
+},
+{
+"id": "anki-biology-1642452829577",
+"front": "What is an IUD (coil)?",
+"back": "Prevents embryo from implanting and can last up to 10 years"
+},
+{
+"id": "anki-biology-1642452855195",
+"front": "Does an IUD protect from STDs?",
+"back": "No"
+},
+{
+"id": "anki-biology-1642452913611",
+"front": "What is sterilization?",
+"back": "Sergical forms of contraception, stop production"
+},
+{
+"id": "anki-biology-1642452936938",
+"front": "You surgical forms protect from STDs?",
+"back": "No"
+},
+{
+"id": "anki-biology-1642452961661",
+"front": "What is a natural form of contraception?",
+"back": "Abstaining"
+},
+{
+"id": "anki-biology-1642453103143",
+"front": "What is the \"fertility drug\" for females?",
+"back": "FSH and LH are injected into a woman, causes more ovulation"
+},
+{
+"id": "anki-biology-1642453187854",
+"front": "What is in-vitro fertilization (IVF)?",
+"back": "Mother's are injected with LH and FSH to create loads of eggs taking out the body and injected with sperm and put back in"
+},
+{
+"id": "anki-biology-1642453260419",
+"front": "Why does IVF suck?",
+"back": "It has low success rates\n\nEmotionaly taxing\n\nphysically me demanding on the mother"
+},
+{
+"id": "anki-biology-1642453301424",
+"front": "Why is IVF unethical?",
+"back": "Not all eggs are injected into mother, killing most of them"
+}
+]
+},
+{
+"topic": "homeostasis-and-response",
+"topicTitle": null,
+"group": "Hormonal Coordination",
+"subtopic": "Plant Hormones",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642453704619",
+"front": "What is phototropism?",
+"back": "Plants growing towards the light"
+},
+{
+"id": "anki-biology-1642453754428",
+"front": "What dose this proove?",
+"back": "Plants grow towards light"
+},
+{
+"id": "anki-biology-1642453795624",
+"front": "What dose this proove?",
+"back": "Plant growing hormones are produced at the tip of a plant"
+},
+{
+"id": "anki-biology-1642453826399",
+"front": "What dose this proove?",
+"back": "Tips are sensetive to light"
+},
+{
+"id": "anki-biology-1642453881281",
+"front": "What is auxin?",
+"back": "Plant growing hormone"
+},
+{
+"id": "anki-biology-1642453905237",
+"front": "Where is auxin produced?",
+"back": "The tip of a plant"
+},
+{
+"id": "anki-biology-1642453944944",
+"front": "Where does light cause auxin to do?",
+"back": "Concentrate on the darker side of the shoot tip"
+},
+{
+"id": "anki-biology-1642453987935",
+"front": "What is geotropism?",
+"back": "Roots growing down, in the direction of gravity"
+},
+{
+"id": "anki-biology-1642454031984",
+"front": "What happens to auxin at the roots?",
+"back": "Auxin concentrates at the lower side of the root"
+},
+{
+"id": "anki-biology-1642454091964",
+"front": "What do gibberellins do?",
+"back": "Starting the germination of seeds"
+},
+{
+"id": "anki-biology-1642454130857",
+"front": "What dose Ethene do?",
+"back": "Controls cell division and the ripening of fruits"
+},
+{
+"id": "anki-biology-1642454411918",
+"front": "What is agriculture?",
+"back": "Growing crops on a mass scale"
+},
+{
+"id": "anki-biology-1642454427457",
+"front": "What is horticulture?",
+"back": "Growing crops in your garden"
+},
+{
+"id": "anki-biology-1642454501639",
+"front": "What are the 3 ways auxins are used?",
+"back": "As weed killers\n\nRooting powders\n\npromoting growth in tissure culture"
+},
+{
+"id": "anki-biology-1642454571681",
+"front": "What are the 3 ways gibberellins are used?",
+"back": "Force seed to germinate earlier\n\nEncourage plants to flower\n\nencourage fruit growth"
+},
+{
+"id": "anki-biology-1642454615755",
+"front": "How is ethene used in industry?",
+"back": "ripen bananas"
+},
+{
+"id": "anki-biology-1642454285117",
+"front": "What dose this show?",
+"back": "Plants grow towards light"
+},
+{
+"id": "anki-biology-1642454322614",
+"front": "What dose this show?",
+"back": "Roots grow towards the direction of gravity"
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Variation and Evolution",
+"subtopic": "Genetic Engineering",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1637345116195",
+"front": "What is genetic Engineering?",
+"back": "A process in modefying the genome of an organism by introducing a desired characteristic.\n\nE.g\nPlants have been engineered to be resistant to disease"
+},
+{
+"id": "anki-biology-1637345264334",
+"front": "The process of Genetic Engineering (Step 1)",
+"back": "Enzymes are used to isolate a required gene in an organism."
+},
+{
+"id": "anki-biology-1637345460503",
+"front": "Why have plants been Gentically Engineered?",
+"back": "The become resistant to certain disease; to grow larger fruits; Become bigger"
+},
+{
+"id": "anki-biology-1637434503301",
+"front": "Process of Genetic Enginering (Step 2)",
+"back": "The gene is injected into a vector (Bacterias Plasmid)"
+},
+{
+"id": "anki-biology-1637494897980",
+"front": "Process of Genetic Engineering (Step 3)",
+"back": "The Vector is then used to insert gene into required cells."
+},
+{
+"id": "anki-biology-1637497903336",
+"front": "Process of Genetic Enginering (step 4)",
+"back": "Genes are transfered to the cells at an early stage of development.\n\nAs the Organism grows, it develops the new desired characteristic from the other organism"
+},
+{
+"id": "anki-biology-1637498526308",
+"front": "Why do we use Jellyfish to Genetic Engineer Plants?",
+"back": "Jellyfish have been used to produce crops that glow in the dark when lacking water."
+},
+{
+"id": "anki-biology-1637499408042",
+"front": "How are GM genes trasfered to plants and animals?",
+"back": "Bacteria is cultured on a large scale to make huge quantities of protein. which are then injected to reproduce.\ne.g cloning"
+},
+{
+"id": "anki-biology-1637499589345",
+"front": "Why do we GM mice?",
+"back": "To model human disease e.g Alzheimers, cancer and diabetes. however with plants is where most progress has been made."
+},
+{
+"id": "anki-biology-1637505276279",
+"front": "Why do we GM Crops?",
+"back": "Increase Yeild\nResistant to bug attacks\nCreate ther own pestisides\nBe resistant to herbicides (which means farmers can spray crops with greater efficiency, without damaging crops).\nIncreacing the size of the fruit and add to the nutritional value of the fruit."
+},
+{
+"id": "anki-biology-1637505384083",
+"front": "Why in GM crops do we increace potato yeild?",
+"back": "Potatoes have been modified yo produce more starch to be more resistant to pests."
+},
+{
+"id": "anki-biology-1637505576680",
+"front": "Why in GM crops do we increace soy bean yeild?",
+"back": "Soybeans have been modified to produce a healthier balance of fatty acids."
+},
+{
+"id": "anki-biology-1637505711507",
+"front": "Why have we GM rice yeild?",
+"back": "Rice plants have been modified to be completely resistant to being covered in water."
+},
+{
+"id": "anki-biology-1637505784831",
+"front": "Why do we GM ceratain grass?",
+"back": "To Absorb break down the residues from explosives."
+},
+{
+"id": "anki-biology-1637505855621",
+"front": "Why do we GM Crops (in terms of disease)?",
+"back": "Building resistance to Mosaic viruses"
+},
+{
+"id": "anki-biology-1637506074406",
+"front": "What are the hopes of GM plants?",
+"back": "Scientists are hoping havign GM plants will wipe out some genetic disorders\nProduce more food to feul the growing population."
+},
+{
+"id": "anki-biology-1637506494764",
+"front": "Benefits of Gennetic Engineering? (only 3)",
+"back": "Cure Genetic Disorders.\n\nImproves growth rates of plants increacing nutritional values.\n\nMake \"bullet proof\" plants (Produce own pesticides)(Grow in variety of climates)."
+},
+{
+"id": "anki-biology-1637506699767",
+"front": "Concerns of Genetic Engineering? (Only 3)",
+"back": "Effect the populations of wild flowers and insects.\n\nPeople feel GM food is bad for their health since it hasent been fully explored.\n\nEthical objections, since they feel \"humans\" wil be modified."
+},
+{
+"id": "anki-biology-1642503994375",
+"front": "What is a gene?",
+"back": "Sections of DNA on a chromosome"
+},
+{
+"id": "anki-biology-1642504035087",
+"front": "What does a gene do?",
+"back": "Codes for the amino acid sequence of a specific protein"
+},
+{
+"id": "anki-biology-1642504160288",
+"front": "What is the premise of genetic engineering?",
+"back": "Genes from one organism are \"cut out\" and transferred to the cells of the living organism (bacteria)"
+},
+{
+"id": "anki-biology-1642504213101",
+"front": "What does genetic engineering do to a geneome?",
+"back": "Modifies it"
+},
+{
+"id": "anki-biology-1642504325538",
+"front": "Since people with type 1 diabetes cannot make their own insulin.\nHow does genetic engineering aid this?",
+"back": "Bacteria have been genetically modified to produce the insulin Gene, bacteria can reproduce rapidly, and people inject themselves with this abundnce of insulin"
+},
+{
+"id": "anki-biology-1642504415841",
+"front": "How can we create GM crops?",
+"back": "Injecting them with bacteria resistant to,\ndisease, herbicides or to grow bigger fruit"
+},
+{
+"id": "anki-biology-1642504479562",
+"front": "How do GM crops affect the environment?",
+"back": "They are better overall and can lead to artificial selection"
+},
+{
+"id": "anki-biology-1642504573514",
+"front": "Stage 1:\nWhat is the first thing we identify for GM?",
+"back": "The Gene we want to transfer"
+},
+{
+"id": "anki-biology-1642504625875",
+"front": "Stage 2:\nWhat do we do to isolate the selective Gene?",
+"back": "Use Enzymes"
+},
+{
+"id": "anki-biology-1642504731741",
+"front": "Stage 3:\nWhat do we transfer the isolated Gene into?",
+"back": "A plasmid, they are very useful at transferring DNA from one organism to another"
+},
+{
+"id": "anki-biology-1642504790461",
+"front": "Stage 3:\nWhat does the plasmid / Virus act as?",
+"back": "A Vector"
+},
+{
+"id": "anki-biology-1642504826578",
+"front": "Stage 4:\nWhere is the desired Gene injected into?",
+"back": "the Target Organism"
+},
+{
+"id": "anki-biology-1642504944860",
+"front": "Stage 5:\nWhy do we transfer the genes an early stage of an organisms development?",
+"back": "All the cells received the genetically modified gene"
+}
+]
+},
+{
+"topic": "infection-and-response",
+"topicTitle": null,
+"group": "Preventing and treating disease",
+"subtopic": "Monoclonal Antibodies",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640082640897",
+"front": "What type of white blood cell makes antibodies?",
+"back": "Lymphocytes."
+},
+{
+"id": "anki-biology-1640082691610",
+"front": "Can lymphocytes produce any antibody that can fight against any disease?",
+"back": "Yes."
+},
+{
+"id": "anki-biology-1640082752582",
+"front": "What are antigens?",
+"back": "These are the little antibodies which fight off disease."
+},
+{
+"id": "anki-biology-1640082875917",
+"front": "How do scientists harvest lymphocytes?",
+"back": "By injecting (for example) a mouse with an antigen then taking all of the divided lymphocytes out."
+},
+{
+"id": "anki-biology-1640082954760",
+"front": "Why do we fuse lymphocytes and tumor cells?",
+"back": "Tumour cells are very very good at dividing by mitosis increasing the amount of lymphocytes."
+},
+{
+"id": "anki-biology-1640082988425",
+"front": "What is the fused tumor and lymphocyte Cell called?",
+"back": "A hybridoma cell"
+},
+{
+"id": "anki-biology-1640083175959",
+"front": "What is a hybridoma cell?",
+"back": "A mix of a tumor cell and a lymphocyte."
+},
+{
+"id": "anki-biology-1640083205801",
+"front": "What can a hybridoma cell do which a lymphocyte cannot",
+"back": "This is a cell which can produce antibodies and divide by mitosis."
+},
+{
+"id": "anki-biology-1640083263233",
+"front": "What is the name for the divided hybridoma cells?",
+"back": "Monoclonal Antibody"
+},
+{
+"id": "anki-biology-1640083370991",
+"front": "What are monoclonal antibodies?",
+"back": "The divided cells produced from a single clone of hybridoma cells"
+},
+{
+"id": "anki-biology-1640083470295",
+"front": "What is the targeting benefit of monoclonal antibodies?",
+"back": "They can target specific chemical or specific cells in the body.\nThat means that monoclonal antibodies have a large number of uses."
+},
+{
+"id": "anki-biology-1640083699967",
+"front": "What are monoclonal antibodies used to do in pregnancy tests?",
+"back": "They are used to detect a specific hormone by the Placenta of the developing Fetus."
+},
+{
+"id": "anki-biology-1640083782430",
+"front": "How are monoclonal antibodies used in Labs?",
+"back": "They can detect specific hormones."
+},
+{
+"id": "anki-biology-1640083807527",
+"front": "What can we use monoclonal antibodies for in the blood?",
+"back": "We can detect pathogens and hormone levels"
+},
+{
+"id": "anki-biology-1640083890665",
+"front": "What can monoclonal antibodies be used to locate?",
+"back": "Specific molecules within a cell.\nTargeting their locations."
+},
+{
+"id": "anki-biology-1640083991849",
+"front": "What do we attach to monoclonal antibodies to stop cancer cells from dividing?",
+"back": "A radioactive substance or toxic drug."
+},
+{
+"id": "anki-biology-1640084035216",
+"front": "Why do we use monoclonal antibodies to stop cancer?",
+"back": "they can target specific cells without harming other cells."
+},
+{
+"id": "anki-biology-1640084080938",
+"front": "What is the disadvantage of monoclonal antibodies?",
+"back": "they have been found to produce a very harmful side effects"
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Variation and Evolution",
+"subtopic": "Cloning",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642505553426",
+"front": "What does asexual reproduction produce?",
+"back": "Genetically identical offspring, clones"
+},
+{
+"id": "anki-biology-1642505604989",
+"front": "Why do we know exactly what a plant clones characteristics will be?",
+"back": "its a clone from its original"
+},
+{
+"id": "anki-biology-1642505675446",
+"front": "How can you clone a plant by taking cuttings?",
+"back": "You will produce a genetically identical plant"
+},
+{
+"id": "anki-biology-1642505702350",
+"front": "What do rooting powders encourage?",
+"back": "growth, hormones"
+},
+{
+"id": "anki-biology-1642505771055",
+"front": "How does tissue culture work?",
+"back": "Divide plant into hundreds of tiny pieces, then incubated with plant growth hormones"
+},
+{
+"id": "anki-biology-1642505823569",
+"front": "Why when creating tissue culture organisms do the plants have to be sterilised?",
+"back": "Prevent growth of microorganisms, bacteria or Fungi"
+},
+{
+"id": "anki-biology-1642505858795",
+"front": "What do we use tissue culture for endangered species?",
+"back": "Preserving them"
+},
+{
+"id": "anki-biology-1642506054219",
+"front": "Stage 1:\nWhy is it important that to the cells in an early stage embryo have not differentiated?",
+"back": "So it doesn't specialise into a specific cell type"
+},
+{
+"id": "anki-biology-1642506324876",
+"front": "Stage 2:\nWhy do we split the embryo in 2 using glass rod?",
+"back": "Then implant these two eggs into two separate mothers to produce identical twins."
+},
+{
+"id": "anki-biology-1642506391358",
+"front": "What is the one big problem with embryo transplants?",
+"back": "Because we start with sperm and an egg,\nWe can't be certain that the Offspring has the characteristics we want"
+},
+{
+"id": "anki-biology-1642506432922",
+"front": "What is adult-cell cloning?",
+"back": "Creating a clone of a fully grown adult"
+},
+{
+"id": "anki-biology-1642506492899",
+"front": "Stage 1:\nWhy do we remove the nucleus of the adult we are cloning?",
+"back": "Contains all the genetic information"
+},
+{
+"id": "anki-biology-1642506584393",
+"front": "Stage 2:\nWhy do we remove the nucleus of an unfertilised egg?",
+"back": "So we can insert the nucleus from the animal we want to clone into the empty egg cell"
+},
+{
+"id": "anki-biology-1642506630121",
+"front": "Stage 3:\nWhy do we give this embryo an electric shock?",
+"back": "It makes the egg cell divide and form an embryo"
+},
+{
+"id": "anki-biology-1642506710406",
+"front": "Stage 4:\nWhat is done with the embryo?",
+"back": "It is inserted into a mother to produce an identical offspring from the adult host"
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell structure and transport",
+"subtopic": "Eukaryotes & Prokaryotes",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1649586624152",
+"front": "What is a eukaryotic cell?",
+"back": "They contain their genetic material enclosed in a nucleus."
+},
+{
+"id": "anki-biology-1649586683282",
+"front": "What is a prokaryote?",
+"back": "Cells where the genetic material is not enclosed in a nucleus."
+},
+{
+"id": "anki-biology-1649586753557",
+"front": "Which is bigger prokaryote or eukaryote?",
+"back": "Eukaryotes."
+},
+{
+"id": "anki-biology-1649586792386",
+"front": "What are plasmids?",
+"back": "Small rings of DNA suspended in prokaryotes."
+},
+{
+"id": "anki-biology-1649586884315",
+"front": "What do prokaryotes have? Which animal cells do not?",
+"back": "Cell wall"
+},
+{
+"id": "anki-biology-1649591524673",
+"front": "Do plant or animal cells have a regular shape?",
+"back": "Plant"
+},
+{
+"id": "anki-biology-1649591578438",
+"front": "What are chloroplasts?",
+"back": "Sub cellular structures which contain chlorophyll."
+},
+{
+"id": "anki-biology-1649591613775",
+"front": "What do chlorophyll do?",
+"back": "Sites of Photosythesis"
+},
+{
+"id": "anki-biology-1649591641983",
+"front": "What are plant cells surrounded by which animal cells are not?",
+"back": "Cell wall"
+},
+{
+"id": "anki-biology-1649591666038",
+"front": "What is the cell wall made of?.",
+"back": "Cellulouse"
+},
+{
+"id": "anki-biology-1649591687773",
+"front": "What does the cell wall do?",
+"back": "Strengthens the cell."
+},
+{
+"id": "anki-biology-1649591716749",
+"front": "What is the permanent vacuole filled with?",
+"back": "Cell Sap"
+},
+{
+"id": "anki-biology-1649591742757",
+"front": "What does the permanent vacuole do?",
+"back": "Gives the plant its shape."
+},
+{
+"id": "anki-biology-1649593851177",
+"front": "What are on plant roots which increase surface area?",
+"back": "Root hair cells."
+},
+{
+"id": "anki-biology-1649593916999",
+"front": "What does the root hair do?",
+"back": "Increases the surface area of root to efficiently absorb minerals and water."
+},
+{
+"id": "anki-biology-1649593954387",
+"front": "Why don't root hair cells contain chloroplasts?",
+"back": "There is no sunlight underground."
+},
+{
+"id": "anki-biology-1649594009630",
+"front": "Where are Xylem located in a plant?",
+"back": "The stem."
+},
+{
+"id": "anki-biology-1649594062878",
+"front": "What is the structure of xylem?",
+"back": "A long tube."
+},
+{
+"id": "anki-biology-1649594123126",
+"front": "What do Xylem carry?",
+"back": "Water and mineral ions from the roots."
+},
+{
+"id": "anki-biology-1649594178721",
+"front": "What chemical is within the very thick walls of this xylem?",
+"back": "Lignin"
+},
+{
+"id": "anki-biology-1649594253648",
+"front": "What happens to Xylem? Since they are sealed with lignin?",
+"back": "They die,\nthey simply act as a pathway for water to flow"
+},
+{
+"id": "anki-biology-1649594305412",
+"front": "What do phloem tubes carry?",
+"back": "Dissolved sugars up and down the plant."
+},
+{
+"id": "anki-biology-1649596028394",
+"front": "What are phloem vessels and sieve plates?",
+"back": "This is the place where sugars move.\n\nHove no nucleous"
+},
+{
+"id": "anki-biology-1649596061194",
+"front": "Since phloem vessel cells have no mitochondria, what do companion cells do?",
+"back": "They are connected with pores so energy can be transferred between cells."
+},
+{
+"id": "anki-biology-1649591045035",
+"front": "Where is the genetic material enclosed in an animal cell?",
+"back": "Nucleus."
+},
+{
+"id": "anki-biology-1649591076388",
+"front": "Where in the cell do chemical reactions take place?",
+"back": "Cytoplasm"
+},
+{
+"id": "anki-biology-1649591123128",
+"front": "What is the cell enclosed in?",
+"back": "Cell membrane."
+},
+{
+"id": "anki-biology-1649591143114",
+"front": "What does the cell membrane do?",
+"back": "Controls the molecules that can enter and leave the cell."
+},
+{
+"id": "anki-biology-1649591193558",
+"front": "What is the function of mitochondria?",
+"back": "Place where Aerobic respiration occurs."
+},
+{
+"id": "anki-biology-1649591230137",
+"front": "How big are ribosomes?",
+"back": "Very, very small. Can only be seen with an electron microscope."
+},
+{
+"id": "anki-biology-1649591267418",
+"front": "What do ribosomes do?",
+"back": "Synthesize proteins."
+},
+{
+"id": "anki-biology-1649592833982",
+"front": "What is a specialized cell?",
+"back": "A cell with specific adaptations which help them carry out a particular function."
+},
+{
+"id": "anki-biology-1649592880386",
+"front": "What is a specialized cell called?",
+"back": "A differentiated cell."
+},
+{
+"id": "anki-biology-1649592951037",
+"front": "What is the job of a sperm cell?",
+"back": "To join with an ovum (egg cell). Through Fertilisation"
+},
+{
+"id": "anki-biology-1649593030455",
+"front": "How are sperm adapted for fertilization?",
+"back": "Have a very large nucleus to carry genetic information."
+},
+{
+"id": "anki-biology-1649593074759",
+"front": "Why do sperm cells have tails?",
+"back": "So they can swim to the egg."
+},
+{
+"id": "anki-biology-1649593116985",
+"front": "Why are sperm cells packed with mitochondria?",
+"back": "To create energy for swimming."
+},
+{
+"id": "anki-biology-1649593158745",
+"front": "What are the enzymes at the tip of the sperm for?",
+"back": "Breaking into the egg cell."
+},
+{
+"id": "anki-biology-1649593209992",
+"front": "What is the job of a nerve cell?",
+"back": "Send electrical impulses around the body."
+},
+{
+"id": "anki-biology-1649593247264",
+"front": "What's the purpose of the axons?",
+"back": "Connect nerves all around the body."
+},
+{
+"id": "anki-biology-1649593288651",
+"front": "What's the purpose of myelin?",
+"back": "Insulates axons to speed up transmission of nerve impulse."
+},
+{
+"id": "anki-biology-1649593326410",
+"front": "What are at the ends of axons?",
+"back": "Synapse."
+},
+{
+"id": "anki-biology-1649593398912",
+"front": "What are synapses?",
+"back": "Nerve junctions to pass one impulse to another nerve."
+},
+{
+"id": "anki-biology-1649593464797",
+"front": "What do dendrites do?",
+"back": "Increase surface area of nerve so other nerves can connect to it easily."
+},
+{
+"id": "anki-biology-1649593496747",
+"front": "What's the job of muscle cells?",
+"back": "Can contract and relax."
+},
+{
+"id": "anki-biology-1649593534883",
+"front": "What allows muscles to contract and relax?",
+"back": "Proteins which can shorten and lengthen."
+},
+{
+"id": "anki-biology-1649593581791",
+"front": "what are muscle cells packed with to sustain muscle contraction?",
+"back": "Mitocondria"
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell structure and transport",
+"subtopic": "Scientific Measures",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1649588184059",
+"front": "What are all sizes in science based off of?",
+"back": "The meter."
+},
+{
+"id": "anki-biology-1649589713225",
+"front": "What is 1 meter in terms of centimeters?",
+"back": "\"centi\" - 1/100th\n1cm = 1x10-2m"
+},
+{
+"id": "anki-biology-1649589832028",
+"front": "What is 1 meter in millimeters?",
+"back": "milli = 1/1000th\n1 mm = 1x10-3"
+},
+{
+"id": "anki-biology-1649589894217",
+"front": "What is 1 meter in micrometres?",
+"back": "micro = 1/1 000 000th\n1um = 1x10-6"
+},
+{
+"id": "anki-biology-1649589965500",
+"front": "What is 1 meter in nanometres?",
+"back": "nano = 1/1 000 000 000th\n1 nm = 1x10-9"
+},
+{
+"id": "anki-biology-1649590912939",
+"front": "What does one order of magnitude mean?",
+"back": "X10"
+},
+{
+"id": "anki-biology-1649590919363",
+"front": "What does two order of magnitude mean?",
+"back": "X100"
+},
+{
+"id": "anki-biology-1649590925004",
+"front": "What does three order of magnitude mean?",
+"back": "X1000"
+},
+{
+"id": "anki-biology-1649590931222",
+"front": "What does four order of magnitude mean?",
+"back": "X10000"
+}
+]
+},
+{
+"topic": "ecology",
+"topicTitle": null,
+"group": "Organising an ecosystem",
+"subtopic": "Practical 9: Sampling Organisms",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1650303307130",
+"front": "Since the levels of abiotic factors can vary from place to place what dose this mean for a community.",
+"back": "The levels of organisms can be varied."
+},
+{
+"id": "anki-biology-1650303335283",
+"front": "How do scientists determine the number of organisms in an area?",
+"back": "sampling"
+},
+{
+"id": "anki-biology-1650303378078",
+"front": "What are the 2 types of sampling?",
+"back": "Random\n\nSampling along a Transect (line)"
+},
+{
+"id": "anki-biology-1650303407291",
+"front": "What is random sampling?",
+"back": "A technique used to compare the numbers of organisms in different areas."
+},
+{
+"id": "anki-biology-1650303453838",
+"front": "What are quadrats used for?",
+"back": "In random sampling."
+},
+{
+"id": "anki-biology-1650303501408",
+"front": "How do we use a quadrat?",
+"back": "Place on the ground and count the number of organisms inside it."
+},
+{
+"id": "anki-biology-1650303565237",
+"front": "Where is the quadrat placed in sampling?",
+"back": "In a random place."
+},
+{
+"id": "anki-biology-1650303616663",
+"front": "Why is it important that we place a quadrat a number of times?",
+"back": "To get valid results."
+},
+{
+"id": "anki-biology-1650303963428",
+"front": "What is transect sampling?",
+"back": "Sampling along a line."
+},
+{
+"id": "anki-biology-1650304043234",
+"front": "Why do we use transect sampling?",
+"back": "To see how the numbers of organisms change across a habitat."
+},
+{
+"id": "anki-biology-1650304103142",
+"front": "How are quadrats placed along a transect?",
+"back": "Evenly distributed, stratified."
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Organising animals and plants",
+"subtopic": "Plant Tissues",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1650221154125",
+"front": "Where in a plant does photosynthesis occur?",
+"back": "The leaves."
+},
+{
+"id": "anki-biology-1650221249706",
+"front": "What are the thin top and bottom layers of the leaf?",
+"back": "Upper and Lower Epidermis"
+},
+{
+"id": "anki-biology-1650221293236",
+"front": "What are epidermal cells within a leaf?",
+"back": "The thin upper and lower layers."
+},
+{
+"id": "anki-biology-1650221334955",
+"front": "What is the role of the epidermis?",
+"back": "Protect the surface of the leaf."
+},
+{
+"id": "anki-biology-1650221377614",
+"front": "What is the adaptation of the epidermis for photosynthesis?",
+"back": "It is transparent to allow light to pass through to the photosynthetic cells."
+},
+{
+"id": "anki-biology-1650221418765",
+"front": "What is the upper epidermis covered in?",
+"back": "A waxy cuticle"
+},
+{
+"id": "anki-biology-1650221558405",
+"front": "What is the purpose of the waxy cuticle upon the upper epidermis?",
+"back": "Reduces the evaporation of water from the surface of the leaf."
+},
+{
+"id": "anki-biology-1650221608030",
+"front": "What prevents leaves from drying out?",
+"back": "The waxy cuticle upon the upper epidermis to reduce water loss."
+},
+{
+"id": "anki-biology-1650221679385",
+"front": "What up on the lower epidermis allows carbon dioxide to enter and oxygen to leave.",
+"back": "Stomata"
+},
+{
+"id": "anki-biology-1650221731046",
+"front": "What is the role of this Stomata?",
+"back": "Controls the movement of carbon dioxide, water vapor and oxygen in and out of a plant."
+},
+{
+"id": "anki-biology-1650221792257",
+"front": "What does the palisade mesophyll layer consist of?",
+"back": "Palisade cells packed with chloroplasts."
+},
+{
+"id": "anki-biology-1650221843498",
+"front": "What is the feature of the spongy mesophyll?",
+"back": "Has air spaces."
+},
+{
+"id": "anki-biology-1650221889535",
+"front": "What is the purpose of the airspaces within the spongy misophyll?",
+"back": "Allow carbon dioxide to diffuse from the stomata, through the spongy miso fill to the palisade cells."
+},
+{
+"id": "anki-biology-1650222059182",
+"front": "What does Xylem tissue transport?",
+"back": "Water and mineral ions. Absorbed from the roots"
+},
+{
+"id": "anki-biology-1650222341284",
+"front": "Where does water enter a plant?",
+"back": "Roots"
+},
+{
+"id": "anki-biology-1650222361483",
+"front": "Where is water evaporated from in a plant?",
+"back": "Leaves"
+},
+{
+"id": "anki-biology-1650222401359",
+"front": "What is transpiration?",
+"back": "The evaporation of water from the surface of leaves."
+},
+{
+"id": "anki-biology-1650222471316",
+"front": "Where does transpiration start within a leaf?",
+"back": "By the cells in the palisade mesophyll."
+},
+{
+"id": "anki-biology-1650222518418",
+"front": "How does water exit the plant?",
+"back": "From the air spaces in the spongy mesophyll through the stomata."
+},
+{
+"id": "anki-biology-1650222599862",
+"front": "How is the water lost by cells in the leaves replaced?",
+"back": "Water from the Xylem is passed into the leaf."
+},
+{
+"id": "anki-biology-1650222635142",
+"front": "What is the process of the movement of water throughout a plant called?",
+"back": "Transpration Stream"
+},
+{
+"id": "anki-biology-1650222660635",
+"front": "What is the Transipraion Stream?",
+"back": "What is the process of the movement of water throughout a plant called?"
+},
+{
+"id": "anki-biology-1650222714655",
+"front": "Why is transpiration important for leaves?",
+"back": "Requires water for photosynthesis."
+},
+{
+"id": "anki-biology-1650222767079",
+"front": "Why are magnesium ions important for plants?",
+"back": "Magnesium is required to create chlorophyll."
+},
+{
+"id": "anki-biology-1650222810061",
+"front": "Why is transpiration greater at higher temperatures?",
+"back": "The evaporation of water is faster. More kinetic energy in particles."
+},
+{
+"id": "anki-biology-1650222856998",
+"front": "Why is transpiration faster under dry conditions?",
+"back": "There is less water in the air, so the water will diffuse across the steeper concentration gradient."
+},
+{
+"id": "anki-biology-1650222894153",
+"front": "Why does transpiration increase in windy conditions?",
+"back": "wind removes any water vapor allowing more water to evaporate"
+},
+{
+"id": "anki-biology-1650222961610",
+"front": "How are water and mineral ions transported around the plant?",
+"back": "By transpiration."
+},
+{
+"id": "anki-biology-1650223005458",
+"front": "Why does the rate of transpiration increase as light intensity increases?",
+"back": "Highlight intensity increases the rate of photosynthesis."
+},
+{
+"id": "anki-biology-1650223060728",
+"front": "What are Stomata surrounded by?",
+"back": "2 guard cells"
+},
+{
+"id": "anki-biology-1650223121328",
+"front": "What happens to the shape of a guard cell when the light intensity is high?",
+"back": "They will swell, which will open the stomata."
+},
+{
+"id": "anki-biology-1650223195107",
+"front": "Now that the stomata are open, what can diffuse out of the leaf?",
+"back": "Water and CO2"
+},
+{
+"id": "anki-biology-1650223251075",
+"front": "Why does the stomata shut in hot conditions?",
+"back": "To reduce the water lost by transpiration."
+},
+{
+"id": "anki-biology-1650222100893",
+"front": "What do phloem tissues transport?",
+"back": "Dissolved sugars produced by photosynthesis from the leaves to the rest of the plant."
+},
+{
+"id": "anki-biology-1650222187051",
+"front": "What are the 2 ways the sugars transported by the Phloem be used within a plant?",
+"back": "Stored as starch\n\nUsed in respiration as gloucose"
+},
+{
+"id": "anki-biology-1650222217799",
+"front": "What is the movement of sugars and other molecules through the phloem tissue called?",
+"back": "Translocation"
+},
+{
+"id": "anki-biology-1650222247563",
+"front": "What is Translocation?",
+"back": "The movement of sugars and other molecules through the phloem tissue."
+},
+{
+"id": "anki-biology-1650222922120",
+"front": "How are sugars transported around the plant?",
+"back": "Through the phloem. By translocation."
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell structure and transport",
+"subtopic": "Practical 2: Bacterial Division",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1649598734909",
+"front": "Given enough nutrients and a suitable temperature, how often can bacteria divide?",
+"back": "Double every 20 minutes."
+},
+{
+"id": "anki-biology-1649598759887",
+"front": "What's this?",
+"back": "Bacteria Culture"
+},
+{
+"id": "anki-biology-1649598826317",
+"front": "Why is the broth cloudy?",
+"back": "It contains a ton of bacteria."
+},
+{
+"id": "anki-biology-1649598861423",
+"front": "What's this?",
+"back": "Agar Gel Plate"
+},
+{
+"id": "anki-biology-1649602413570",
+"front": "What do we grow on Agar plates?",
+"back": "bacterial colonies"
+},
+{
+"id": "anki-biology-1649602450404",
+"front": "What do we do to all of these tools before we use them to grow bacteria?",
+"back": "Sterilise them"
+},
+{
+"id": "anki-biology-1649602486341",
+"front": "How do we transfer bacteria into an Agar plate?",
+"back": "Using an inoculating loop."
+},
+{
+"id": "anki-biology-1649602524934",
+"front": "How do we sterilise and inoculating loop?",
+"back": "Using a Bunsen burner flame."
+},
+{
+"id": "anki-biology-1649602561490",
+"front": "Once we've transferred the bacteria to the Agar plate, how do we attach the lid?",
+"back": "Using Tape"
+},
+{
+"id": "anki-biology-1649602601378",
+"front": "Why do we flip the Agar plate upside down, in an incubator?",
+"back": "To stop moisture from dripping down onto the bacteria and disrupting the colonies."
+},
+{
+"id": "anki-biology-1649602725728",
+"front": "Why do we incubate bacteria in a laboratory at 25*C?",
+"back": "This will reduce the chances that harmful bacteria grow."
+},
+{
+"id": "anki-biology-1649602769767",
+"front": "Step 1:\nWhy do we clean our workspace before this experiment?",
+"back": "To kill any unwanted bacteria."
+},
+{
+"id": "anki-biology-1649602847765",
+"front": "Step 2:\nWhat do we do to the inoculating loop?",
+"back": "Pass it through a Bunsen burner flame."
+},
+{
+"id": "anki-biology-1649602902805",
+"front": "Step 3:\nWhy do we open a sterile Agar plate near a Bunsen burner flame?",
+"back": "Kills any bacteria in the air."
+},
+{
+"id": "anki-biology-1649602943786",
+"front": "Step 4:\nWhat do we use the inoculating loop for?",
+"back": "Spreading the bacteria around the Agar plate."
+},
+{
+"id": "anki-biology-1649603018872",
+"front": "Step 5:\nOnce we've placed the bacteria in regions, what do we add to the regions to test?",
+"back": "Disinfectant."
+},
+{
+"id": "anki-biology-1649603100072",
+"front": "Step 6:\nWhy dose the plate look like this?",
+"back": "Depending on the strength of the disinfectant depends on how the bacteria grew and how they died."
+},
+{
+"id": "anki-biology-1649603135242",
+"front": "What is the area where bacteria did not grow?",
+"back": "Zone of Inhibition"
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell division",
+"subtopic": "Mitosis",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1649603735214",
+"front": "What do we find within a nucleus?",
+"back": "Chromosomoes."
+},
+{
+"id": "anki-biology-1649603788050",
+"front": "What are chromosomes made of?",
+"back": "DNA."
+},
+{
+"id": "anki-biology-1649603822067",
+"front": "How many chromosomes are in a human body cell?",
+"back": "46"
+},
+{
+"id": "anki-biology-1649603888569",
+"front": "What do chromosomes carry?",
+"back": "Genes."
+},
+{
+"id": "anki-biology-1649604412035",
+"front": "Stage 1:\nWhy does the DNA replicate to form 2 copies of each chromosome?",
+"back": "The cell is going to divide into two, Identical cells."
+},
+{
+"id": "anki-biology-1649604744328",
+"front": "Stage 1:\nAfter DNA is replicated, what else happens to the physical properties of the cell?",
+"back": "Internal Structures double,"
+},
+{
+"id": "anki-biology-1649604971849",
+"front": "Stage 2:\nWhat happens to the cell once it has grown to the correct size?",
+"back": "One set of each chromosome is pulled to each side of the cell. dividing the nucleus"
+},
+{
+"id": "anki-biology-1649605050623",
+"front": "Stage 3:\nAfter this, what does the cell do to complete mitosis?",
+"back": "Cytoplasm and cell membrane both divide."
+},
+{
+"id": "anki-biology-1649605127250",
+"front": "What are the 3 stages of mitosis?",
+"back": "DNA replicates, Cell Grows\n\nNucleus splits\n\nCytoplasm and membrane split"
+},
+{
+"id": "anki-biology-1649605207555",
+"front": "What is mitosis?",
+"back": "Cell division, which creates identical offspring."
+},
+{
+"id": "anki-biology-1649605243843",
+"front": "What does the body use mitosis for?",
+"back": "Growth and repair."
+},
+{
+"id": "anki-biology-1649605315120",
+"front": "How is mitosis used to reproduce?",
+"back": "Some organisms use it in asexual reproduction."
+}
+]
+},
+{
+"topic": "inheritance-variation-and-evolution",
+"topicTitle": null,
+"group": "Variation and Evolution",
+"subtopic": "Variation",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1642501142619",
+"front": "What is variation?",
+"back": "The characteristics of individuals in a population"
+},
+{
+"id": "anki-biology-1642501181031",
+"front": "What are the genetic causes of variation?",
+"back": "Inherited alleles\ne.g\nhair colour,\neye colour"
+},
+{
+"id": "anki-biology-1642501261481",
+"front": "What variation is caused by the environment?",
+"back": "For example the colour of these flowers depends on the pH of the soil"
+},
+{
+"id": "anki-biology-1642501284440",
+"front": "What variation is caused by the environment? (Humans)",
+"back": "Language"
+},
+{
+"id": "anki-biology-1642501348197",
+"front": "What kinds of variation are caused by genes and the environment?",
+"back": "e.g\nHeight and diet"
+},
+{
+"id": "anki-biology-1642501402768",
+"front": "What are massive amounts of variation due to?",
+"back": "Mutations to DNA"
+},
+{
+"id": "anki-biology-1642501968913",
+"front": "What are mutations?",
+"back": "Random changes to DNA"
+},
+{
+"id": "anki-biology-1642502020397",
+"front": "When a phenotype benefits from mutation what does this lead to?",
+"back": "Natural selection"
+},
+{
+"id": "anki-biology-1642502236228",
+"front": "When do scientists think life started?",
+"back": "3 Billion years ago, as simple celled organisms"
+},
+{
+"id": "anki-biology-1642502290695",
+"front": "What have all living things evolved from?",
+"back": "simple celled organisms"
+},
+{
+"id": "anki-biology-1642502446048",
+"front": "When conditions change to cold how will rabbits survive?",
+"back": "Natural selection,\nThose with thicker fur or more likely to survive colder temperatures"
+},
+{
+"id": "anki-biology-1642502501919",
+"front": "What will happen to rabbits with thin fur in cold environments?",
+"back": "Will die out and the dominant rabbits will survive through natural selection"
+},
+{
+"id": "anki-biology-1642502555730",
+"front": "Over Generations what will rabbits in the cold develop?",
+"back": "Thicker Fur, Breeding"
+},
+{
+"id": "anki-biology-1642502626215",
+"front": "What is evolution?",
+"back": "The change in the inherited characteristics of a population over time through a process called natural selection"
+},
+{
+"id": "anki-biology-1642502706261",
+"front": "What is a species?",
+"back": "Two populations in the same species, but can become so different in phenotype they can no longer breed"
+},
+{
+"id": "anki-biology-1642502810119",
+"front": "What is selective breeding?",
+"back": "Artificial selection"
+},
+{
+"id": "anki-biology-1642502857477",
+"front": "How have domestic dogs been selectively bred?",
+"back": "To have a gentle nature"
+},
+{
+"id": "anki-biology-1642502900998",
+"front": "How have food crops been selectively bred?",
+"back": "To be disease resistance"
+},
+{
+"id": "anki-biology-1642502934101",
+"front": "How have cows been selectively bred?",
+"back": "Produce more meat / milk"
+},
+{
+"id": "anki-biology-1642502965782",
+"front": "How have Flowers been selectively bred?",
+"back": "To produce large flowers"
+},
+{
+"id": "anki-biology-1642503050661",
+"front": "How do we selectively breed cows to produce more meat?",
+"back": "Take the biggest male and female and make them fuck"
+},
+{
+"id": "anki-biology-1642503108696",
+"front": "Since sexual reproduction produces variation in the Offspring\n\nWhat will the Offspring of these two look like?",
+"back": "Big and small"
+},
+{
+"id": "anki-biology-1642503152803",
+"front": "What do we continue to do to create the largest offspring?",
+"back": "Continually breed the biggest animals, untill all are big"
+},
+{
+"id": "anki-biology-1642503227476",
+"front": "What does inbreeding lead to?",
+"back": "Can cause some breeds to be prone to disease or inherited defects"
+},
+{
+"id": "anki-biology-1642503285188",
+"front": "How has inbreeding affected dogs?",
+"back": "Play develop inherited disorders such as; Joint problems, heart disease or epilepsy"
+}
+]
+},
+{
+"topic": "organisation",
+"topicTitle": null,
+"group": "Organising animals and plants",
+"subtopic": "Animal Tissue",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1640693412378",
+"front": "What type of circulatory system do fish have?",
+"back": "Single circulatory system"
+},
+{
+"id": "anki-biology-1640693477448",
+"front": "Where in fish does blood become oxygenated?",
+"back": "Gills"
+},
+{
+"id": "anki-biology-1640693575395",
+"front": "What is the problem with a single circulatory system?",
+"back": "The blood loses a lot of pressure when it reaches the organs.\nLess efficient."
+},
+{
+"id": "anki-biology-1640693660083",
+"front": "What type of circulatory system do humans have?",
+"back": "Double"
+},
+{
+"id": "anki-biology-1640693705099",
+"front": "What happens when deoxegenated blood reaches the lungs?",
+"back": "Blood oxygenates (red)"
+},
+{
+"id": "anki-biology-1640693760616",
+"front": "Why does the blood deoxygenate when it reaches organs?",
+"back": "Organs take the oxygen for respiration"
+},
+{
+"id": "anki-biology-1640693841085",
+"front": "Why is a double circulatory system faster?",
+"back": "blood passes through heart twice\nIncreasing blood pressure"
+},
+{
+"id": "anki-biology-1640693898093",
+"front": "What does the heart mainly consist of?",
+"back": "Muscle tissue"
+},
+{
+"id": "anki-biology-1640693917967",
+"front": "What does the heart do?",
+"back": "Pumps blood around body"
+},
+{
+"id": "anki-biology-1640694068425",
+"front": "What are the top chambers 2 of the heart called?",
+"back": "Right & left atrium"
+},
+{
+"id": "anki-biology-1640694134286",
+"front": "What are the bottom 2 chambers of the heart called?",
+"back": "Right and left ventricle"
+},
+{
+"id": "anki-biology-1640694194551",
+"front": "How were the ventricles and atriums separated?",
+"back": "Buy valves"
+},
+{
+"id": "anki-biology-1640694265135",
+"front": "Why are diagrams of the heart always back to front?",
+"back": "They are as if you are looking at a person."
+},
+{
+"id": "anki-biology-1640694308802",
+"front": "What is the role of the vena cava?",
+"back": "Brings in deoxygenated blood from the body"
+},
+{
+"id": "anki-biology-1640694379073",
+"front": "Where in the heart does the blood flow to the lungs?",
+"back": "Pulmonary artery"
+},
+{
+"id": "anki-biology-1640694432076",
+"front": "What does the pulmonary vein pass?",
+"back": "Oxygenated blood"
+},
+{
+"id": "anki-biology-1640694491611",
+"front": "Where is oxygenated blood pumped from the heart?",
+"back": "Aorta"
+},
+{
+"id": "anki-biology-1640694530738",
+"front": "Where does oxygenated blood pass into the body?",
+"back": "Aorta"
+},
+{
+"id": "anki-biology-1640694571167",
+"front": "Where does deoxygenated blood pump out of the heart?",
+"back": "Pulmonary artery"
+},
+{
+"id": "anki-biology-1640694614518",
+"front": "Where does deoxygenated blood pump into the heart?",
+"back": "Vena cava"
+},
+{
+"id": "anki-biology-1640694655890",
+"front": "Where dose oxygenated Blood pump into the heart?",
+"back": "Pulmonary Vein"
+},
+{
+"id": "anki-biology-1640694741206",
+"front": "What happens when the Atria contract?",
+"back": "Blood is forced into the ventricles"
+},
+{
+"id": "anki-biology-1640694799105",
+"front": "What happens when the ventricles contract?",
+"back": "Blood pumped to body and lungs"
+},
+{
+"id": "anki-biology-1640694861384",
+"front": "Where do the valves stop the blood from flowing?",
+"back": "Back into the atria"
+},
+{
+"id": "anki-biology-1640694942362",
+"front": "Why does the left side of the heart have a thicker muscular wall?",
+"back": "Left side of heart pumps blood to whole body requiring greater Force"
+},
+{
+"id": "anki-biology-1640695025610",
+"front": "What is the purpose of the coronary arteries?",
+"back": "Pump blood to hearts muscle cells to enable respiation"
+},
+{
+"id": "anki-biology-1640695105441",
+"front": "What is the natural resting heart rate controlled by?",
+"back": "A group of cells called a pacemaker"
+},
+{
+"id": "anki-biology-1640695187345",
+"front": "What happens if the pacemaker stops working correctly?",
+"back": "Doctors prescribe artificial pacemaker which corrects irregularities."
+},
+{
+"id": "anki-biology-1640695241250",
+"front": "How does an artificial pacemaker work?",
+"back": "Sends electrical impulses to pacemaker cells correcting irrgularities."
+},
+{
+"id": "anki-biology-1640700686210",
+"front": "What does the air pass through?",
+"back": "Trachea"
+},
+{
+"id": "anki-biology-1640700750501",
+"front": "The trachea contain rings of cartilage?",
+"back": "Prevent the trachea from collapsing during inhalation."
+},
+{
+"id": "anki-biology-1640700768957",
+"front": "What does the trachea split into?",
+"back": "bronchi"
+},
+{
+"id": "anki-biology-1640700814602",
+"front": "Do bronci split into?",
+"back": "bronchioles"
+},
+{
+"id": "anki-biology-1640700877803",
+"front": "What are at the ends of bronchioles?",
+"back": "Tiny air sacs called alveoli"
+},
+{
+"id": "anki-biology-1640700918078",
+"front": "What are the alveoli?",
+"back": "The sites of gas exchange where gases diffuse in and out of the bloodstream"
+},
+{
+"id": "anki-biology-1640702570786",
+"front": "What happens within an alveoli to oxygen?",
+"back": "Haemoglobin picks up oxygen"
+},
+{
+"id": "anki-biology-1640702626389",
+"front": "What happens to carbon dioxide?",
+"back": "The deoxygenated blood releases carbon dioxide as a waste product"
+},
+{
+"id": "anki-biology-1640702702201",
+"front": "Why do the lungs have a huge surace area?",
+"back": "Have millions of alveoli,\nincrease the rate of gas exchange"
+},
+{
+"id": "anki-biology-1640702778842",
+"front": "Why do alveoli have very thin walls?",
+"back": "Increases rate of diffusion"
+},
+{
+"id": "anki-biology-1640702815568",
+"front": "Why do the alveoli have a very good blood supply?",
+"back": "Ensures Concentration Gradient is as steep as possible"
+},
+{
+"id": "anki-biology-1640696536954",
+"front": "What does the blood consist of? (4)",
+"back": "Red blood cells\n\nWhite blood cells\n\nPlatelets\n\nPlasma"
+},
+{
+"id": "anki-biology-1640696617733",
+"front": "What does plasma transport? (3)",
+"back": "Digested substances (glucose)\n\nCarbon dioxide\n\nUrea"
+},
+{
+"id": "anki-biology-1640696671896",
+"front": "What do Red blood cells do?",
+"back": "Transport oxygen from the lungs to body cells"
+},
+{
+"id": "anki-biology-1640696705871",
+"front": "What is the oxygen carrying molecule?",
+"back": "Haemoglobin"
+},
+{
+"id": "anki-biology-1640696726773",
+"front": "What does haemoglobin do?",
+"back": "Carry oxygen in the blood"
+},
+{
+"id": "anki-biology-1640697746387",
+"front": "What happens when haemoglobin and oxygen combine in the lungs?",
+"back": "Oxyhaemoglobin is formed transported in red blood cells"
+},
+{
+"id": "anki-biology-1640697866250",
+"front": "What happens to oxyhaemoglobin when it reaches organs?",
+"back": "Oxyhaemoglobin releases oxygen to organs."
+},
+{
+"id": "anki-biology-1640697911596",
+"front": "Why don't red blood cells have a nucleus?",
+"back": "To make more room for haemoglobin"
+},
+{
+"id": "anki-biology-1640697955910",
+"front": "Why do red blood cells have a bioconcave disk?",
+"back": "To increase surface area"
+},
+{
+"id": "anki-biology-1640698035352",
+"front": "What do white blood cells make?",
+"back": "Antibodies, As part of the immune system"
+},
+{
+"id": "anki-biology-1640698099135",
+"front": "Why do white blood cells contain a nucleus?",
+"back": "Contains DNA which encodes the instructions that white blood cells need to do their job"
+},
+{
+"id": "anki-biology-1640698140633",
+"front": "What are platelets?",
+"back": "Tiny Fragments of cells that clot blood"
+},
+{
+"id": "anki-biology-1640698164908",
+"front": "What clots blood?",
+"back": "Platelets"
+},
+{
+"id": "anki-biology-1640698306258",
+"front": "What are the 3 ways blood can be donated?",
+"back": "Replace blood\n\nGive platelets\n\nExtract proteins"
+},
+{
+"id": "anki-biology-1640698359058",
+"front": "What are the problems with donating blood?",
+"back": "If a patient's blood type is not the same the immune system may reject the blood"
+},
+{
+"id": "anki-biology-1640698409209",
+"front": "What are the problems with donating blood in terms of disease?",
+"back": "Diseases can be transmitted via the blood."
+},
+{
+"id": "anki-biology-1640698458870",
+"front": "Why do we screen blood? (donating)",
+"back": "To reduce risk of infections"
+},
+{
+"id": "anki-biology-1640695531594",
+"front": "What is the role of arteries?",
+"back": "To carry very high pressure blood from heart to organs"
+},
+{
+"id": "anki-biology-1640695620280",
+"front": "Why do arteries have a thick muscular walls?",
+"back": "To withstand very high blood pressure"
+},
+{
+"id": "anki-biology-1640695669309",
+"front": "How does the blood flow through arteries?",
+"back": "In surges every time the heart beats"
+},
+{
+"id": "anki-biology-1640695748897",
+"front": "What can you feel on your wrist because of the surges of arteries?",
+"back": "A pulse"
+},
+{
+"id": "anki-biology-1640695784101",
+"front": "What do arteries contain to cope with the Pulse?",
+"back": "Elastic fibres which stretch and recoil between surges."
+},
+{
+"id": "anki-biology-1640695962231",
+"front": "Why do capillaries enable diffusion?",
+"back": "They have very thin walls"
+},
+{
+"id": "anki-biology-1640696009677",
+"front": "What do thin walls enable?",
+"back": "Rapid diffusion of substances such as:\nglucose\ncarbon dioxide"
+},
+{
+"id": "anki-biology-1640696138767",
+"front": "What blood vessels does deoxygenated blood pass through?",
+"back": "Veins"
+},
+{
+"id": "anki-biology-1640696218341",
+"front": "Why do veins have a thin wall?",
+"back": "low blood pressure"
+},
+{
+"id": "anki-biology-1640696292610",
+"front": "Why do veins have valves?",
+"back": "Stop blood flowing backwards due to low blood pressure"
+},
+{
+"id": "anki-biology-1640696338589",
+"front": "What happens to the valves when the blood flows backwards?",
+"back": "The valves shut"
+}
+]
+},
+{
+"topic": "cell-biology",
+"topicTitle": null,
+"group": "Cell structure and transport",
+"subtopic": "Transport",
+"source": "GCSE AQA Biology (Triple)",
+"cards": [
+{
+"id": "anki-biology-1650190098397",
+"front": "What do single-celled organisms rely on to transport molecules in and out of their cells?",
+"back": "Having a large surface area to volume ratio. to carry out diffusion"
+},
+{
+"id": "anki-biology-1650190262437",
+"front": "What is the surface area to volume ratio?",
+"back": "How a smaller organism has a larger surface area to volume ratio. This means that substances would move in and out at a faster rate."
+},
+{
+"id": "anki-biology-1650190382237",
+"front": "Whats the SA:VR",
+"back": "2:1"
+},
+{
+"id": "anki-biology-1650190433132",
+"front": "What happens to the surface area to volume ratio as an Organism gets larger?",
+"back": "it falls sharply"
+},
+{
+"id": "anki-biology-1650190569273",
+"front": "Why do multicellular organisms face a huge problem in terms of SA:VR?",
+"back": "Their surface area is not large enough for their volume."
+},
+{
+"id": "anki-biology-1650190629696",
+"front": "How have animals solved the surface area to volume ratio problem?",
+"back": "With transport systems such as gas exchange."
+},
+{
+"id": "anki-biology-1650190678351",
+"front": "How do fish solve the surface area to volume ratio problem?",
+"back": "With Gills"
+},
+{
+"id": "anki-biology-1650190746121",
+"front": "How do fish get oxygen?",
+"back": "Oxygen rich water passes into the mouth then flows over gills where the oxygen is transported into the bloodstream."
+},
+{
+"id": "anki-biology-1650190820581",
+"front": "What are the purpose of the fine gill filaments?",
+"back": "This is where gas is passed in and out of the blood. They have a large surface area."
+},
+{
+"id": "anki-biology-1650190908370",
+"front": "How are the gill filaments adapted for gas exchange?",
+"back": "Capillary's run very close to the surface where oxygen can be easily transported into the bloodstream."
+},
+{
+"id": "anki-biology-1650190976329",
+"front": "What do the filaments thin membranes provide for gas exchange?",
+"back": "An easy pathway for oxygen to flow."
+},
+{
+"id": "anki-biology-1650195102258",
+"front": "What happens when a cell needs to bring in a molecule which is a low concentration outside of the cell?",
+"back": "The molecules cannot diffuse into the cell."
+},
+{
+"id": "anki-biology-1650195161168",
+"front": "What is active transport?",
+"back": "The movement of substances from a more dilute solution to a more concentrated solution against the concentration gradient."
+},
+{
+"id": "anki-biology-1650195339135",
+"front": "What does active transport require to occur?",
+"back": "Energy from respiration"
+},
+{
+"id": "anki-biology-1650195428754",
+"front": "What does this show?",
+"back": "The cells lining the small intestine."
+},
+{
+"id": "anki-biology-1650195465365",
+"front": "What is the cavity of the small intestine where food is digested?",
+"back": "The Lumen"
+},
+{
+"id": "anki-biology-1650195505876",
+"front": "What is found in the lumen?",
+"back": "The molecules produced when food is digested."
+},
+{
+"id": "anki-biology-1650195575982",
+"front": "Since the concentrations of sugars inside the cell are higher than the concentration outside the cell, how are molecules transported into the cells?",
+"back": "By Active transport"
+},
+{
+"id": "anki-biology-1650195653173",
+"front": "Why do cells which use active transport have a lot of mitochondria?",
+"back": "To provide as much energy as possible for active transport."
+},
+{
+"id": "anki-biology-1650195699311",
+"front": "What do root hair cells in plants Actively transport?",
+"back": "Mineral Ions"
+},
+{
+"id": "anki-biology-1650195737216",
+"front": "Why do plants need magnesium?",
+"back": "To make chlorophyll in the leaves."
+},
+{
+"id": "anki-biology-1650195779733",
+"front": "Since the concentration of mineral ions are greater inside the cell than outside the cell, what does the plant cell do?",
+"back": "Actively transports them from the soil into the plant cell."
+},
+{
+"id": "anki-biology-1650191987690",
+"front": "Define osmosis.",
+"back": "The diffusion of water from a dilute solution to a concentrated solution through a partially permeable membrane."
+},
+{
+"id": "anki-biology-1650192077244",
+"front": "This is a dilute sugar solution. What is the waters concentration?",
+"back": "High"
+},
+{
+"id": "anki-biology-1650192096381",
+"front": "This is a Concentrated sugar solution. What is the waters concentration?",
+"back": "Low"
+},
+{
+"id": "anki-biology-1650192173128",
+"front": "What are partially permeable membranes?",
+"back": "Membranes that allow some molecules to pass through, but not all molecules. depending on size."
+},
+{
+"id": "anki-biology-1650192271050",
+"front": "Since the membrane only allows water to pass through what will happen?",
+"back": "The water will diffuse from the high concentration to the low concentration."
+},
+{
+"id": "anki-biology-1650192324469",
+"front": "What is the concentration of water in a cell's cytoplasm?",
+"back": "Relatively low concentration of water."
+},
+{
+"id": "anki-biology-1650192400034",
+"front": "What happens when we place a cell inside water?",
+"back": "Water will move by osmosis from outside the cell, inside the cell."
+},
+{
+"id": "anki-biology-1650192871049",
+"front": "Simply what is osmosis?",
+"back": "The diffusion of water."
+},
+{
+"id": "anki-biology-1650193068669",
+"front": "Since cells have a low concentration of water within the cytoplasm, what will happen if you add it to a water solution?",
+"back": "Water will move into the cell by osmosis and the cell will expand and could burst."
+},
+{
+"id": "anki-biology-1650193146581",
+"front": "What will happen if we place a cell within a concentrated solution with a low concentration of water?",
+"back": "Water will move out of the cell by osmosis and the cell will shrink."
+},
+{
+"id": "anki-biology-1650193242686",
+"front": "What happens when we place a plant cell in a solution of water?",
+"back": "Water will move into the cell by osmosis and the cell will expand."
+},
+{
+"id": "anki-biology-1650193278952",
+"front": "What in the plant cell prevents the cell from bursting?",
+"back": "Cell wall"
+},
+{
+"id": "anki-biology-1650193327773",
+"front": "Since the cell wall of a plant cell stops it from bursting, what do scientists call its state?",
+"back": "Turgid"
+},
+{
+"id": "anki-biology-1650193390974",
+"front": "What happens if we place a plant cell in a concentrated solution with a low concentration of water?",
+"back": "Water will move out of the plant by osmosis and the cell will shrink."
+},
+{
+"id": "anki-biology-1650193435067",
+"front": "Since the cell wall of a plant cell stops the cell from bursting, what is the scientific name for its state?",
+"back": "Flaccid"
+},
+{
+"id": "anki-biology-1650187189319",
+"front": "Where do molecules enter and leave the cell?",
+"back": "Cell membrane."
+},
+{
+"id": "anki-biology-1650187286866",
+"front": "Define diffusion.",
+"back": "The spreading out of particles (liquid & gas) resulting in a net movement from an area of high concentration to an area of low concentration."
+},
+{
+"id": "anki-biology-1650187313742",
+"front": "What is net movement?",
+"back": "Overall movement"
+},
+{
+"id": "anki-biology-1650187458434",
+"front": "What 3 molecules move in and out of cells by diffusion?",
+"back": "Urea\n\nCO2\n\nO2"
+},
+{
+"id": "anki-biology-1650187540224",
+"front": "Why do cells need oxygen?",
+"back": "Respiration."
+},
+{
+"id": "anki-biology-1650187646239",
+"front": "Where in the cell does respiration occur?",
+"back": "Mitocondria"
+},
+{
+"id": "anki-biology-1650187899359",
+"front": "Why are cells surrounded by a high concentration of oxygen?",
+"back": "Due to oxygen being transported into the bloodstream from the lungs."
+},
+{
+"id": "anki-biology-1650188011969",
+"front": "Since there is a higher concentration of oxygen inside a cell than outside what happens?",
+"back": "Oxygen molecules move into the cell by diffusion."
+},
+{
+"id": "anki-biology-1650188055863",
+"front": "What is the waste gas produced by respiration, within a human cell?",
+"back": "CO2"
+},
+{
+"id": "anki-biology-1650188471121",
+"front": "Since there is a higher concentration of CO2 within a cell (waste gas produced by respiration) than outside a cell, what will happen?",
+"back": "The CO2 will move out of the cell to an area of low concentration."
+},
+{
+"id": "anki-biology-1650188518676",
+"front": "What is urea?",
+"back": "A waste product produced by cells. which is exreted through the kidneys to urine"
+},
+{
+"id": "anki-biology-1650188631417",
+"front": "Since urea is a waste product from cells, and has a higher concentration within a cell, what will happen to it?",
+"back": "It will diffuse out of the cell to an area of low concentration into the blood plasma."
+},
+{
+"id": "anki-biology-1650188778174",
+"front": "What are the 3 main factors that effect the rate of diffusion?",
+"back": "Difference in concentrations\n\nTemperature\n\nSurface area of membrane"
+},
+{
+"id": "anki-biology-1650188828846",
+"front": "What will happen here?",
+"back": "Molecules will diffuse into the cell. at a fast rate"
+},
+{
+"id": "anki-biology-1650188902339",
+"front": "What will happen here?",
+"back": "Molecules will diffuse inside of a cell. at a slow rate"
+},
+{
+"id": "anki-biology-1650189015250",
+"front": "Why will the movement of particles be greater in A than B?\n\nA\n\nB",
+"back": "Due to the greater concentration gradient."
+},
+{
+"id": "anki-biology-1650189098984",
+"front": "What is concentration gradient?",
+"back": "The greater the concentration gradient, the faster diffusion takes place.\n\nThe smaller the concentration gradient, the slower diffusion takes place."
+},
+{
+"id": "anki-biology-1650189149740",
+"front": "What will a higher temperature do to the rate of diffusion?",
+"back": "Increase the rate of diffusion."
+},
+{
+"id": "anki-biology-1650189177075",
+"front": "What will a lower temperature do to the rate of diffusion?",
+"back": "Decrease the rate of diffusion."
+},
+{
+"id": "anki-biology-1650189221096",
+"front": "Why will a higher temperature increase the rate of diffusion?",
+"back": "The particles have more kinetic energy and are moving faster."
+},
+{
+"id": "anki-biology-1650189329015",
+"front": "What will having a larger surface area do to a cells rate of diffusion?",
+"back": "Increase it"
+},
+{
+"id": "anki-biology-1650189371713",
+"front": "Which cell will have a greater rate of diffusion?",
+"back": "Villi"
+},
+{
+"id": "anki-biology-1650189403661",
+"front": "What does a greater surface area of the cell membrane due to the rate of diffusion?",
+"back": "Increases it"
+},
+{
+"id": "anki-biology-1650194049581",
+"front": "Step 1:\nWhy do we peel the potato for this experiment?",
+"back": "This is because the potato skin can affect osmosis."
+},
+{
+"id": "anki-biology-1650194098688",
+"front": "Step 2:\nWhy do we use a cork borer and a scalpel to cut the potatoes?",
+"back": "So they are all the same length & diameter."
+},
+{
+"id": "anki-biology-1650194248964",
+"front": "Step 3:\nWhy do we weigh the potato samples?",
+"back": "This experiment is seeing how osmosis changes the weight of the plant tissues in different concentrations of solution."
+},
+{
+"id": "anki-biology-1650194336173",
+"front": "Step 4:\nFor each potato sample, what do we add to each to test?",
+"back": "Different concentrations of sugar solutions.\ne.g"
+},
+{
+"id": "anki-biology-1650194401021",
+"front": "Step 4:\nWhy do we use distilled water and not tap water?",
+"back": "Tap water has dissolved substances which could affect the osmosis."
+},
+{
+"id": "anki-biology-1650194456420",
+"front": "Step 5:\nWhy do we leave the potatoes in the test tubes overnight?",
+"back": "To allow osmosis to take place."
+},
+{
+"id": "anki-biology-1650194516444",
+"front": "Step 6:\nWhy do we dry the potato samples on paper towels?",
+"back": "Remove any surface moisture."
+},
+{
+"id": "anki-biology-1650194597988",
+"front": "Step 7:\nWhy do we measure the length and the mass of the potato samples again after the experiment?",
+"back": "We are calculating the percentage change in length and mass of the potato samples."
+},
+{
+"id": "anki-biology-1650194784362",
+"front": "What does this show about the potato in distilled water?",
+"back": "The potato in the distilled water solution gains mass."
+},
+{
+"id": "anki-biology-1650194836249",
+"front": "What happens to the mass of the potato in the concentrated sugar solution?",
+"back": "Looses mass by osmosis"
+},
+{
+"id": "anki-biology-1650194925862",
+"front": "Why is the change in mass zero (by the arrow)?",
+"back": "The concentration outside the cell is the concentration inside the cell so osmosis wont occur"
+}
+]
+}
+]

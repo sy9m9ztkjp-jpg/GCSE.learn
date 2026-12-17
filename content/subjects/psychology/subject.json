@@ -57,13 +57,173 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "development-how-did-you-develop",
+              "title": "Development: how did you develop?",
+              "draws": [
+                "development"
+              ]
+            },
+            {
+              "id": "memory-how-does-your-memory-work",
+              "title": "Memory: how does your memory work?",
+              "draws": [
+                "memory"
+              ]
+            },
+            {
+              "id": "psychological-problems-how-would-psychological-problems-affect-you",
+              "title": "Psychological problems: how would psychological problems affect you?",
+              "draws": [
+                "psychological-problems"
+              ]
+            },
+            {
+              "id": "the-brain-and-neuropsychology-how-does-your-brain-affect-you",
+              "title": "The brain and neuropsychology: how does your brain affect you?",
+              "draws": [
+                "brain-and-neuropsychology"
+              ]
+            },
+            {
+              "id": "social-influence-how-do-others-affect-you",
+              "title": "Social influence: how do others affect you?",
+              "draws": [
+                "social-influence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "criminal-psychology-why-do-people-become-criminals",
+              "title": "Criminal psychology: why do people become criminals?",
+              "draws": [
+                "social-influence"
+              ]
+            },
+            {
+              "id": "the-self-what-makes-you-who-you-are",
+              "title": "The self: what makes you who you are?",
+              "draws": [
+                "development"
+              ]
+            },
+            {
+              "id": "perception-how-do-you-interpret-the-world-around-you",
+              "title": "Perception: how do you interpret the world around you?",
+              "draws": [
+                "perception"
+              ]
+            },
+            {
+              "id": "sleep-and-dreaming-why-do-you-need-to-sleep-and-dream",
+              "title": "Sleep and dreaming: why do you need to sleep and dream?",
+              "draws": [
+                "brain-and-neuropsychology"
+              ]
+            },
+            {
+              "id": "language-thought-and-communication-how-do-you-communicate-with-others",
+              "title": "Language, thought and communication: how do you communicate with others?",
+              "draws": [
+                "language-thought-and-communication"
+              ]
+            },
+            {
+              "id": "research-methods",
+              "title": "Research methods",
+              "draws": [
+                "research-methods"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1PS0",
+      "examNote": "Paper 1 (1 hour 45 minutes) and Paper 2 (1 hour 20 minutes)."
     },
     "ocr": {
-      "papers": []
-    },
-    "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "criminal-behaviour",
+              "title": "Criminal behaviour",
+              "draws": [
+                "social-influence"
+              ]
+            },
+            {
+              "id": "development",
+              "title": "Development",
+              "draws": [
+                "development"
+              ]
+            },
+            {
+              "id": "psychological-problems",
+              "title": "Psychological problems",
+              "draws": [
+                "psychological-problems"
+              ]
+            },
+            {
+              "id": "research-methods",
+              "title": "Research methods",
+              "draws": [
+                "research-methods"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "social-influence",
+              "title": "Social influence",
+              "draws": [
+                "social-influence"
+              ]
+            },
+            {
+              "id": "memory",
+              "title": "Memory",
+              "draws": [
+                "memory"
+              ]
+            },
+            {
+              "id": "sleep-and-dreaming",
+              "title": "Sleep and dreaming",
+              "draws": [
+                "brain-and-neuropsychology"
+              ]
+            },
+            {
+              "id": "research-methods-paper-2",
+              "title": "Research methods (Paper 2)",
+              "draws": [
+                "research-methods"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J203",
+      "examNote": "Paper 1 Studies and applications in psychology 1. Paper 2 Studies and applications in psychology 2."
     }
   }
 }

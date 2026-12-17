@@ -6,15 +6,219 @@
   "order": 12,
   "boards": {
     "aqa": {
-      "papers": [],
+      "papers": [
+        {
+          "id": "theme-1-people-and-lifestyle",
+          "name": "Theme 1: People and lifestyle",
+          "topics": [
+            {
+              "id": "identity-and-relationships-with-others",
+              "title": "Identity and relationships with others",
+              "draws": [
+                "identity-and-relationships"
+              ]
+            },
+            {
+              "id": "healthy-living-and-lifestyle",
+              "title": "Healthy living and lifestyle",
+              "draws": [
+                "healthy-living"
+              ]
+            },
+            {
+              "id": "education-and-work",
+              "title": "Education and work",
+              "draws": [
+                "education-and-work"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theme-2-popular-culture",
+          "name": "Theme 2: Popular culture",
+          "topics": [
+            {
+              "id": "free-time-activities",
+              "title": "Free-time activities",
+              "draws": [
+                "free-time"
+              ]
+            },
+            {
+              "id": "customs-festivals-and-celebrations",
+              "title": "Customs, festivals and celebrations",
+              "draws": [
+                "customs-and-festivals"
+              ]
+            },
+            {
+              "id": "celebrity-culture",
+              "title": "Celebrity culture",
+              "draws": [
+                "celebrity-culture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theme-3-communication-and-the-world-arou",
+          "name": "Theme 3: Communication and the world around us",
+          "topics": [
+            {
+              "id": "travel-and-tourism-including-places-of-interest",
+              "title": "Travel and tourism, including places of interest",
+              "draws": [
+                "travel-and-tourism"
+              ]
+            },
+            {
+              "id": "media-and-technology",
+              "title": "Media and technology",
+              "draws": [
+                "media-and-technology"
+              ]
+            },
+            {
+              "id": "the-environment-and-where-people-live",
+              "title": "The environment and where people live",
+              "draws": [
+                "environment-and-where-people-live"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar",
+          "name": "Grammar",
+          "topics": [
+            {
+              "id": "grammar-essentials",
+              "title": "Grammar essentials",
+              "draws": [
+                "grammar"
+              ]
+            }
+          ]
+        }
+      ],
       "specCode": "8692",
-      "specUrl": "https://www.aqa.org.uk/8692"
+      "examNote": "Four papers, each 25%: listening, speaking, reading and writing. Foundation or Higher tier."
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "themes",
+          "name": "Themes",
+          "topics": [
+            {
+              "id": "my-personal-world",
+              "title": "My personal world",
+              "draws": [
+                "identity-and-relationships"
+              ]
+            },
+            {
+              "id": "lifestyle-and-wellbeing",
+              "title": "Lifestyle and wellbeing",
+              "draws": [
+                "healthy-living"
+              ]
+            },
+            {
+              "id": "my-neighbourhood",
+              "title": "My neighbourhood",
+              "draws": [
+                "environment-and-where-people-live"
+              ]
+            },
+            {
+              "id": "media-and-technology",
+              "title": "Media and technology",
+              "draws": [
+                "media-and-technology"
+              ]
+            },
+            {
+              "id": "studying-and-my-future",
+              "title": "Studying and my future",
+              "draws": [
+                "education-and-work"
+              ]
+            },
+            {
+              "id": "travel-and-tourism",
+              "title": "Travel and tourism",
+              "draws": [
+                "travel-and-tourism"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar",
+          "name": "Grammar",
+          "topics": [
+            {
+              "id": "grammar-essentials",
+              "title": "Grammar essentials",
+              "draws": [
+                "grammar"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1SP1",
+      "examNote": "Four papers, each 25%: listening, speaking, reading and writing."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "themes",
+          "name": "Themes",
+          "topics": [
+            {
+              "id": "identity-and-culture",
+              "title": "Identity and culture",
+              "draws": [
+                "identity-and-relationships",
+                "free-time",
+                "customs-and-festivals"
+              ]
+            },
+            {
+              "id": "local-national-international-and-global-areas-of-interest",
+              "title": "Local, national, international and global areas of interest",
+              "draws": [
+                "environment-and-where-people-live",
+                "travel-and-tourism"
+              ]
+            },
+            {
+              "id": "current-and-future-study-and-employment",
+              "title": "Current and future study and employment",
+              "draws": [
+                "education-and-work"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar",
+          "name": "Grammar",
+          "topics": [
+            {
+              "id": "grammar-essentials",
+              "title": "Grammar essentials",
+              "draws": [
+                "grammar"
+              ]
+            }
+          ]
+        }
+      ],
+      "examNote": "Four components: listening, speaking, reading and writing."
     }
   }
 }

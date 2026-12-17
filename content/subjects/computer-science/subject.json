@@ -177,13 +177,265 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "computational-thinking",
+              "title": "Computational thinking",
+              "draws": [
+                "fundamentals-of-algorithms"
+              ]
+            },
+            {
+              "id": "data",
+              "title": "Data",
+              "draws": [
+                "fundamentals-of-data-representation"
+              ]
+            },
+            {
+              "id": "computers",
+              "title": "Computers",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "networks",
+              "title": "Networks",
+              "draws": [
+                "fundamentals-of-computer-networks",
+                "cyber-security"
+              ]
+            },
+            {
+              "id": "issues-and-impact",
+              "title": "Issues and impact",
+              "draws": [
+                "ethical-legal-and-environmental-impacts-of-digital-technology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "problem-solving-with-programming",
+              "title": "Problem solving with programming",
+              "draws": [
+                "programming",
+                "fundamentals-of-algorithms"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1CP2",
+      "examNote": "Paper 1 Principles of computer science (written). Paper 2 Application of computational thinking (on-screen Python)."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "computer-systems",
+          "name": "Computer systems",
+          "topics": [
+            {
+              "id": "systems-architecture",
+              "title": "Systems architecture",
+              "specRef": "1.1",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "memory-and-storage",
+              "title": "Memory and storage",
+              "specRef": "1.2",
+              "draws": [
+                "fundamentals-of-data-representation",
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "computer-networks-connections-and-protocols",
+              "title": "Computer networks, connections and protocols",
+              "specRef": "1.3",
+              "draws": [
+                "fundamentals-of-computer-networks"
+              ]
+            },
+            {
+              "id": "network-security",
+              "title": "Network security",
+              "specRef": "1.4",
+              "draws": [
+                "cyber-security"
+              ]
+            },
+            {
+              "id": "systems-software",
+              "title": "Systems software",
+              "specRef": "1.5",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "ethical-legal-cultural-and-environmental-impacts",
+              "title": "Ethical, legal, cultural and environmental impacts",
+              "specRef": "1.6",
+              "draws": [
+                "ethical-legal-and-environmental-impacts-of-digital-technology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "computational-thinking-algorithms-and-pr",
+          "name": "Computational thinking, algorithms and programming",
+          "topics": [
+            {
+              "id": "algorithms",
+              "title": "Algorithms",
+              "specRef": "2.1",
+              "draws": [
+                "fundamentals-of-algorithms"
+              ]
+            },
+            {
+              "id": "programming-fundamentals",
+              "title": "Programming fundamentals",
+              "specRef": "2.2",
+              "draws": [
+                "programming"
+              ]
+            },
+            {
+              "id": "producing-robust-programs",
+              "title": "Producing robust programs",
+              "specRef": "2.3",
+              "draws": [
+                "programming"
+              ]
+            },
+            {
+              "id": "boolean-logic",
+              "title": "Boolean logic",
+              "specRef": "2.4",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "programming-languages-and-ides",
+              "title": "Programming languages and IDEs",
+              "specRef": "2.5",
+              "draws": [
+                "computer-systems",
+                "programming"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J277",
+      "examNote": "Paper 1 Computer systems. Paper 2 Computational thinking, algorithms and programming. Each 1 hour 30 minutes."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "hardware",
+              "title": "Hardware",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "logical-operations",
+              "title": "Logical operations",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "communication",
+              "title": "Communication",
+              "draws": [
+                "fundamentals-of-computer-networks"
+              ]
+            },
+            {
+              "id": "data-representation-and-data-types",
+              "title": "Data representation and data types",
+              "draws": [
+                "fundamentals-of-data-representation"
+              ]
+            },
+            {
+              "id": "operating-systems",
+              "title": "Operating systems",
+              "draws": [
+                "computer-systems"
+              ]
+            },
+            {
+              "id": "principles-of-programming",
+              "title": "Principles of programming",
+              "draws": [
+                "programming"
+              ]
+            },
+            {
+              "id": "software-engineering",
+              "title": "Software engineering",
+              "draws": [
+                "programming"
+              ]
+            },
+            {
+              "id": "impacts-of-digital-technology",
+              "title": "Impacts of digital technology",
+              "draws": [
+                "ethical-legal-and-environmental-impacts-of-digital-technology",
+                "cyber-security"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "algorithms-and-programming-constructs",
+              "title": "Algorithms and programming constructs",
+              "draws": [
+                "fundamentals-of-algorithms",
+                "programming"
+              ]
+            },
+            {
+              "id": "data-structures-and-data-management",
+              "title": "Data structures and data management",
+              "draws": [
+                "relational-databases-and-structured-query-language-sql",
+                "fundamentals-of-data-representation"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C500QS",
+      "examNote": "Component 1 Understanding computer science (written). Component 2 Computational thinking and programming (on-screen)."
     }
   }
 }

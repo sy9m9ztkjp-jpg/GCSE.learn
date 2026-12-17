@@ -119,13 +119,507 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1-the-physical-environment",
+          "name": "Paper 1: The physical environment",
+          "topics": [
+            {
+              "id": "the-changing-landscapes-of-the-uk",
+              "title": "The changing landscapes of the UK",
+              "draws": [
+                "physical-landscapes-in-the-uk"
+              ]
+            },
+            {
+              "id": "weather-hazards-and-climate-change",
+              "title": "Weather hazards and climate change",
+              "draws": [
+                "the-challenge-of-natural-hazards"
+              ]
+            },
+            {
+              "id": "ecosystems-biodiversity-and-management",
+              "title": "Ecosystems, biodiversity and management",
+              "draws": [
+                "the-living-world"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-the-human-environment",
+          "name": "Paper 2: The human environment",
+          "topics": [
+            {
+              "id": "changing-cities",
+              "title": "Changing cities",
+              "draws": [
+                "urban-issues-and-challenges"
+              ]
+            },
+            {
+              "id": "global-development",
+              "title": "Global development",
+              "draws": [
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "resource-management",
+              "title": "Resource management",
+              "draws": [
+                "the-challenge-of-resource-management"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-3-geographical-investigations",
+          "name": "Paper 3: Geographical investigations",
+          "topics": [
+            {
+              "id": "fieldwork",
+              "title": "Fieldwork",
+              "draws": [
+                "fieldwork"
+              ]
+            },
+            {
+              "id": "uk-challenges",
+              "title": "UK challenges",
+              "draws": [
+                "issue-evaluation",
+                "the-challenge-of-resource-management"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1GA0",
+      "label": "Edexcel A",
+      "examNote": "Three papers: The physical environment, The human environment, Geographical investigations."
+    },
+    "edexcel-b": {
+      "papers": [
+        {
+          "id": "paper-1-global-geographical-issues",
+          "name": "Paper 1: Global geographical issues",
+          "topics": [
+            {
+              "id": "hazardous-earth",
+              "title": "Hazardous Earth",
+              "draws": [
+                "the-challenge-of-natural-hazards"
+              ]
+            },
+            {
+              "id": "development-dynamics",
+              "title": "Development dynamics",
+              "draws": [
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "challenges-of-an-urbanising-world",
+              "title": "Challenges of an urbanising world",
+              "draws": [
+                "urban-issues-and-challenges"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-uk-geographical-issues",
+          "name": "Paper 2: UK geographical issues",
+          "topics": [
+            {
+              "id": "the-uks-evolving-physical-landscape",
+              "title": "The UK's evolving physical landscape",
+              "draws": [
+                "physical-landscapes-in-the-uk"
+              ]
+            },
+            {
+              "id": "the-uks-evolving-human-landscape",
+              "title": "The UK's evolving human landscape",
+              "draws": [
+                "urban-issues-and-challenges",
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "geographical-investigations",
+              "title": "Geographical investigations",
+              "draws": [
+                "fieldwork"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-3-people-and-environment-issues",
+          "name": "Paper 3: People and environment issues",
+          "topics": [
+            {
+              "id": "people-and-the-biosphere",
+              "title": "People and the biosphere",
+              "draws": [
+                "the-living-world"
+              ]
+            },
+            {
+              "id": "forests-under-threat",
+              "title": "Forests under threat",
+              "draws": [
+                "the-living-world"
+              ]
+            },
+            {
+              "id": "consuming-energy-resources",
+              "title": "Consuming energy resources",
+              "draws": [
+                "the-challenge-of-resource-management"
+              ]
+            },
+            {
+              "id": "making-geographical-decisions",
+              "title": "Making geographical decisions",
+              "draws": [
+                "issue-evaluation"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1GB0",
+      "label": "Edexcel B",
+      "examNote": "Three papers: Global geographical issues, UK geographical issues, People and environment issues."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "living-in-the-uk-today",
+          "name": "Living in the UK today",
+          "topics": [
+            {
+              "id": "landscapes-of-the-uk",
+              "title": "Landscapes of the UK",
+              "draws": [
+                "physical-landscapes-in-the-uk"
+              ]
+            },
+            {
+              "id": "people-of-the-uk",
+              "title": "People of the UK",
+              "draws": [
+                "urban-issues-and-challenges",
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "uk-environmental-challenges",
+              "title": "UK environmental challenges",
+              "draws": [
+                "the-challenge-of-resource-management"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-world-around-us",
+          "name": "The world around us",
+          "topics": [
+            {
+              "id": "ecosystems-of-the-planet",
+              "title": "Ecosystems of the planet",
+              "draws": [
+                "the-living-world"
+              ]
+            },
+            {
+              "id": "people-of-the-planet",
+              "title": "People of the planet",
+              "draws": [
+                "the-changing-economic-world",
+                "urban-issues-and-challenges"
+              ]
+            },
+            {
+              "id": "environmental-threats-to-our-planet",
+              "title": "Environmental threats to our planet",
+              "draws": [
+                "the-challenge-of-natural-hazards"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geographical-skills",
+          "name": "Geographical skills",
+          "topics": [
+            {
+              "id": "geographical-skills-and-fieldwork",
+              "title": "Geographical skills and fieldwork",
+              "draws": [
+                "fieldwork"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J383",
+      "label": "OCR A",
+      "examNote": "Three papers: Living in the UK today, The world around us, Geographical skills."
+    },
+    "ocr-b": {
+      "papers": [
+        {
+          "id": "our-natural-world",
+          "name": "Our natural world",
+          "topics": [
+            {
+              "id": "global-hazards",
+              "title": "Global hazards",
+              "draws": [
+                "the-challenge-of-natural-hazards"
+              ]
+            },
+            {
+              "id": "changing-climate",
+              "title": "Changing climate",
+              "draws": [
+                "the-challenge-of-natural-hazards"
+              ]
+            },
+            {
+              "id": "distinctive-landscapes",
+              "title": "Distinctive landscapes",
+              "draws": [
+                "physical-landscapes-in-the-uk"
+              ]
+            },
+            {
+              "id": "sustaining-ecosystems",
+              "title": "Sustaining ecosystems",
+              "draws": [
+                "the-living-world"
+              ]
+            },
+            {
+              "id": "fieldwork-enquiry",
+              "title": "Fieldwork enquiry",
+              "draws": [
+                "fieldwork"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "people-and-society",
+          "name": "People and society",
+          "topics": [
+            {
+              "id": "urban-futures",
+              "title": "Urban futures",
+              "draws": [
+                "urban-issues-and-challenges"
+              ]
+            },
+            {
+              "id": "dynamic-development",
+              "title": "Dynamic development",
+              "draws": [
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "uk-in-the-21st-century",
+              "title": "UK in the 21st century",
+              "draws": [
+                "urban-issues-and-challenges",
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "resource-reliance",
+              "title": "Resource reliance",
+              "draws": [
+                "the-challenge-of-resource-management"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geographical-exploration",
+          "name": "Geographical exploration",
+          "topics": [
+            {
+              "id": "decision-making-exercise",
+              "title": "Decision-making exercise",
+              "draws": [
+                "issue-evaluation"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J384",
+      "label": "OCR B",
+      "examNote": "Three papers: Our natural world, People and society, Geographical exploration."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "landscapes-and-physical-processes",
+              "title": "Landscapes and physical processes",
+              "draws": [
+                "physical-landscapes-in-the-uk"
+              ]
+            },
+            {
+              "id": "rural-urban-links",
+              "title": "Rural-urban links",
+              "draws": [
+                "urban-issues-and-challenges"
+              ]
+            },
+            {
+              "id": "tectonic-landscapes-and-hazards",
+              "title": "Tectonic landscapes and hazards",
+              "draws": [
+                "the-challenge-of-natural-hazards"
+              ]
+            },
+            {
+              "id": "coastal-hazards-and-their-management",
+              "title": "Coastal hazards and their management",
+              "draws": [
+                "physical-landscapes-in-the-uk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "weather-climate-and-ecosystems",
+              "title": "Weather, climate and ecosystems",
+              "draws": [
+                "the-challenge-of-natural-hazards",
+                "the-living-world"
+              ]
+            },
+            {
+              "id": "development-and-resource-issues",
+              "title": "Development and resource issues",
+              "draws": [
+                "the-changing-economic-world",
+                "the-challenge-of-resource-management"
+              ]
+            },
+            {
+              "id": "social-development-issues",
+              "title": "Social development issues",
+              "draws": [
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "environmental-challenges",
+              "title": "Environmental challenges",
+              "draws": [
+                "the-challenge-of-resource-management"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-3",
+          "name": "Component 3",
+          "topics": [
+            {
+              "id": "applied-fieldwork-enquiry",
+              "title": "Applied fieldwork enquiry",
+              "draws": [
+                "fieldwork"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C111QS",
+      "label": "Eduqas A",
+      "examNote": "Three components: Changing physical and human landscapes, Environmental and development issues, Applied fieldwork enquiry."
+    },
+    "eduqas-b": {
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "changing-places-changing-economies",
+              "title": "Changing places, changing economies",
+              "draws": [
+                "urban-issues-and-challenges",
+                "the-changing-economic-world"
+              ]
+            },
+            {
+              "id": "changing-environments",
+              "title": "Changing environments",
+              "draws": [
+                "physical-landscapes-in-the-uk",
+                "the-challenge-of-natural-hazards"
+              ]
+            },
+            {
+              "id": "environmental-challenges",
+              "title": "Environmental challenges",
+              "draws": [
+                "the-challenge-of-resource-management",
+                "the-living-world"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "problem-solving-geography",
+              "title": "Problem solving geography",
+              "draws": [
+                "issue-evaluation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-3",
+          "name": "Component 3",
+          "topics": [
+            {
+              "id": "applied-fieldwork-enquiry",
+              "title": "Applied fieldwork enquiry",
+              "draws": [
+                "fieldwork"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C112QS",
+      "label": "Eduqas B",
+      "examNote": "Three components: Investigating geographical issues, Problem solving geography, Applied fieldwork enquiry."
     }
   }
 }

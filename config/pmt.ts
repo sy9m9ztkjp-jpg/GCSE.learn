@@ -13,12 +13,12 @@ type BoardLinks = Partial<Record<BoardId, string>>;
 /** Board-level "questions by topic" and notes pages. */
 export const PMT_REVISION: Record<string, BoardLinks> = {
   maths: { aqa: `${PMT}/maths-revision/gcse-questions-aqa/`, edexcel: `${PMT}/maths-revision/gcse-questions-edexcel/`, ocr: `${PMT}/maths-revision/gcse-questions-ocr/` },
-  biology: { aqa: `${PMT}/biology-revision/gcse-aqa/`, edexcel: `${PMT}/biology-revision/gcse-edexcel/`, ocr: `${PMT}/biology-revision/gcse-ocr-a/`, eduqas: `${PMT}/biology-revision/gcse-wjec-eduqas/` },
-  chemistry: { aqa: `${PMT}/chemistry-revision/gcse-aqa/`, edexcel: `${PMT}/chemistry-revision/gcse-edexcel/`, ocr: `${PMT}/chemistry-revision/gcse-ocr-a/`, eduqas: `${PMT}/chemistry-revision/gcse-wjec-eduqas/` },
-  physics: { aqa: `${PMT}/physics-revision/gcse-aqa/`, edexcel: `${PMT}/physics-revision/gcse-edexcel/`, ocr: `${PMT}/physics-revision/gcse-ocr-a/`, eduqas: `${PMT}/physics-revision/gcse-wjec-eduqas/` },
+  biology: { aqa: `${PMT}/biology-revision/gcse-aqa/`, edexcel: `${PMT}/biology-revision/gcse-edexcel/`, ocr: `${PMT}/biology-revision/gcse-ocr-a/`, "ocr-b": `${PMT}/biology-revision/gcse-ocr-b/`, eduqas: `${PMT}/biology-revision/gcse-wjec-eduqas/` },
+  chemistry: { aqa: `${PMT}/chemistry-revision/gcse-aqa/`, edexcel: `${PMT}/chemistry-revision/gcse-edexcel/`, ocr: `${PMT}/chemistry-revision/gcse-ocr-a/`, "ocr-b": `${PMT}/chemistry-revision/gcse-ocr-b/`, eduqas: `${PMT}/chemistry-revision/gcse-wjec-eduqas/` },
+  physics: { aqa: `${PMT}/physics-revision/gcse-aqa/`, edexcel: `${PMT}/physics-revision/gcse-edexcel/`, ocr: `${PMT}/physics-revision/gcse-ocr-a/`, "ocr-b": `${PMT}/physics-revision/gcse-ocr-b/`, eduqas: `${PMT}/physics-revision/gcse-wjec-eduqas/` },
   "english-language": { aqa: `${PMT}/english-revision/gcse-aqa-language/`, edexcel: `${PMT}/english-revision/gcse-edexcel-language/` },
   "english-literature": { aqa: `${PMT}/english-revision/gcse-aqa/`, edexcel: `${PMT}/english-revision/gcse-edexcel/`, ocr: `${PMT}/english-revision/gcse-ocr/`, eduqas: `${PMT}/english-revision/gcse-eduqas/` },
-  geography: { aqa: `${PMT}/geography-revision/gcse-aqa/`, edexcel: `${PMT}/geography-revision/gcse-edexcel-a/` },
+  geography: { aqa: `${PMT}/geography-revision/gcse-aqa/`, edexcel: `${PMT}/geography-revision/gcse-edexcel-a/`, "edexcel-b": `${PMT}/geography-revision/gcse-edexcel-b/` },
   "computer-science": { aqa: `${PMT}/computer-science-revision/gcse-aqa/`, ocr: `${PMT}/computer-science-revision/gcse-ocr/` },
 };
 

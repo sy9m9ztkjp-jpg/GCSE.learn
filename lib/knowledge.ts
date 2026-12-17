@@ -37,7 +37,7 @@ export function knowledgeKeys(): string[] {
 export function topicKeys(subject: string, topic: Pick<Topic, "id" | "draws">): string[] {
   const own = `${subject}/${topic.id}`;
   const extra = (topic.draws ?? []).map((d) => (d.includes("/") ? d : `${subject}/${d}`));
-  return [own, ...extra];
+  return [...new Set([own, ...extra])];
 }
 
 function titleFor(key: string) {

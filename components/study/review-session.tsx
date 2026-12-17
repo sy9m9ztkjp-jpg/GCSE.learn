@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ChevronDown, Layers, RotateCcw, Search, Trash2, Upload } from "lucide-react";
+import { ChevronRight, Layers, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { EmptyState, Skeleton } from "@/components/ui/states";
 import { Confetti } from "@/components/ui/confetti";
@@ -68,8 +68,7 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
   const [queue, setQueue] = useState<QueueItem[] | null>(null);
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0);
-  const [filter, setFilter] = useState("");
-  const [openDeck, setOpenDeck] = useState<string | null>(null);
+  const [pick, setPick] = useState<{ subject?: string; topic?: string }>({});
   const [showImport, setShowImport] = useState(false);
 
   useEffect(() => setDeckKey(new URLSearchParams(window.location.search).get("deck")), []);
@@ -90,11 +89,13 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
 
   // A ?deck= link (from a topic page) studies that deck alone.
   const linked = deckKey ? decks.find((d) => d.key === deckKey) ?? customDecks.find((d) => d.key === deckKey) : undefined;
-  const chosenKeys = linked ? [linked.key] : (prefs.decks ?? available.map((d) => d.key));
+  // Subject > topic > subtopic drill-down. The scope is whatever is open now.
   const chosen = useMemo(
-    () => (linked ? [linked] : available.filter((d) => chosenKeys.includes(d.key))),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [linked, available, chosenKeys.join("|")],
+    () =>
+      linked
+        ? [linked]
+        : available.filter((d) => (!pick.subject || d.subject === pick.subject) && (!pick.topic || d.topic === pick.topic)),
+    [linked, available, pick.subject, pick.topic],
   );
   const excluded = useMemo(() => new Set(prefs.excluded), [prefs.excluded]);
 
@@ -112,16 +113,14 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
     );
     return out;
   };
-  const pool = useMemo(() => cardsIn(chosen), [chosen, excluded]); // eslint-disable-line react-hooks/exhaustive-deps
-  const due = pool.filter((c) => isDue(states[c.id], today));
-  const fresh = pool.filter((c) => !states[c.id]);
-  const learned = pool.filter((c) => isLearned(states[c.id])).length;
-  const newCount = prefs.newLimit ? Math.min(prefs.newLimit, fresh.length) : fresh.length;
-  const sessionSize = prefs.mode === "cram" ? pool.length : prefs.mode === "due" ? due.length : due.length + newCount;
 
-  const start = () => {
-    const q =
-      prefs.mode === "cram" ? shuffle(pool) : prefs.mode === "due" ? due : [...due, ...fresh.slice(0, newCount)];
+  const startWith = (list: Deck[]) => {
+    const p = cardsIn(list);
+    const d = p.filter((c) => isDue(states[c.id], today));
+    const f = p.filter((c) => !states[c.id]);
+    const n = prefs.newLimit ? Math.min(prefs.newLimit, f.length) : f.length;
+    const q = prefs.mode === "cram" ? shuffle(p) : prefs.mode === "due" ? d : [...d, ...f.slice(0, n)];
+    if (!q.length) return;
     setQueue(q);
     setFlipped(false);
     setDone(0);
@@ -213,7 +212,7 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
               )}
             >
               <span className="text-sm font-bold opacity-70">{flipped ? "Answer" : "Question"}</span>
-              <p className={cn("max-w-prose text-balance", flipped ? "text-lg" : "text-2xl font-bold")}>
+              <p className={cn("max-w-prose whitespace-pre-line text-balance", flipped ? "text-lg" : "text-2xl font-bold")}>
                 {flipped ? current.back : current.front}
               </p>
             </motion.div>
@@ -245,7 +244,8 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
     );
   }
 
-  // Overview: choose decks and cards, then start.
+
+  // Overview: pick a subject, then a topic, then a subtopic (or study at any level).
   if (!available.length && !linked)
     return (
       <div className="flex flex-col gap-6">
@@ -266,280 +266,206 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
       </div>
     );
 
-  const setKeys = (keys: string[]) => setPrefs((p) => ({ ...p, decks: keys }));
-  const toggleDeck = (key: string) => setKeys(chosenKeys.includes(key) ? chosenKeys.filter((k) => k !== key) : [...chosenKeys, key]);
-  const toggleCard = (id: string) =>
-    setPrefs((p) => ({ ...p, excluded: p.excluded.includes(id) ? p.excluded.filter((x) => x !== id) : [...p.excluded, id] }));
-  const subjectName = (id: string) => subjects.find((s) => s.id === id)?.name ?? "Other decks";
+  const subjectName = (id: string) => subjects.find((s) => s.id === id)?.name ?? "My decks";
+  const counts = (list: Deck[]) => {
+    const p = cardsIn(list);
+    return { total: p.length, due: p.filter((c) => isDue(states[c.id], today)).length, fresh: p.filter((c) => !states[c.id]).length };
+  };
+  const sizeOf = (list: Deck[]) => {
+    const c = counts(list);
+    const n = prefs.newLimit ? Math.min(prefs.newLimit, c.fresh) : c.fresh;
+    return prefs.mode === "cram" ? c.total : prefs.mode === "due" ? c.due : c.due + n;
+  };
+  const group = <T,>(list: Deck[], by: (d: Deck) => T) => {
+    const m = new Map<T, Deck[]>();
+    list.forEach((d) => m.set(by(d), [...(m.get(by(d)) ?? []), d]));
+    return [...m.entries()];
+  };
 
-  const q = filter.trim().toLowerCase();
-  const shown = available.filter((d) => !q || d.topicTitle.toLowerCase().includes(q) || subjectName(d.subject).toLowerCase().includes(q));
-  const groups = Array.from(new Set<string>(shown.map((d) => d.subject))).map((sid: string) => ({ sid, decks: shown.filter((d) => d.subject === sid) }));
+  // One row in a drill-down list.
+  const Row = ({ title, sub, list, onOpen }: { title: string; sub?: string; list: Deck[]; onOpen?: () => void }) => {
+    const c = counts(list);
+    const n = sizeOf(list);
+    return (
+      <li className="flex items-center gap-3 border-t border-hair px-4 py-3 first:border-t-0 sm:px-5">
+        <button
+          type="button"
+          onClick={onOpen ?? (() => startWith(list))}
+          className="flex min-h-12 flex-1 cursor-pointer flex-col items-start text-left"
+        >
+          <span className="font-bold">{title}</span>
+          <span className="text-sm text-ink-soft">
+            {sub ? `${sub}. ` : ""}
+            {c.total} cards{c.due ? `, ${c.due} due` : ""}
+            {c.fresh ? `, ${c.fresh} new` : ""}
+          </span>
+        </button>
+        {onOpen && <ChevronRight className="size-5 shrink-0 text-ink-soft" aria-hidden="true" />}
+        <Button size="sm" variant={n ? "primary" : "secondary"} disabled={!n} onClick={() => startWith(list)} aria-label={`Study ${title}`}>
+          {n ? `Study ${n}` : "Done"}
+        </Button>
+      </li>
+    );
+  };
 
-  const forecast = Array.from({ length: 14 }, (_, i) => {
-    const d = new Date();
-    d.setDate(d.getDate() + i);
-    const day = todayISO(d);
-    return { day, n: pool.filter((c) => states[c.id] && (i === 0 ? states[c.id].due <= day : states[c.id].due === day)).length };
-  });
-  const max = Math.max(1, ...forecast.map((f) => f.n));
+  const all = counts(available);
+  const inSubject = pick.subject ? available.filter((d) => d.subject === pick.subject) : [];
+  const inTopic = pick.topic ? inSubject.filter((d) => d.topic === pick.topic) : [];
 
   return (
-    <div className="flex flex-col gap-8 pb-24 lg:pb-0">
+    <div className="flex flex-col gap-8">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {(
           [
-            ["Due today", due.length, "bg-volt"],
-            ["New", fresh.length, "bg-band-sky"],
-            ["Learned", learned, "bg-band-lavender"],
-            ["Selected", pool.length, "bg-surface"],
+            ["Due today", all.due, "bg-volt"],
+            ["New", all.fresh, "bg-band-sky"],
+            ["Learned", cardsIn(available).filter((c) => isLearned(states[c.id])).length, "bg-band-lavender"],
+            ["All cards", all.total, "bg-surface"],
           ] as const
         ).map(([label, n, bg]) => (
           <div key={label} className={cn("rounded-card border border-line p-4", bg)}>
             <p className="text-sm font-bold">{label}</p>
-            <p className="font-display text-4xl leading-none">{n}</p>
+            <p className="font-display text-4xl leading-none">{n.toLocaleString("en-GB")}</p>
           </div>
         ))}
+      </div>
+
+      <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Session type">
+        {MODES.map((m) => (
+          <button
+            key={m.id}
+            type="button"
+            aria-pressed={prefs.mode === m.id}
+            title={m.hint}
+            onClick={() => setPrefs((p) => ({ ...p, mode: m.id }))}
+            className={cn("h-11 cursor-pointer rounded-full border border-line px-4 text-sm font-bold", prefs.mode === m.id ? "bg-ink text-paper" : "bg-surface hover:bg-surface-2")}
+          >
+            {m.label}
+          </button>
+        ))}
+        {prefs.mode === "scheduled" && (
+          <label className="ml-auto flex items-center gap-2 text-sm font-bold">
+            New cards per session
+            <select
+              value={prefs.newLimit}
+              onChange={(e) => setPrefs((p) => ({ ...p, newLimit: Number(e.target.value) }))}
+              className="h-11 rounded-full border border-line bg-surface px-3 font-bold"
+            >
+              {NEW_LIMITS.map((n) => (
+                <option key={n} value={n}>
+                  {n === 0 ? "All" : n}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
 
       {linked ? (
         <div className="flex flex-wrap items-center gap-3 rounded-card border border-line bg-band-lavender px-5 py-4">
           <p className="flex-1 font-bold">
-            Studying one deck: {subjectName(linked.subject)}, {linked.topicTitle}
+            {subjectName(linked.subject)}: {linked.topicTitle}
+            {linked.subtopic && linked.subtopic !== "Core cards" ? `, ${linked.subtopic}` : ""}
           </p>
+          <Button size="sm" disabled={!sizeOf([linked])} onClick={() => startWith([linked])}>
+            Study {sizeOf([linked])}
+          </Button>
           <Button asChild size="sm" variant="secondary">
             <Link href="/review" onClick={() => setDeckKey(null)}>
-              Choose decks instead
+              Choose other cards
             </Link>
           </Button>
         </div>
       ) : (
-        <section aria-labelledby="decks-h" className="flex flex-col gap-4">
+        <section aria-labelledby="pick-h" className="flex flex-col gap-4">
+          <nav aria-label="Where you are" className="flex flex-wrap items-center gap-1 text-sm font-bold">
+            <button type="button" onClick={() => setPick({})} className="min-h-11 cursor-pointer px-1 underline-offset-4 hover:underline">
+              All subjects
+            </button>
+            {pick.subject && (
+              <>
+                <ChevronRight className="size-4" aria-hidden="true" />
+                <button type="button" onClick={() => setPick({ subject: pick.subject })} className="min-h-11 cursor-pointer px-1 underline-offset-4 hover:underline">
+                  {subjectName(pick.subject)}
+                </button>
+              </>
+            )}
+            {pick.topic && (
+              <>
+                <ChevronRight className="size-4" aria-hidden="true" />
+                <span className="px-1">{inTopic[0]?.topicTitle}</span>
+              </>
+            )}
+          </nav>
+
           <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2 id="decks-h" className="text-2xl">Choose your decks</h2>
-              <p className="text-ink-soft">
-                {chosen.length} of {available.length} decks selected. Open a deck to switch single cards on or off.
-              </p>
-            </div>
-            <div className="flex gap-2">
-              <Button size="sm" variant="secondary" onClick={() => setKeys(available.map((d) => d.key))}>
-                Select all
-              </Button>
-              <Button size="sm" variant="ghost" onClick={() => setKeys([])}>
-                Clear
-              </Button>
-            </div>
+            <h2 id="pick-h" className="text-2xl">
+              {!pick.subject ? "Pick a subject" : !pick.topic ? "Pick a topic" : "Pick a subtopic"}
+            </h2>
+            <Button size="lg" disabled={!sizeOf(chosen)} onClick={() => startWith(chosen)}>
+              {sizeOf(chosen)
+                ? `Study ${!pick.subject ? "everything" : !pick.topic ? `all ${subjectName(pick.subject)}` : "this topic"}: ${sizeOf(chosen)}`
+                : "Nothing to study here"}
+            </Button>
           </div>
-          <label className="relative max-w-md">
-            <span className="sr-only">Search decks</span>
-            <Search className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-ink-soft" aria-hidden="true" />
-            <input
-              value={filter}
-              onChange={(e) => setFilter(e.target.value)}
-              placeholder="Search decks, e.g. cells or Macbeth"
-              className="h-12 w-full rounded-full border border-line bg-surface pl-12 pr-4 text-base font-medium"
-            />
-          </label>
 
-          {groups.length === 0 && <p className="text-ink-soft">No decks match “{filter}”.</p>}
-          {groups.map(({ sid, decks: list }) => {
-            const allOn = list.every((d) => chosenKeys.includes(d.key));
-            return (
-              <section key={sid} style={subjectStyle(sid)} aria-label={subjectName(sid)} className="flex flex-col gap-2">
-                <div className="flex items-center justify-between gap-3">
-                  <h3 className="flex items-center gap-2 text-lg">
-                    <span className="size-4 rounded-full border border-line bg-subject" aria-hidden="true" />
-                    {subjectName(sid)}
-                  </h3>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setKeys(allOn ? chosenKeys.filter((k) => !list.some((d) => d.key === k)) : Array.from(new Set<string>([...chosenKeys, ...list.map((d) => d.key)])))
-                    }
-                    className="min-h-11 cursor-pointer px-2 text-sm font-bold underline underline-offset-4"
-                  >
-                    {allOn ? `Clear ${subjectName(sid)}` : `Select all ${subjectName(sid)}`}
-                  </button>
-                </div>
-                <ul className="overflow-hidden rounded-card border border-line bg-surface">
-                  {list.map((d) => {
-                    const on = chosenKeys.includes(d.key);
-                    const dDue = d.cards.filter((c) => !excluded.has(c.id) && isDue(states[c.id], today)).length;
-                    const dNew = d.cards.filter((c) => !excluded.has(c.id) && !states[c.id]).length;
-                    const off = d.cards.filter((c) => excluded.has(c.id)).length;
-                    const open = openDeck === d.key;
-                    const custom = d.key.startsWith("custom/");
-                    return (
-                      <li key={d.key} className="border-t border-hair first:border-t-0">
-                        <div className="flex items-center gap-3 px-4 py-2 sm:px-5">
-                          <label className="flex min-h-12 flex-1 cursor-pointer items-center gap-3">
-                            <input type="checkbox" checked={on} onChange={() => toggleDeck(d.key)} className="size-5 shrink-0 accent-[var(--violet)]" />
-                            <span className="flex min-w-0 flex-col">
-                              <span className="font-bold">{d.topicTitle}</span>
-                              <span className="text-sm text-ink-soft">
-                                {d.cards.length} cards
-                                {dDue ? `, ${dDue} due` : ""}
-                                {dNew ? `, ${dNew} new` : ""}
-                                {off ? `, ${off} switched off` : ""}
-                                {custom ? ", imported" : ""}
-                              </span>
-                            </span>
-                          </label>
-                          {custom && (
-                            <button
-                              type="button"
-                              aria-label={`Delete ${d.topicTitle}`}
-                              onClick={() => {
-                                if (window.confirm(`Delete the imported deck “${d.topicTitle}”? Its review history is kept.`))
-                                  setCustomDecks((x) => x.filter((y) => y.key !== d.key));
-                              }}
-                              className="grid size-11 cursor-pointer place-items-center rounded-full hover:bg-surface-2"
-                            >
-                              <Trash2 className="size-5" aria-hidden="true" />
-                            </button>
-                          )}
-                          <button
-                            type="button"
-                            aria-expanded={open}
-                            aria-label={`${open ? "Hide" : "Show"} cards in ${d.topicTitle}`}
-                            onClick={() => setOpenDeck(open ? null : d.key)}
-                            className="grid size-11 cursor-pointer place-items-center rounded-full hover:bg-surface-2"
-                          >
-                            <ChevronDown className={cn("size-5 transition-transform duration-200", open && "rotate-180")} aria-hidden="true" />
-                          </button>
-                        </div>
-                        {open && (
-                          <ul className="flex max-h-96 flex-col overflow-y-auto border-t border-hair bg-paper px-4 py-2 sm:px-5">
-                            {d.cards.map((c) => (
-                              <li key={c.id}>
-                                <label className="flex min-h-11 cursor-pointer items-start gap-3 py-2">
-                                  <input type="checkbox" checked={!excluded.has(c.id)} onChange={() => toggleCard(c.id)} className="mt-0.5 size-5 shrink-0 accent-[var(--violet)]" />
-                                  <span className="flex flex-col">
-                                    <span className="font-medium">{c.front}</span>
-                                    <span className="text-sm text-ink-soft">{isLearned(states[c.id]) ? "Learned" : states[c.id] ? `Next ${states[c.id].due}` : "New"}</span>
-                                  </span>
-                                </label>
-                              </li>
-                            ))}
-                          </ul>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            );
-          })}
-        </section>
-      )}
+          {!pick.subject && (
+            <ul className="overflow-hidden rounded-card border border-line bg-surface">
+              {group(available, (d) => d.subject).map(([sid, list]) => (
+                <Row key={sid} title={subjectName(sid)} list={list} onOpen={() => setPick({ subject: sid })} />
+              ))}
+            </ul>
+          )}
 
-      <section aria-labelledby="session-h" className="flex flex-col gap-5 rounded-card border border-line bg-band-sky p-5">
-        <h2 id="session-h" className="text-2xl">Session</h2>
-        <fieldset className="flex flex-col gap-2">
-          <legend className="mb-2 font-bold">What to study</legend>
-          <div className="grid gap-2 sm:grid-cols-3">
-            {MODES.map((m) => {
-              const on = prefs.mode === m.id;
-              return (
-                <label
-                  key={m.id}
-                  className={cn(
-                    "flex min-h-16 cursor-pointer flex-col justify-center rounded-card border border-line px-4 py-3",
-                    "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ring",
-                    on ? "bg-ink text-paper" : "bg-surface hover:bg-surface-2",
-                  )}
-                >
-                  <input type="radio" name="mode" className="sr-only" checked={on} onChange={() => setPrefs((p) => ({ ...p, mode: m.id }))} />
-                  <span className="font-bold">{m.label}</span>
-                  <span className={cn("text-sm", on ? "opacity-80" : "text-ink-soft")}>{m.hint}</span>
-                </label>
-              );
-            })}
-          </div>
-        </fieldset>
-        {prefs.mode === "scheduled" && (
-          <fieldset className="flex flex-col gap-2">
-            <legend className="mb-2 font-bold">New cards this session</legend>
-            <div className="flex flex-wrap gap-2">
-              {NEW_LIMITS.map((n) => {
-                const on = prefs.newLimit === n;
+          {pick.subject && !pick.topic && (
+            <ul className="overflow-hidden rounded-card border border-line bg-surface" style={subjectStyle(pick.subject)}>
+              {group(inSubject, (d) => d.topic).map(([tid, list]) => {
+                const subs = new Set(list.map((d) => d.subtopic ?? d.topicTitle)).size;
                 return (
-                  <label
-                    key={n}
-                    className={cn(
-                      "inline-flex h-11 cursor-pointer items-center rounded-full border border-line px-5 font-bold",
-                      "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ring",
-                      on ? "bg-ink text-paper" : "bg-surface hover:bg-surface-2",
-                    )}
-                  >
-                    <input type="radio" name="newLimit" className="sr-only" checked={on} onChange={() => setPrefs((p) => ({ ...p, newLimit: n }))} />
-                    {n === 0 ? "All" : n}
-                  </label>
+                  <Row
+                    key={tid}
+                    title={list[0].topicTitle}
+                    sub={subs > 1 ? `${subs} subtopics` : undefined}
+                    list={list}
+                    onOpen={subs > 1 ? () => setPick({ subject: pick.subject, topic: tid }) : undefined}
+                  />
                 );
               })}
-            </div>
-          </fieldset>
-        )}
-        <div className="sticky bottom-24 z-10 -mx-1 flex flex-wrap items-center gap-3 rounded-full lg:static">
-          <Button size="lg" onClick={start} disabled={!sessionSize}>
-            {sessionSize ? `Start: ${sessionSize} card${sessionSize === 1 ? "" : "s"}` : "Nothing to study"}
-          </Button>
-          {!sessionSize && pool.length > 0 && (
-            <p className="text-sm font-medium">Nothing is due. Pick “Every card” to cram, or add more decks.</p>
+            </ul>
           )}
-        </div>
-      </section>
+
+          {pick.topic &&
+            group(inTopic, (d) => d.group ?? "Cards").map(([g, list]) => (
+              <section key={g} className="flex flex-col gap-2">
+                {group(inTopic, (d) => d.group ?? "Cards").length > 1 && <h3 className="text-lg">{g}</h3>}
+                <ul className="overflow-hidden rounded-card border border-line bg-surface">
+                  {group(list, (d) => d.subtopic ?? d.topicTitle).map(([name, decksIn]) => (
+                    <Row key={name} title={name} list={decksIn} />
+                  ))}
+                </ul>
+              </section>
+            ))}
+          {pick.subject && (
+            <p className="text-sm text-ink-soft">
+              {[...new Set(inSubject.map((d) => d.source).filter(Boolean))].length > 0 &&
+                `Includes community decks: ${[...new Set(inSubject.map((d) => d.source).filter(Boolean))].join(", ")}.`}
+            </p>
+          )}
+        </section>
+      )}
 
       <section aria-labelledby="import-h" className="flex flex-col gap-4 rounded-card border border-line bg-surface p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 id="import-h" className="text-xl">Import from Anki</h2>
-            <p className="text-ink-soft">Use any Anki deck alongside ours, with the same memory schedule.</p>
+            <p className="text-ink-soft">Add your own Anki deck. It uses the same memory schedule.</p>
           </div>
           <Button variant="secondary" size="sm" aria-expanded={showImport} onClick={() => setShowImport((v) => !v)}>
             <Upload /> {showImport ? "Hide" : "Import a deck"}
           </Button>
         </div>
-        {showImport && (
-          <AnkiImport
-            subjects={subjects}
-            mySubjects={profile.subjects.map((s) => s.id)}
-            onImport={(d) => {
-              setCustomDecks((x) => [...x, d]);
-              if (prefs.decks) setKeys([...chosenKeys, d.key]);
-            }}
-          />
-        )}
+        {showImport && <AnkiImport subjects={subjects} mySubjects={profile.subjects.map((s) => s.id)} onImport={(d) => setCustomDecks((x) => [...x, d])} />}
       </section>
-
-      <section aria-labelledby="forecast" className="flex flex-col gap-3">
-        <h2 id="forecast" className="text-lg">Reviews over the next 14 days</h2>
-        <ol className="flex h-36 items-end gap-1.5 rounded-card border border-line bg-surface p-4">
-          {forecast.map((f, i) => (
-            <li key={f.day} className="flex h-full flex-1 flex-col items-center justify-end gap-1">
-              <span className="text-xs font-bold">{f.n || ""}</span>
-              <span
-                className={cn("w-full rounded-t-md border border-line", i === 0 ? "bg-violet" : "bg-band-sky")}
-                style={{ height: `${(f.n / max) * 70}%`, minHeight: f.n ? 6 : 2 }}
-              />
-              <span className="sr-only">
-                {f.day}: {f.n} cards
-              </span>
-            </li>
-          ))}
-        </ol>
-        <p className="flex justify-between text-xs text-ink-soft">
-          <span>Today</span>
-          <span>In two weeks</span>
-        </p>
-      </section>
-
-      {Object.keys(states).length > 0 && (
-        <p className="flex items-center gap-2 text-sm text-ink-soft">
-          <RotateCcw className="size-4" aria-hidden="true" /> Your decks, choices and card schedules are saved on this device.
-        </p>
-      )}
     </div>
   );
 }

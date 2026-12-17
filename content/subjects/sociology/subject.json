@@ -49,7 +49,71 @@
       ]
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "understanding-social-processes",
+          "name": "Understanding social processes",
+          "topics": [
+            {
+              "id": "key-concepts-and-processes-of-cultural-transmission",
+              "title": "Key concepts and processes of cultural transmission",
+              "draws": [
+                "the-sociological-approach"
+              ]
+            },
+            {
+              "id": "families",
+              "title": "Families",
+              "draws": [
+                "families"
+              ]
+            },
+            {
+              "id": "education",
+              "title": "Education",
+              "draws": [
+                "education"
+              ]
+            },
+            {
+              "id": "sociological-research-methods",
+              "title": "Sociological research methods",
+              "draws": [
+                "research-methods"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "understanding-social-structures",
+          "name": "Understanding social structures",
+          "topics": [
+            {
+              "id": "social-differentiation-and-stratification",
+              "title": "Social differentiation and stratification",
+              "draws": [
+                "social-stratification"
+              ]
+            },
+            {
+              "id": "crime-and-deviance",
+              "title": "Crime and deviance",
+              "draws": [
+                "crime-and-deviance"
+              ]
+            },
+            {
+              "id": "applied-methods-of-sociological-enquiry",
+              "title": "Applied methods of sociological enquiry",
+              "draws": [
+                "research-methods"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C200QS",
+      "examNote": "Component 1 Understanding social processes. Component 2 Understanding social structures."
     }
   }
 }

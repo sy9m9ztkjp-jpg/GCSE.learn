@@ -78,16 +78,518 @@
             }
           ]
         }
-      ]
+      ],
+      "label": "AQA A"
+    },
+    "aqa-b": {
+      "papers": [
+        {
+          "id": "catholic-christianity",
+          "name": "Catholic Christianity",
+          "topics": [
+            {
+              "id": "creation",
+              "title": "Creation",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "incarnation",
+              "title": "Incarnation",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "the-triune-god",
+              "title": "The Triune God",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "redemption",
+              "title": "Redemption",
+              "draws": [
+                "christianity-beliefs-and-teachings",
+                "christianity-practices"
+              ]
+            },
+            {
+              "id": "church-and-the-kingdom-of-god",
+              "title": "Church and the Kingdom of God",
+              "draws": [
+                "christianity-practices"
+              ]
+            },
+            {
+              "id": "eschatology",
+              "title": "Eschatology",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "perspectives-on-faith",
+          "name": "Perspectives on faith",
+          "topics": [
+            {
+              "id": "judaism-beliefs-and-practices",
+              "title": "Judaism: beliefs and practices",
+              "draws": [
+                "judaism-beliefs-and-teachings",
+                "judaism-practices"
+              ]
+            },
+            {
+              "id": "islam-beliefs-and-practices",
+              "title": "Islam: beliefs and practices",
+              "draws": [
+                "islam-beliefs-and-teachings",
+                "islam-practices"
+              ]
+            },
+            {
+              "id": "religion-relationships-and-families",
+              "title": "Religion, relationships and families",
+              "draws": [
+                "relationships-and-families"
+              ]
+            },
+            {
+              "id": "religion-peace-and-conflict",
+              "title": "Religion, peace and conflict",
+              "draws": [
+                "religion-peace-and-conflict"
+              ]
+            },
+            {
+              "id": "religion-human-rights-and-social-justice",
+              "title": "Religion, human rights and social justice",
+              "draws": [
+                "religion-human-rights-and-social-justice"
+              ]
+            },
+            {
+              "id": "the-existence-of-god-and-revelation",
+              "title": "The existence of God and revelation",
+              "draws": [
+                "the-existence-of-god-and-revelation"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "8063",
+      "label": "AQA B (Catholic Christianity)",
+      "examNote": "Paper 1: Catholic Christianity. Paper 2: perspectives on faith (Judaism or Islam, plus themes)."
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "religion-and-ethics",
+          "name": "Religion and ethics",
+          "topics": [
+            {
+              "id": "christianity-beliefs",
+              "title": "Christianity: beliefs",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "christianity-marriage-and-the-family",
+              "title": "Christianity: marriage and the family",
+              "draws": [
+                "relationships-and-families"
+              ]
+            },
+            {
+              "id": "christianity-living-the-christian-life",
+              "title": "Christianity: living the Christian life",
+              "draws": [
+                "christianity-practices"
+              ]
+            },
+            {
+              "id": "christianity-matters-of-life-and-death",
+              "title": "Christianity: matters of life and death",
+              "draws": [
+                "religion-and-life"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "religion-peace-and-conflict",
+          "name": "Religion, peace and conflict",
+          "topics": [
+            {
+              "id": "islam-beliefs",
+              "title": "Islam: beliefs",
+              "draws": [
+                "islam-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "islam-crime-and-punishment",
+              "title": "Islam: crime and punishment",
+              "draws": [
+                "religion-crime-and-punishment"
+              ]
+            },
+            {
+              "id": "islam-living-the-muslim-life",
+              "title": "Islam: living the Muslim life",
+              "draws": [
+                "islam-practices"
+              ]
+            },
+            {
+              "id": "islam-peace-and-conflict",
+              "title": "Islam: peace and conflict",
+              "draws": [
+                "religion-peace-and-conflict"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1RA0",
+      "label": "Edexcel A",
+      "examNote": "Area of Study 1 (two religions with ethics), plus two shorter papers."
+    },
+    "edexcel-b": {
+      "papers": [
+        {
+          "id": "religion-and-ethics",
+          "name": "Religion and ethics",
+          "topics": [
+            {
+              "id": "christian-beliefs",
+              "title": "Christian beliefs",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "marriage-and-the-family",
+              "title": "Marriage and the family",
+              "draws": [
+                "relationships-and-families"
+              ]
+            },
+            {
+              "id": "living-the-religious-life",
+              "title": "Living the religious life",
+              "draws": [
+                "christianity-practices"
+              ]
+            },
+            {
+              "id": "matters-of-life-and-death",
+              "title": "Matters of life and death",
+              "draws": [
+                "religion-and-life"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "religion-peace-and-conflict",
+          "name": "Religion, peace and conflict",
+          "topics": [
+            {
+              "id": "crime-and-punishment",
+              "title": "Crime and punishment",
+              "draws": [
+                "religion-crime-and-punishment"
+              ]
+            },
+            {
+              "id": "peace-and-conflict",
+              "title": "Peace and conflict",
+              "draws": [
+                "religion-peace-and-conflict"
+              ]
+            },
+            {
+              "id": "islamic-beliefs",
+              "title": "Islamic beliefs",
+              "draws": [
+                "islam-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "living-the-muslim-life",
+              "title": "Living the Muslim life",
+              "draws": [
+                "islam-practices"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1RB0",
+      "label": "Edexcel B",
+      "examNote": "Two papers: Religion and ethics, Religion peace and conflict, each through two religions."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "beliefs-teachings-and-practices",
+          "name": "Beliefs, teachings and practices",
+          "topics": [
+            {
+              "id": "christianity-beliefs-and-teachings",
+              "title": "Christianity: beliefs and teachings",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "christianity-practices",
+              "title": "Christianity: practices",
+              "draws": [
+                "christianity-practices"
+              ]
+            },
+            {
+              "id": "islam-beliefs-and-teachings",
+              "title": "Islam: beliefs and teachings",
+              "draws": [
+                "islam-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "islam-practices",
+              "title": "Islam: practices",
+              "draws": [
+                "islam-practices"
+              ]
+            },
+            {
+              "id": "judaism-beliefs-and-teachings",
+              "title": "Judaism: beliefs and teachings",
+              "draws": [
+                "judaism-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "judaism-practices",
+              "title": "Judaism: practices",
+              "draws": [
+                "judaism-practices"
+              ]
+            },
+            {
+              "id": "buddhism-beliefs-and-teachings",
+              "title": "Buddhism: beliefs and teachings",
+              "draws": [
+                "buddhism-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "buddhism-practices",
+              "title": "Buddhism: practices",
+              "draws": [
+                "buddhism-practices"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "religion-philosophy-and-ethics",
+          "name": "Religion, philosophy and ethics",
+          "topics": [
+            {
+              "id": "relationships-and-families",
+              "title": "Relationships and families",
+              "draws": [
+                "relationships-and-families"
+              ]
+            },
+            {
+              "id": "the-existence-of-god",
+              "title": "The existence of God",
+              "draws": [
+                "the-existence-of-god-and-revelation"
+              ]
+            },
+            {
+              "id": "religion-peace-and-conflict",
+              "title": "Religion, peace and conflict",
+              "draws": [
+                "religion-peace-and-conflict"
+              ]
+            },
+            {
+              "id": "dialogue-between-religious-and-non-religious-beliefs-and-attitudes",
+              "title": "Dialogue between religious and non-religious beliefs and attitudes",
+              "draws": [
+                "religion-human-rights-and-social-justice"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J625",
+      "examNote": "Beliefs and teachings and practices of two religions, plus religion, philosophy and ethics in the modern world."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "religious-philosophical-and-ethical-stud",
+          "name": "Religious, philosophical and ethical studies",
+          "topics": [
+            {
+              "id": "issues-of-relationships",
+              "title": "Issues of relationships",
+              "draws": [
+                "relationships-and-families"
+              ]
+            },
+            {
+              "id": "issues-of-life-and-death",
+              "title": "Issues of life and death",
+              "draws": [
+                "religion-and-life"
+              ]
+            },
+            {
+              "id": "issues-of-good-and-evil",
+              "title": "Issues of good and evil",
+              "draws": [
+                "religion-crime-and-punishment",
+                "the-existence-of-god-and-revelation"
+              ]
+            },
+            {
+              "id": "issues-of-human-rights",
+              "title": "Issues of human rights",
+              "draws": [
+                "religion-human-rights-and-social-justice"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "christianity-and-a-world-religion",
+          "name": "Christianity and a world religion",
+          "topics": [
+            {
+              "id": "christianity-beliefs-and-teachings",
+              "title": "Christianity: beliefs and teachings",
+              "draws": [
+                "christianity-beliefs-and-teachings"
+              ]
+            },
+            {
+              "id": "christianity-practices",
+              "title": "Christianity: practices",
+              "draws": [
+                "christianity-practices"
+              ]
+            },
+            {
+              "id": "islam-beliefs-and-practices",
+              "title": "Islam: beliefs and practices",
+              "draws": [
+                "islam-beliefs-and-teachings",
+                "islam-practices"
+              ]
+            },
+            {
+              "id": "judaism-beliefs-and-practices",
+              "title": "Judaism: beliefs and practices",
+              "draws": [
+                "judaism-beliefs-and-teachings",
+                "judaism-practices"
+              ]
+            },
+            {
+              "id": "buddhism-beliefs-and-practices",
+              "title": "Buddhism: beliefs and practices",
+              "draws": [
+                "buddhism-beliefs-and-teachings",
+                "buddhism-practices"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C120P1",
+      "label": "Eduqas Route A",
+      "examNote": "Three components: religious, philosophical and ethical studies; Christianity; one other world religion."
+    },
+    "eduqas-b": {
+      "papers": [
+        {
+          "id": "catholic-theology",
+          "name": "Catholic theology",
+          "topics": [
+            {
+              "id": "origins-and-meaning",
+              "title": "Origins and meaning",
+              "draws": [
+                "christianity-beliefs-and-teachings",
+                "religion-and-life"
+              ]
+            },
+            {
+              "id": "good-and-evil",
+              "title": "Good and evil",
+              "draws": [
+                "christianity-beliefs-and-teachings",
+                "religion-crime-and-punishment"
+              ]
+            },
+            {
+              "id": "life-and-death",
+              "title": "Life and death",
+              "draws": [
+                "religion-and-life"
+              ]
+            },
+            {
+              "id": "sin-and-forgiveness",
+              "title": "Sin and forgiveness",
+              "draws": [
+                "religion-crime-and-punishment",
+                "christianity-practices"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a-world-religion",
+          "name": "A world religion",
+          "topics": [
+            {
+              "id": "judaism",
+              "title": "Judaism",
+              "draws": [
+                "judaism-beliefs-and-teachings",
+                "judaism-practices"
+              ]
+            },
+            {
+              "id": "islam",
+              "title": "Islam",
+              "draws": [
+                "islam-beliefs-and-teachings",
+                "islam-practices"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C120PB",
+      "label": "Eduqas Route B (Catholic)",
+      "examNote": "Three components: foundational Catholic theology, applied Catholic theology, and Judaism or Islam."
     }
   }
 }

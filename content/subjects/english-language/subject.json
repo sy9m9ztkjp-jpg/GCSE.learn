@@ -65,13 +65,193 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1-fiction-and-imaginative-writing",
+          "name": "Paper 1: Fiction and imaginative writing",
+          "topics": [
+            {
+              "id": "reading-19th-century-fiction-retrieval",
+              "title": "Reading 19th-century fiction: retrieval",
+              "draws": [
+                "question-1-listing-information"
+              ]
+            },
+            {
+              "id": "language-and-structure-analysis",
+              "title": "Language and structure analysis",
+              "draws": [
+                "question-2-language-analysis",
+                "question-3-structure"
+              ]
+            },
+            {
+              "id": "evaluating-a-fiction-extract",
+              "title": "Evaluating a fiction extract",
+              "draws": [
+                "question-4-evaluating-a-statement"
+              ]
+            },
+            {
+              "id": "imaginative-writing",
+              "title": "Imaginative writing",
+              "draws": [
+                "question-5-descriptive-or-narrative-writing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-non-fiction-and-transactional-wr",
+          "name": "Paper 2: Non-fiction and transactional writing",
+          "topics": [
+            {
+              "id": "reading-non-fiction-retrieval-and-inference",
+              "title": "Reading non-fiction: retrieval and inference",
+              "draws": [
+                "question-1-true-or-false-statements"
+              ]
+            },
+            {
+              "id": "analysing-language-and-structure-in-non-fiction",
+              "title": "Analysing language and structure in non-fiction",
+              "draws": [
+                "question-3-language-analysis-non-fiction",
+                "question-3-structure"
+              ]
+            },
+            {
+              "id": "synthesis-and-comparison",
+              "title": "Synthesis and comparison",
+              "draws": [
+                "question-2-summarising-differences",
+                "question-4-comparing-perspectives"
+              ]
+            },
+            {
+              "id": "transactional-writing",
+              "title": "Transactional writing",
+              "draws": [
+                "question-5-writing-to-present-a-viewpoint"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1EN0",
+      "examNote": "Paper 1 Fiction and imaginative writing. Paper 2 Non-fiction and transactional writing."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1-communicating-information-an",
+          "name": "Component 1: Communicating information and ideas",
+          "topics": [
+            {
+              "id": "reading-non-fiction-texts",
+              "title": "Reading non-fiction texts",
+              "draws": [
+                "question-1-true-or-false-statements",
+                "question-3-language-analysis-non-fiction"
+              ]
+            },
+            {
+              "id": "comparing-texts",
+              "title": "Comparing texts",
+              "draws": [
+                "question-4-comparing-perspectives",
+                "question-2-summarising-differences"
+              ]
+            },
+            {
+              "id": "writing-for-an-audience-and-purpose",
+              "title": "Writing for an audience and purpose",
+              "draws": [
+                "question-5-writing-to-present-a-viewpoint"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2-exploring-effects-and-impact",
+          "name": "Component 2: Exploring effects and impact",
+          "topics": [
+            {
+              "id": "reading-literary-texts",
+              "title": "Reading literary texts",
+              "draws": [
+                "question-2-language-analysis",
+                "question-3-structure"
+              ]
+            },
+            {
+              "id": "evaluating-texts",
+              "title": "Evaluating texts",
+              "draws": [
+                "question-4-evaluating-a-statement"
+              ]
+            },
+            {
+              "id": "imaginative-writing",
+              "title": "Imaginative writing",
+              "draws": [
+                "question-5-descriptive-or-narrative-writing"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J351",
+      "examNote": "Component 1 Communicating information and ideas. Component 2 Exploring effects and impact."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "reading-20th-century-fiction",
+              "title": "Reading 20th-century fiction",
+              "draws": [
+                "question-2-language-analysis",
+                "question-3-structure",
+                "question-4-evaluating-a-statement"
+              ]
+            },
+            {
+              "id": "creative-prose-writing",
+              "title": "Creative prose writing",
+              "draws": [
+                "question-5-descriptive-or-narrative-writing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "reading-19th-and-21st-century-non-fiction",
+              "title": "Reading 19th and 21st-century non-fiction",
+              "draws": [
+                "question-3-language-analysis-non-fiction",
+                "question-4-comparing-perspectives"
+              ]
+            },
+            {
+              "id": "transactional-and-persuasive-writing",
+              "title": "Transactional and persuasive writing",
+              "draws": [
+                "question-5-writing-to-present-a-viewpoint"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C700QS",
+      "examNote": "Component 1: 20th-century literature reading and creative prose writing. Component 2: 19th and 21st-century non-fiction reading and transactional writing."
     }
   }
 }

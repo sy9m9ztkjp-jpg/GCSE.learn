@@ -223,13 +223,334 @@
       ]
     },
     "edexcel": {
-      "papers": []
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "key-concepts-in-chemistry",
+              "title": "Key concepts in chemistry",
+              "draws": [
+                "atomic-structure-and-the-periodic-table",
+                "bonding-structure-and-the-properties-of-matter",
+                "quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "states-of-matter-and-mixtures",
+              "title": "States of matter and mixtures",
+              "draws": [
+                "bonding-structure-and-the-properties-of-matter",
+                "chemical-analysis"
+              ]
+            },
+            {
+              "id": "chemical-changes",
+              "title": "Chemical changes",
+              "draws": [
+                "chemical-changes"
+              ]
+            },
+            {
+              "id": "extracting-metals-and-equilibria",
+              "title": "Extracting metals and equilibria",
+              "draws": [
+                "using-resources",
+                "the-rate-and-extent-of-chemical-change"
+              ]
+            },
+            {
+              "id": "separate-chemistry-1",
+              "title": "Separate chemistry 1",
+              "draws": [
+                "chemical-changes",
+                "quantitative-chemistry"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "groups-in-the-periodic-table",
+              "title": "Groups in the periodic table",
+              "draws": [
+                "atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "rates-of-reaction-and-energy-changes",
+              "title": "Rates of reaction and energy changes",
+              "draws": [
+                "the-rate-and-extent-of-chemical-change",
+                "energy-changes"
+              ]
+            },
+            {
+              "id": "fuels-and-earth-science",
+              "title": "Fuels and Earth science",
+              "draws": [
+                "organic-chemistry",
+                "chemistry-of-the-atmosphere"
+              ]
+            },
+            {
+              "id": "separate-chemistry-2",
+              "title": "Separate chemistry 2",
+              "draws": [
+                "organic-chemistry",
+                "chemical-analysis"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "1CH0",
+      "examNote": "Two papers of 1 hour 45 minutes, each 50%."
     },
     "ocr": {
-      "papers": []
+      "papers": [
+        {
+          "id": "chemistry-a-topics",
+          "name": "Chemistry A topics",
+          "topics": [
+            {
+              "id": "particles",
+              "title": "Particles",
+              "specRef": "C1",
+              "draws": [
+                "atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "elements-compounds-and-mixtures",
+              "title": "Elements, compounds and mixtures",
+              "specRef": "C2",
+              "draws": [
+                "bonding-structure-and-the-properties-of-matter",
+                "quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "chemical-reactions",
+              "title": "Chemical reactions",
+              "specRef": "C3",
+              "draws": [
+                "chemical-changes",
+                "energy-changes",
+                "quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "predicting-and-identifying-reactions-and-products",
+              "title": "Predicting and identifying reactions and products",
+              "specRef": "C4",
+              "draws": [
+                "atomic-structure-and-the-periodic-table",
+                "chemical-analysis"
+              ]
+            },
+            {
+              "id": "monitoring-and-controlling-chemical-reactions",
+              "title": "Monitoring and controlling chemical reactions",
+              "specRef": "C5",
+              "draws": [
+                "the-rate-and-extent-of-chemical-change",
+                "quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "global-challenges",
+              "title": "Global challenges",
+              "specRef": "C6",
+              "draws": [
+                "organic-chemistry",
+                "chemistry-of-the-atmosphere",
+                "using-resources"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J248",
+      "label": "OCR A (Gateway)",
+      "examNote": "Four papers (two at your tier), each 1 hour 45 minutes."
+    },
+    "ocr-b": {
+      "papers": [
+        {
+          "id": "chemistry-b-topics",
+          "name": "Chemistry B topics",
+          "topics": [
+            {
+              "id": "air-and-water",
+              "title": "Air and water",
+              "specRef": "C1",
+              "draws": [
+                "chemistry-of-the-atmosphere",
+                "using-resources"
+              ]
+            },
+            {
+              "id": "chemical-patterns",
+              "title": "Chemical patterns",
+              "specRef": "C2",
+              "draws": [
+                "atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "chemicals-of-the-natural-environment",
+              "title": "Chemicals of the natural environment",
+              "specRef": "C3",
+              "draws": [
+                "bonding-structure-and-the-properties-of-matter",
+                "using-resources"
+              ]
+            },
+            {
+              "id": "material-choices",
+              "title": "Material choices",
+              "specRef": "C4",
+              "draws": [
+                "bonding-structure-and-the-properties-of-matter",
+                "organic-chemistry"
+              ]
+            },
+            {
+              "id": "chemical-analysis",
+              "title": "Chemical analysis",
+              "specRef": "C5",
+              "draws": [
+                "chemical-analysis",
+                "quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "making-useful-chemicals",
+              "title": "Making useful chemicals",
+              "specRef": "C6",
+              "draws": [
+                "the-rate-and-extent-of-chemical-change",
+                "energy-changes",
+                "chemical-changes"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "J258",
+      "label": "OCR B (21st Century)",
+      "examNote": "Two papers: Breadth in chemistry and Depth in chemistry."
     },
     "eduqas": {
-      "papers": []
+      "papers": [
+        {
+          "id": "component-1",
+          "name": "Component 1",
+          "topics": [
+            {
+              "id": "the-nature-of-substances-and-chemical-reactions",
+              "title": "The nature of substances and chemical reactions",
+              "draws": [
+                "atomic-structure-and-the-periodic-table",
+                "quantitative-chemistry"
+              ]
+            },
+            {
+              "id": "atomic-structure-and-the-periodic-table",
+              "title": "Atomic structure and the periodic table",
+              "draws": [
+                "atomic-structure-and-the-periodic-table"
+              ]
+            },
+            {
+              "id": "water",
+              "title": "Water",
+              "draws": [
+                "using-resources"
+              ]
+            },
+            {
+              "id": "the-ever-changing-earth",
+              "title": "The ever-changing Earth",
+              "draws": [
+                "chemistry-of-the-atmosphere"
+              ]
+            },
+            {
+              "id": "rate-of-chemical-change",
+              "title": "Rate of chemical change",
+              "draws": [
+                "the-rate-and-extent-of-chemical-change"
+              ]
+            },
+            {
+              "id": "chemical-bonding-application-of-chemical-reactions-and-organic-chemistry",
+              "title": "Chemical bonding, application of chemical reactions and organic chemistry",
+              "draws": [
+                "bonding-structure-and-the-properties-of-matter",
+                "organic-chemistry"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2",
+          "name": "Component 2",
+          "topics": [
+            {
+              "id": "acids-bases-and-salts",
+              "title": "Acids, bases and salts",
+              "draws": [
+                "chemical-changes"
+              ]
+            },
+            {
+              "id": "metals-and-their-extraction",
+              "title": "Metals and their extraction",
+              "draws": [
+                "chemical-changes",
+                "using-resources"
+              ]
+            },
+            {
+              "id": "chemical-reactions-and-energy",
+              "title": "Chemical reactions and energy",
+              "draws": [
+                "energy-changes"
+              ]
+            },
+            {
+              "id": "crude-oil-fuels-and-carbon-compounds",
+              "title": "Crude oil, fuels and carbon compounds",
+              "draws": [
+                "organic-chemistry"
+              ]
+            },
+            {
+              "id": "reversible-reactions-industrial-processes-and-important-chemicals",
+              "title": "Reversible reactions, industrial processes and important chemicals",
+              "draws": [
+                "the-rate-and-extent-of-chemical-change",
+                "using-resources"
+              ]
+            },
+            {
+              "id": "chemical-analysis",
+              "title": "Chemical analysis",
+              "draws": [
+                "chemical-analysis"
+              ]
+            }
+          ]
+        }
+      ],
+      "specCode": "C410QS",
+      "examNote": "Two papers of 1 hour 45 minutes, each 50%."
     }
   }
 }
