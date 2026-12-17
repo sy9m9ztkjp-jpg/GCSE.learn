@@ -1,0 +1,46 @@
+{
+ "summary": "Recognise and generate sequences, find nth terms of linear and quadratic sequences, and use term-to-term rules.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Linear nth term: an + b, where a is the common difference.",
+    "Quadratic sequences have a constant second difference; the coefficient of n² is half of it.",
+    "Special sequences: square, cube, triangular, Fibonacci-type, geometric."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Arithmetic sequence",
+   "A sequence with a common difference between terms."
+  ],
+  [
+   "Geometric sequence",
+   "A sequence where each term is multiplied by a common ratio."
+  ],
+  [
+   "nth term",
+   "A rule for finding any term from its position number."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the nth term of 5, 8, 11, 14, …",
+   [
+    "3n + 2."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Is 100 a term in the sequence 4n + 3? Explain.",
+   [
+    "4n + 3 = 100 gives n = 24.25.",
+    "Not a whole number, so no."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "Angle facts, polygons, congruence, similarity, transformations, constructions and loci.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Angles on a line sum to 180°, around a point 360°, in a triangle 180°, in a quadrilateral 360°.",
+    "Parallel lines: alternate, corresponding and co-interior angles.",
+    "Interior angles of an n-sided polygon sum to (n − 2) × 180°; exterior angles sum to 360°.",
+    "Transformations: reflection, rotation, translation, enlargement.",
+    "Constructions: perpendicular bisector, angle bisector; loci.",
+    "Circle theorems (Higher)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Congruent",
+   "Exactly the same shape and size."
+  ],
+  [
+   "Similar",
+   "The same shape but a different size."
+  ],
+  [
+   "Alternate angles",
+   "Equal angles on opposite sides of a transversal between parallel lines."
+  ],
+  [
+   "Locus",
+   "A set of points that satisfy a rule."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the sum of the interior angles of a hexagon.",
+   [
+    "720°."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
+   [
+    "360 ÷ 30.",
+    "12."
+   ]
+  ]
+ ]
+}

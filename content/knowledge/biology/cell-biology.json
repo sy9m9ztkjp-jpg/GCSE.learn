@@ -1,0 +1,161 @@
+{
+ "summary": "All living things are made of cells. Eukaryotic cells (animals, plants) have a nucleus; prokaryotic cells (bacteria) don't. Cells divide by mitosis, can specialise, and move substances by diffusion, osmosis and active transport.",
+ "sections": [
+  {
+   "h": "Cell structure",
+   "b": [
+    "Animal cells: nucleus, cytoplasm, cell membrane, mitochondria, ribosomes.",
+    "Plant cells also have a cell wall (cellulose), chloroplasts and a permanent vacuole.",
+    "Bacteria: no nucleus; a single circular DNA loop, plasmids, cell wall.",
+    "Magnification = image size ÷ actual size. Electron microscopes have higher magnification and resolution than light microscopes."
+   ]
+  },
+  {
+   "h": "Cell division",
+   "b": [
+    "Chromosomes carry genes made of DNA; body cells have 23 pairs.",
+    "Cell cycle: DNA replicates, then mitosis produces two identical cells.",
+    "Stem cells can differentiate; embryonic stem cells can become most cell types; plant meristems stay unspecialised.",
+    "Therapeutic cloning uses an embryo with the same genes as the patient."
+   ]
+  },
+  {
+   "h": "Transport",
+   "b": [
+    "Diffusion: net movement of particles from high to low concentration; faster with a bigger gradient, higher temperature and larger surface area.",
+    "Osmosis: diffusion of water across a partially permeable membrane from a dilute to a concentrated solution.",
+    "Active transport moves substances against a concentration gradient using energy from respiration (e.g. root hair cells absorbing minerals).",
+    "Exchange surfaces have a large surface area, thin walls and a good blood supply."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Eukaryotic cell",
+   "A cell with a nucleus containing its genetic material."
+  ],
+  [
+   "Prokaryotic cell",
+   "A cell without a nucleus, such as a bacterium."
+  ],
+  [
+   "Mitochondria",
+   "The part of the cell where aerobic respiration happens."
+  ],
+  [
+   "Ribosome",
+   "The site of protein synthesis."
+  ],
+  [
+   "Chloroplast",
+   "The organelle where photosynthesis takes place."
+  ],
+  [
+   "Diffusion",
+   "The net movement of particles from an area of higher concentration to lower concentration."
+  ],
+  [
+   "Osmosis",
+   "The diffusion of water from a dilute solution to a more concentrated solution through a partially permeable membrane."
+  ],
+  [
+   "Active transport",
+   "Movement of substances against a concentration gradient using energy from respiration."
+  ],
+  [
+   "Mitosis",
+   "Cell division that produces two genetically identical cells."
+  ],
+  [
+   "Stem cell",
+   "An undifferentiated cell that can divide to make more cells and can become many types of cell."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the part of a cell where aerobic respiration happens.",
+   [
+    "Mitochondria."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two structures found in plant cells but not animal cells.",
+   [
+    "Cell wall / chloroplasts.",
+    "Permanent vacuole."
+   ]
+  ],
+  [
+   2,
+   2,
+   "An image of a cell is 30 mm long. The magnification is ×1,500. Calculate the real length in micrometres.",
+   [
+    "30 ÷ 1,500 = 0.02 mm.",
+    "0.02 mm = 20 µm."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why root hair cells use active transport to take in mineral ions.",
+   [
+    "The concentration of minerals in the soil is lower than in the root hair cell.",
+    "So the ions must move against the concentration gradient.",
+    "This needs energy from respiration."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how a potato cylinder changes when placed in a concentrated sugar solution, and explain why.",
+   [
+    "It loses mass / becomes shorter and floppy.",
+    "Water moves out of the potato cells by osmosis.",
+    "Because the solution outside is more concentrated than the cell contents."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Describe what happens during the cell cycle.",
+   [
+    "The cell grows and organelles such as mitochondria and ribosomes increase.",
+    "DNA replicates to form two copies of each chromosome.",
+    "In mitosis one set of chromosomes is pulled to each end of the cell.",
+    "The cytoplasm and membrane divide to form two identical cells."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the use of embryonic stem cells in medicine.",
+   [
+    "Could treat conditions like diabetes or paralysis.",
+    "Embryonic stem cells can become almost any type of cell.",
+    "Therapeutic cloning avoids rejection.",
+    "Ethical objections: embryos are destroyed.",
+    "Risk of infection or cancer from cultured cells.",
+    "Adult stem cells are less ethically controversial but more limited; conclusion."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how the small intestine is adapted for absorption.",
+   [
+    "Villi give a large surface area.",
+    "Thin walls (one cell thick) give a short diffusion distance.",
+    "Good blood supply maintains a steep concentration gradient."
+   ]
+  ]
+ ],
+ "mistakes": [
+  "Saying osmosis is water moving from a high to a low concentration of solution: it moves from a dilute to a concentrated solution.",
+  "Forgetting to convert units in magnification questions (1 mm = 1,000 µm)."
+ ],
+ "tip": "In calculation questions, rearrange the equation first, show the substitution, then give the unit."
+}

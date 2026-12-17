@@ -323,9 +323,9 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
             ["All cards", all.total, "bg-surface"],
           ] as const
         ).map(([label, n, bg]) => (
-          <div key={label} className={cn("rounded-card border border-line p-4", bg)}>
+          <div key={label} className={cn("min-w-0 rounded-card border border-line p-3 sm:p-4", bg)}>
             <p className="text-sm font-bold">{label}</p>
-            <p className="font-display text-4xl leading-none">{n.toLocaleString("en-GB")}</p>
+            <p className="font-display text-2xl leading-none sm:text-4xl">{n.toLocaleString("en-GB")}</p>
           </div>
         ))}
       </div>

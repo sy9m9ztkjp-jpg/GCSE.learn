@@ -130,19 +130,19 @@ set_boards("geography", {
 GER, USA, RUS, IR1, CW, CT1, HEA, POW, MIG, NOR, ELI, CRI = ("germany-1890-1945-democracy-and-dictatorship", "america-1920-1973-opportunity-and-inequality", "russia-1894-1945-tsardom-and-communism", "conflict-and-tension-1918-1939", "conflict-and-tension-between-east-and-west-1945-1972", "conflict-and-tension-1894-1918", "britain-health-and-the-people-c1000-to-the-present-day", "britain-power-and-the-people-c1170-to-the-present-day", "britain-migration-empires-and-the-people-c790-to-the-present-day", "norman-england-c1066-c1100", "elizabethan-england-c1568-1603", "crime-and-punishment-in-britain")
 set_boards("history", {
  "edexcel": B("1HI0", None, "Three papers: a thematic study with historic environment, a period and British depth study, and a modern depth study. Your school picks the options.", None,
-   P("Paper 1: Thematic study", T("Medicine in Britain, c1250 to present", HEA), T("Crime and punishment in Britain, c1000 to present", CRI), T("Warfare and British society, c1250 to present")),
-   P("Paper 2: Period and British depth studies", T("Superpower relations and the Cold War, 1941-91", CW), T("Early Elizabethan England, 1558-88", ELI), T("Anglo-Saxon and Norman England, c1060-88", NOR), T("Henry VIII and his ministers, 1509-40"), T("The American West, c1835-c1895")),
+   P("Paper 1: Thematic study", T("Medicine in Britain, c1250 to present", HEA), T("Crime and punishment in Britain, c1000 to present", CRI), T("Warfare and British society, c1250 to present", "warfare-and-british-society")),
+   P("Paper 2: Period and British depth studies", T("Superpower relations and the Cold War, 1941-91", CW), T("Early Elizabethan England, 1558-88", ELI), T("Anglo-Saxon and Norman England, c1060-88", NOR), T("Henry VIII and his ministers, 1509-40", "henry-viii-and-his-ministers"), T("The American West, c1835-c1895", "the-american-west")),
    P("Paper 3: Modern depth study", T("Weimar and Nazi Germany, 1918-39", GER), T("Russia and the Soviet Union, 1917-41", RUS), T("The USA, 1954-75: conflict at home and abroad", USA))),
  "ocr": B("J410", "OCR A (Modern World)", "Three papers: international relations with a non-British depth study, a British thematic study with depth study, and a history around us site study.", None,
    P("International relations and depth studies", T("International relations: the changing international order 1918-1975", IR1, CW), T("Germany 1925-1955: the people and the state", GER), T("The USA 1919-1948: the people and the state", USA), T("Russia 1917-1953 (optional depth study)", RUS)),
-   P("British thematic and depth studies", T("Migration to Britain c1000-c2010", MIG), T("Power: monarchy and democracy in Britain c1000-2014", POW), T("War and British society c790-c2010"), T("The Elizabethans, 1580-1603", ELI), T("The Norman Conquest, 1065-1087", NOR))),
+   P("British thematic and depth studies", T("Migration to Britain c1000-c2010", MIG), T("Power: monarchy and democracy in Britain c1000-2014", POW), T("War and British society c790-c2010", "warfare-and-british-society"), T("The Elizabethans, 1580-1603", ELI), T("The Norman Conquest, 1065-1087", NOR))),
  "ocr-b": B("J411", "OCR B (Schools History Project)", "Three papers: British history, history around us, and world history. Your school picks one option from each group.", None,
    P("British history", T("The People's Health c1250 to present", HEA), T("Crime and Punishment c1250 to present", CRI), T("Migrants to Britain c1250 to present", MIG), T("The Norman Conquest 1065-1087", NOR), T("The Elizabethans 1580-1603", ELI), T("Britain in Peace and War 1900-1918", CT1)),
-   P("World history", T("Living under Nazi Rule 1933-1945", GER), T("The Making of America 1789-1900"), T("Aztecs and the Spanish Conquest 1519-1535"), T("The Mughal Empire 1526-1707")),
+   P("World history", T("Living under Nazi Rule 1933-1945", GER), T("The Making of America 1789-1900", "the-american-west"), T("Aztecs and the Spanish Conquest 1519-1535"), T("The Mughal Empire 1526-1707")),
    P("History around us", T("History Around Us: site study"))),
  "eduqas": B("C100QS", None, "Four components: British study in depth, non-British study in depth, thematic study, and a period study.", None,
    P("Studies in depth", T("The Elizabethan Age, 1558-1603", ELI), T("Germany in transition, 1919-1939", GER), T("The development of the USA, 1929-2000", USA), T("Austerity, affluence and discontent: Britain 1951-1979")),
-   P("Thematic and period studies", T("Changes in health and medicine, c500 to present day", HEA), T("Changes in crime and punishment, c500 to present day", CRI), T("The development of warfare, c1250 to present day"))),
+   P("Thematic and period studies", T("Changes in health and medicine, c500 to present day", HEA), T("Changes in crime and punishment, c500 to present day", CRI), T("The development of warfare, c1250 to present day", "warfare-and-british-society"))),
 })
 
 # Religious Studies

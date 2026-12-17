@@ -1,0 +1,82 @@
+{
+ "summary": "Crime, policing and punishment in Britain changed from Anglo-Saxon tithings and trial by ordeal to professional police and prisons. Changing attitudes, governments, religion and science shaped what counted as crime and how it was punished.",
+ "sections": [
+  {
+   "h": "Medieval",
+   "b": [
+    "Anglo-Saxon: tithings, hue and cry, wergild fines, trial by ordeal.",
+    "Normans: Forest Laws, murdrum fine, trial by combat.",
+    "Later medieval: sheriffs, king's courts, benefit of clergy and sanctuary."
+   ]
+  },
+  {
+   "h": "Early modern",
+   "b": [
+    "Heresy and treason with religious change; vagabondage punished harshly.",
+    "Witchcraft trials peaked in the 1640s (Matthew Hopkins).",
+    "The 'Bloody Code' made over 200 crimes punishable by death by 1800."
+   ]
+  },
+  {
+   "h": "1800s to today",
+   "b": [
+    "Robert Peel's Metropolitan Police (1829).",
+    "Prison reform: John Howard, Elizabeth Fry, Pentonville's separate system.",
+    "Abolition of the death penalty (1965) and new crimes such as cyber-crime and hate crime."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Tithing",
+   "A group of ten men responsible for each other's behaviour in Anglo-Saxon England."
+  ],
+  [
+   "Trial by ordeal",
+   "A trial in which God was believed to show whether someone was guilty."
+  ],
+  [
+   "Bloody Code",
+   "The large number of crimes punishable by death in the 18th century."
+  ],
+  [
+   "Metropolitan Police",
+   "London's professional police force, set up by Robert Peel in 1829."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Who founded the Metropolitan Police in 1829?",
+   [
+    "Robert Peel."
+   ]
+  ],
+  [
+   2,
+   8,
+   "Explain why the Bloody Code was ended in the 1800s.",
+   [
+    "Juries refused to convict for minor crimes.",
+    "Enlightenment ideas about reform rather than revenge.",
+    "Transportation and prisons offered alternatives.",
+    "Reformers such as Peel changed the law.",
+    "Developed explanation."
+   ]
+  ],
+  [
+   3,
+   16,
+   "'Changes in policing have been the most important development in law enforcement since c1000.' How far do you agree?",
+   [
+    "Community methods (tithings, hue and cry) to professional police.",
+    "Detectives, forensic science and technology.",
+    "Changes to courts and trials.",
+    "Role of government.",
+    "Sustained judgement."
+   ]
+  ]
+ ],
+ "title": "Crime and punishment in Britain"
+}

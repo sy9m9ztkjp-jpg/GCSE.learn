@@ -1,0 +1,78 @@
+{
+ "summary": "Buddhism follows the teachings of Siddhartha Gautama, the Buddha. Key teachings are the Dhamma, the Three Marks of Existence, the Four Noble Truths and the path to enlightenment.",
+ "sections": [
+  {
+   "h": "The Buddha's life",
+   "b": [
+    "Born a prince, sheltered from suffering.",
+    "The Four Sights (old age, illness, death, a holy man) led him to leave home.",
+    "After asceticism failed, he found the Middle Way and gained enlightenment under the Bodhi tree."
+   ]
+  },
+  {
+   "h": "Teachings",
+   "b": [
+    "Three Marks of Existence: dukkha (suffering), anicca (impermanence), anatta (no fixed self).",
+    "Dependent arising (paticcasamupada): everything depends on other things.",
+    "Four Noble Truths: suffering exists, it is caused by craving (tanha), it can end (nibbana), and the Eightfold Path leads there."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Dukkha",
+   "Suffering or unsatisfactoriness."
+  ],
+  [
+   "Anicca",
+   "Impermanence: everything changes."
+  ],
+  [
+   "Anatta",
+   "No fixed, permanent self."
+  ],
+  [
+   "Tanha",
+   "Craving, which causes suffering."
+  ],
+  [
+   "Nibbana",
+   "The state of enlightenment where craving and suffering end."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "Name two of the Three Marks of Existence.",
+   [
+    "One correct point, e.g. any two of dukkha, anicca, anatta.",
+    "A second, different correct point."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain two of the Four Noble Truths.",
+   [
+    "Dukkha: life involves suffering.",
+    "Developed: e.g. illness, ageing and death.",
+    "Samudaya: suffering is caused by craving (tanha).",
+    "Developed: the three poisons of greed, hatred and ignorance."
+   ]
+  ],
+  [
+   3,
+   12,
+   "'The Four Sights are the most important event in the Buddha's life.' Evaluate this statement.",
+   [
+    "Clear argument in support, with reasoning.",
+    "Religious teaching or source of authority used accurately.",
+    "A different point of view, with reasoning.",
+    "Second religious or non-religious perspective.",
+    "Evaluation: weighs the arguments rather than just listing them.",
+    "Justified conclusion."
+   ]
+  ]
+ ]
+}

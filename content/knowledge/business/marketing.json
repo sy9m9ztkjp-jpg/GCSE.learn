@@ -1,0 +1,99 @@
+{
+ "summary": "Marketing identifies and meets customer needs profitably. It uses market research, segmentation and the marketing mix (the 4 Ps).",
+ "sections": [
+  {
+   "h": "Market research",
+   "b": [
+    "Primary research: surveys, interviews, focus groups, observation. Up to date and specific, but costly.",
+    "Secondary research: published data, the internet, government statistics. Cheaper, but may be out of date.",
+    "Qualitative data gives opinions; quantitative data gives numbers.",
+    "Segmentation divides the market by age, income, location, lifestyle or gender."
+   ]
+  },
+  {
+   "h": "The marketing mix",
+   "b": [
+    "Product: design, the product life cycle, extension strategies, the Boston Matrix.",
+    "Price: penetration, skimming, competitive and cost-plus pricing.",
+    "Promotion: advertising, sponsorship, social media, special offers.",
+    "Place: retailers, e-commerce, direct selling."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Market segmentation",
+   "Dividing a market into groups of customers with similar characteristics."
+  ],
+  [
+   "Primary research",
+   "Collecting new data first-hand."
+  ],
+  [
+   "Secondary research",
+   "Using data that has already been collected."
+  ],
+  [
+   "Product life cycle",
+   "The stages a product goes through: introduction, growth, maturity, decline."
+  ],
+  [
+   "Penetration pricing",
+   "Setting a low price to enter a market and gain market share."
+  ],
+  [
+   "Price skimming",
+   "Setting a high price for a new product, then lowering it over time."
+  ],
+  [
+   "Marketing mix",
+   "Product, price, promotion and place."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State one method of primary market research.",
+   [
+    "Survey / questionnaire / interview / focus group / observation."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why a new smartphone might be launched using price skimming.",
+   [
+    "It is new and has unique features.",
+    "Early adopters will pay a high price.",
+    "The business recovers development costs quickly."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one extension strategy for a product in the maturity stage.",
+   [
+    "E.g. a new version / new packaging / new market / new uses.",
+    "Renews customer interest.",
+    "Delays decline and keeps sales up."
+   ]
+  ],
+  [
+   3,
+   9,
+   "Evaluate whether social media is the best way for a new local café to promote itself.",
+   [
+    "Cheap or free to use.",
+    "Targets local customers and young people.",
+    "Allows two-way communication and reviews.",
+    "Negative reviews can spread quickly.",
+    "Needs time and skill to manage well.",
+    "Alternatives such as leaflets or local newspapers may reach older customers.",
+    "Depends on the target market.",
+    "Justified recommendation.",
+    "Uses the café context."
+   ]
+  ]
+ ]
+}

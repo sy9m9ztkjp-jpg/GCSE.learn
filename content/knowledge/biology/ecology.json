@@ -1,0 +1,108 @@
+{
+ "summary": "Ecology studies how organisms interact with each other and their environment. Communities depend on biotic and abiotic factors, materials are cycled, and humans affect biodiversity.",
+ "sections": [
+  {
+   "h": "Communities",
+   "b": [
+    "Abiotic factors: light, temperature, water, pH, CO₂, wind. Biotic factors: food, predators, pathogens, competition.",
+    "Adaptations: structural, behavioural, functional; extremophiles live in extreme conditions.",
+    "Food chains start with producers; predator-prey numbers rise and fall in cycles.",
+    "Sampling with quadrats and transects; estimate population = (number in quadrats ÷ area sampled) × total area."
+   ]
+  },
+  {
+   "h": "Cycles",
+   "b": [
+    "Carbon cycle: photosynthesis removes CO₂; respiration, combustion and decay return it.",
+    "Water cycle: evaporation, condensation, precipitation.",
+    "Decay is faster with warmth, water and oxygen."
+   ]
+  },
+  {
+   "h": "Biodiversity",
+   "b": [
+    "Human population growth uses more resources and produces more waste.",
+    "Pollution of air, water and land; deforestation; peat bog destruction; global warming.",
+    "Maintaining biodiversity: breeding programmes, protecting habitats, hedgerows, reducing deforestation, recycling."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ecosystem",
+   "The interaction of a community of living organisms with the non-living parts of their environment."
+  ],
+  [
+   "Biotic factor",
+   "A living factor that affects a community."
+  ],
+  [
+   "Abiotic factor",
+   "A non-living factor that affects a community."
+  ],
+  [
+   "Interdependence",
+   "Species in a community depend on each other for food, shelter and other needs."
+  ],
+  [
+   "Biodiversity",
+   "The variety of all the different species of organisms on Earth or in an ecosystem."
+  ],
+  [
+   "Quadrat",
+   "A square frame used to sample organisms."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give one abiotic factor that affects plants.",
+   [
+    "Light / temperature / water / soil pH / CO₂ / wind."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Students found an average of 4 daisies per 0.25 m² quadrat on a 200 m² field. Estimate the total number of daisies.",
+   [
+    "4 ÷ 0.25 = 16 daisies per m².",
+    "16 × 200 = 3,200 daisies."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how carbon is returned to the atmosphere.",
+   [
+    "Respiration by plants, animals and microorganisms.",
+    "Combustion of fossil fuels and wood.",
+    "Decay by decomposers releases CO₂."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why predator and prey populations rise and fall in cycles.",
+   [
+    "More prey means more food, so predators increase.",
+    "More predators eat more prey, so prey numbers fall.",
+    "With less food, predator numbers then fall."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate ways of maintaining biodiversity.",
+   [
+    "Breeding programmes for endangered species.",
+    "Protecting rare habitats and replanting hedgerows.",
+    "Reducing deforestation and carbon emissions.",
+    "Recycling reduces landfill.",
+    "Conflicts with food production, jobs and costs.",
+    "Conclusion."
+   ]
+  ]
+ ]
+}

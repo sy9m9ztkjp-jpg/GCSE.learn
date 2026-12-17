@@ -1,0 +1,41 @@
+{
+ "summary": "The first reading question asks you to list four things you learn from a set section of the source. It tests careful retrieval, not analysis.",
+ "sections": [
+  {
+   "h": "Method",
+   "b": [
+    "Only use the lines the question specifies.",
+    "Write four short, separate points.",
+    "Use quotations or paraphrase; both are fine.",
+    "Don't analyse: spend about 5 minutes."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Retrieval",
+   "Finding and stating information directly from a text."
+  ],
+  [
+   "Explicit",
+   "Clearly stated in the text."
+  ],
+  [
+   "Implicit",
+   "Suggested but not stated directly."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   4,
+   "Read a short paragraph describing a market. List four things you learn about the market. (Practise with any extract.)",
+   [
+    "First correct point from the right lines.",
+    "Second correct, different point.",
+    "Third correct, different point.",
+    "Fourth correct, different point."
+   ]
+  ]
+ ]
+}

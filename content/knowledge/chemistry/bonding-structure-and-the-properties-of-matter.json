@@ -1,0 +1,119 @@
+{
+ "summary": "Atoms bond by transferring electrons (ionic), sharing electrons (covalent) or through delocalised electrons (metallic). The type of bonding and structure explains melting points, conductivity and other properties.",
+ "sections": [
+  {
+   "h": "Bonding",
+   "b": [
+    "Ionic: metal atoms lose electrons, non-metal atoms gain them; oppositely charged ions held in a giant lattice.",
+    "Covalent: non-metals share pairs of electrons; small molecules or giant covalent structures.",
+    "Metallic: positive ions in a sea of delocalised electrons."
+   ]
+  },
+  {
+   "h": "Properties",
+   "b": [
+    "Ionic compounds: high melting points; conduct when molten or dissolved.",
+    "Simple molecules: low melting points (weak intermolecular forces); don't conduct.",
+    "Giant covalent: diamond (hard, no conduction), graphite (layers slide, conducts), silicon dioxide.",
+    "Graphene and fullerenes (e.g. buckminsterfullerene, nanotubes) have useful properties.",
+    "Metals: high melting points, conduct electricity and heat, malleable; alloys are harder."
+   ]
+  },
+  {
+   "h": "States of matter and nanoparticles",
+   "b": [
+    "Particle model of solids, liquids and gases.",
+    "Nanoparticles (1-100 nm) have a high surface area to volume ratio; used in sun creams, catalysts and medicine."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ionic bond",
+   "The electrostatic attraction between oppositely charged ions."
+  ],
+  [
+   "Covalent bond",
+   "A shared pair of electrons between two atoms."
+  ],
+  [
+   "Metallic bond",
+   "The attraction between positive metal ions and delocalised electrons."
+  ],
+  [
+   "Delocalised electron",
+   "An electron that is free to move through a structure."
+  ],
+  [
+   "Alloy",
+   "A mixture of a metal with other elements."
+  ],
+  [
+   "Intermolecular forces",
+   "Weak forces between molecules."
+  ],
+  [
+   "Nanoparticle",
+   "A particle between 1 and 100 nanometres across."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What type of bonding is found in sodium chloride?",
+   [
+    "Ionic."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why sodium chloride has a high melting point.",
+   [
+    "It has a giant ionic lattice.",
+    "Strong electrostatic forces between oppositely charged ions.",
+    "A lot of energy is needed to overcome them."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why graphite conducts electricity but diamond does not.",
+   [
+    "In graphite each carbon bonds to three others.",
+    "One electron per atom is delocalised and can move.",
+    "In diamond all four outer electrons are in covalent bonds, so none are free."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why alloys are harder than pure metals.",
+   [
+    "Different sized atoms distort the layers.",
+    "So layers can't slide over each other easily."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why methane has a low boiling point.",
+   [
+    "It is made of small molecules.",
+    "Only weak intermolecular forces need to be overcome."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain why nanoparticles may be more effective catalysts than larger particles of the same material.",
+   [
+    "Nanoparticles have a very high surface area to volume ratio.",
+    "More atoms are exposed at the surface.",
+    "More reactant particles can collide with the catalyst surface.",
+    "So less material is needed for the same effect."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "summary": "Food, water and energy are essential resources, but they are unevenly distributed. The UK's demand for them is changing, and globally rising demand means sustainable management is needed. You study one of food, water or energy in depth.",
+ "sections": [
+  {
+   "h": "Resources in the UK",
+   "b": [
+    "Food: high demand for seasonal produce all year and organic food; food miles and carbon footprints are concerns; agribusiness is growing.",
+    "Water: demand is high in the south-east but rainfall is highest in the north and west; water transfer schemes move water; pollution must be managed.",
+    "Energy: the energy mix has shifted from coal to gas, renewables and nuclear; North Sea reserves are declining."
+   ]
+  },
+  {
+   "h": "Global demand",
+   "b": [
+    "Demand is rising because of population growth and economic development.",
+    "Energy insecurity, water insecurity and food insecurity happen when supply can't meet demand.",
+    "Impacts include higher prices, conflict, environmental damage and poorer health."
+   ]
+  },
+  {
+   "h": "Increasing supply sustainably",
+   "b": [
+    "Food: irrigation, aeroponics and hydroponics, biotechnology, the new Green Revolution, permaculture, urban farming.",
+    "Water: dams and reservoirs, water transfers, desalination; conservation and recycling grey water.",
+    "Energy: renewable energy, energy conservation, efficient technology, reducing demand."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Resource",
+   "A stock or supply of something useful, such as food, water or energy."
+  ],
+  [
+   "Food miles",
+   "The distance food travels from where it is grown to where it is eaten."
+  ],
+  [
+   "Carbon footprint",
+   "The amount of carbon dioxide produced by an activity or person."
+  ],
+  [
+   "Water transfer",
+   "Moving water from an area of surplus to an area of deficit, using pipes or canals."
+  ],
+  [
+   "Energy mix",
+   "The range of energy sources used by a country."
+  ],
+  [
+   "Energy security",
+   "Having a reliable, affordable supply of energy."
+  ],
+  [
+   "Food insecurity",
+   "Being without reliable access to enough affordable, nutritious food."
+  ],
+  [
+   "Desalination",
+   "Removing salt from seawater to make it drinkable."
+  ],
+  [
+   "Sustainable",
+   "Using resources in a way that doesn't harm future generations' ability to meet their needs."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Define 'food miles'.",
+   [
+    "The distance food travels from producer to consumer."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two reasons why global demand for energy is rising.",
+   [
+    "Population growth.",
+    "Economic development / more technology / more people using cars and electricity."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why the UK needs water transfer schemes.",
+   [
+    "Most rain falls in the north and west.",
+    "Most people live in the south and east where demand is highest.",
+    "Transfers move water from surplus to deficit areas."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain the advantages and disadvantages of increasing water supply by building a dam.",
+   [
+    "Stores water for use in dry periods / reliable supply.",
+    "Can generate hydroelectric power.",
+    "Floods land and forces people to move.",
+    "Expensive and affects river ecosystems / sediment flow."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how the UK's energy mix has changed.",
+   [
+    "Much less coal is used.",
+    "More natural gas and renewable energy (wind, solar).",
+    "Because of declining reserves / climate commitments / cost."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate whether local schemes are the best way to increase food supply sustainably in an LIC or NEE.",
+   [
+    "Named local scheme and what it does.",
+    "Uses appropriate technology / low cost / local people can maintain it.",
+    "Benefits the community directly.",
+    "Large-scale schemes (e.g. irrigation projects) can increase supply more.",
+    "But large schemes may be costly, damage the environment or benefit the wealthy.",
+    "Supported judgement."
+   ]
+  ]
+ ]
+}

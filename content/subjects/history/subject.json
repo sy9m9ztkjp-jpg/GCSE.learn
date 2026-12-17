@@ -101,7 +101,10 @@
             },
             {
               "id": "warfare-and-british-society-c1250-to-present",
-              "title": "Warfare and British society, c1250 to present"
+              "title": "Warfare and British society, c1250 to present",
+              "draws": [
+                "warfare-and-british-society"
+              ]
             }
           ]
         },
@@ -132,11 +135,17 @@
             },
             {
               "id": "henry-viii-and-his-ministers-1509-40",
-              "title": "Henry VIII and his ministers, 1509-40"
+              "title": "Henry VIII and his ministers, 1509-40",
+              "draws": [
+                "henry-viii-and-his-ministers"
+              ]
             },
             {
               "id": "the-american-west-c1835-c1895",
-              "title": "The American West, c1835-c1895"
+              "title": "The American West, c1835-c1895",
+              "draws": [
+                "the-american-west"
+              ]
             }
           ]
         },
@@ -228,7 +237,10 @@
             },
             {
               "id": "war-and-british-society-c790-c2010",
-              "title": "War and British society c790-c2010"
+              "title": "War and British society c790-c2010",
+              "draws": [
+                "warfare-and-british-society"
+              ]
             },
             {
               "id": "the-elizabethans-1580-1603",
@@ -314,7 +326,10 @@
             },
             {
               "id": "the-making-of-america-1789-1900",
-              "title": "The Making of America 1789-1900"
+              "title": "The Making of America 1789-1900",
+              "draws": [
+                "the-american-west"
+              ]
             },
             {
               "id": "aztecs-and-the-spanish-conquest-1519-1535",
@@ -394,7 +409,10 @@
             },
             {
               "id": "the-development-of-warfare-c1250-to-present-day",
-              "title": "The development of warfare, c1250 to present day"
+              "title": "The development of warfare, c1250 to present day",
+              "draws": [
+                "warfare-and-british-society"
+              ]
             }
           ]
         }

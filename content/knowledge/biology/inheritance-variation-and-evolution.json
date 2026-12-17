@@ -1,0 +1,124 @@
+{
+ "summary": "Organisms reproduce sexually (meiosis, variation) or asexually (identical offspring). DNA carries genetic information; genetic crosses predict inheritance. Variation and natural selection drive evolution, and humans use selective breeding and genetic engineering.",
+ "sections": [
+  {
+   "h": "Reproduction and DNA",
+   "b": [
+    "Meiosis makes four genetically different gametes with half the chromosomes.",
+    "DNA is a double helix polymer; a gene codes for a protein.",
+    "Alleles: dominant and recessive; genotype and phenotype; homozygous and heterozygous.",
+    "Punnett squares predict outcomes; cystic fibrosis is caused by a recessive allele, polydactyly by a dominant allele.",
+    "Sex is determined by XX (female) and XY (male)."
+   ]
+  },
+  {
+   "h": "Evolution",
+   "b": [
+    "Variation comes from genes, environment or both; mutations create new variation.",
+    "Natural selection: individuals best adapted survive and reproduce, passing on alleles.",
+    "Evidence: fossils and antibiotic-resistant bacteria.",
+    "Darwin and Wallace developed the theory; speciation creates new species.",
+    "Classification: Linnaean system; three domains (Woese)."
+   ]
+  },
+  {
+   "h": "Human uses",
+   "b": [
+    "Selective breeding chooses parents with desired characteristics; risks inbreeding.",
+    "Genetic engineering transfers genes (e.g. insulin-producing bacteria, GM crops); concerns about safety and ethics.",
+    "Cloning: tissue culture, cuttings, embryo transplants, adult cell cloning (Dolly the sheep)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Gene",
+   "A small section of DNA that codes for a particular protein."
+  ],
+  [
+   "Allele",
+   "A different version of the same gene."
+  ],
+  [
+   "Genotype",
+   "The alleles an organism has."
+  ],
+  [
+   "Phenotype",
+   "The characteristics an organism shows."
+  ],
+  [
+   "Homozygous",
+   "Having two identical alleles for a gene."
+  ],
+  [
+   "Heterozygous",
+   "Having two different alleles for a gene."
+  ],
+  [
+   "Natural selection",
+   "The process by which organisms best adapted to their environment survive and reproduce."
+  ],
+  [
+   "Selective breeding",
+   "Humans choosing parents with desired characteristics to breed together."
+  ],
+  [
+   "Meiosis",
+   "Cell division that produces four genetically different gametes."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "How many chromosomes are in a human gamete?",
+   [
+    "23."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Two parents are both heterozygous for cystic fibrosis (Ff). What is the probability their child has cystic fibrosis?",
+   [
+    "Punnett square: FF, Ff, Ff, ff.",
+    "1 in 4 (25%)."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how antibiotic-resistant bacteria provide evidence for evolution.",
+   [
+    "Mutation produces a resistant bacterium.",
+    "Antibiotics kill non-resistant bacteria.",
+    "Resistant bacteria survive and reproduce.",
+    "The resistant population grows quickly, showing natural selection."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one benefit and one risk of selective breeding.",
+   [
+    "Benefit: desired traits such as higher yield or disease resistance.",
+    "Risk: inbreeding reduces variation.",
+    "So the population is more vulnerable to disease / inherited defects."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the use of genetically modified crops.",
+   [
+    "Higher yields to feed more people.",
+    "Resistance to pests or herbicides reduces losses.",
+    "Can add nutrients (e.g. golden rice).",
+    "Concerns about effects on wild flowers and insects.",
+    "Fears about long-term health effects.",
+    "Cost and control by large companies; conclusion."
+   ]
+  ]
+ ]
+}

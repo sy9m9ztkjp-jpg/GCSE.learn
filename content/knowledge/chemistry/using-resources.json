@@ -1,0 +1,86 @@
+{
+ "summary": "Humans use Earth's resources for food, warmth, shelter and transport. Sustainable development uses resources without harming future generations. Key topics include potable water, life cycle assessments, recycling, corrosion, alloys, polymers and the Haber process.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Potable water is safe to drink; from fresh water by filtration and sterilisation (chlorine, ozone, UV); from seawater by desalination.",
+    "Waste water is treated by screening, sedimentation, anaerobic digestion and aerobic treatment.",
+    "Phytomining and bioleaching extract metals from low-grade ores.",
+    "Life cycle assessments look at the environmental impact of a product from raw materials to disposal.",
+    "Reduce, reuse, recycle.",
+    "Corrosion is prevented by painting, oiling, galvanising and sacrificial protection.",
+    "Haber process: N₂ + 3H₂ ⇌ 2NH₃, iron catalyst, about 450°C and 200 atmospheres; ammonia is used to make fertilisers (NPK)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Potable water",
+   "Water that is safe to drink."
+  ],
+  [
+   "Desalination",
+   "Removing salt from seawater."
+  ],
+  [
+   "Life cycle assessment",
+   "An assessment of the environmental impact of a product throughout its life."
+  ],
+  [
+   "Phytomining",
+   "Using plants to absorb metal compounds from soil."
+  ],
+  [
+   "Bioleaching",
+   "Using bacteria to extract metals from low-grade ores."
+  ],
+  [
+   "Corrosion",
+   "The destruction of a material by reaction with substances in the environment."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give one method of sterilising drinking water.",
+   [
+    "Chlorine / ozone / ultraviolet light."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why the Haber process uses a temperature of about 450°C.",
+   [
+    "The forward reaction is exothermic, so a lower temperature gives a higher yield.",
+    "But a low temperature makes the rate too slow.",
+    "450°C is a compromise between yield and rate."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how galvanising protects iron from rusting.",
+   [
+    "Iron is coated with zinc.",
+    "The zinc stops air and water reaching the iron.",
+    "Zinc is more reactive, so it corrodes instead even if scratched (sacrificial)."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Compare the life cycle assessments of plastic and paper shopping bags.",
+   [
+    "Plastic is made from crude oil, a finite resource; paper from trees, a renewable resource.",
+    "Making paper bags uses more energy and water.",
+    "Plastic bags are stronger and can be reused more.",
+    "Paper biodegrades; plastic persists and harms wildlife.",
+    "Recycling rates differ.",
+    "Conclusion."
+   ]
+  ]
+ ]
+}

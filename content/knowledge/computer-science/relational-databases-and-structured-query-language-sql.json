@@ -1,0 +1,93 @@
+{
+ "summary": "A relational database stores data in linked tables to reduce redundancy. SQL is used to retrieve and change data.",
+ "sections": [
+  {
+   "h": "Databases",
+   "b": [
+    "A table holds records (rows) and fields (columns).",
+    "A primary key uniquely identifies each record; a foreign key links to the primary key of another table.",
+    "Relational databases reduce data redundancy and inconsistency."
+   ]
+  },
+  {
+   "h": "SQL",
+   "b": [
+    "SELECT fields FROM table WHERE condition ORDER BY field ASC/DESC.",
+    "INSERT INTO table (fields) VALUES (values).",
+    "UPDATE table SET field = value WHERE condition.",
+    "DELETE FROM table WHERE condition.",
+    "Join tables with WHERE table1.key = table2.key."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Primary key",
+   "A field that uniquely identifies each record in a table."
+  ],
+  [
+   "Foreign key",
+   "A field in one table that is the primary key in another, used to link tables."
+  ],
+  [
+   "Record",
+   "A row in a database table: all the data about one item."
+  ],
+  [
+   "Field",
+   "A column in a database table holding one piece of data about each record."
+  ],
+  [
+   "Data redundancy",
+   "Unnecessary repetition of the same data."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the SQL command used to retrieve data.",
+   [
+    "SELECT."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why databases use a primary key.",
+   [
+    "To uniquely identify each record.",
+    "So records can be found and linked without confusion."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Write SQL to show the Name and Age of every student in a table Students who is older than 15, in alphabetical order of Name.",
+   [
+    "SELECT Name, Age FROM Students",
+    "WHERE Age > 15",
+    "ORDER BY Name ASC"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Write SQL to change the Email of the customer with CustomerID 12 to 'a@b.com' in the table Customers.",
+   [
+    "UPDATE Customers SET Email = 'a@b.com'",
+    "WHERE CustomerID = 12"
+   ]
+  ],
+  [
+   3,
+   3,
+   "Explain why a relational database with two linked tables is better than one flat-file table for storing orders and customers.",
+   [
+    "Customer details are stored once, reducing redundancy.",
+    "Updates only need to be made in one place, avoiding inconsistency.",
+    "Tables are linked with a foreign key."
+   ]
+  ]
+ ]
+}

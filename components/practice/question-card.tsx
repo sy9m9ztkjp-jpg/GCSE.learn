@@ -25,7 +25,9 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
   const [open, setOpen] = useState(false);
   const [ticked, setTicked] = useState<Set<string>>(new Set());
   const [showSolution, setShowSolution] = useState(false);
-  const score = Math.min(ticked.size, max);
+  // Levels-marked answers have fewer checkpoints than marks, so each tick is weighted.
+  const lines = q.parts.reduce((n, p) => n + p.markScheme.length, 0);
+  const score = Math.min(max, lines < max ? Math.round((ticked.size * max) / lines) : ticked.size);
 
   const toggle = (k: string) =>
     setTicked((prev) => {
@@ -97,7 +99,9 @@ export function QuestionCard({ q, number, showTopic = false }: { q: BankQuestion
                   <legend className="mb-2 text-sm text-ink-soft">
                     {p.markScheme.length > p.marks
                       ? `Credit any ${p.marks} of these points. Tick each one your answer makes.`
-                      : "Tick each mark you earned."}
+                      : p.markScheme.length < p.marks
+                        ? "Marked in levels. Tick each point your answer develops well."
+                        : "Tick each mark you earned."}
                   </legend>
                   {p.markScheme.map((m, j) => {
                     const k = `${i}-${j}`;

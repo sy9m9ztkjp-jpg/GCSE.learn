@@ -1,0 +1,101 @@
+{
+ "summary": "The rate of a reaction depends on how often particles collide with enough energy. Some reactions are reversible and reach dynamic equilibrium, which shifts when conditions change.",
+ "sections": [
+  {
+   "h": "Rates",
+   "b": [
+    "Rate = amount of reactant used or product formed ÷ time.",
+    "Rate increases with temperature, concentration, pressure (gases), surface area and catalysts.",
+    "Collision theory: more frequent and more energetic collisions increase the rate.",
+    "Catalysts provide a pathway with lower activation energy and aren't used up."
+   ]
+  },
+  {
+   "h": "Equilibrium",
+   "b": [
+    "Reversible reactions can go both ways (⇌).",
+    "At dynamic equilibrium in a closed system, forward and reverse rates are equal.",
+    "Le Chatelier's principle: if conditions change, the equilibrium shifts to counteract the change.",
+    "Increasing temperature favours the endothermic direction; increasing pressure favours the side with fewer gas molecules."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Rate of reaction",
+   "How quickly reactants are used up or products are formed."
+  ],
+  [
+   "Collision theory",
+   "Reactions happen when particles collide with enough energy."
+  ],
+  [
+   "Catalyst",
+   "A substance that speeds up a reaction without being used up."
+  ],
+  [
+   "Reversible reaction",
+   "A reaction where the products can react to form the reactants again."
+  ],
+  [
+   "Dynamic equilibrium",
+   "When forward and reverse reactions happen at the same rate, so amounts don't change."
+  ],
+  [
+   "Le Chatelier's principle",
+   "If conditions change, the position of equilibrium shifts to oppose the change."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give one way to increase the rate of a reaction.",
+   [
+    "Increase temperature / concentration / pressure / surface area, or add a catalyst."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why increasing the temperature increases the rate of reaction.",
+   [
+    "Particles move faster.",
+    "They collide more often.",
+    "More collisions have energy greater than the activation energy."
+   ]
+  ],
+  [
+   2,
+   2,
+   "In 40 seconds, 80 cm³ of gas is produced. Calculate the mean rate of reaction.",
+   [
+    "80 ÷ 40.",
+    "2 cm³/s."
+   ]
+  ],
+  [
+   2,
+   3,
+   "For N₂ + 3H₂ ⇌ 2NH₃, explain the effect of increasing pressure on the yield of ammonia.",
+   [
+    "Equilibrium shifts to the side with fewer gas molecules.",
+    "The right side has 2 molecules, the left 4.",
+    "So the yield of ammonia increases."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe how to investigate the effect of concentration on the rate of reaction between magnesium and hydrochloric acid.",
+   [
+    "Use the same length of magnesium ribbon each time.",
+    "Add to a fixed volume of acid in a conical flask.",
+    "Collect the gas in a gas syringe or measuring cylinder.",
+    "Record volume at regular time intervals (or time to collect a set volume).",
+    "Repeat with different acid concentrations.",
+    "Keep temperature the same; repeat for reliability."
+   ]
+  ]
+ ]
+}

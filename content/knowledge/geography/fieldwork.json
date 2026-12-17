@@ -1,0 +1,119 @@
+{
+ "summary": "Fieldwork is an enquiry that collects primary data outside the classroom. In the exam you answer questions on your own physical and human fieldwork and on fieldwork in unfamiliar contexts, covering the whole enquiry process.",
+ "sections": [
+  {
+   "h": "The enquiry process",
+   "b": [
+    "1. Suitable question or hypothesis linked to geographical theory.",
+    "2. Choose a safe, accessible location; consider risks.",
+    "3. Collect primary data (measurements, counts, questionnaires) and secondary data (census, maps, previous studies).",
+    "4. Choose sampling: random, systematic or stratified.",
+    "5. Present data with suitable methods: bar charts, line graphs, scatter graphs, maps, annotated photos.",
+    "6. Analyse patterns, links and anomalies.",
+    "7. Draw conclusions and evaluate the reliability of methods and results."
+   ]
+  },
+  {
+   "h": "Good practice",
+   "b": [
+    "Take repeat measurements and calculate means to improve reliability.",
+    "Use a larger sample size.",
+    "Be clear about the limitations of the data, such as time of day or weather."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Primary data",
+   "Data collected first-hand by the investigator."
+  ],
+  [
+   "Secondary data",
+   "Data already collected by someone else, such as the census or maps."
+  ],
+  [
+   "Hypothesis",
+   "A statement that can be tested to see whether it is true."
+  ],
+  [
+   "Random sampling",
+   "Choosing sample points so that every point has an equal chance of being selected."
+  ],
+  [
+   "Systematic sampling",
+   "Choosing sample points at regular intervals."
+  ],
+  [
+   "Stratified sampling",
+   "Dividing the area into groups and sampling each in proportion to its size."
+  ],
+  [
+   "Reliability",
+   "How consistent results are if the data collection is repeated."
+  ],
+  [
+   "Anomaly",
+   "A result that doesn't fit the overall pattern."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State one advantage of systematic sampling.",
+   [
+    "Easy and quick to carry out / covers the whole area evenly."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Give one example of secondary data you could use in a fieldwork enquiry.",
+   [
+    "Census data / maps / previous studies / weather records / photographs."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why a hypothesis should be linked to geographical theory.",
+   [
+    "So the results can be compared with what theory predicts.",
+    "To make the enquiry focused and the conclusion meaningful."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Suggest how the reliability of data in a river investigation could be improved.",
+   [
+    "Repeat measurements at each site and calculate the mean.",
+    "Use more sites / larger sample.",
+    "Use the same equipment and method each time / collect on the same day."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why a scatter graph is suitable to present data comparing two variables.",
+   [
+    "It shows whether there is a relationship between them.",
+    "A line of best fit shows the strength and direction of correlation.",
+    "Anomalies are easy to spot."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate how effective your data collection methods were in your human geography enquiry.",
+   [
+    "Describe the methods used.",
+    "Strengths, e.g. large sample / accurate equipment.",
+    "Weaknesses, e.g. one time of day / small sample / biased questionnaire.",
+    "Effect of weaknesses on the reliability of conclusions.",
+    "Specific improvements.",
+    "Judgement on overall effectiveness."
+   ]
+  ]
+ ]
+}

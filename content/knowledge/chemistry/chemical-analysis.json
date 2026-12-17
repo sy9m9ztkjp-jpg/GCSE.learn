@@ -1,0 +1,86 @@
+{
+ "summary": "Chemical analysis identifies substances. Pure substances have sharp melting points; formulations are designed mixtures. Chromatography, gas tests, flame tests and other ion tests identify substances.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "A pure substance is a single element or compound; it melts and boils at specific temperatures.",
+    "Formulations are mixtures made for a purpose, e.g. paints, medicines.",
+    "Paper chromatography: Rf = distance moved by spot ÷ distance moved by solvent.",
+    "Gas tests: hydrogen (squeaky pop), oxygen (relights a glowing splint), carbon dioxide (limewater turns milky), chlorine (bleaches damp litmus).",
+    "Flame tests: lithium crimson, sodium yellow, potassium lilac, calcium orange-red, copper green.",
+    "Sodium hydroxide gives coloured precipitates (copper blue, iron(II) green, iron(III) brown).",
+    "Carbonates fizz with acid; halides with silver nitrate give white (Cl), cream (Br), yellow (I) precipitates; sulfates give a white precipitate with barium chloride."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Pure substance",
+   "A single element or compound not mixed with any other substance."
+  ],
+  [
+   "Formulation",
+   "A mixture designed as a useful product."
+  ],
+  [
+   "Rf value",
+   "Distance moved by a substance ÷ distance moved by the solvent."
+  ],
+  [
+   "Chromatography",
+   "A method used to separate mixtures of soluble substances."
+  ],
+  [
+   "Precipitate",
+   "An insoluble solid formed when two solutions react."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Describe the test for carbon dioxide.",
+   [
+    "Bubble through limewater; it turns milky (cloudy)."
+   ]
+  ],
+  [
+   1,
+   1,
+   "What colour flame does potassium give?",
+   [
+    "Lilac."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A spot moves 3.0 cm and the solvent moves 7.5 cm. Calculate the Rf value.",
+   [
+    "3.0 ÷ 7.5.",
+    "0.4."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain how chromatography shows whether a food colouring is pure.",
+   [
+    "A pure substance gives a single spot.",
+    "A mixture separates into two or more spots."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Describe how to identify the ions in a solution of iron(II) sulfate.",
+   [
+    "Add sodium hydroxide: green precipitate shows iron(II).",
+    "Add dilute hydrochloric acid then barium chloride.",
+    "A white precipitate shows sulfate ions.",
+    "Acid first removes carbonate ions that could give a false result."
+   ]
+  ]
+ ]
+}

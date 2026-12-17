@@ -1,0 +1,128 @@
+{
+ "summary": "Pathogens (viruses, bacteria, fungi and protists) cause communicable diseases. The body defends itself with barriers and the immune system. Vaccines, antibiotics and new drugs help prevent and treat disease.",
+ "sections": [
+  {
+   "h": "Pathogens and diseases",
+   "b": [
+    "Viruses: measles, HIV, tobacco mosaic virus.",
+    "Bacteria: salmonella, gonorrhoea.",
+    "Fungi: rose black spot. Protists: malaria (spread by mosquitoes).",
+    "Spread by air, water, direct contact and vectors; reduced by hygiene, isolation, destroying vectors and vaccination."
+   ]
+  },
+  {
+   "h": "Defences",
+   "b": [
+    "Non-specific: skin, nose hairs, mucus and cilia, stomach acid.",
+    "White blood cells: phagocytosis, producing antibodies and antitoxins.",
+    "Vaccination injects dead or inactive pathogens so memory cells form; herd immunity protects others."
+   ]
+  },
+  {
+   "h": "Drugs",
+   "b": [
+    "Antibiotics kill bacteria but not viruses; overuse causes antibiotic resistance.",
+    "Painkillers treat symptoms but not the cause.",
+    "New drugs are tested in pre-clinical trials (cells, animals), then clinical trials (healthy volunteers, then patients) using double-blind trials and placebos.",
+    "Monoclonal antibodies bind to specific antigens; used in pregnancy tests and to target cancer cells."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Pathogen",
+   "A microorganism that causes infectious disease."
+  ],
+  [
+   "Communicable disease",
+   "A disease that can spread from person to person or between animals and people."
+  ],
+  [
+   "Antibody",
+   "A protein made by white blood cells that binds to specific antigens on pathogens."
+  ],
+  [
+   "Antigen",
+   "A protein on the surface of a pathogen that triggers an immune response."
+  ],
+  [
+   "Vaccination",
+   "Introducing a dead or inactive form of a pathogen to stimulate immunity."
+  ],
+  [
+   "Antibiotic",
+   "A medicine that kills bacteria."
+  ],
+  [
+   "Placebo",
+   "A substance with no drug in it, used as a control in trials."
+  ],
+  [
+   "Double-blind trial",
+   "A trial where neither the patients nor the doctors know who receives the real drug."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the type of pathogen that causes malaria.",
+   [
+    "A protist."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two non-specific defences of the human body.",
+   [
+    "Skin acts as a barrier.",
+    "Nose hairs / mucus and cilia / stomach acid."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why antibiotics can't be used to treat measles.",
+   [
+    "Measles is caused by a virus.",
+    "Antibiotics only kill bacteria.",
+    "Viruses live inside cells, so antibiotics can't reach them without harming cells."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how vaccination prevents illness.",
+   [
+    "A dead or inactive pathogen is injected.",
+    "White blood cells produce antibodies to its antigens.",
+    "Memory cells remain in the blood.",
+    "If the real pathogen enters, antibodies are made quickly, before illness develops."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how antibiotic resistance develops.",
+   [
+    "Bacteria mutate; some become resistant.",
+    "When antibiotics are used, non-resistant bacteria die.",
+    "Resistant bacteria survive, reproduce and spread."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe how a new drug is tested before it can be used.",
+   [
+    "Pre-clinical testing on cells and tissues.",
+    "Then on live animals.",
+    "Clinical trials on small doses in healthy volunteers to check safety.",
+    "Then on patients to find the optimum dose.",
+    "Double-blind trials with a placebo.",
+    "Results peer reviewed before approval."
+   ]
+  ]
+ ]
+}

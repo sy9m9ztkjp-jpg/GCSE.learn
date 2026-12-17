@@ -1,0 +1,89 @@
+{
+ "summary": "The particle model explains density, changes of state, internal energy and gas pressure.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Density ρ = m/V; solids are usually densest.",
+    "Changes of state are physical and reversible; mass is conserved.",
+    "Internal energy = total kinetic and potential energy of particles.",
+    "Specific latent heat: E = mL (fusion for melting, vaporisation for boiling).",
+    "Gas pressure comes from particles colliding with container walls; at constant volume, higher temperature means higher pressure.",
+    "At constant temperature pV = constant; doing work on a gas raises its temperature."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Density",
+   "Mass per unit volume."
+  ],
+  [
+   "Internal energy",
+   "The total kinetic and potential energy of all the particles in a system."
+  ],
+  [
+   "Specific latent heat",
+   "The energy needed to change the state of 1 kg of a substance without changing its temperature."
+  ],
+  [
+   "Specific latent heat of fusion",
+   "Energy to change 1 kg from solid to liquid at constant temperature."
+  ],
+  [
+   "Specific latent heat of vaporisation",
+   "Energy to change 1 kg from liquid to vapour at constant temperature."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the equation linking density, mass and volume.",
+   [
+    "ρ = m ÷ V."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A block has mass 300 g and volume 100 cm³. Calculate its density in g/cm³.",
+   [
+    "300 ÷ 100.",
+    "3 g/cm³."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Calculate the energy needed to melt 0.5 kg of ice. (L = 334,000 J/kg)",
+   [
+    "E = 0.5 × 334,000.",
+    "167,000 J."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why the pressure of a gas in a sealed container increases when it is heated.",
+   [
+    "Particles gain kinetic energy and move faster.",
+    "They hit the walls more often.",
+    "And with more force, so pressure increases."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe how to measure the density of an irregular stone.",
+   [
+    "Measure mass with a balance.",
+    "Fill a displacement (eureka) can to the spout.",
+    "Lower the stone in and collect the water displaced.",
+    "Measure the volume of water in a measuring cylinder.",
+    "Density = mass ÷ volume.",
+    "Repeat and take a mean."
+   ]
+  ]
+ ]
+}

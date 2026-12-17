@@ -1,0 +1,116 @@
+{
+ "summary": "Photosynthesis uses light energy to make glucose; respiration releases energy from glucose. The rate of photosynthesis depends on limiting factors, and the body's metabolism uses the energy from respiration.",
+ "sections": [
+  {
+   "h": "Photosynthesis",
+   "b": [
+    "Carbon dioxide + water → glucose + oxygen (light energy absorbed by chlorophyll).",
+    "Endothermic reaction in chloroplasts.",
+    "Limiting factors: light intensity, carbon dioxide concentration, temperature, amount of chlorophyll.",
+    "Light intensity follows the inverse square law: intensity ∝ 1/distance².",
+    "Glucose is used for respiration, starch storage, cellulose, amino acids, fats and oils."
+   ]
+  },
+  {
+   "h": "Respiration",
+   "b": [
+    "Aerobic: glucose + oxygen → carbon dioxide + water; releases lots of energy.",
+    "Anaerobic in muscles: glucose → lactic acid; causes an oxygen debt.",
+    "Anaerobic in plants and yeast (fermentation): glucose → ethanol + carbon dioxide.",
+    "Exercise increases heart rate, breathing rate and breath volume.",
+    "Metabolism is the sum of all reactions in a cell or body."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Photosynthesis",
+   "The process in which plants use light energy to make glucose from carbon dioxide and water."
+  ],
+  [
+   "Limiting factor",
+   "A factor that, when in short supply, limits the rate of a reaction."
+  ],
+  [
+   "Aerobic respiration",
+   "Respiration using oxygen, releasing energy from glucose."
+  ],
+  [
+   "Anaerobic respiration",
+   "Respiration without oxygen."
+  ],
+  [
+   "Oxygen debt",
+   "The amount of extra oxygen the body needs after exercise to break down lactic acid."
+  ],
+  [
+   "Metabolism",
+   "The sum of all the chemical reactions in a cell or the body."
+  ],
+  [
+   "Endothermic",
+   "A reaction that takes in energy from the surroundings."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Write the word equation for photosynthesis.",
+   [
+    "Carbon dioxide + water → glucose + oxygen."
+   ]
+  ],
+  [
+   1,
+   1,
+   "What is produced by anaerobic respiration in muscles?",
+   [
+    "Lactic acid."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why increasing light intensity increases the rate of photosynthesis only up to a point.",
+   [
+    "At low light, light is the limiting factor.",
+    "More light means more energy for photosynthesis.",
+    "Eventually another factor (CO₂ or temperature) becomes limiting, so the rate levels off."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A lamp is moved from 10 cm to 20 cm from a plant. By what factor does light intensity change?",
+   [
+    "Intensity ∝ 1/d²: (10/20)² = 1/4.",
+    "Light intensity falls to a quarter."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Compare aerobic and anaerobic respiration in humans.",
+   [
+    "Aerobic uses oxygen; anaerobic doesn't.",
+    "Aerobic releases much more energy.",
+    "Aerobic produces carbon dioxide and water; anaerobic produces lactic acid.",
+    "Anaerobic causes an oxygen debt."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe an investigation to find how light intensity affects the rate of photosynthesis of pondweed.",
+   [
+    "Place pondweed in a test tube of water / sodium hydrogen carbonate solution.",
+    "Place a lamp at a measured distance.",
+    "Count bubbles or measure gas volume in a set time.",
+    "Repeat at different distances.",
+    "Control temperature (e.g. water bath or heat shield) and CO₂.",
+    "Repeat and calculate means."
+   ]
+  ]
+ ]
+}

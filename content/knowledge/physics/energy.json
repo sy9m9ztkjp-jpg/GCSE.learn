@@ -1,0 +1,129 @@
+{
+ "summary": "Energy is stored in different ways and transferred by forces, heating, electricity and radiation. It is always conserved, but some is wasted. Power is the rate of energy transfer. Energy resources can be renewable or non-renewable.",
+ "sections": [
+  {
+   "h": "Energy stores and equations",
+   "b": [
+    "Stores: kinetic, gravitational potential, elastic potential, thermal, chemical, nuclear, magnetic, electrostatic.",
+    "Ek = ½mv²; Ep = mgh; Ee = ½ke²; ΔE = mcΔθ.",
+    "Power P = E/t = W/t (watts).",
+    "Efficiency = useful output ÷ total input (× 100 for %)."
+   ]
+  },
+  {
+   "h": "Reducing waste",
+   "b": [
+    "Lubrication reduces friction; insulation reduces heating losses.",
+    "Thermal conductivity: higher means faster energy transfer.",
+    "Thicker walls and lower conductivity materials slow cooling."
+   ]
+  },
+  {
+   "h": "Energy resources",
+   "b": [
+    "Non-renewable: coal, oil, gas, nuclear. Reliable but polluting or finite.",
+    "Renewable: wind, solar, hydroelectric, tidal, wave, geothermal, biofuel. Won't run out but some are unreliable.",
+    "Trends: less coal, more renewables in the UK."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Conservation of energy",
+   "Energy can be transferred usefully, stored or dissipated, but cannot be created or destroyed."
+  ],
+  [
+   "Power",
+   "The rate at which energy is transferred or work is done."
+  ],
+  [
+   "Efficiency",
+   "The proportion of input energy that is transferred usefully."
+  ],
+  [
+   "Specific heat capacity",
+   "The energy needed to raise the temperature of 1 kg of a substance by 1°C."
+  ],
+  [
+   "Renewable energy resource",
+   "A resource that is replenished as it is used."
+  ],
+  [
+   "Dissipated",
+   "Wasted energy spread out to the surroundings, often as heat."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the unit of power.",
+   [
+    "Watt (W)."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two renewable energy resources.",
+   [
+    "Wind / solar / hydroelectric.",
+    "Tidal / wave / geothermal / biofuel."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A 2 kg ball moves at 3 m/s. Calculate its kinetic energy.",
+   [
+    "Ek = ½ × 2 × 3².",
+    "9 J."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A motor transfers 600 J of useful energy from 800 J supplied. Calculate its efficiency.",
+   [
+    "600 ÷ 800.",
+    "0.75 (75%)."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how lubrication increases the efficiency of a machine.",
+   [
+    "It reduces friction between moving parts.",
+    "Less energy is dissipated as heat.",
+    "So more of the input energy is transferred usefully."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe an investigation to find the specific heat capacity of a metal block.",
+   [
+    "Measure the mass of the block.",
+    "Insert a heater and thermometer; insulate the block.",
+    "Use a joulemeter (or V, I and time) to measure energy supplied.",
+    "Record the start and final temperatures.",
+    "Calculate c = E ÷ (mΔθ).",
+    "Repeat; insulation reduces energy losses."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the use of wind turbines compared with a gas power station to generate electricity.",
+   [
+    "Wind is renewable; gas is finite.",
+    "Wind produces no CO₂ when running; gas releases CO₂.",
+    "Wind is unreliable as it depends on the weather.",
+    "Gas stations start quickly to meet demand.",
+    "Turbines may spoil the landscape / need lots of space.",
+    "Conclusion."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "summary": "Perception is how we interpret information from our senses. Visual illusions show how perception can be fooled, and theories disagree about whether perception relies on what's in the stimulus or on our expectations.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Sensation detects stimuli; perception interprets them.",
+    "Monocular depth cues: height in plane, relative size, occlusion, linear perspective. Binocular cues: retinal disparity, convergence.",
+    "Illusions: ambiguous figures, fictions (Kanizsa triangle), size constancy (Ponzo), misinterpreted depth (Müller-Lyer).",
+    "Gibson's direct theory: perception comes directly from the environment (bottom-up).",
+    "Gregory's constructivist theory: perception uses past experience to make inferences (top-down).",
+    "Perceptual set is influenced by culture, emotion, motivation and expectation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Perceptual set",
+   "A readiness to perceive things in a particular way, based on expectations."
+  ],
+  [
+   "Monocular depth cue",
+   "A cue to depth that needs only one eye."
+  ],
+  [
+   "Binocular depth cue",
+   "A cue to depth that needs both eyes."
+  ],
+  [
+   "Visual illusion",
+   "When what we perceive differs from reality."
+  ],
+  [
+   "Top-down processing",
+   "Perception guided by knowledge and expectations."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give one monocular depth cue.",
+   [
+    "Height in plane / relative size / occlusion / linear perspective."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how expectation can affect perception, using an example.",
+   [
+    "We perceive what we expect to see.",
+    "E.g. Bruner and Minturn: the ambiguous figure was seen as B among letters and 13 among numbers.",
+    "Context created a perceptual set."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Compare Gibson's direct theory with Gregory's constructivist theory of perception.",
+   [
+    "Gibson: perception is bottom-up, using information directly from the environment.",
+    "Gregory: perception is top-down, using past experience.",
+    "Gibson explains accurate everyday perception and motion parallax.",
+    "Gregory explains illusions and the effect of perceptual set.",
+    "Gibson struggles to explain illusions.",
+    "Gregory struggles to explain how babies perceive without experience."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "summary": "Number skills underpin every paper: place value, the order of operations, factors and multiples, primes, powers and roots, standard form and surds.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "BIDMAS: brackets, indices, division and multiplication, addition and subtraction.",
+    "Prime factor decomposition with factor trees; HCF and LCM from Venn diagrams.",
+    "Index laws: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1, a⁻ⁿ = 1/aⁿ.",
+    "Standard form: A × 10ⁿ with 1 ≤ A < 10.",
+    "Surds (Higher): √a × √b = √ab; rationalise denominators."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Prime number",
+   "A number with exactly two factors, 1 and itself."
+  ],
+  [
+   "Highest common factor",
+   "The largest number that divides into two or more numbers."
+  ],
+  [
+   "Lowest common multiple",
+   "The smallest number that is a multiple of two or more numbers."
+  ],
+  [
+   "Standard form",
+   "A way of writing numbers as A × 10ⁿ, where 1 ≤ A < 10."
+  ],
+  [
+   "Surd",
+   "A root that cannot be simplified to a whole number, such as √2."
+  ],
+  [
+   "Reciprocal",
+   "1 divided by a number."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Write 36 as a product of prime factors.",
+   [
+    "2² × 3²."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the HCF and LCM of 12 and 18.",
+   [
+    "HCF = 6.",
+    "LCM = 36."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Write 0.00045 in standard form.",
+   [
+    "4.5 × 10⁻⁴",
+    "Correct power of 10."
+   ]
+  ]
+ ],
+ "tip": "Show every step on non-calculator papers: method marks are available even if the final answer is wrong."
+}

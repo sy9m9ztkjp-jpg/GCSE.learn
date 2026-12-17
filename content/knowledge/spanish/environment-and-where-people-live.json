@@ -1,0 +1,171 @@
+{
+ "summary": "Key Spanish vocabulary and phrases for the environment and where people live, with sentences to translate both ways. Learn the words, then practise using them in full sentences with opinions and different tenses.",
+ "sections": [
+  {
+   "h": "Useful sentences",
+   "b": [
+    "Vivo en una ciudad tranquila en el norte de Inglaterra. (I live in a quiet town in the north of England.)",
+    "Debemos reciclar para proteger el planeta. (We must recycle to protect the planet.)"
+   ]
+  },
+  {
+   "h": "How to use this topic",
+   "b": [
+    "Give opinions with reasons.",
+    "Use at least three tenses in speaking and writing: past, present and future.",
+    "Learn the gender of nouns with their article."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "la ciudad",
+   "town"
+  ],
+  [
+   "el campo",
+   "countryside"
+  ],
+  [
+   "la casa",
+   "house"
+  ],
+  [
+   "la contaminación",
+   "pollution"
+  ],
+  [
+   "reciclar",
+   "to recycle"
+  ],
+  [
+   "la basura",
+   "rubbish"
+  ],
+  [
+   "el transporte público",
+   "public transport"
+  ],
+  [
+   "el cambio climático",
+   "climate change"
+  ],
+  [
+   "proteger",
+   "to protect"
+  ],
+  [
+   "tranquilo",
+   "quiet"
+  ],
+  [
+   "ruidoso",
+   "noisy"
+  ],
+  [
+   "el planeta",
+   "the planet"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate into Spanish: \"town\".",
+   [
+    "la ciudad"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"countryside\".",
+   [
+    "el campo"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"house\".",
+   [
+    "la casa"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"pollution\".",
+   [
+    "la contaminación"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"to recycle\".",
+   [
+    "reciclar"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"rubbish\".",
+   [
+    "la basura"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"I live in a quiet town in the north of England.\"",
+   [
+    "Accurate translation, e.g. Vivo en una ciudad tranquila en el norte de Inglaterra.",
+    "Correct verb forms and word order."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"We must recycle to protect the planet.\"",
+   [
+    "Accurate translation, e.g. Debemos reciclar para proteger el planeta.",
+    "Correct verb forms and word order."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into English: \"Vivo en una ciudad tranquila en el norte de Inglaterra.\"",
+   [
+    "I live in a quiet town in the north of England.",
+    "Meaning fully and accurately conveyed."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into English: \"Debemos reciclar para proteger el planeta.\"",
+   [
+    "We must recycle to protect the planet.",
+    "Meaning fully and accurately conveyed."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Write about 50 words in Spanish about the environment and where people live. Include an opinion and a past-tense sentence.",
+   [
+    "Relevant content covering the topic.",
+    "Opinions given with reasons.",
+    "A correct past-tense verb.",
+    "Varied vocabulary from the topic.",
+    "Accurate spelling and agreement.",
+    "Linking words (and, but, because)."
+   ]
+  ]
+ ],
+ "title": "The environment and where people live",
+ "termStyle": "translate"
+}

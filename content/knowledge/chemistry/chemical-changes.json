@@ -1,0 +1,104 @@
+{
+ "summary": "Chemical changes include reactions of metals (the reactivity series), acids and salts, neutralisation, and electrolysis.",
+ "sections": [
+  {
+   "h": "Metals and acids",
+   "b": [
+    "Reactivity series: K, Na, Li, Ca, Mg, (C), Zn, Fe, (H), Cu.",
+    "Metals less reactive than carbon are extracted by reduction with carbon.",
+    "Oxidation is loss of electrons (or gain of oxygen); reduction is gain of electrons (OIL RIG).",
+    "Acid + metal → salt + hydrogen; acid + base → salt + water; acid + carbonate → salt + water + carbon dioxide.",
+    "pH scale 0-14; strong acids fully ionise; neutralisation: H⁺ + OH⁻ → H₂O."
+   ]
+  },
+  {
+   "h": "Electrolysis",
+   "b": [
+    "Ionic compounds conduct when molten or dissolved; ions move to electrodes.",
+    "Positive ions go to the cathode (negative); negative ions go to the anode (positive).",
+    "Aluminium is extracted from molten aluminium oxide mixed with cryolite.",
+    "In solutions, hydrogen forms at the cathode if the metal is more reactive than hydrogen; oxygen forms at the anode unless halide ions are present."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Oxidation",
+   "Loss of electrons or gain of oxygen."
+  ],
+  [
+   "Reduction",
+   "Gain of electrons or loss of oxygen."
+  ],
+  [
+   "Neutralisation",
+   "The reaction between an acid and a base to form a salt and water."
+  ],
+  [
+   "Strong acid",
+   "An acid that fully ionises in water."
+  ],
+  [
+   "Electrolysis",
+   "Breaking down an ionic compound using electricity."
+  ],
+  [
+   "Cathode",
+   "The negative electrode."
+  ],
+  [
+   "Anode",
+   "The positive electrode."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What gas is produced when a metal reacts with an acid?",
+   [
+    "Hydrogen."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Name the salt formed when hydrochloric acid reacts with sodium hydroxide.",
+   [
+    "Sodium chloride."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why iron can be extracted using carbon but aluminium cannot.",
+   [
+    "Iron is less reactive than carbon, so carbon can reduce iron oxide.",
+    "Aluminium is more reactive than carbon, so electrolysis is needed."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Predict the products at each electrode in the electrolysis of copper chloride solution.",
+   [
+    "Cathode: copper.",
+    "Anode: chlorine.",
+    "Because copper is less reactive than hydrogen and chloride is a halide."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe how to make pure, dry crystals of copper sulfate from copper oxide and sulfuric acid.",
+   [
+    "Warm the sulfuric acid.",
+    "Add copper oxide until it is in excess (no more dissolves).",
+    "Filter to remove excess copper oxide.",
+    "Heat the solution to evaporate some water.",
+    "Leave to cool and crystallise.",
+    "Pat the crystals dry."
+   ]
+  ]
+ ]
+}

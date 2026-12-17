@@ -1,0 +1,53 @@
+{
+ "summary": "Perimeter, area, volume, surface area, Pythagoras' theorem and trigonometry.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Area: rectangle lw, triangle ½bh, trapezium ½(a + b)h, circle πr².",
+    "Circumference = πd; arc length and sector area use θ/360.",
+    "Volume of prisms = cross-section × length; cylinder πr²h.",
+    "Pythagoras: a² + b² = c².",
+    "SOH CAH TOA in right-angled triangles; sine and cosine rules (Higher).",
+    "Exact trig values for 0°, 30°, 45°, 60°, 90°."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hypotenuse",
+   "The longest side of a right-angled triangle, opposite the right angle."
+  ],
+  [
+   "Prism",
+   "A 3D shape with the same cross-section throughout."
+  ],
+  [
+   "Sector",
+   "Part of a circle enclosed by two radii and an arc."
+  ],
+  [
+   "Pythagoras' theorem",
+   "In a right-angled triangle, a² + b² = c²."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the area of a triangle with base 8 cm and height 5 cm.",
+   [
+    "20 cm²."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the hypotenuse of a right-angled triangle with sides 6 cm and 8 cm.",
+   [
+    "√(36 + 64).",
+    "10 cm."
+   ]
+  ]
+ ]
+}

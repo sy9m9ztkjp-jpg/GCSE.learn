@@ -1,0 +1,52 @@
+{
+ "summary": "Collect, present and interpret data using averages, spread, charts, scatter graphs, cumulative frequency, box plots and histograms.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Mean, median, mode and range; mean from a frequency table = Σfx ÷ Σf.",
+    "Charts: bar, pie, frequency polygon, scatter graphs with correlation.",
+    "Cumulative frequency and box plots show median and interquartile range (Higher).",
+    "Histograms: frequency density = frequency ÷ class width (Higher).",
+    "Sampling: random and stratified; bias."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Median",
+   "The middle value when data is in order."
+  ],
+  [
+   "Interquartile range",
+   "Upper quartile minus lower quartile."
+  ],
+  [
+   "Correlation",
+   "A relationship between two variables."
+  ],
+  [
+   "Frequency density",
+   "Frequency divided by class width."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the median of 3, 7, 2, 9, 5.",
+   [
+    "5."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Compare two data sets: A has median 12, IQR 4; B has median 15, IQR 9.",
+   [
+    "B has a higher average (median).",
+    "A is more consistent (smaller IQR)."
+   ]
+  ]
+ ]
+}

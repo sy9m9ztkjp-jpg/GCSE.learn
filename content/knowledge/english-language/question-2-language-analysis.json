@@ -1,0 +1,99 @@
+{
+ "summary": "Language analysis questions ask how a writer uses language to create effects. Identify techniques, quote briefly and explain the effect on the reader, zooming in on individual words.",
+ "sections": [
+  {
+   "h": "What to do",
+   "b": [
+    "Pick 3 or 4 well-chosen quotations from the right lines.",
+    "Name the technique only if it helps your explanation.",
+    "Explain the effect: what it suggests, how it makes the reader feel, why the writer chose it.",
+    "Zoom in on single words and their connotations."
+   ]
+  },
+  {
+   "h": "Techniques to know",
+   "b": [
+    "Simile, metaphor, personification.",
+    "Alliteration, sibilance, onomatopoeia.",
+    "Pathetic fallacy, semantic field, imagery.",
+    "Sentence forms: short sentences for impact, lists, questions.",
+    "Verbs, adjectives and adverbs with strong connotations."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Simile",
+   "A comparison using 'like' or 'as'."
+  ],
+  [
+   "Metaphor",
+   "Describing something as if it were something else."
+  ],
+  [
+   "Personification",
+   "Giving human qualities to something non-human."
+  ],
+  [
+   "Pathetic fallacy",
+   "Using weather or setting to reflect mood."
+  ],
+  [
+   "Semantic field",
+   "A group of words linked by a theme."
+  ],
+  [
+   "Connotation",
+   "An idea or feeling a word suggests beyond its literal meaning."
+  ],
+  [
+   "Sibilance",
+   "Repetition of 's' sounds."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is the term for weather reflecting a character's mood?",
+   [
+    "Pathetic fallacy."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain the effect of the metaphor 'the classroom was a zoo'.",
+   [
+    "Suggests the pupils are wild, noisy and out of control.",
+    "Creates a vivid, humorous image for the reader."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Analyse how the writer uses language in this sentence: 'The storm clawed at the windows, its howls swallowing every other sound.'",
+   [
+    "Personification: 'clawed' makes the storm seem like a wild animal.",
+    "Suggests violence and threat.",
+    "'howls' continues the animal imagery and suggests pain or menace.",
+    "'swallowing' shows how overwhelming the storm is, isolating the characters."
+   ]
+  ],
+  [
+   3,
+   8,
+   "How does the writer use language to describe the city at night? (Use a fiction extract you have practised.)",
+   [
+    "Selects relevant, precise quotations.",
+    "Analyses effects of words and phrases.",
+    "Comments on connotations of individual words.",
+    "Considers language features and techniques.",
+    "Comments on sentence forms.",
+    "Uses subject terminology accurately.",
+    "Explains the effect on the reader.",
+    "Perceptive, detailed analysis."
+   ]
+  ]
+ ]
+}

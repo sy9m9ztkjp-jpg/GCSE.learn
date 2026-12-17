@@ -1,0 +1,96 @@
+{
+ "summary": "Atoms have a tiny nucleus surrounded by electrons. Unstable nuclei decay, giving out alpha, beta or gamma radiation. Half-life describes how quickly activity falls. Radiation has hazards and uses, including nuclear fission and fusion.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Isotopes have the same number of protons but different neutrons.",
+    "Alpha: helium nucleus, very ionising, stopped by paper. Beta: fast electron, stopped by aluminium. Gamma: EM wave, stopped by thick lead or concrete.",
+    "Nuclear equations: alpha decay lowers mass number by 4 and atomic number by 2; beta decay raises atomic number by 1.",
+    "Half-life: time for the number of unstable nuclei (or activity) to halve.",
+    "Contamination: radioactive material on or in something. Irradiation: exposure to radiation.",
+    "Uses: medical tracers, radiotherapy. Fission splits large nuclei (chain reactions); fusion joins small nuclei."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Isotope",
+   "Atoms of the same element with different numbers of neutrons."
+  ],
+  [
+   "Half-life",
+   "The time it takes for the number of unstable nuclei in a sample to halve."
+  ],
+  [
+   "Activity",
+   "The rate at which a source of unstable nuclei decays, in becquerels."
+  ],
+  [
+   "Irradiation",
+   "Exposing an object to nuclear radiation."
+  ],
+  [
+   "Contamination",
+   "Unwanted radioactive atoms on or in a material."
+  ],
+  [
+   "Nuclear fission",
+   "The splitting of a large, unstable nucleus."
+  ],
+  [
+   "Nuclear fusion",
+   "The joining of two light nuclei to form a heavier nucleus."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which type of radiation is stopped by a sheet of paper?",
+   [
+    "Alpha."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A sample has an activity of 800 Bq and a half-life of 2 hours. What is its activity after 6 hours?",
+   [
+    "6 hours = 3 half-lives: 800 → 400 → 200 → 100.",
+    "100 Bq."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why alpha sources are most dangerous inside the body.",
+   [
+    "Alpha is the most ionising.",
+    "Outside the body it is stopped by skin.",
+    "Inside it can't escape and damages cells."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why a gamma source with a short half-life is used as a medical tracer.",
+   [
+    "Gamma passes out of the body and can be detected.",
+    "It is weakly ionising so causes less damage.",
+    "A short half-life means it doesn't stay radioactive in the body for long."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Describe how a chain reaction happens in a nuclear reactor.",
+   [
+    "A neutron is absorbed by a uranium-235 nucleus.",
+    "The nucleus splits into two smaller nuclei, releasing energy.",
+    "Two or three neutrons are released.",
+    "These can cause further fission; control rods absorb neutrons to control the rate."
+   ]
+  ]
+ ]
+}

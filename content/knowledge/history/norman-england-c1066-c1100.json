@@ -1,0 +1,76 @@
+{
+ "summary": "William of Normandy won the Battle of Hastings in 1066 and took control of England. The Normans used castles, the feudal system, the Church and the Domesday Book to control the country.",
+ "sections": [
+  {
+   "h": "Conquest",
+   "b": [
+    "Edward the Confessor died in January 1066; Harold Godwinson, Harald Hardrada and William all claimed the throne.",
+    "Harold beat Hardrada at Stamford Bridge, then lost to William at Hastings on 14 October 1066.",
+    "William was crowned on Christmas Day 1066."
+   ]
+  },
+  {
+   "h": "Control",
+   "b": [
+    "Rebellions put down, including the Harrying of the North (1069-70).",
+    "Motte and bailey castles, then stone keeps.",
+    "The feudal system: land given in return for loyalty and military service.",
+    "The Domesday Book (1086) recorded land and resources for tax.",
+    "Lanfranc reformed the English Church."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Feudal system",
+   "A system in which land was granted in return for loyalty and service."
+  ],
+  [
+   "Motte and bailey castle",
+   "An early Norman castle with a wooden keep on a mound and an enclosed courtyard."
+  ],
+  [
+   "Harrying of the North",
+   "William's destruction of land and villages in northern England in 1069-70 to crush rebellion."
+  ],
+  [
+   "Domesday Book",
+   "The 1086 survey of land and property in England."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "When was the Battle of Hastings?",
+   [
+    "14 October 1066."
+   ]
+  ],
+  [
+   2,
+   8,
+   "Explain why William won the Battle of Hastings.",
+   [
+    "Harold's army was tired after Stamford Bridge and marching south.",
+    "William's cavalry and archers.",
+    "The feigned retreat broke the shield wall.",
+    "Harold was killed.",
+    "Developed explanation."
+   ]
+  ],
+  [
+   3,
+   16,
+   "'The main reason the Normans kept control of England was the building of castles.' How far do you agree?",
+   [
+    "Castles dominated the landscape and controlled towns.",
+    "The feudal system tied nobles to the king.",
+    "Brutal force, e.g. Harrying of the North.",
+    "Control of the Church.",
+    "The Domesday Book.",
+    "Sustained judgement."
+   ]
+  ]
+ ]
+}

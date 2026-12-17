@@ -1,0 +1,70 @@
+{
+ "summary": "Sociologists use quantitative and qualitative methods to research society, considering practical, ethical and theoretical issues.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Primary methods: questionnaires, interviews (structured, unstructured), observation (participant, non-participant).",
+    "Secondary sources: official statistics, documents.",
+    "Sampling: random, stratified, snowball, quota.",
+    "Reliability (can it be repeated?), validity (is it true?), representativeness and generalisability.",
+    "Ethics: consent, confidentiality, harm, deception."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Reliability",
+   "Research is reliable if it gives the same results when repeated."
+  ],
+  [
+   "Validity",
+   "Research is valid if it gives a true picture of what is being studied."
+  ],
+  [
+   "Representative",
+   "A sample that reflects the characteristics of the whole population."
+  ],
+  [
+   "Participant observation",
+   "The researcher joins the group being studied."
+  ],
+  [
+   "Snowball sampling",
+   "Participants recruit other participants."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Identify one type of interview.",
+   [
+    "Structured / unstructured / semi-structured / group."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe one advantage of questionnaires.",
+   [
+    "Quick and cheap to reach large numbers.",
+    "Results can be compared easily (quantitative).",
+    "Easy to repeat, so reliable."
+   ]
+  ],
+  [
+   3,
+   12,
+   "Discuss the usefulness of participant observation in studying gangs.",
+   [
+    "Gives rich, valid qualitative data.",
+    "Builds trust and sees real behaviour.",
+    "Ethical issues, e.g. witnessing crime.",
+    "Researcher may be biased or 'go native'.",
+    "Small sample, hard to repeat (low reliability).",
+    "Conclusion."
+   ]
+  ]
+ ]
+}

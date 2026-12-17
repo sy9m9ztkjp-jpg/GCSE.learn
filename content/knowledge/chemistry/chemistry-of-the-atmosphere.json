@@ -1,0 +1,78 @@
+{
+ "summary": "Earth's atmosphere has changed over billions of years. Today it is about 80% nitrogen and 20% oxygen. Human activity is increasing greenhouse gases, causing climate change, and producing pollutants.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Early atmosphere: mostly carbon dioxide from volcanoes, little or no oxygen.",
+    "Oceans formed as water vapour condensed; CO₂ dissolved and formed sediments and fossil fuels.",
+    "Algae and plants produced oxygen by photosynthesis.",
+    "Greenhouse gases (CO₂, methane, water vapour) trap infrared radiation.",
+    "Effects of climate change: sea level rise, extreme weather, changes to ecosystems.",
+    "Carbon footprint can be reduced by renewable energy, efficiency, carbon capture.",
+    "Pollutants: carbon monoxide (toxic), soot (global dimming, lung damage), sulfur dioxide and nitrogen oxides (acid rain)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Greenhouse gas",
+   "A gas that absorbs infrared radiation and keeps the Earth warm."
+  ],
+  [
+   "Carbon footprint",
+   "The total amount of carbon dioxide and other greenhouse gases emitted over the life of a product, service or event."
+  ],
+  [
+   "Global dimming",
+   "Reduced sunlight reaching the ground because of particulates in the air."
+  ],
+  [
+   "Acid rain",
+   "Rain made acidic by sulfur dioxide and nitrogen oxides."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What percentage of today's atmosphere is nitrogen?",
+   [
+    "About 80% (78%)."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how the amount of carbon dioxide in the early atmosphere decreased.",
+   [
+    "It dissolved in the oceans.",
+    "Algae and plants used it in photosynthesis.",
+    "It was locked up in sedimentary rocks and fossil fuels."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how burning fuels can produce carbon monoxide and why it is dangerous.",
+   [
+    "Incomplete combustion when there is too little oxygen.",
+    "Carbon monoxide binds to haemoglobin.",
+    "So the blood carries less oxygen."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate ways of reducing the carbon footprint of a country.",
+   [
+    "Renewable energy reduces fossil fuel use.",
+    "Energy efficiency and insulation.",
+    "Carbon capture and storage.",
+    "Carbon taxes and offsetting.",
+    "Costs, public reluctance and lack of international agreement.",
+    "Conclusion."
+   ]
+  ]
+ ]
+}

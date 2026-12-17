@@ -1,0 +1,108 @@
+{
+ "summary": "The Spanish grammar you need for the GCSE: tenses, word order, negatives, agreement and opinion phrases.",
+ "sections": [
+  {
+   "h": "Present tense",
+   "b": [
+    "Regular -ar verbs: hablo, hablas, habla, hablamos, habláis, hablan.",
+    "Key irregulars: ser (soy), estar (estoy), ir (voy), tener (tengo), hacer (hago)."
+   ]
+  },
+  {
+   "h": "Past tenses",
+   "b": [
+    "Preterite for completed actions: fui, comí, jugué.",
+    "Imperfect for descriptions and habits: era, iba, jugaba."
+   ]
+  },
+  {
+   "h": "Future and conditional",
+   "b": [
+    "Near future: voy a + infinitive.",
+    "Simple future: jugaré. Conditional: me gustaría."
+   ]
+  },
+  {
+   "h": "Other essentials",
+   "b": [
+    "Ser for permanent traits, estar for location and temporary states.",
+    "Adjectives agree and usually follow the noun.",
+    "Opinions: en mi opinión, creo que, porque."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "fui",
+   "I went"
+  ],
+  [
+   "comí",
+   "I ate"
+  ],
+  [
+   "voy a jugar",
+   "I am going to play"
+  ],
+  [
+   "me gustaría",
+   "I would like"
+  ],
+  [
+   "en mi opinión",
+   "in my opinion"
+  ],
+  [
+   "nunca",
+   "never"
+  ],
+  [
+   "hay",
+   "there is / there are"
+  ],
+  [
+   "creo que",
+   "I think that"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate into English: \"fui\".",
+   [
+    "I went"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"I would like\".",
+   [
+    "me gustaría"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"In my opinion, maths is useful.\"",
+   [
+    "Correct opinion phrase: en mi opinión.",
+    "Correct word order and adjective."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Write two Spanish sentences about last weekend and next weekend.",
+   [
+    "Correct past tense.",
+    "Correct future tense.",
+    "Time expressions.",
+    "Accurate spelling and word order."
+   ]
+  ]
+ ],
+ "title": "Grammar essentials",
+ "termStyle": "translate"
+}

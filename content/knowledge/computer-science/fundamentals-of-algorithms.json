@@ -1,0 +1,147 @@
+{
+ "summary": "An algorithm is a sequence of steps to solve a problem. Computational thinking uses decomposition, abstraction and algorithmic thinking. You need to read, write and trace algorithms in pseudocode and flowcharts, and know standard searching and sorting algorithms.",
+ "sections": [
+  {
+   "h": "Computational thinking",
+   "b": [
+    "Decomposition: breaking a problem into smaller parts.",
+    "Abstraction: removing unnecessary detail.",
+    "Algorithmic thinking: a logical sequence of steps."
+   ]
+  },
+  {
+   "h": "Searching",
+   "b": [
+    "Linear search checks each item in turn; works on unsorted lists; slow for large lists.",
+    "Binary search repeatedly halves a sorted list by comparing with the middle item; much faster for large lists but needs sorted data."
+   ]
+  },
+  {
+   "h": "Sorting",
+   "b": [
+    "Bubble sort: compare adjacent pairs and swap; repeat passes until no swaps. Simple but slow.",
+    "Merge sort: split into single items, then merge in order. Faster for large lists but uses more memory.",
+    "Insertion sort: take each item and insert it into the correct place in the sorted part."
+   ]
+  },
+  {
+   "h": "Tracing and efficiency",
+   "b": [
+    "Trace tables track variable values line by line to test algorithms.",
+    "Efficiency compares how many steps or how much memory an algorithm needs."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Algorithm",
+   "A sequence of steps that can be followed to complete a task."
+  ],
+  [
+   "Decomposition",
+   "Breaking a problem into a number of smaller sub-problems."
+  ],
+  [
+   "Abstraction",
+   "Removing unnecessary details to focus on what is important."
+  ],
+  [
+   "Linear search",
+   "A search that checks each item in a list in order until the target is found."
+  ],
+  [
+   "Binary search",
+   "A search that repeatedly halves a sorted list by comparing the target with the middle item."
+  ],
+  [
+   "Bubble sort",
+   "A sort that repeatedly compares and swaps adjacent items until the list is in order."
+  ],
+  [
+   "Merge sort",
+   "A sort that splits a list into single items then merges them back together in order."
+  ],
+  [
+   "Trace table",
+   "A table used to record the values of variables as an algorithm runs."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the name of the search that requires the data to be sorted.",
+   [
+    "Binary search."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Define decomposition and abstraction.",
+   [
+    "Decomposition: breaking a problem into smaller parts.",
+    "Abstraction: removing unnecessary detail."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how a binary search finds the number 7 in the list 1, 3, 5, 7, 9, 11, 13.",
+   [
+    "Compare with the middle item, 7.",
+    "It matches, so the item is found.",
+    "(If not, discard the half that cannot contain it and repeat.)"
+   ]
+  ],
+  [
+   2,
+   4,
+   "Show the first pass of a bubble sort on 5, 1, 4, 2.",
+   [
+    "Compare 5 and 1: swap → 1, 5, 4, 2.",
+    "Compare 5 and 4: swap → 1, 4, 5, 2.",
+    "Compare 5 and 2: swap → 1, 4, 2, 5.",
+    "End of first pass: 1, 4, 2, 5 (largest item now at the end)."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give one advantage and one disadvantage of a linear search compared with a binary search.",
+   [
+    "Advantage: works on unsorted data / simple to write.",
+    "Disadvantage: slower on large lists."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Compare merge sort and bubble sort.",
+   [
+    "Merge sort is generally much faster on large lists.",
+    "Merge sort uses more memory because it creates sub-lists.",
+    "Bubble sort is simpler to understand and code.",
+    "Bubble sort can stop early if the list is already nearly sorted."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Write an algorithm in pseudocode that asks for 10 numbers and outputs their total and average.",
+   [
+    "Initialise total to 0.",
+    "Loop 10 times.",
+    "Input a number each time.",
+    "Add it to the total.",
+    "Calculate average = total / 10 after the loop.",
+    "Output total and average."
+   ]
+  ]
+ ],
+ "mistakes": [
+  "Using binary search on an unsorted list.",
+  "Stopping a bubble sort after one pass when the list isn't sorted yet."
+ ],
+ "tip": "When tracing, write a new row every time a variable changes, and keep the columns in the order the variables appear."
+}

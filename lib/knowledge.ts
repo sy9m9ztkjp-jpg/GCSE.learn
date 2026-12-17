@@ -62,7 +62,19 @@ export function questionsFromKnowledge(key: string): BankQuestion[] {
     id: `k-${subject}-${topic}-${i}`,
     tier: tier === "f" ? "foundation" : tier === "h" ? "higher" : "both",
     difficulty: d,
-    parts: [{ text, marks, answer: ms.length > marks ? `Credit any ${marks} of the points below.` : ms.join(" "), markScheme: ms }],
+    parts: [
+      {
+        text,
+        marks,
+        answer:
+          ms.length > marks
+            ? `Credit any ${marks} of the points below.`
+            : ms.length < marks
+              ? "Marked in levels: tick each point your answer develops well. Each one is worth about " + Math.round((marks / ms.length) * 10) / 10 + " marks."
+              : ms.join(" "),
+        markScheme: ms,
+      },
+    ],
   }));
   // Every key term becomes a 2-mark definition question.
   k.terms.forEach(([term, def], i) =>

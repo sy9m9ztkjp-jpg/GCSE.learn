@@ -1,0 +1,79 @@
+{
+ "summary": "Our solar system is part of the Milky Way galaxy. Stars have life cycles that depend on their mass. Gravity keeps planets and satellites in orbit, and red-shift is evidence for the Big Bang.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Solar system: the Sun, eight planets, dwarf planets, moons, asteroids and comets.",
+    "Stars form from clouds of dust and gas (nebulae); fusion begins in a protostar.",
+    "Sun-sized stars: main sequence → red giant → white dwarf → black dwarf.",
+    "Massive stars: red supergiant → supernova → neutron star or black hole; supernovae make heavier elements.",
+    "Circular orbits: speed constant but velocity changes, so the object accelerates.",
+    "Red-shift: light from distant galaxies is shifted to longer wavelengths; further galaxies recede faster, supporting the Big Bang."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Galaxy",
+   "A huge group of billions of stars."
+  ],
+  [
+   "Main sequence",
+   "The stable period of a star's life when fusion of hydrogen balances gravity."
+  ],
+  [
+   "Supernova",
+   "The explosion of a massive star."
+  ],
+  [
+   "Red-shift",
+   "An increase in the wavelength of light from galaxies moving away from us."
+  ],
+  [
+   "Big Bang theory",
+   "The theory that the universe began from a very small, hot, dense region and has expanded ever since."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is the name of our galaxy?",
+   [
+    "The Milky Way."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why a star stays stable during its main sequence.",
+   [
+    "Gravity pulls inwards.",
+    "Fusion releases energy, causing outward pressure.",
+    "The forces are balanced."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how red-shift supports the Big Bang theory.",
+   [
+    "Light from distant galaxies is red-shifted.",
+    "So galaxies are moving away from us.",
+    "More distant galaxies move faster, so the universe is expanding from one point."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Describe the life cycle of a star much more massive than the Sun.",
+   [
+    "Nebula collapses to form a protostar; fusion starts (main sequence).",
+    "Swells into a red supergiant.",
+    "Explodes as a supernova.",
+    "Leaves a neutron star or, if massive enough, a black hole."
+   ]
+  ]
+ ]
+}

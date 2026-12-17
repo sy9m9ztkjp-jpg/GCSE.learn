@@ -1,0 +1,102 @@
+{
+ "summary": "Operations is how a business turns inputs into products and services: production methods, working with suppliers, managing quality and providing good customer service.",
+ "sections": [
+  {
+   "h": "Production",
+   "b": [
+    "Job production: one-off, made to order; high quality but expensive.",
+    "Flow production: continuous mass production; low unit costs but inflexible.",
+    "Batch production: groups of identical items.",
+    "Technology and automation can raise efficiency."
+   ]
+  },
+  {
+   "h": "Suppliers and stock",
+   "b": [
+    "Choosing suppliers: price, quality, reliability.",
+    "Just in time (JIT) reduces stock costs but risks running out; just in case keeps buffer stock.",
+    "Procurement and logistics move goods efficiently."
+   ]
+  },
+  {
+   "h": "Quality and service",
+   "b": [
+    "Quality control inspects finished products; quality assurance checks quality at every stage.",
+    "Total quality management makes quality everyone's responsibility.",
+    "Good customer service builds loyalty and repeat custom."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Job production",
+   "Making one-off products to a customer's specification."
+  ],
+  [
+   "Flow production",
+   "Continuous production of identical products on a production line."
+  ],
+  [
+   "Batch production",
+   "Making a group of identical products before switching to another group."
+  ],
+  [
+   "Just in time",
+   "Ordering stock only when it is needed for production."
+  ],
+  [
+   "Quality assurance",
+   "Checking quality at every stage of production to prevent faults."
+  ],
+  [
+   "Quality control",
+   "Inspecting products to find faults."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State one advantage of job production.",
+   [
+    "High quality / meets each customer's exact needs / high prices can be charged."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one disadvantage of just-in-time stock control.",
+   [
+    "The business holds little or no buffer stock.",
+    "If a supplier is late, production stops.",
+    "Orders may be lost and customers disappointed."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how good customer service can increase profit.",
+   [
+    "Customers are satisfied and return.",
+    "Positive word of mouth attracts new customers.",
+    "Higher sales lead to higher revenue and profit."
+   ]
+  ],
+  [
+   3,
+   9,
+   "Evaluate whether a furniture maker should switch from job production to flow production.",
+   [
+    "Flow production lowers unit costs through economies of scale.",
+    "Prices could fall, attracting more customers.",
+    "Requires large investment in machinery.",
+    "Products become standardised, losing the unique selling point.",
+    "Workers may be less motivated by repetitive work.",
+    "Depends on demand for identical products.",
+    "Consider quality and brand image.",
+    "Justified recommendation.",
+    "Uses the context."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "summary": "Development covers how the brain develops, how thinking develops through childhood (Piaget), the role of education, and how we develop morality.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Brain development: brain stem and thalamus early, cerebellum and cortex develop later.",
+    "Piaget's stages: sensorimotor, pre-operational, concrete operational, formal operational.",
+    "Key concepts: schemas, assimilation, accommodation, conservation, egocentrism.",
+    "Piaget's conservation study and McGarrigle and Donaldson's 'naughty teddy' criticism.",
+    "Dweck's mindset theory: fixed vs growth mindsets; Willingham's learning styles critique."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Schema",
+   "A mental framework of knowledge about something."
+  ],
+  [
+   "Assimilation",
+   "Adding new information to an existing schema."
+  ],
+  [
+   "Accommodation",
+   "Changing a schema to fit new information."
+  ],
+  [
+   "Conservation",
+   "Understanding that quantity stays the same even if appearance changes."
+  ],
+  [
+   "Egocentrism",
+   "Being unable to see a situation from another person's point of view."
+  ],
+  [
+   "Growth mindset",
+   "The belief that ability can be developed through effort."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name Piaget's stage in which children can conserve but cannot think abstractly.",
+   [
+    "The concrete operational stage."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe the difference between assimilation and accommodation.",
+   [
+    "Assimilation adds new information to an existing schema.",
+    "Accommodation changes a schema when new information doesn't fit.",
+    "Example, e.g. a child calling all four-legged animals 'dog' then learning 'cat'."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate Piaget's theory of cognitive development.",
+   [
+    "Influential in education (discovery learning).",
+    "Supported by conservation studies.",
+    "Underestimated children: McGarrigle and Donaldson found more children conserved with naughty teddy.",
+    "Ages for stages may vary between cultures.",
+    "Small and biased samples (including his own children).",
+    "Focuses on cognition but less on social influences (compare Vygotsky)."
+   ]
+  ]
+ ]
+}

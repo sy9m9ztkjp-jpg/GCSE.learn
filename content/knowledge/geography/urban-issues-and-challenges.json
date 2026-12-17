@@ -1,0 +1,155 @@
+{
+ "summary": "Over half the world's people live in cities. Urbanisation is fastest in lower income and newly emerging countries, creating opportunities and challenges. UK cities face their own issues of inequality, regeneration and sustainability.",
+ "sections": [
+  {
+   "h": "Urbanisation",
+   "b": [
+    "Caused by rural-urban migration (push and pull factors) and natural increase.",
+    "Megacities have over 10 million people; most are in LICs and NEEs.",
+    "Push factors: lack of jobs, poor services, drought. Pull factors: jobs, better schools and healthcare."
+   ]
+  },
+  {
+   "h": "A city in an LIC or NEE (e.g. Rio de Janeiro or Lagos)",
+   "b": [
+    "Opportunities: jobs, better access to services, a growing economy.",
+    "Challenges: squatter settlements (favelas/slums), poor sanitation, unemployment, crime, traffic congestion and pollution.",
+    "Urban planning schemes improve life for the urban poor, e.g. self-help housing and site-and-service schemes."
+   ]
+  },
+  {
+   "h": "UK cities",
+   "b": [
+    "Population is unevenly distributed; most people live in cities and lowland areas.",
+    "Opportunities: cultural mix, recreation, jobs, integrated transport.",
+    "Challenges: deprivation and inequality, dereliction and brownfield sites, waste and pollution, urban sprawl onto greenfield land.",
+    "Urban regeneration improves run-down areas with new housing, jobs and green space."
+   ]
+  },
+  {
+   "h": "Sustainable urban living",
+   "b": [
+    "Water and energy conservation, recycling, green space.",
+    "Integrated transport to cut congestion, e.g. trams, cycle lanes, congestion charges."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Urbanisation",
+   "An increase in the proportion of people living in towns and cities."
+  ],
+  [
+   "Megacity",
+   "A city with more than 10 million people."
+  ],
+  [
+   "Rural-urban migration",
+   "The movement of people from the countryside to towns and cities."
+  ],
+  [
+   "Natural increase",
+   "When the birth rate is higher than the death rate."
+  ],
+  [
+   "Squatter settlement",
+   "An area of poor-quality housing built illegally on land the residents don't own."
+  ],
+  [
+   "Urban regeneration",
+   "Improving a run-down urban area, its economy and quality of life."
+  ],
+  [
+   "Brownfield site",
+   "Land that has been built on before and could be reused."
+  ],
+  [
+   "Greenfield site",
+   "Land that has not been built on before."
+  ],
+  [
+   "Urban sprawl",
+   "The unplanned growth of urban areas into the surrounding countryside."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Define the term 'megacity'.",
+   [
+    "A city with over 10 million people."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two pull factors that attract people to cities.",
+   [
+    "More jobs / higher wages.",
+    "Better schools / healthcare / services / entertainment."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain the challenges of rapid urban growth in a city in an LIC or NEE.",
+   [
+    "Squatter settlements grow because there isn't enough housing.",
+    "Poor sanitation and clean water lead to disease.",
+    "Not enough formal jobs, so many work in the informal economy.",
+    "Traffic congestion and pollution / waste disposal problems."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why brownfield sites are often preferred for new housing in the UK.",
+   [
+    "They protect the countryside from urban sprawl.",
+    "Infrastructure such as roads and services already exists.",
+    "They regenerate run-down areas."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how integrated transport can make cities more sustainable.",
+   [
+    "Different types of transport connect (e.g. trains, trams and buses).",
+    "Fewer people use cars, cutting congestion.",
+    "Lower emissions and air pollution."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the success of an urban planning scheme to improve the lives of the urban poor.",
+   [
+    "Named scheme and city.",
+    "What it provided, e.g. better housing, water, sanitation or transport.",
+    "Positive impacts on health, jobs or safety.",
+    "Limitations: cost, scale, people left out or rising rents.",
+    "Views of different groups.",
+    "Clear judgement on success."
+   ]
+  ],
+  [
+   3,
+   6,
+   "To what extent does urban regeneration benefit all groups of people?",
+   [
+    "New jobs, housing and leisure facilities benefit many.",
+    "Improved environment and reduced crime.",
+    "House prices and rents may rise, pushing out poorer residents (gentrification).",
+    "Some local businesses may lose out.",
+    "Named example with specific detail.",
+    "Supported conclusion."
+   ]
+  ]
+ ],
+ "mistakes": [
+  "Writing generally about 'cities' without naming your case-study city and using its facts."
+ ],
+ "tip": "Learn three precise facts for your LIC/NEE city and your UK city (population, a named area, a named project)."
+}

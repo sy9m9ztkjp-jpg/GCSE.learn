@@ -1,0 +1,80 @@
+{
+ "summary": "Businesses are affected by external factors outside their control: technology, ethics and the environment, the economy, globalisation and legislation.",
+ "sections": [
+  {
+   "h": "External influences",
+   "b": [
+    "Technology: e-commerce, digital communication, automation; changes costs and how businesses sell.",
+    "Ethical and environmental issues: fair trade, sustainability; may raise costs but improve reputation.",
+    "Economic climate: interest rates, unemployment, consumer income, exchange rates, inflation.",
+    "Globalisation: imports, exports, multinationals, competing internationally.",
+    "Legislation: employment law (minimum wage, discrimination), consumer law, health and safety."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Interest rate",
+   "The cost of borrowing money and the reward for saving."
+  ],
+  [
+   "Exchange rate",
+   "The price of one currency in terms of another."
+  ],
+  [
+   "Globalisation",
+   "The process by which the world's economies are becoming more connected."
+  ],
+  [
+   "Inflation",
+   "A general rise in prices over time."
+  ],
+  [
+   "Consumer law",
+   "Laws that protect customers, e.g. goods must be as described and fit for purpose."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State what is meant by an exchange rate.",
+   [
+    "The price of one currency in terms of another."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how a rise in interest rates could affect a business that sells cars.",
+   [
+    "Loans become more expensive for customers.",
+    "Customers may delay buying cars on credit, so sales fall.",
+    "The business's own loan repayments rise, reducing profit."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one benefit to a UK business of selling goods abroad.",
+   [
+    "Access to more customers / a larger market.",
+    "Higher sales and revenue.",
+    "Spreads risk if the UK economy slows."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Analyse the impact of becoming more environmentally friendly on a clothing business.",
+   [
+    "Sustainable materials may raise costs.",
+    "Prices may rise or profit margins fall.",
+    "Improves reputation and brand image.",
+    "Attracts ethically minded customers.",
+    "May meet future regulations early.",
+    "Conclusion weighing costs against benefits."
+   ]
+  ]
+ ]
+}

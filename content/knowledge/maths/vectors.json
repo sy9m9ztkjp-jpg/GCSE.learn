@@ -1,0 +1,47 @@
+{
+ "summary": "Vectors have magnitude and direction. Add, subtract and multiply vectors and use them to prove geometric results.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Column vectors show movement in x and y.",
+    "Add and subtract component by component; multiply by a scalar.",
+    "Parallel vectors are multiples of each other.",
+    "Use vector paths to prove points are collinear (Higher)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Vector",
+   "A quantity with magnitude and direction."
+  ],
+  [
+   "Scalar",
+   "A quantity with magnitude only."
+  ],
+  [
+   "Collinear",
+   "Lying on the same straight line."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "a = (2, 3) and b = (1, −4). Find a + b.",
+   [
+    "(3, −1)."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why 2a + 4b is parallel to a + 2b.",
+   [
+    "2a + 4b = 2(a + 2b).",
+    "It is a multiple, so parallel."
+   ]
+  ]
+ ]
+}

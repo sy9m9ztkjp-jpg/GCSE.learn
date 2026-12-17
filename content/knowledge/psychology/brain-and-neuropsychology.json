@@ -1,0 +1,71 @@
+{
+ "summary": "This topic explains the nervous system, neurons and synaptic transmission, brain structure and function, and how neuroscience is studied.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Central nervous system (brain and spinal cord) and peripheral nervous system (autonomic and somatic).",
+    "Fight or flight: the sympathetic system increases heart rate and breathing; adrenaline is released.",
+    "Neurons: sensory, relay, motor; synaptic transmission uses neurotransmitters.",
+    "Brain lobes: frontal (thinking, motor), parietal (touch), occipital (vision), temporal (hearing, memory); cerebellum (balance).",
+    "Penfield's study used electrical stimulation; scans include CT, PET and fMRI.",
+    "Tulving's 'gold' memory study used PET scans to show different memories in different areas."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Central nervous system",
+   "The brain and spinal cord."
+  ],
+  [
+   "Neurotransmitter",
+   "A chemical that carries signals across a synapse."
+  ],
+  [
+   "Synapse",
+   "The gap between two neurons."
+  ],
+  [
+   "Fight or flight",
+   "The body's automatic response to a threat."
+  ],
+  [
+   "fMRI",
+   "A brain scan that measures changes in blood flow to show active areas."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which lobe of the brain processes vision?",
+   [
+    "The occipital lobe."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe synaptic transmission.",
+   [
+    "An electrical impulse reaches the end of a neuron.",
+    "Neurotransmitters are released into the synapse.",
+    "They bind to receptors on the next neuron, passing on the signal."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the use of scanning techniques to study the brain.",
+   [
+    "fMRI is non-invasive and has good spatial resolution.",
+    "PET shows activity but involves radioactive tracers.",
+    "Scans show correlation, not cause.",
+    "Expensive and artificial settings.",
+    "Helped localise function (e.g. Tulving).",
+    "Conclusion."
+   ]
+  ]
+ ]
+}

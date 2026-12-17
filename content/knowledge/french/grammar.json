@@ -1,0 +1,108 @@
+{
+ "summary": "The French grammar you need for the GCSE: tenses, word order, negatives, agreement and opinion phrases.",
+ "sections": [
+  {
+   "h": "Present tense",
+   "b": [
+    "Regular -er verbs: je joue, tu joues, il/elle joue, nous jouons, vous jouez, ils/elles jouent.",
+    "Key irregulars: être (je suis), avoir (j'ai), aller (je vais), faire (je fais)."
+   ]
+  },
+  {
+   "h": "Past tense (passé composé)",
+   "b": [
+    "avoir + past participle: j'ai mangé.",
+    "être with movement verbs (DR MRS VANDERTRAMP) and reflexives: je suis allé(e)."
+   ]
+  },
+  {
+   "h": "Future and conditional",
+   "b": [
+    "Near future: je vais + infinitive.",
+    "Simple future: je jouerai. Conditional: je voudrais, j'aimerais."
+   ]
+  },
+  {
+   "h": "Other essentials",
+   "b": [
+    "Negatives: ne... pas, ne... jamais, ne... plus.",
+    "Adjectives agree and usually follow the noun.",
+    "Opinions: à mon avis, je pense que, parce que, car."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "je suis allé",
+   "I went"
+  ],
+  [
+   "j'ai mangé",
+   "I ate"
+  ],
+  [
+   "je vais jouer",
+   "I am going to play"
+  ],
+  [
+   "je voudrais",
+   "I would like"
+  ],
+  [
+   "à mon avis",
+   "in my opinion"
+  ],
+  [
+   "ne... jamais",
+   "never"
+  ],
+  [
+   "il y a",
+   "there is / there are"
+  ],
+  [
+   "je pense que",
+   "I think that"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate into English: \"je suis allé\".",
+   [
+    "I went"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into French: \"I would like\".",
+   [
+    "je voudrais"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into French: \"In my opinion, maths is useful.\"",
+   [
+    "Correct opinion phrase: à mon avis.",
+    "Correct word order and adjective."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Write two French sentences about last weekend and next weekend.",
+   [
+    "Correct past tense.",
+    "Correct future tense.",
+    "Time expressions.",
+    "Accurate spelling and word order."
+   ]
+  ]
+ ],
+ "title": "Grammar essentials",
+ "termStyle": "translate"
+}

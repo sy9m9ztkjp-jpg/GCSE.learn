@@ -1,0 +1,53 @@
+{
+ "summary": "Use ratio, direct and inverse proportion, best buys, compound measures and growth and decay.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Share in a ratio: add the parts, find one part, multiply.",
+    "Direct proportion y = kx; inverse proportion y = k/x.",
+    "Best buy: compare price per unit.",
+    "Exponential growth and decay with multipliers.",
+    "Rates of change from gradients of graphs."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ratio",
+   "A comparison of two or more quantities."
+  ],
+  [
+   "Direct proportion",
+   "Two quantities that increase at the same rate."
+  ],
+  [
+   "Inverse proportion",
+   "As one quantity increases, the other decreases at the same rate."
+  ],
+  [
+   "Unitary method",
+   "Finding the value of one unit first."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "Share £60 in the ratio 2:3.",
+   [
+    "£24",
+    "£36"
+   ]
+  ],
+  [
+   2,
+   2,
+   "y is inversely proportional to x. When x = 4, y = 6. Find y when x = 8.",
+   [
+    "k = 24.",
+    "y = 3."
+   ]
+  ]
+ ]
+}

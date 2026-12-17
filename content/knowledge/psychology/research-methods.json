@@ -1,0 +1,110 @@
+{
+ "summary": "Psychologists test hypotheses using experiments, interviews, questionnaires, observations, case studies and correlations. Good research controls variables, uses fair sampling and follows ethical guidelines.",
+ "sections": [
+  {
+   "h": "Planning research",
+   "b": [
+    "Independent variable (IV) is changed; dependent variable (DV) is measured; extraneous variables are controlled.",
+    "Hypotheses: alternative and null.",
+    "Designs: independent groups, repeated measures, matched pairs.",
+    "Sampling: random, opportunity, systematic, stratified, volunteer."
+   ]
+  },
+  {
+   "h": "Methods and data",
+   "b": [
+    "Lab experiments: high control but low ecological validity.",
+    "Field and natural experiments are more realistic but less controlled.",
+    "Quantitative data (numbers) and qualitative data (descriptions).",
+    "Mean, median, mode, range; correlation: positive, negative, none."
+   ]
+  },
+  {
+   "h": "Ethics",
+   "b": [
+    "Informed consent, deception, right to withdraw, confidentiality, protection from harm, debriefing."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Independent variable",
+   "The variable the researcher changes."
+  ],
+  [
+   "Dependent variable",
+   "The variable the researcher measures."
+  ],
+  [
+   "Extraneous variable",
+   "Any variable other than the IV that could affect the DV."
+  ],
+  [
+   "Repeated measures",
+   "A design where the same participants take part in all conditions."
+  ],
+  [
+   "Opportunity sample",
+   "Using people who are available at the time."
+  ],
+  [
+   "Ecological validity",
+   "How well findings apply to real-life settings."
+  ],
+  [
+   "Debriefing",
+   "Explaining the true aims of a study to participants afterwards."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State what is meant by the dependent variable.",
+   [
+    "The variable that is measured."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give one advantage and one disadvantage of a repeated measures design.",
+   [
+    "Advantage: no participant variables between conditions / fewer participants needed.",
+    "Disadvantage: order effects such as practice or fatigue."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Calculate the mean of 4, 7, 7, 8 and 9.",
+   [
+    "Total = 35.",
+    "35 ÷ 5 = 7."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why researchers debrief participants.",
+   [
+    "To tell them the true aim if there was deception.",
+    "To check they are not distressed.",
+    "To remind them of their right to withdraw their data."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Design a lab experiment to test whether music affects memory. Include the IV, DV, design and one control.",
+   [
+    "IV: music playing or silence.",
+    "DV: number of words recalled from a list.",
+    "Design: independent groups or repeated measures with justification.",
+    "Control: same word list / same time to learn / same room.",
+    "Sampling method.",
+    "Ethical point, e.g. consent and right to withdraw."
+   ]
+  ]
+ ]
+}

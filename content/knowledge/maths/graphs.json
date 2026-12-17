@@ -1,0 +1,61 @@
+{
+ "summary": "Plot and interpret straight-line, quadratic and other graphs, find gradients and intercepts, and use graphs to solve equations.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "y = mx + c: m is the gradient, c is the y-intercept.",
+    "Gradient = change in y ÷ change in x.",
+    "Parallel lines have equal gradients; perpendicular gradients multiply to −1.",
+    "Quadratic graphs are parabolas; roots are where y = 0; turning point by completing the square.",
+    "Cubic and reciprocal graph shapes; real-life graphs: distance-time and velocity-time."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Gradient",
+   "The steepness of a line: change in y divided by change in x."
+  ],
+  [
+   "y-intercept",
+   "Where a graph crosses the y-axis."
+  ],
+  [
+   "Root",
+   "A value of x where a graph crosses the x-axis."
+  ],
+  [
+   "Turning point",
+   "The point where a curve changes direction."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the gradient of y = 3x − 2.",
+   [
+    "3."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the equation of the line through (0, 5) parallel to y = 2x + 1.",
+   [
+    "Gradient 2.",
+    "y = 2x + 5."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the gradient of the line through (1, 3) and (4, 12).",
+   [
+    "(12 − 3) ÷ (4 − 1).",
+    "3."
+   ]
+  ]
+ ]
+}

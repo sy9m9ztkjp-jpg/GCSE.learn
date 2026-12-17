@@ -1,0 +1,71 @@
+{
+ "summary": "Social influence explains how other people affect our behaviour: conformity, obedience, prosocial behaviour, crowd behaviour and deindividuation.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Conformity: going along with a group; Asch's line study found about a third of answers conformed.",
+    "Factors: group size, unanimity, task difficulty, personality, culture.",
+    "Obedience: following orders; Milgram found 65% gave the maximum 450V shock.",
+    "Factors: legitimacy of authority, proximity, agentic state; Adorno's authoritarian personality.",
+    "Bystander effect (Piliavin's subway study found high helping in a natural setting).",
+    "Crowds and deindividuation (Zimbardo)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Conformity",
+   "Changing behaviour or beliefs to fit in with a group."
+  ],
+  [
+   "Obedience",
+   "Following a direct order from an authority figure."
+  ],
+  [
+   "Agentic state",
+   "Seeing yourself as acting on behalf of an authority, so not responsible."
+  ],
+  [
+   "Deindividuation",
+   "Losing a sense of personal identity in a crowd."
+  ],
+  [
+   "Bystander effect",
+   "People are less likely to help in an emergency when others are present."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "In Milgram's study, what percentage went to the maximum shock?",
+   [
+    "65%."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how the size of the majority affects conformity.",
+   [
+    "Conformity increases as the group grows.",
+    "Up to about three or four people.",
+    "After that, extra members add little effect."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate Milgram's study of obedience.",
+   [
+    "Lab setting allowed control of variables.",
+    "Findings replicated in variations.",
+    "Deception and distress raise ethical issues.",
+    "Participants were told they could withdraw but were pressured with prods.",
+    "Sample of American men limits generalisation.",
+    "Artificial task may lack ecological validity."
+   ]
+  ]
+ ]
+}

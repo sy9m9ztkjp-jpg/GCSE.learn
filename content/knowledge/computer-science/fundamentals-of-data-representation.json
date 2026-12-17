@@ -1,0 +1,142 @@
+{
+ "summary": "Computers store all data in binary. You need to convert between binary, denary and hexadecimal, calculate file sizes, and understand how characters, images and sound are represented and compressed.",
+ "sections": [
+  {
+   "h": "Number systems",
+   "b": [
+    "Binary (base 2), denary (base 10), hexadecimal (base 16, digits 0-9 and A-F).",
+    "One hex digit represents four bits (a nibble).",
+    "Binary addition and shifts: a left shift doubles, a right shift halves."
+   ]
+  },
+  {
+   "h": "Units",
+   "b": [
+    "bit, nibble (4 bits), byte (8 bits), kilobyte (1,000 bytes), megabyte, gigabyte, terabyte."
+   ]
+  },
+  {
+   "h": "Characters, images and sound",
+   "b": [
+    "Character sets: ASCII (7 bits, 128 characters) and Unicode (more bits, many more characters).",
+    "Bitmap images: pixels; colour depth is bits per pixel; file size = width × height × colour depth.",
+    "Sound: sampled at a sample rate (Hz) with a sample resolution (bits); size = rate × resolution × seconds."
+   ]
+  },
+  {
+   "h": "Compression",
+   "b": [
+    "Lossy removes data permanently (e.g. JPEG, MP3) for smaller files.",
+    "Lossless keeps all data (e.g. run-length encoding, Huffman coding)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Bit",
+   "A binary digit, 0 or 1."
+  ],
+  [
+   "Byte",
+   "A group of 8 bits."
+  ],
+  [
+   "Hexadecimal",
+   "A base-16 number system using 0-9 and A-F."
+  ],
+  [
+   "Colour depth",
+   "The number of bits used to store the colour of each pixel."
+  ],
+  [
+   "Sample rate",
+   "The number of sound samples taken per second."
+  ],
+  [
+   "Lossy compression",
+   "Compression that permanently removes some data to reduce file size."
+  ],
+  [
+   "Lossless compression",
+   "Compression that reduces file size without losing any data."
+  ],
+  [
+   "Character set",
+   "A defined list of characters recognised by a computer, each with a binary code."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Convert the binary number 1011 to denary.",
+   [
+    "11."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Convert the denary number 200 to hexadecimal.",
+   [
+    "C8."
+   ]
+  ],
+  [
+   1,
+   1,
+   "How many bits are in a nibble?",
+   [
+    "4."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Convert 0110 1101 to hexadecimal, showing your working.",
+   [
+    "0110 = 6 and 1101 = D.",
+    "6D."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Calculate the file size in bytes of a 100 × 50 image with a colour depth of 8 bits.",
+   [
+    "100 × 50 × 8 = 40,000 bits.",
+    "40,000 ÷ 8 = 5,000 bytes."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why Unicode is used instead of ASCII.",
+   [
+    "Unicode uses more bits per character.",
+    "So it can represent many more characters, including other alphabets and emoji."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how increasing the sample rate affects a sound file.",
+   [
+    "More samples are taken each second.",
+    "The recording is closer to the original sound / higher quality.",
+    "The file size increases."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Compare lossy and lossless compression and suggest one use for each.",
+   [
+    "Lossy permanently removes data; lossless keeps all data.",
+    "Lossy gives smaller files.",
+    "Lossy use: photos/music for streaming.",
+    "Lossless use: text files / program code where no data can be lost."
+   ]
+  ]
+ ]
+}

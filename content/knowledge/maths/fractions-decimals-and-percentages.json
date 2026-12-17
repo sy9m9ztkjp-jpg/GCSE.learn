@@ -1,0 +1,62 @@
+{
+ "summary": "Convert between fractions, decimals and percentages, calculate with fractions, and solve percentage change and reverse percentage problems.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Add or subtract fractions with a common denominator; multiply across; divide by flipping and multiplying.",
+    "Percentage change = change ÷ original × 100.",
+    "Multipliers: increase by 15% → × 1.15; decrease by 15% → × 0.85.",
+    "Reverse percentages: divide by the multiplier to find the original.",
+    "Compound interest: amount = P × (multiplier)ⁿ.",
+    "Recurring decimals to fractions (Higher)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Multiplier",
+   "The number you multiply by to increase or decrease an amount by a percentage."
+  ],
+  [
+   "Reverse percentage",
+   "Finding the original value before a percentage change."
+  ],
+  [
+   "Compound interest",
+   "Interest calculated on the original amount plus interest already earned."
+  ],
+  [
+   "Recurring decimal",
+   "A decimal with digits that repeat forever."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What multiplier decreases an amount by 20%?",
+   [
+    "0.8."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A coat costs £68 after a 15% reduction. Find the original price.",
+   [
+    "68 ÷ 0.85.",
+    "£80."
+   ]
+  ],
+  [
+   2,
+   2,
+   "£2,000 is invested at 3% compound interest for 2 years. Find the final amount.",
+   [
+    "2,000 × 1.03².",
+    "£2,121.80."
+   ]
+  ]
+ ]
+}

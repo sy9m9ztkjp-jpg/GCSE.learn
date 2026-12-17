@@ -1,0 +1,115 @@
+{
+ "summary": "Homeostasis keeps internal conditions constant. The nervous system gives fast responses; the endocrine system uses hormones for slower, longer-lasting effects. Examples include blood glucose control, the menstrual cycle and plant hormones.",
+ "sections": [
+  {
+   "h": "Nervous system",
+   "b": [
+    "Stimulus → receptor → sensory neurone → relay neurone (CNS) → motor neurone → effector → response.",
+    "Reflexes are automatic and fast, protecting the body.",
+    "Synapses pass signals using chemicals."
+   ]
+  },
+  {
+   "h": "Hormones",
+   "b": [
+    "The pituitary gland is the 'master gland'.",
+    "Insulin (from the pancreas) lowers blood glucose by converting glucose to glycogen; glucagon raises it.",
+    "Type 1 diabetes: no insulin produced; treated with injections. Type 2: cells don't respond; linked to obesity; treated with diet and exercise.",
+    "Adrenaline prepares the body for 'fight or flight'; thyroxine controls metabolic rate."
+   ]
+  },
+  {
+   "h": "Reproduction and plants",
+   "b": [
+    "FSH, LH, oestrogen and progesterone control the menstrual cycle.",
+    "Contraception: hormonal (pill, implant) and non-hormonal (condoms).",
+    "Auxin causes phototropism and gravitropism by unequal growth.",
+    "Gibberellins, ethene and auxins are used in agriculture."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Homeostasis",
+   "Keeping internal conditions constant for cells to function."
+  ],
+  [
+   "Reflex arc",
+   "The pathway of a reflex action."
+  ],
+  [
+   "Hormone",
+   "A chemical messenger carried in the blood."
+  ],
+  [
+   "Insulin",
+   "A hormone that lowers blood glucose concentration."
+  ],
+  [
+   "Glucagon",
+   "A hormone that raises blood glucose concentration."
+  ],
+  [
+   "Phototropism",
+   "Growth of a plant in response to light."
+  ],
+  [
+   "Auxin",
+   "A plant hormone that controls growth."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which organ produces insulin?",
+   [
+    "The pancreas."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how blood glucose is lowered after a meal.",
+   [
+    "The pancreas detects high blood glucose.",
+    "It releases insulin.",
+    "Glucose moves into cells and the liver stores it as glycogen."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Describe the pathway of a reflex action when you touch something hot.",
+   [
+    "Receptors in the skin detect the heat.",
+    "Impulse travels along a sensory neurone to the spinal cord.",
+    "Relay neurone passes it to a motor neurone.",
+    "The effector muscle contracts and moves the hand away."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why a plant shoot grows towards light.",
+   [
+    "Auxin moves to the shaded side.",
+    "Cells there elongate more.",
+    "So the shoot bends towards the light."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Compare Type 1 and Type 2 diabetes.",
+   [
+    "Type 1: pancreas produces little or no insulin.",
+    "Type 2: cells stop responding to insulin.",
+    "Type 1 often starts in childhood; Type 2 linked to obesity and age.",
+    "Type 1 treated with insulin injections.",
+    "Type 2 treated with diet, exercise and sometimes medication.",
+    "Both cause high blood glucose."
+   ]
+  ]
+ ]
+}

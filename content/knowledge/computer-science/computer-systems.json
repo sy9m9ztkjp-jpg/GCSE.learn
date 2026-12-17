@@ -1,0 +1,136 @@
+{
+ "summary": "A computer system is hardware and software working together. Key ideas are the CPU and the fetch-execute cycle, memory and storage, Boolean logic and system software.",
+ "sections": [
+  {
+   "h": "The CPU",
+   "b": [
+    "Von Neumann architecture: instructions and data are stored together in memory.",
+    "Components: ALU (calculations and logic), control unit (manages the fetch-execute cycle), cache, registers (PC, MAR, MDR, accumulator).",
+    "Performance depends on clock speed, number of cores and cache size.",
+    "Embedded systems are computers built into other devices for one job."
+   ]
+  },
+  {
+   "h": "Memory and storage",
+   "b": [
+    "RAM is volatile and holds running programs and data; ROM is non-volatile and holds the boot instructions.",
+    "Virtual memory uses secondary storage when RAM is full, slowing the computer.",
+    "Secondary storage: magnetic (HDD), optical (CD/DVD), solid state (SSD, flash). Compare capacity, speed, cost, durability and portability."
+   ]
+  },
+  {
+   "h": "Logic and software",
+   "b": [
+    "Logic gates AND, OR and NOT; truth tables show every input combination.",
+    "The operating system manages memory, processes, peripherals, users and files and provides a user interface.",
+    "Utility software: encryption, defragmentation, compression, backup.",
+    "High-level languages are translated by compilers (all at once) or interpreters (line by line); assemblers translate assembly language."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "CPU",
+   "The central processing unit, which fetches, decodes and executes instructions."
+  ],
+  [
+   "ALU",
+   "The arithmetic logic unit, which performs calculations and logical comparisons."
+  ],
+  [
+   "Cache",
+   "Small, very fast memory inside the CPU that stores frequently used instructions and data."
+  ],
+  [
+   "Clock speed",
+   "The number of fetch-execute cycles a CPU can carry out per second, measured in hertz."
+  ],
+  [
+   "RAM",
+   "Volatile main memory that stores programs and data currently in use."
+  ],
+  [
+   "ROM",
+   "Non-volatile memory that stores the start-up instructions."
+  ],
+  [
+   "Virtual memory",
+   "Part of secondary storage used as extra RAM when main memory is full."
+  ],
+  [
+   "Compiler",
+   "A translator that converts a whole high-level program into machine code before it runs."
+  ],
+  [
+   "Interpreter",
+   "A translator that converts and runs a program one line at a time."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State what ALU stands for.",
+   [
+    "Arithmetic logic unit."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two factors that affect CPU performance.",
+   [
+    "Clock speed.",
+    "Number of cores / cache size."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why a computer with more RAM may run faster.",
+   [
+    "More programs and data can be held in RAM.",
+    "So less virtual memory is needed, which is slower to access."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe the fetch-execute cycle.",
+   [
+    "The address in the program counter is copied to the MAR and the instruction fetched from memory into the MDR.",
+    "The control unit decodes the instruction.",
+    "The instruction is executed; the program counter increases to point to the next instruction."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Complete the output of an AND gate for inputs A = 1, B = 0 and for A = 1, B = 1.",
+   [
+    "1 AND 0 = 0.",
+    "1 AND 1 = 1."
+   ]
+  ],
+  [
+   3,
+   4,
+   "A photographer needs storage for thousands of high-resolution images that she carries to shoots. Recommend a type of storage and justify your choice.",
+   [
+    "Solid state (e.g. portable SSD).",
+    "Durable: no moving parts, so suits travel.",
+    "Fast read/write speeds for large files.",
+    "Large enough capacity at reasonable cost / portable."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give one advantage of a compiler and one advantage of an interpreter.",
+   [
+    "Compiler: produces an executable that runs quickly and doesn't need the translator.",
+    "Interpreter: easier to debug because it stops at the error line."
+   ]
+  ]
+ ]
+}

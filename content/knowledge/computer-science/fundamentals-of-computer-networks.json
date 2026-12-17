@@ -1,0 +1,110 @@
+{
+ "summary": "Networks connect devices so they can share data and resources. You need to know network types and topologies, wired and wireless connections, protocols and layers, and the internet.",
+ "sections": [
+  {
+   "h": "Networks",
+   "b": [
+    "LAN covers a small area, usually with owned hardware; WAN covers a wide area using third-party connections.",
+    "PAN connects personal devices (e.g. Bluetooth).",
+    "Star topology: devices connect to a central switch; one cable failure affects one device.",
+    "Mesh topology: devices connect to many others, giving reliability."
+   ]
+  },
+  {
+   "h": "Connections and hardware",
+   "b": [
+    "Wired (Ethernet) is faster and more secure; wireless (Wi-Fi) offers mobility but can suffer interference.",
+    "Hardware: NIC, switch, router, wireless access point.",
+    "Factors affecting performance: bandwidth, number of users, transmission media, interference."
+   ]
+  },
+  {
+   "h": "Protocols and layers",
+   "b": [
+    "TCP/IP model layers: application, transport, internet, link.",
+    "Protocols: HTTP/HTTPS (web), FTP (files), SMTP (send email), IMAP/POP (receive email), TCP and UDP, IP.",
+    "IP addresses identify devices on a network; MAC addresses identify network hardware.",
+    "Data is split into packets that may take different routes and are reassembled."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "LAN",
+   "A local area network covering a small geographical area."
+  ],
+  [
+   "WAN",
+   "A wide area network covering a large geographical area."
+  ],
+  [
+   "Protocol",
+   "A set of rules for how data is transmitted across a network."
+  ],
+  [
+   "Bandwidth",
+   "The amount of data that can be transmitted in a given time."
+  ],
+  [
+   "Router",
+   "A device that forwards data packets between networks."
+  ],
+  [
+   "Packet",
+   "A small unit of data sent across a network."
+  ],
+  [
+   "IP address",
+   "A numerical address that identifies a device on a network."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the protocol used to send email.",
+   [
+    "SMTP."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two advantages of a wired connection over wireless.",
+   [
+    "Faster / more reliable.",
+    "More secure / less interference."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how a star network works and give one advantage.",
+   [
+    "Each device connects to a central switch.",
+    "The switch sends data only to the intended device.",
+    "Advantage: one cable failing affects only that device / easy to add devices."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why protocols are organised into layers.",
+   [
+    "Each layer has a specific job, so it can be developed or changed independently.",
+    "It makes networks easier to design and troubleshoot / allows different hardware and software to work together."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain how data is sent across the internet using packet switching.",
+   [
+    "Data is split into packets with headers (destination, sequence number).",
+    "Packets travel by the best available route, possibly different routes.",
+    "Routers forward packets towards the destination.",
+    "Packets are reassembled in order at the destination; missing packets are re-requested."
+   ]
+  ]
+ ]
+}

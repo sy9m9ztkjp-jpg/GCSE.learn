@@ -1,0 +1,139 @@
+{
+ "summary": "Cells form tissues, tissues form organs and organs form organ systems. Key systems are the digestive and circulatory systems in humans, and transport in plants. Enzymes control reactions, and non-communicable diseases can affect these systems.",
+ "sections": [
+  {
+   "h": "Digestion and enzymes",
+   "b": [
+    "Enzymes are biological catalysts with an active site; the lock and key model explains their specificity.",
+    "High temperatures and extreme pH denature enzymes.",
+    "Carbohydrase (amylase) breaks starch into sugars; protease breaks proteins into amino acids; lipase breaks lipids into fatty acids and glycerol.",
+    "Bile (made in the liver, stored in the gall bladder) neutralises stomach acid and emulsifies fats.",
+    "Food tests: iodine (starch), Benedict's (sugars), biuret (protein), Sudan III (lipids)."
+   ]
+  },
+  {
+   "h": "The heart and blood",
+   "b": [
+    "Double circulatory system: right side pumps to the lungs, left side to the body.",
+    "Coronary arteries supply the heart muscle; a pacemaker controls heart rate.",
+    "Arteries: thick, elastic walls; veins: valves, thin walls; capillaries: one cell thick.",
+    "Blood: plasma, red blood cells (haemoglobin), white blood cells, platelets.",
+    "Coronary heart disease: fatty build-up narrows arteries; treated with stents, statins or transplants."
+   ]
+  },
+  {
+   "h": "Plants",
+   "b": [
+    "Xylem carries water and minerals from roots to leaves (transpiration).",
+    "Phloem carries dissolved sugars around the plant (translocation).",
+    "Stomata, controlled by guard cells, allow gas exchange.",
+    "Transpiration increases with temperature, light, air flow and lower humidity."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Enzyme",
+   "A biological catalyst that speeds up reactions without being used up."
+  ],
+  [
+   "Active site",
+   "The part of an enzyme where the substrate binds."
+  ],
+  [
+   "Denatured",
+   "When an enzyme's active site changes shape so the substrate no longer fits."
+  ],
+  [
+   "Tissue",
+   "A group of cells with a similar structure and function."
+  ],
+  [
+   "Organ",
+   "A group of tissues working together to perform a function."
+  ],
+  [
+   "Transpiration",
+   "The loss of water vapour from the leaves of a plant."
+  ],
+  [
+   "Translocation",
+   "The movement of dissolved sugars through the phloem."
+  ],
+  [
+   "Coronary heart disease",
+   "A disease where fatty material builds up in the coronary arteries, reducing blood flow to the heart."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the enzyme that breaks down starch.",
+   [
+    "Amylase (a carbohydrase)."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Which reagent tests for protein?",
+   [
+    "Biuret reagent."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why enzymes stop working at high temperatures.",
+   [
+    "The active site changes shape.",
+    "The enzyme is denatured.",
+    "The substrate no longer fits the active site."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how the structure of arteries is related to their function.",
+   [
+    "Thick, muscular walls withstand high pressure.",
+    "Elastic fibres stretch and recoil with each heartbeat.",
+    "Narrow lumen maintains pressure."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Describe the role of bile in digestion.",
+   [
+    "Neutralises stomach acid, giving alkaline conditions for enzymes in the small intestine.",
+    "Emulsifies fats, increasing surface area for lipase."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how temperature and wind affect the rate of transpiration.",
+   [
+    "Higher temperature increases transpiration.",
+    "Water molecules have more energy, so evaporate and diffuse faster.",
+    "More wind increases transpiration.",
+    "Water vapour is blown away, keeping a steep concentration gradient."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the use of stents and statins to treat coronary heart disease.",
+   [
+    "Stents hold arteries open, restoring blood flow quickly.",
+    "Stents need surgery, with risk of infection or blood clots.",
+    "Statins lower blood cholesterol, slowing fatty build-up.",
+    "Statins must be taken long term and can have side effects.",
+    "Statins take time to work; stents act immediately.",
+    "Conclusion based on the patient's situation."
+   ]
+  ]
+ ]
+}

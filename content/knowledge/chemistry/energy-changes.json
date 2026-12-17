@@ -1,0 +1,77 @@
+{
+ "summary": "Reactions transfer energy to or from the surroundings. Exothermic reactions give out energy; endothermic reactions take it in. Bond energies explain why, and cells and batteries use chemical reactions to produce electricity.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Exothermic: combustion, neutralisation, oxidation; temperature of surroundings rises.",
+    "Endothermic: thermal decomposition, citric acid + sodium hydrogencarbonate; temperature falls.",
+    "Reaction profiles show activation energy and overall energy change.",
+    "Breaking bonds is endothermic; making bonds is exothermic. Overall change = energy to break bonds − energy released making bonds.",
+    "Cells use two different metals in an electrolyte; fuel cells use hydrogen and oxygen to make water and electricity."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Exothermic",
+   "A reaction that transfers energy to the surroundings."
+  ],
+  [
+   "Endothermic",
+   "A reaction that takes in energy from the surroundings."
+  ],
+  [
+   "Activation energy",
+   "The minimum energy particles need to react."
+  ],
+  [
+   "Bond energy",
+   "The energy needed to break one mole of a bond."
+  ],
+  [
+   "Fuel cell",
+   "A cell that uses a fuel such as hydrogen and oxygen to produce electricity."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Is combustion exothermic or endothermic?",
+   [
+    "Exothermic."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain, in terms of bonds, why a reaction is exothermic.",
+   [
+    "More energy is released when new bonds form",
+    "than is needed to break the old bonds."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Calculate the energy change for H₂ + Cl₂ → 2HCl. Bond energies (kJ/mol): H–H 436, Cl–Cl 243, H–Cl 432.",
+   [
+    "Bonds broken: 436 + 243 = 679 kJ.",
+    "Bonds made: 2 × 432 = 864 kJ.",
+    "679 − 864 = −185 kJ/mol (exothermic)."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Evaluate the use of hydrogen fuel cells instead of rechargeable batteries in cars.",
+   [
+    "Fuel cells only produce water.",
+    "They don't need long recharging; refuelling is quick.",
+    "Hydrogen is flammable and hard to store.",
+    "Making hydrogen often uses fossil fuels / few refuelling stations."
+   ]
+  ]
+ ]
+}

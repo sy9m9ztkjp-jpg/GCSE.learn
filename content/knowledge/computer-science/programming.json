@@ -1,0 +1,141 @@
+{
+ "summary": "Programs are built from sequence, selection and iteration, using variables, data types, operators, data structures, subroutines and robust input validation.",
+ "sections": [
+  {
+   "h": "Basics",
+   "b": [
+    "Data types: integer, real (float), Boolean, character, string.",
+    "Variables can change; constants can't while the program runs.",
+    "Operators: arithmetic (+ − * / DIV MOD), comparison (= ≠ < > ≤ ≥) and Boolean (AND, OR, NOT)."
+   ]
+  },
+  {
+   "h": "Constructs",
+   "b": [
+    "Sequence: instructions in order.",
+    "Selection: IF/ELSE and CASE statements.",
+    "Iteration: definite (FOR) and indefinite (WHILE, REPEAT UNTIL) loops."
+   ]
+  },
+  {
+   "h": "Data structures and subroutines",
+   "b": [
+    "Arrays (one and two-dimensional) store many values of the same type under one name.",
+    "Records group related data of different types.",
+    "Subroutines (procedures and functions) make code reusable and easier to test; functions return a value.",
+    "Local variables exist only inside a subroutine; global variables can be used anywhere."
+   ]
+  },
+  {
+   "h": "Robust programs",
+   "b": [
+    "Validation checks input is sensible: range, type, length, presence, format checks.",
+    "Authentication checks who a user is (e.g. passwords).",
+    "Testing: normal, boundary and erroneous data; syntax errors break the rules of the language; logic errors give the wrong result."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Variable",
+   "A named memory location that stores a value that can change."
+  ],
+  [
+   "Constant",
+   "A named value that cannot change while the program runs."
+  ],
+  [
+   "Iteration",
+   "Repeating a set of instructions."
+  ],
+  [
+   "Selection",
+   "Choosing which path to take based on a condition."
+  ],
+  [
+   "Array",
+   "A data structure holding a fixed number of items of the same data type under one name."
+  ],
+  [
+   "Function",
+   "A subroutine that returns a value."
+  ],
+  [
+   "Validation",
+   "Checking that input data is sensible and reasonable."
+  ],
+  [
+   "Boundary data",
+   "Test data at the edges of the accepted range."
+  ],
+  [
+   "Logic error",
+   "An error that lets the program run but gives an incorrect result."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the data type best suited to store whether a user is logged in.",
+   [
+    "Boolean."
+   ]
+  ],
+  [
+   1,
+   1,
+   "What is 17 MOD 5?",
+   [
+    "2."
+   ]
+  ],
+  [
+   1,
+   1,
+   "What is 17 DIV 5?",
+   [
+    "3."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain the difference between a procedure and a function.",
+   [
+    "A function returns a value.",
+    "A procedure does not return a value."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Give one example each of normal, boundary and erroneous test data for an age input that must be 11 to 18.",
+   [
+    "Normal: e.g. 14.",
+    "Boundary: 11 or 18 (or 10/19 just outside).",
+    "Erroneous: e.g. 'abc' or -5."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why subroutines are used.",
+   [
+    "Code can be reused without repeating it.",
+    "Programs are easier to read, test and maintain."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Write pseudocode that keeps asking for a password until the user enters 'Secret1', allowing at most 3 attempts.",
+   [
+    "Initialise an attempts counter.",
+    "Use a loop with a condition on the password and the number of attempts.",
+    "Input the password and add 1 to attempts each time.",
+    "Output a suitable message for success or lockout."
+   ]
+  ]
+ ]
+}

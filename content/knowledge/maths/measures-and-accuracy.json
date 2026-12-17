@@ -1,0 +1,52 @@
+{
+ "summary": "Use units correctly, round to decimal places and significant figures, estimate, and find error intervals and bounds.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Round to decimal places or significant figures.",
+    "Estimate by rounding each number to 1 significant figure.",
+    "Error intervals: 3.4 to 1 d.p. means 3.35 ≤ x < 3.45.",
+    "Upper and lower bounds in calculations (Higher).",
+    "Compound measures: speed = distance ÷ time; density = mass ÷ volume; pressure = force ÷ area."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Significant figures",
+   "Digits in a number that carry meaning, counted from the first non-zero digit."
+  ],
+  [
+   "Error interval",
+   "The range of values a rounded number could have been."
+  ],
+  [
+   "Upper bound",
+   "The largest value a rounded number could be."
+  ],
+  [
+   "Lower bound",
+   "The smallest value a rounded number could be."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Round 0.04628 to 2 significant figures.",
+   [
+    "0.046."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A length is 7.6 cm to 1 d.p. Write its error interval.",
+   [
+    "7.55 ≤ x",
+    "< 7.65"
+   ]
+  ]
+ ]
+}

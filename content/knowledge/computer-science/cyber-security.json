@@ -1,0 +1,110 @@
+{
+ "summary": "Cyber security protects networks, computers, programs and data from attack, damage or unauthorised access. You need to know common threats and how to prevent them.",
+ "sections": [
+  {
+   "h": "Threats",
+   "b": [
+    "Social engineering: phishing, blagging (pretexting), shouldering (shoulder surfing).",
+    "Malware: viruses, worms, trojans, ransomware, spyware.",
+    "Brute-force attacks, denial of service (DoS), SQL injection, data interception.",
+    "Weak passwords, unpatched software and removable media are vulnerabilities."
+   ]
+  },
+  {
+   "h": "Prevention",
+   "b": [
+    "Strong passwords and two-factor authentication.",
+    "Anti-malware software and firewalls.",
+    "Encryption so intercepted data can't be read.",
+    "User access levels, penetration testing, network policies, keeping software up to date.",
+    "Validating input to stop SQL injection; CAPTCHA to stop automated attacks."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Malware",
+   "Malicious software designed to harm a computer or steal data."
+  ],
+  [
+   "Phishing",
+   "Fake emails or messages that trick people into giving personal information."
+  ],
+  [
+   "Blagging",
+   "Inventing a scenario to persuade someone to give information or access."
+  ],
+  [
+   "Brute-force attack",
+   "Trying every possible password combination until the right one is found."
+  ],
+  [
+   "Firewall",
+   "Software or hardware that monitors and filters network traffic."
+  ],
+  [
+   "Encryption",
+   "Scrambling data so it can only be read with the correct key."
+  ],
+  [
+   "Penetration testing",
+   "Authorised simulated attacks used to find weaknesses in a system."
+  ],
+  [
+   "SQL injection",
+   "Entering SQL code into an input box to access or change a database."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State what is meant by 'phishing'.",
+   [
+    "Fake messages that trick people into giving personal data."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two ways to protect against a brute-force attack.",
+   [
+    "Strong passwords.",
+    "Locking accounts after several failed attempts / two-factor authentication / CAPTCHA."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain how encryption protects data sent over a network.",
+   [
+    "Data is scrambled using a key.",
+    "If intercepted, it can't be understood without the key."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how a school can protect its network from malware.",
+   [
+    "Install and update anti-malware software.",
+    "Use a firewall to block unauthorised traffic.",
+    "Keep software patched / restrict USB devices.",
+    "Train staff and students to spot phishing / set user access levels."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Discuss the threats posed by social engineering to a business and how it can reduce them.",
+   [
+    "Phishing emails trick staff into revealing passwords.",
+    "Blagging by phone to gain access.",
+    "Shouldering to see PINs or passwords.",
+    "Staff training to recognise attacks.",
+    "Policies such as never sharing passwords; verifying callers.",
+    "Two-factor authentication reduces damage if passwords are stolen."
+   ]
+  ]
+ ]
+}

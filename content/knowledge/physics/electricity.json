@@ -1,0 +1,123 @@
+{
+ "summary": "Current is the rate of flow of charge, driven by a potential difference. Resistance opposes current. Components behave differently in series and parallel circuits. Mains electricity and the National Grid deliver energy to homes.",
+ "sections": [
+  {
+   "h": "Circuits",
+   "b": [
+    "Q = It; V = IR; P = IV = I²R; E = Pt = QV.",
+    "Series: same current everywhere; potential differences add up; resistances add.",
+    "Parallel: same p.d. across each branch; currents add; total resistance is less than the smallest.",
+    "Ohmic resistors: I ∝ V at constant temperature. Filament lamp resistance increases as it heats. Diodes let current flow one way.",
+    "Thermistor resistance falls as temperature rises; LDR resistance falls as light increases."
+   ]
+  },
+  {
+   "h": "Mains electricity",
+   "b": [
+    "UK mains: 230 V a.c. at 50 Hz.",
+    "Plug wires: live (brown), neutral (blue), earth (green and yellow).",
+    "The National Grid uses step-up transformers for high voltage, low current transmission to reduce energy losses.",
+    "Static electricity: charging by friction; like charges repel."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Current",
+   "The rate of flow of electrical charge."
+  ],
+  [
+   "Potential difference",
+   "The energy transferred per unit charge between two points."
+  ],
+  [
+   "Resistance",
+   "How much a component opposes the current."
+  ],
+  [
+   "Alternating current",
+   "Current that repeatedly reverses direction."
+  ],
+  [
+   "Direct current",
+   "Current that flows in one direction only."
+  ],
+  [
+   "National Grid",
+   "The system of cables and transformers linking power stations to consumers."
+  ],
+  [
+   "Thermistor",
+   "A resistor whose resistance decreases as temperature increases."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the frequency of UK mains electricity.",
+   [
+    "50 Hz."
+   ]
+  ],
+  [
+   1,
+   1,
+   "What colour is the live wire?",
+   [
+    "Brown."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A current of 0.5 A flows through a 12 Ω resistor. Calculate the potential difference.",
+   [
+    "V = 0.5 × 12.",
+    "6 V."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A 2 kW kettle runs for 120 s. Calculate the energy transferred.",
+   [
+    "E = 2,000 × 120.",
+    "240,000 J."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why the National Grid transmits electricity at high potential difference.",
+   [
+    "Step-up transformers increase p.d. and reduce current.",
+    "Lower current means less heating of the cables.",
+    "So less energy is wasted."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how the resistance of a filament lamp changes as the current increases, and explain why.",
+   [
+    "Resistance increases.",
+    "The filament gets hotter.",
+    "Ions vibrate more, so electrons collide with them more often."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe how to investigate how the length of a wire affects its resistance.",
+   [
+    "Connect the wire in series with an ammeter and power supply; voltmeter in parallel.",
+    "Use crocodile clips to select a length, measured with a ruler.",
+    "Record current and p.d.; R = V ÷ I.",
+    "Repeat for several lengths.",
+    "Keep current low to avoid heating.",
+    "Plot resistance against length."
+   ]
+  ]
+ ]
+}

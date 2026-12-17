@@ -1,0 +1,182 @@
+{
+ "summary": "The UK has upland and lowland landscapes shaped by geology and by processes of erosion, transportation and deposition. Coasts and rivers each produce distinctive erosional and depositional landforms, and both are managed with hard and soft engineering.",
+ "sections": [
+  {
+   "h": "Coastal processes",
+   "b": [
+    "Weathering: mechanical (freeze-thaw), chemical (rainwater dissolving rock) and biological (roots, animals).",
+    "Mass movement: sliding, slumping and rock falls.",
+    "Erosion: hydraulic action, abrasion, attrition and solution.",
+    "Transportation: traction, saltation, suspension, solution; longshore drift moves material along the coast in the direction of the prevailing wind.",
+    "Deposition happens where waves lose energy, e.g. in bays."
+   ]
+  },
+  {
+   "h": "Coastal landforms",
+   "b": [
+    "Erosional: headlands and bays (alternating hard and soft rock), cave → arch → stack → stump, wave-cut platforms below retreating cliffs.",
+    "Depositional: beaches, sand dunes, spits (with hooked ends and salt marsh behind) and bars."
+   ]
+  },
+  {
+   "h": "River processes and landforms",
+   "b": [
+    "Upper course: steep, V-shaped valleys, interlocking spurs, waterfalls and gorges.",
+    "Middle course: meanders and ox-bow lakes form by erosion on the outside of bends and deposition on the inside.",
+    "Lower course: flat floodplains, levées and estuaries.",
+    "Flood risk rises with steep slopes, impermeable rock, heavy or prolonged rain, and urbanisation."
+   ]
+  },
+  {
+   "h": "Managing coasts and rivers",
+   "b": [
+    "Hard engineering: sea walls, groynes, rock armour, gabions; dams, straightening and embankments on rivers.",
+    "Soft engineering: beach nourishment, dune regeneration, managed retreat; flood warnings, floodplain zoning and planting trees.",
+    "Hard engineering is often expensive and can move the problem elsewhere; soft engineering is cheaper and works with nature but may need repeating."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hydraulic action",
+   "Erosion caused by the force of water, including air being forced into cracks in rock."
+  ],
+  [
+   "Abrasion",
+   "Erosion caused when rocks carried by water scrape and wear away the bed, banks or cliff."
+  ],
+  [
+   "Attrition",
+   "Rocks carried by water knock against each other, becoming smaller and rounder."
+  ],
+  [
+   "Longshore drift",
+   "The movement of material along a coast by waves approaching at an angle in the direction of the prevailing wind."
+  ],
+  [
+   "Spit",
+   "A long, narrow ridge of sand or shingle extending from the coast into the sea, formed by longshore drift."
+  ],
+  [
+   "Meander",
+   "A bend in a river."
+  ],
+  [
+   "Ox-bow lake",
+   "A horseshoe-shaped lake formed when a meander is cut off from the river."
+  ],
+  [
+   "Hard engineering",
+   "Using artificial structures to control natural processes."
+  ],
+  [
+   "Soft engineering",
+   "Working with natural processes to manage them, rather than trying to control them."
+  ],
+  [
+   "Managed retreat",
+   "Allowing an area of coast to flood or erode in a controlled way."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the process that moves sand along a beach.",
+   [
+    "Longshore drift."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Describe how attrition works.",
+   [
+    "Rocks carried by the water knock against each other.",
+    "They become smaller and rounder."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Give one example of soft engineering on a coast.",
+   [
+    "Beach nourishment / dune regeneration / managed retreat."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain the formation of a stack.",
+   [
+    "Waves erode a crack in a headland by hydraulic action and abrasion.",
+    "The crack widens into a cave.",
+    "The cave erodes through the headland to form an arch.",
+    "The arch roof collapses, leaving a stack."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how an ox-bow lake forms.",
+   [
+    "Erosion on the outside of meanders (fastest flow) and deposition on the inside.",
+    "The neck of the meander narrows.",
+    "During a flood the river cuts through the neck, taking the shortest route.",
+    "Deposition seals off the old meander, leaving an ox-bow lake."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how physical factors increase flood risk.",
+   [
+    "Heavy or prolonged rainfall saturates the ground.",
+    "Steep slopes make water flow quickly into the river.",
+    "Impermeable rock (e.g. clay) means water runs off rather than soaking in.",
+    "Short lag time / high peak discharge."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how a spit forms.",
+   [
+    "Longshore drift moves sand along the coast.",
+    "Where the coastline changes direction, sand is deposited into the sea.",
+    "Wind and waves curve the end, forming a hook; salt marsh develops behind it."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the use of hard engineering to protect coastlines.",
+   [
+    "Sea walls and rock armour protect property effectively.",
+    "But they are expensive to build and maintain.",
+    "Groynes trap sand, but starve beaches further along the coast.",
+    "Hard engineering can look unattractive and spoil the natural environment.",
+    "Soft engineering may be cheaper and more sustainable.",
+    "Supported judgement referring to a named scheme."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Assess the costs and benefits of a river flood management scheme you have studied.",
+   [
+    "Named scheme and location.",
+    "Benefits: homes and businesses protected / insurance costs fall.",
+    "Benefits: new habitats or leisure spaces created.",
+    "Costs: money spent / effects on wildlife or the landscape.",
+    "Social or economic impacts on local people.",
+    "Judgement on whether benefits outweigh costs."
+   ]
+  ]
+ ],
+ "mistakes": [
+  "Listing landform stages without explaining the processes that cause each one.",
+  "Confusing abrasion (rocks scraping the cliff) with attrition (rocks hitting each other)."
+ ],
+ "tip": "For landform formation questions, use sequence words (first, then, eventually) and a labelled sketch if you can."
+}

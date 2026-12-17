@@ -1,0 +1,84 @@
+{
+ "summary": "Over 800 years, ordinary people challenged the power of kings, governments and employers. Key moments include Magna Carta, the Peasants' Revolt, the English Civil War, the abolition of slavery, the Chartists, women's suffrage and the trade unions.",
+ "sections": [
+  {
+   "h": "Challenging the monarchy",
+   "b": [
+    "Magna Carta (1215) limited King John's power.",
+    "Simon de Montfort's Parliament (1265).",
+    "The Peasants' Revolt (1381) challenged the poll tax and serfdom.",
+    "The Pilgrimage of Grace (1536) and the English Civil War (1642-51)."
+   ]
+  },
+  {
+   "h": "Reform and protest",
+   "b": [
+    "American Revolution and Paine's ideas.",
+    "Abolition of the slave trade (1807) and slavery (1833).",
+    "Peterloo (1819), the Chartists (1838-48), the Tolpuddle Martyrs (1834).",
+    "Suffragists and suffragettes; votes for women in 1918 and 1928."
+   ]
+  },
+  {
+   "h": "Workers and equality",
+   "b": [
+    "Growth of trade unions; the General Strike (1926).",
+    "Minority rights: Bristol Bus Boycott (1963), Race Relations Act (1965)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Magna Carta",
+   "The 1215 agreement that limited the power of King John."
+  ],
+  [
+   "Chartists",
+   "A 19th-century movement demanding political reform, including votes for all men."
+  ],
+  [
+   "Suffragette",
+   "A member of the WSPU who used militant methods to campaign for votes for women."
+  ],
+  [
+   "Trade union",
+   "An organisation of workers that campaigns for better pay and conditions."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "In which year was Magna Carta agreed?",
+   [
+    "1215."
+   ]
+  ],
+  [
+   2,
+   8,
+   "Explain why the Peasants' Revolt happened in 1381.",
+   [
+    "The poll tax was unpopular and was the third in four years.",
+    "After the Black Death peasants wanted higher wages and freedom.",
+    "The Statute of Labourers capped wages.",
+    "Preachers like John Ball questioned inequality.",
+    "Developed explanation."
+   ]
+  ],
+  [
+   3,
+   16,
+   "'Protest has been the most important factor in winning greater rights for ordinary people.' How far do you agree?",
+   [
+    "Protest: Peasants' Revolt, Chartists, suffragettes.",
+    "Government and Parliament passing reform acts.",
+    "War: the First World War and votes for women.",
+    "Ideas and individuals (Paine, Wilberforce).",
+    "Economic change and trade unions.",
+    "Examples across periods.",
+    "Sustained judgement."
+   ]
+  ]
+ ]
+}

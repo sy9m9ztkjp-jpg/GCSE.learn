@@ -1,0 +1,100 @@
+{
+ "summary": "Human resources covers organisational structure, recruitment, training and motivation of staff.",
+ "sections": [
+  {
+   "h": "Organisation",
+   "b": [
+    "Hierarchy and chain of command; span of control; tall and flat structures.",
+    "Centralised decisions are made at the top; decentralised decisions are delegated."
+   ]
+  },
+  {
+   "h": "Recruitment and training",
+   "b": [
+    "Job description and person specification.",
+    "Internal recruitment (promotion) is quicker and cheaper; external brings new ideas.",
+    "Training: induction, on-the-job, off-the-job."
+   ]
+  },
+  {
+   "h": "Motivation",
+   "b": [
+    "Financial: pay, bonuses, commission, profit sharing.",
+    "Non-financial: praise, responsibility, job rotation, job enrichment, training, flexible hours.",
+    "Motivated staff are more productive and stay longer (lower labour turnover)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Span of control",
+   "The number of employees a manager is directly responsible for."
+  ],
+  [
+   "Chain of command",
+   "The line of authority from the top of a business to the bottom."
+  ],
+  [
+   "Job description",
+   "A document listing the duties and responsibilities of a job."
+  ],
+  [
+   "Person specification",
+   "A document describing the skills and qualities needed for a job."
+  ],
+  [
+   "Induction training",
+   "Training that introduces new employees to the business."
+  ],
+  [
+   "Labour turnover",
+   "The rate at which employees leave a business."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Define 'span of control'.",
+   [
+    "The number of people a manager is directly responsible for."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one benefit of a flat organisational structure.",
+   [
+    "Fewer layers of management.",
+    "Communication is quicker and clearer.",
+    "Decisions can be made faster / lower management costs."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one advantage of internal recruitment.",
+   [
+    "The person already knows the business.",
+    "Recruitment is quicker and cheaper.",
+    "It motivates other staff who see chances of promotion."
+   ]
+  ],
+  [
+   3,
+   9,
+   "Evaluate whether financial or non-financial methods are better for motivating staff in a call centre.",
+   [
+    "Commission rewards sales and is easy to measure.",
+    "Bonuses can motivate short-term effort.",
+    "Money may not stop staff leaving repetitive jobs.",
+    "Job rotation reduces boredom.",
+    "Praise and recognition boost morale cheaply.",
+    "Training and promotion chances improve retention.",
+    "Cost of each method.",
+    "Justified recommendation.",
+    "Uses the call-centre context."
+   ]
+  ]
+ ]
+}

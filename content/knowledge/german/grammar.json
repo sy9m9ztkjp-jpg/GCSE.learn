@@ -1,0 +1,109 @@
+{
+ "summary": "The German grammar you need for the GCSE: tenses, word order, negatives, agreement and opinion phrases.",
+ "sections": [
+  {
+   "h": "Present tense and word order",
+   "b": [
+    "Regular verbs: ich spiele, du spielst, er/sie spielt, wir spielen, ihr spielt, sie spielen.",
+    "Verb second: the verb is the second idea (Am Wochenende spiele ich Fußball).",
+    "weil sends the verb to the end (weil es nützlich ist)."
+   ]
+  },
+  {
+   "h": "Past tense",
+   "b": [
+    "Perfect tense: haben/sein + past participle at the end (ich habe gespielt, ich bin gefahren).",
+    "Imperfect for common verbs: ich war, ich hatte, es gab."
+   ]
+  },
+  {
+   "h": "Future and conditional",
+   "b": [
+    "Future: werden + infinitive at the end (ich werde spielen).",
+    "Conditional: ich möchte, ich würde gern."
+   ]
+  },
+  {
+   "h": "Other essentials",
+   "b": [
+    "Cases: nominative, accusative, dative; articles change (der/den/dem).",
+    "Capital letters for all nouns.",
+    "Opinions: meiner Meinung nach, ich finde, ich denke, dass."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "ich bin gefahren",
+   "I went (travelled)"
+  ],
+  [
+   "ich habe gegessen",
+   "I ate"
+  ],
+  [
+   "ich werde spielen",
+   "I will play"
+  ],
+  [
+   "ich möchte",
+   "I would like"
+  ],
+  [
+   "meiner Meinung nach",
+   "in my opinion"
+  ],
+  [
+   "nie",
+   "never"
+  ],
+  [
+   "es gibt",
+   "there is / there are"
+  ],
+  [
+   "ich denke, dass",
+   "I think that"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate into English: \"ich bin gefahren\".",
+   [
+    "I went (travelled)"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into German: \"I would like\".",
+   [
+    "ich möchte"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into German: \"In my opinion, maths is useful.\"",
+   [
+    "Correct opinion phrase: meiner Meinung nach.",
+    "Correct word order and adjective."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Write two German sentences about last weekend and next weekend.",
+   [
+    "Correct past tense.",
+    "Correct future tense.",
+    "Time expressions.",
+    "Accurate spelling and word order."
+   ]
+  ]
+ ],
+ "title": "Grammar essentials",
+ "termStyle": "translate"
+}

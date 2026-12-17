@@ -1,0 +1,162 @@
+{
+ "summary": "Countries are at different levels of development, measured by economic and social indicators. The development gap can be reduced in several ways. A newly emerging economy is growing quickly, and the UK economy is shifting from industry towards services and the knowledge economy.",
+ "sections": [
+  {
+   "h": "Measuring development",
+   "b": [
+    "Economic indicators: GNI per head. Social indicators: life expectancy, literacy, infant mortality, people per doctor, access to safe water.",
+    "The Human Development Index (HDI) combines income, education and life expectancy.",
+    "The Demographic Transition Model shows birth and death rates changing as countries develop."
+   ]
+  },
+  {
+   "h": "Causes of uneven development",
+   "b": [
+    "Physical: poor climate, natural hazards, landlocked position, few resources.",
+    "Economic: trade in low-value primary products, debt.",
+    "Historical: colonialism left economies dependent on exporting raw materials."
+   ]
+  },
+  {
+   "h": "Reducing the gap",
+   "b": [
+    "Investment, industrial development and tourism.",
+    "Aid (short-term emergency or long-term development) and intermediate technology.",
+    "Fairtrade gives producers a fair price; debt relief frees money for development; microfinance loans start small businesses."
+   ]
+  },
+  {
+   "h": "NEEs and the UK",
+   "b": [
+    "In an NEE (e.g. Nigeria or India), TNCs bring jobs and investment but can exploit workers and take profits abroad.",
+    "Economic growth can bring environmental damage, e.g. pollution and deforestation.",
+    "The UK has moved from primary and secondary industry to tertiary and quaternary jobs (deindustrialisation, globalisation).",
+    "Science and business parks, better transport links and the north–south divide shape the modern UK economy."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Development",
+   "The progress a country makes in economic growth, technology and human welfare."
+  ],
+  [
+   "Gross National Income (GNI) per head",
+   "The total value of goods and services a country produces in a year, plus income from abroad, divided by the population."
+  ],
+  [
+   "Human Development Index (HDI)",
+   "A measure of development combining life expectancy, education and income."
+  ],
+  [
+   "Development gap",
+   "The difference in standards of living between the world's richest and poorest countries."
+  ],
+  [
+   "Transnational corporation (TNC)",
+   "A company that operates in more than one country."
+  ],
+  [
+   "Fairtrade",
+   "A movement that guarantees producers in poorer countries a fair price for their goods."
+  ],
+  [
+   "Microfinance",
+   "Small loans given to people in poorer countries to help them start businesses."
+  ],
+  [
+   "Deindustrialisation",
+   "The decline of a country's manufacturing industry."
+  ],
+  [
+   "Quaternary sector",
+   "Jobs in information, research and development."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State what HDI measures.",
+   [
+    "A combination of life expectancy, education and income."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Give one social measure of development.",
+   [
+    "Life expectancy / literacy rate / infant mortality / people per doctor / access to clean water."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why a single measure such as GNI per head is a limited way to measure development.",
+   [
+    "It is an average that hides inequality within a country.",
+    "It doesn't show quality of life such as health or education."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how colonialism has contributed to uneven development.",
+   [
+    "Colonies supplied raw materials to the colonising country.",
+    "Their economies became dependent on exporting low-value primary products.",
+    "Little industry or infrastructure was built for local benefit.",
+    "On independence, many faced debt, weak government or conflict."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain the advantages and disadvantages of TNCs in a newly emerging economy.",
+   [
+    "Advantage: create jobs and pay taxes.",
+    "Advantage: bring investment, skills and infrastructure.",
+    "Disadvantage: profits often go abroad.",
+    "Disadvantage: poor working conditions / pollution."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how microfinance can help reduce the development gap.",
+   [
+    "Small loans let people start businesses.",
+    "They earn an income and become self-sufficient.",
+    "Money spent locally supports the wider economy / education and health."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Assess how far aid helps to reduce the development gap.",
+   [
+    "Emergency aid saves lives after disasters.",
+    "Long-term development aid can build schools, clinics and infrastructure.",
+    "Aid can create dependency.",
+    "Money may not reach those who need it / corruption.",
+    "Tied aid benefits donor countries.",
+    "Supported judgement with an example."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the impact of changes to the UK economy since 1980.",
+   [
+    "Decline of primary and secondary industry (deindustrialisation) caused job losses in northern cities.",
+    "Growth of tertiary and quaternary sectors / service jobs.",
+    "Globalisation and government policy (e.g. privatisation).",
+    "North–south divide in wages and opportunities.",
+    "Science and business parks / improved transport links.",
+    "Supported conclusion."
+   ]
+  ]
+ ],
+ "tip": "When a question asks you to use a figure or table, quote numbers from it and do a quick comparison (e.g. 'three times higher')."
+}

@@ -1,0 +1,117 @@
+{
+ "summary": "Businesses exist to provide goods and services. Entrepreneurs take risks to start them, choose a legal structure, set aims and objectives, and pick a location. Stakeholders all have an interest in how a business performs.",
+ "sections": [
+  {
+   "h": "Starting a business",
+   "b": [
+    "Entrepreneurs spot opportunities, organise resources and take risks for reward (profit, independence).",
+    "Businesses meet needs and wants; they may be in the primary, secondary or tertiary sector."
+   ]
+  },
+  {
+   "h": "Ownership",
+   "b": [
+    "Sole trader: easy to set up, keeps all profit, unlimited liability.",
+    "Partnership: shared skills and capital, unlimited liability, possible disagreements.",
+    "Private limited company (Ltd): limited liability, shares sold privately.",
+    "Public limited company (plc): shares sold on the stock exchange to raise large amounts of capital.",
+    "Not-for-profit organisations such as charities and social enterprises."
+   ]
+  },
+  {
+   "h": "Aims, stakeholders and location",
+   "b": [
+    "Aims: survival, profit, growth, market share, customer satisfaction, social and ethical aims.",
+    "Stakeholders: owners, employees, customers, suppliers, the local community, government.",
+    "Location factors: costs, proximity to market and labour, raw materials, competitors, the internet.",
+    "Business plans set out the idea, objectives, finance and marketing."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Entrepreneur",
+   "Someone who takes the risk of starting a business."
+  ],
+  [
+   "Limited liability",
+   "Owners can only lose the money they have invested in the business."
+  ],
+  [
+   "Unlimited liability",
+   "Owners are personally responsible for all the business's debts."
+  ],
+  [
+   "Stakeholder",
+   "Any person or group with an interest in a business."
+  ],
+  [
+   "Shareholder",
+   "A person who owns shares in a company."
+  ],
+  [
+   "Business plan",
+   "A document setting out a business's objectives and how it will achieve them."
+  ],
+  [
+   "Objective",
+   "A specific, measurable target that helps a business achieve its aims."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State one disadvantage of being a sole trader.",
+   [
+    "Unlimited liability / long hours / limited capital / no one to share decisions with."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Give two stakeholders of a supermarket.",
+   [
+    "Customers / employees / owners or shareholders.",
+    "Suppliers / local community / government."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one benefit of limited liability to the owners of a business.",
+   [
+    "Owners can lose only what they invested.",
+    "Their personal possessions such as their house are protected.",
+    "This makes them more willing to invest."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain why different stakeholders may have conflicting objectives.",
+   [
+    "Shareholders want higher profits.",
+    "Employees want higher wages, which raise costs and cut profit.",
+    "Customers want lower prices.",
+    "The local community may want less pollution or noise, which costs money to reduce."
+   ]
+  ],
+  [
+   3,
+   9,
+   "A sole trader wants to grow her bakery into a chain of shops. Evaluate whether she should become a private limited company.",
+   [
+    "Limited liability protects her personal assets.",
+    "She can raise capital by selling shares to family or friends.",
+    "The business may seem more credible to banks and suppliers.",
+    "She would share control and profits with shareholders.",
+    "Accounts must be filed and are more public; more paperwork and cost.",
+    "Shares can't be sold to the public, so capital is still limited.",
+    "Consider the scale of her growth plans.",
+    "Justified recommendation.",
+    "Uses the context of a bakery."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "summary": "Key Spanish vocabulary and phrases for travel and tourism, with sentences to translate both ways. Learn the words, then practise using them in full sentences with opinions and different tenses.",
+ "sections": [
+  {
+   "h": "Useful sentences",
+   "b": [
+    "El verano pasado fui a España en avión. (Last summer I went to Spain by plane.)",
+    "Nos alojamos en un hotel cerca de la playa. (We stayed in a hotel near the beach.)"
+   ]
+  },
+  {
+   "h": "How to use this topic",
+   "b": [
+    "Give opinions with reasons.",
+    "Use at least three tenses in speaking and writing: past, present and future.",
+    "Learn the gender of nouns with their article."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "las vacaciones",
+   "holiday"
+  ],
+  [
+   "la playa",
+   "the beach"
+  ],
+  [
+   "el hotel",
+   "hotel"
+  ],
+  [
+   "en avión",
+   "by plane"
+  ],
+  [
+   "en el extranjero",
+   "abroad"
+  ],
+  [
+   "visitar",
+   "to visit"
+  ],
+  [
+   "la montaña",
+   "the mountains"
+  ],
+  [
+   "soleado",
+   "sunny"
+  ],
+  [
+   "el billete",
+   "ticket"
+  ],
+  [
+   "la maleta",
+   "suitcase"
+  ],
+  [
+   "quedarse / alojarse",
+   "to stay"
+  ],
+  [
+   "el museo",
+   "museum"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate into Spanish: \"holiday\".",
+   [
+    "las vacaciones"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"the beach\".",
+   [
+    "la playa"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"hotel\".",
+   [
+    "el hotel"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"by plane\".",
+   [
+    "en avión"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"abroad\".",
+   [
+    "en el extranjero"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"to visit\".",
+   [
+    "visitar"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"Last summer I went to Spain by plane.\"",
+   [
+    "Accurate translation, e.g. El verano pasado fui a España en avión.",
+    "Correct verb forms and word order."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"We stayed in a hotel near the beach.\"",
+   [
+    "Accurate translation, e.g. Nos alojamos en un hotel cerca de la playa.",
+    "Correct verb forms and word order."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into English: \"El verano pasado fui a España en avión.\"",
+   [
+    "Last summer I went to Spain by plane.",
+    "Meaning fully and accurately conveyed."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into English: \"Nos alojamos en un hotel cerca de la playa.\"",
+   [
+    "We stayed in a hotel near the beach.",
+    "Meaning fully and accurately conveyed."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Write about 50 words in Spanish about travel and tourism. Include an opinion and a past-tense sentence.",
+   [
+    "Relevant content covering the topic.",
+    "Opinions given with reasons.",
+    "A correct past-tense verb.",
+    "Varied vocabulary from the topic.",
+    "Accurate spelling and agreement.",
+    "Linking words (and, but, because)."
+   ]
+  ]
+ ],
+ "title": "Travel and tourism",
+ "termStyle": "translate"
+}

@@ -1,0 +1,78 @@
+{
+ "summary": "Magnets have north and south poles and magnetic fields. A current in a wire creates a magnetic field, which is used in electromagnets and motors.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Like poles repel, unlike poles attract; permanent and induced magnets.",
+    "Field lines go from north to south; stronger where lines are closer.",
+    "The Earth's core makes a magnetic field, so compasses point north.",
+    "Current in a wire makes a circular field; a solenoid's field is like a bar magnet's; an iron core makes it stronger.",
+    "Motor effect: F = BIl; Fleming's left-hand rule gives the direction.",
+    "Electric motors use the motor effect on a coil to make it spin."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Magnetic field",
+   "The region around a magnet where a force acts on magnetic materials."
+  ],
+  [
+   "Induced magnet",
+   "A material that becomes magnetic when placed in a magnetic field."
+  ],
+  [
+   "Solenoid",
+   "A coil of wire that creates a magnetic field when current flows."
+  ],
+  [
+   "Electromagnet",
+   "A solenoid with an iron core."
+  ],
+  [
+   "Motor effect",
+   "The force on a current-carrying wire in a magnetic field."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What happens when two north poles are brought together?",
+   [
+    "They repel."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A wire 0.2 m long carries 3 A at right angles to a 0.5 T field. Calculate the force.",
+   [
+    "F = 0.5 × 3 × 0.2.",
+    "0.3 N."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Give three ways to increase the strength of an electromagnet.",
+   [
+    "Increase the current.",
+    "Add more turns to the coil.",
+    "Use an iron core."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain how a simple electric motor works.",
+   [
+    "Current flows through a coil in a magnetic field.",
+    "Forces act on each side of the coil in opposite directions (motor effect).",
+    "This turns the coil.",
+    "A split-ring commutator reverses the current every half turn to keep it spinning."
+   ]
+  ]
+ ]
+}

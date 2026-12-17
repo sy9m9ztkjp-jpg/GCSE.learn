@@ -1,0 +1,97 @@
+{
+ "summary": "Memory involves encoding, storage and retrieval. The multi-store model and the theory of reconstructive memory explain how we remember and why we forget or distort memories.",
+ "sections": [
+  {
+   "h": "Processes and types",
+   "b": [
+    "Encoding: acoustic, visual, semantic. Storage: keeping information. Retrieval: getting it back.",
+    "Episodic (events), semantic (facts) and procedural (skills) memory."
+   ]
+  },
+  {
+   "h": "Multi-store model (Atkinson and Shiffrin, 1968)",
+   "b": [
+    "Sensory store → short-term memory (capacity about 7 ± 2 items, duration about 18-30 seconds) → long-term memory (unlimited).",
+    "Rehearsal transfers information to long-term memory.",
+    "Supported by the serial position effect (primacy and recency, Murdock 1962).",
+    "Criticised for being too simple."
+   ]
+  },
+  {
+   "h": "Reconstructive memory (Bartlett, 1932)",
+   "b": [
+    "Memories are rebuilt using schemas, so they can be distorted.",
+    "War of the Ghosts study: British participants changed an unfamiliar story to fit their own culture."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Encoding",
+   "Changing information into a form that can be stored in memory."
+  ],
+  [
+   "Capacity",
+   "How much information a memory store can hold."
+  ],
+  [
+   "Duration",
+   "How long information stays in a memory store."
+  ],
+  [
+   "Primacy effect",
+   "Better recall of the first items in a list because they have been rehearsed into long-term memory."
+  ],
+  [
+   "Recency effect",
+   "Better recall of the last items in a list because they are still in short-term memory."
+  ],
+  [
+   "Schema",
+   "A mental framework of beliefs and expectations that shapes how we interpret information."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the capacity of short-term memory according to the multi-store model.",
+   [
+    "About 7 ± 2 items."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain the primacy effect.",
+   [
+    "Early items are rehearsed more.",
+    "So they transfer into long-term memory and are recalled well."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Describe Bartlett's War of the Ghosts study.",
+   [
+    "British participants read a Native American folk tale.",
+    "They recalled it after different time delays (serial reproduction).",
+    "The story became shorter and more conventional.",
+    "Unfamiliar details were changed to fit their own culture (schemas)."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the multi-store model of memory.",
+   [
+    "Supported by the serial position curve.",
+    "Supported by case studies of brain damage (e.g. HM).",
+    "Clearly distinguishes STM and LTM.",
+    "Too simple: LTM has different types.",
+    "Rehearsal is not the only way information enters LTM.",
+    "Based on lab studies with artificial tasks (low ecological validity)."
+   ]
+  ]
+ ]
+}

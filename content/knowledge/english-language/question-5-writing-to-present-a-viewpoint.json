@@ -1,0 +1,81 @@
+{
+ "summary": "Viewpoint writing asks you to write an article, letter, speech or essay arguing your opinion. Match the form, audience and purpose and use persuasive techniques.",
+ "sections": [
+  {
+   "h": "Techniques",
+   "b": [
+    "DAFOREST: direct address, anecdote, facts, opinions, rhetorical questions, emotive language, statistics, triplets.",
+    "Counter-argument: acknowledge the other side, then rebut it.",
+    "Strong opening and a memorable conclusion.",
+    "Use connectives to link ideas."
+   ]
+  },
+  {
+   "h": "Forms",
+   "b": [
+    "Article: headline, subheadings, engaging opening.",
+    "Letter: address, formal greeting and sign-off.",
+    "Speech: direct address to the audience and repetition.",
+    "Essay: clear introduction and conclusion."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Rhetorical question",
+   "A question asked for effect, not to get an answer."
+  ],
+  [
+   "Counter-argument",
+   "An opposing point of view that is addressed and rebutted."
+  ],
+  [
+   "Emotive language",
+   "Words chosen to make the reader feel strong emotions."
+  ],
+  [
+   "Triplet",
+   "A list of three for emphasis."
+  ],
+  [
+   "Anecdote",
+   "A short personal story used to support a point."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is a counter-argument?",
+   [
+    "An opposing view that you acknowledge and then rebut."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why a writer might include a counter-argument.",
+   [
+    "It shows the writer has considered other views.",
+    "It makes the argument seem balanced and reasonable.",
+    "Rebutting it strengthens the writer's own case."
+   ]
+  ],
+  [
+   3,
+   40,
+   "'Homework should be banned.' Write an article for a newspaper in which you argue for or against this statement.",
+   [
+    "Clear viewpoint sustained throughout.",
+    "Matches article form (headline, engaging opening).",
+    "Range of persuasive techniques.",
+    "Counter-argument addressed.",
+    "Well-structured paragraphs with linking.",
+    "Ambitious vocabulary.",
+    "Accurate spelling.",
+    "Accurate, varied punctuation.",
+    "Varied sentence forms."
+   ]
+  ]
+ ]
+}

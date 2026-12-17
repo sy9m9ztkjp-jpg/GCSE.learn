@@ -1,0 +1,30 @@
+{
+ "summary": "In the non-fiction paper the first question asks you to choose four true statements about a section of the source.",
+ "sections": [
+  {
+   "h": "Method",
+   "b": [
+    "Read the specified lines carefully.",
+    "Check each statement against the text; watch for words like 'always' or 'never'.",
+    "Shade exactly four boxes."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Inference",
+   "Working out something that is suggested rather than stated."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "Why should you check statements against the exact lines given?",
+   [
+    "Statements may be true elsewhere in the source but not in those lines.",
+    "Marks are only given for statements true of the specified section."
+   ]
+  ]
+ ]
+}

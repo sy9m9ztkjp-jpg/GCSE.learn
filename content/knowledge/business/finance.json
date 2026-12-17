@@ -1,0 +1,126 @@
+{
+ "summary": "Businesses need finance to start and grow, and they measure success using revenue, costs, profit, cash flow and break-even.",
+ "sections": [
+  {
+   "h": "Sources of finance",
+   "b": [
+    "Internal: retained profit, selling assets, owners' capital.",
+    "External: bank loans, overdrafts, share capital, crowdfunding, trade credit, venture capital."
+   ]
+  },
+  {
+   "h": "Key calculations",
+   "b": [
+    "Revenue = price × quantity sold.",
+    "Total costs = fixed costs + variable costs.",
+    "Profit = revenue − total costs.",
+    "Break-even output = fixed costs ÷ (selling price − variable cost per unit).",
+    "Margin of safety = actual output − break-even output.",
+    "Gross profit margin = gross profit ÷ revenue × 100; net profit margin = net profit ÷ revenue × 100.",
+    "Average rate of return = average annual profit ÷ cost of investment × 100."
+   ]
+  },
+  {
+   "h": "Cash flow",
+   "b": [
+    "Cash flow forecasts show expected inflows and outflows.",
+    "Net cash flow = inflows − outflows; closing balance = opening balance + net cash flow.",
+    "Improve cash flow by delaying payments, chasing debtors, or using an overdraft."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Revenue",
+   "The money a business receives from selling its goods or services."
+  ],
+  [
+   "Fixed costs",
+   "Costs that do not change with output, such as rent."
+  ],
+  [
+   "Variable costs",
+   "Costs that change with output, such as raw materials."
+  ],
+  [
+   "Break-even",
+   "The level of output where total revenue equals total costs."
+  ],
+  [
+   "Cash flow",
+   "The movement of money into and out of a business."
+  ],
+  [
+   "Overdraft",
+   "Short-term borrowing that lets a business take more money out of its account than it has."
+  ],
+  [
+   "Margin of safety",
+   "The amount by which sales exceed the break-even point."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "A business sells 400 items at £5 each. Calculate its revenue.",
+   [
+    "400 × £5.",
+    "£2,000."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Fixed costs are £3,000, the price is £10 and the variable cost is £4. Calculate break-even output.",
+   [
+    "£3,000 ÷ (£10 − £4).",
+    "500 units."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Revenue is £50,000 and net profit is £6,000. Calculate the net profit margin.",
+   [
+    "£6,000 ÷ £50,000 × 100.",
+    "12%."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Opening balance is £2,000, inflows are £8,000 and outflows £9,500. Calculate the closing balance.",
+   [
+    "Net cash flow = £8,000 − £9,500 = −£1,500.",
+    "Closing balance = £2,000 − £1,500 = £500."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain one advantage of using retained profit to finance growth.",
+   [
+    "No interest is paid.",
+    "No need to repay it / no loss of control to new shareholders.",
+    "So costs stay lower and owners keep control."
+   ]
+  ],
+  [
+   3,
+   9,
+   "Evaluate whether a growing business should finance a new factory with a bank loan or by selling shares.",
+   [
+    "A loan keeps ownership with existing owners.",
+    "Loan repayments and interest are fixed costs that must be paid.",
+    "Interest rates could rise.",
+    "Selling shares brings in money with no repayment.",
+    "Owners lose some control and share profits.",
+    "Size of the investment and the business's legal structure matter.",
+    "Effect on cash flow.",
+    "Justified recommendation.",
+    "Uses the context."
+   ]
+  ]
+ ]
+}

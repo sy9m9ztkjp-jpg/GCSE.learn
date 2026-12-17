@@ -1,0 +1,128 @@
+{
+ "summary": "Atoms contain protons, neutrons and electrons. The model of the atom developed over time. Elements are arranged in the periodic table by atomic number, and elements in the same group react similarly because they have the same number of outer electrons.",
+ "sections": [
+  {
+   "h": "Atoms",
+   "b": [
+    "Protons (+1, mass 1) and neutrons (0, mass 1) in the nucleus; electrons (−1, very small mass) in shells.",
+    "Atomic number = number of protons; mass number = protons + neutrons.",
+    "Isotopes: same protons, different neutrons. Relative atomic mass is a weighted mean of isotopes.",
+    "Model history: plum pudding → Rutherford's nuclear model (alpha scattering) → Bohr's shells → Chadwick's neutron."
+   ]
+  },
+  {
+   "h": "Mixtures",
+   "b": [
+    "Separate by filtration, crystallisation, simple and fractional distillation, chromatography."
+   ]
+  },
+  {
+   "h": "The periodic table",
+   "b": [
+    "Mendeleev left gaps for undiscovered elements and predicted their properties.",
+    "Group 1 (alkali metals): react with water, more reactive down the group.",
+    "Group 7 (halogens): diatomic, less reactive down the group; a more reactive halogen displaces a less reactive one.",
+    "Group 0 (noble gases): full outer shells, unreactive; boiling points increase down the group."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Atomic number",
+   "The number of protons in an atom."
+  ],
+  [
+   "Mass number",
+   "The total number of protons and neutrons in an atom."
+  ],
+  [
+   "Isotope",
+   "Atoms of the same element with different numbers of neutrons."
+  ],
+  [
+   "Element",
+   "A substance made of only one type of atom."
+  ],
+  [
+   "Compound",
+   "Two or more elements chemically combined in fixed proportions."
+  ],
+  [
+   "Mixture",
+   "Two or more substances not chemically combined."
+  ],
+  [
+   "Relative atomic mass",
+   "The average mass of an element's atoms, compared with one-twelfth of a carbon-12 atom."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the relative charge of an electron.",
+   [
+    "−1."
+   ]
+  ],
+  [
+   1,
+   2,
+   "An atom of sodium has atomic number 11 and mass number 23. How many neutrons and electrons does it have?",
+   [
+    "12 neutrons.",
+    "11 electrons."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Chlorine is 75% chlorine-35 and 25% chlorine-37. Calculate its relative atomic mass.",
+   [
+    "(35 × 75 + 37 × 25) ÷ 100.",
+    "35.5."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why potassium is more reactive than sodium.",
+   [
+    "Potassium's outer electron is further from the nucleus.",
+    "Weaker attraction to the nucleus / more shielding.",
+    "So it is lost more easily."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how Rutherford's alpha scattering experiment changed the model of the atom.",
+   [
+    "Most alpha particles passed straight through, so the atom is mostly empty space.",
+    "A few were deflected, showing a concentrated positive charge.",
+    "This replaced the plum pudding model with the nuclear model."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Chlorine water is added to potassium bromide solution. Describe and explain what happens.",
+   [
+    "The solution turns orange / brown as bromine forms.",
+    "Chlorine is more reactive than bromine, so it displaces it."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain why Mendeleev's periodic table was accepted by scientists.",
+   [
+    "He left gaps for undiscovered elements.",
+    "He predicted their properties.",
+    "When elements such as germanium were discovered, they matched his predictions.",
+    "He sometimes swapped elements to keep similar properties in groups."
+   ]
+  ]
+ ],
+ "tip": "Learn the trends down groups 1 and 7 and always explain them in terms of distance of outer electrons from the nucleus."
+}

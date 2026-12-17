@@ -1,0 +1,61 @@
+{
+ "summary": "Solve linear and quadratic equations, simultaneous equations and inequalities, and form equations from problems.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "Do the same to both sides to solve linear equations.",
+    "Quadratics: factorise, use the formula x = (−b ± √(b² − 4ac)) ÷ 2a, or complete the square.",
+    "Simultaneous equations by elimination or substitution.",
+    "Inequalities: solve like equations, but flip the sign when multiplying or dividing by a negative.",
+    "Represent inequalities on number lines and graphs."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Quadratic equation",
+   "An equation where the highest power of x is 2."
+  ],
+  [
+   "Simultaneous equations",
+   "Two or more equations solved together for the same unknowns."
+  ],
+  [
+   "Inequality",
+   "A statement that one quantity is greater or less than another."
+  ],
+  [
+   "Quadratic formula",
+   "x = (−b ± √(b² − 4ac)) ÷ 2a."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Solve 3x + 5 = 20.",
+   [
+    "x = 5."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Solve x² − 7x + 12 = 0.",
+   [
+    "(x − 3)(x − 4) = 0.",
+    "x = 3 or x = 4."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Solve 2x − 3 > 7.",
+   [
+    "2x > 10.",
+    "x > 5."
+   ]
+  ]
+ ]
+}

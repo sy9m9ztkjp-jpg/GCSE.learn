@@ -1,0 +1,53 @@
+{
+ "summary": "Probability measures how likely events are, from 0 (impossible) to 1 (certain). Use sample spaces, Venn diagrams, tree diagrams and the rules for independent and conditional events.",
+ "sections": [
+  {
+   "h": "Key skills",
+   "b": [
+    "P(not A) = 1 − P(A).",
+    "Expected outcomes = probability × number of trials; relative frequency = frequency ÷ total.",
+    "Independent events: P(A and B) = P(A) × P(B).",
+    "Mutually exclusive: P(A or B) = P(A) + P(B).",
+    "Tree diagrams: multiply along branches, add between outcomes.",
+    "Conditional probability: without replacement changes the second set of probabilities."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Independent events",
+   "Events where the outcome of one doesn't affect the other."
+  ],
+  [
+   "Mutually exclusive",
+   "Events that cannot happen at the same time."
+  ],
+  [
+   "Relative frequency",
+   "How often an event happened divided by the number of trials."
+  ],
+  [
+   "Sample space",
+   "A list of all possible outcomes."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "P(rain) = 0.3. Find P(not rain).",
+   [
+    "0.7."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A fair coin is flipped and a fair dice rolled. Find P(head and a 6).",
+   [
+    "½ × ⅙.",
+    "1/12."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "summary": "Key Spanish vocabulary and phrases for education and work, with sentences to translate both ways. Learn the words, then practise using them in full sentences with opinions and different tenses.",
+ "sections": [
+  {
+   "h": "Useful sentences",
+   "b": [
+    "Mi asignatura favorita son las matemáticas porque son útiles. (My favourite subject is maths because it is useful.)",
+    "En el futuro me gustaría ir a la universidad. (In the future I would like to go to university.)"
+   ]
+  },
+  {
+   "h": "How to use this topic",
+   "b": [
+    "Give opinions with reasons.",
+    "Use at least three tenses in speaking and writing: past, present and future.",
+    "Learn the gender of nouns with their article."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "el colegio",
+   "school"
+  ],
+  [
+   "la asignatura",
+   "subject"
+  ],
+  [
+   "los deberes",
+   "homework"
+  ],
+  [
+   "el profesor",
+   "teacher"
+  ],
+  [
+   "el uniforme",
+   "uniform"
+  ],
+  [
+   "el examen",
+   "exam"
+  ],
+  [
+   "el trabajo",
+   "job"
+  ],
+  [
+   "ganar dinero",
+   "to earn money"
+  ],
+  [
+   "la universidad",
+   "university"
+  ],
+  [
+   "en el futuro",
+   "in the future"
+  ],
+  [
+   "difícil",
+   "difficult"
+  ],
+  [
+   "útil",
+   "useful"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate into Spanish: \"school\".",
+   [
+    "el colegio"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"subject\".",
+   [
+    "la asignatura"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"homework\".",
+   [
+    "los deberes"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"teacher\".",
+   [
+    "el profesor"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"uniform\".",
+   [
+    "el uniforme"
+   ]
+  ],
+  [
+   1,
+   1,
+   "Translate into Spanish: \"exam\".",
+   [
+    "el examen"
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"My favourite subject is maths because it is useful.\"",
+   [
+    "Accurate translation, e.g. Mi asignatura favorita son las matemáticas porque son útiles.",
+    "Correct verb forms and word order."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into Spanish: \"In the future I would like to go to university.\"",
+   [
+    "Accurate translation, e.g. En el futuro me gustaría ir a la universidad.",
+    "Correct verb forms and word order."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into English: \"Mi asignatura favorita son las matemáticas porque son útiles.\"",
+   [
+    "My favourite subject is maths because it is useful.",
+    "Meaning fully and accurately conveyed."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Translate into English: \"En el futuro me gustaría ir a la universidad.\"",
+   [
+    "In the future I would like to go to university.",
+    "Meaning fully and accurately conveyed."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Write about 50 words in Spanish about education and work. Include an opinion and a past-tense sentence.",
+   [
+    "Relevant content covering the topic.",
+    "Opinions given with reasons.",
+    "A correct past-tense verb.",
+    "Varied vocabulary from the topic.",
+    "Accurate spelling and agreement.",
+    "Linking words (and, but, because)."
+   ]
+  ]
+ ],
+ "title": "Education and work",
+ "termStyle": "translate"
+}

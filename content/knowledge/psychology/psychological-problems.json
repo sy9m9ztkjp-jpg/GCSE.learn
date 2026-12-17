@@ -1,0 +1,71 @@
+{
+ "summary": "This topic looks at mental health, depression and addiction: their symptoms, explanations and treatments.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Mental health and how attitudes and incidence have changed over time.",
+    "Depression: unipolar and bipolar; symptoms include low mood, sleep and appetite changes.",
+    "Explanations of depression: biological (low serotonin) and psychological (negative schemas, Beck).",
+    "Treatments: antidepressants (SSRIs) and CBT.",
+    "Addiction: dependence, tolerance, withdrawal; explained by genetics and peer influence; treated with aversion therapy and self-management."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Depression",
+   "A mental illness involving persistent low mood and loss of interest."
+  ],
+  [
+   "Serotonin",
+   "A neurotransmitter linked to mood."
+  ],
+  [
+   "CBT",
+   "Cognitive behavioural therapy, which challenges negative thoughts and changes behaviour."
+  ],
+  [
+   "Tolerance",
+   "Needing more of a substance to get the same effect."
+  ],
+  [
+   "Withdrawal",
+   "Unpleasant symptoms when a substance is stopped."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "Give two symptoms of depression.",
+   [
+    "Low mood / loss of interest.",
+    "Changes in sleep or appetite / tiredness / feelings of worthlessness."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how antidepressants treat depression.",
+   [
+    "SSRIs stop serotonin being reabsorbed.",
+    "More serotonin stays in the synapse.",
+    "This can improve mood."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Compare drug therapy and CBT as treatments for depression.",
+   [
+    "Drugs act on serotonin; CBT challenges negative thinking.",
+    "Drugs are quick and easy to take.",
+    "Drugs can have side effects and symptoms may return when stopped.",
+    "CBT tackles the cause and skills last.",
+    "CBT needs time and motivation.",
+    "Often used together; conclusion."
+   ]
+  ]
+ ]
+}

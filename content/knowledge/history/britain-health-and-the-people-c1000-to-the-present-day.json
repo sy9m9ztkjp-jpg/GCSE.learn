@@ -1,0 +1,115 @@
+{
+ "summary": "Medicine in Britain changed slowly in the medieval period, faster after the Renaissance, and very rapidly from the 1800s. Key factors were individuals, science and technology, war, government, religion and chance.",
+ "sections": [
+  {
+   "h": "Medieval medicine c1000-1500",
+   "b": [
+    "Ideas of the Four Humours (Hippocrates, Galen) and religious explanations dominated.",
+    "The Church controlled learning and hospitals.",
+    "The Black Death (1348) was blamed on God, the stars or bad air (miasma)."
+   ]
+  },
+  {
+   "h": "Renaissance and the 1600s-1700s",
+   "b": [
+    "Vesalius corrected Galen's anatomy; Harvey proved the circulation of blood (1628).",
+    "The printing press spread ideas.",
+    "Jenner's smallpox vaccination (1796)."
+   ]
+  },
+  {
+   "h": "1800s",
+   "b": [
+    "Pasteur's germ theory (1861) and Koch's work identifying bacteria.",
+    "Simpson's chloroform anaesthetic (1847) and Lister's carbolic acid antiseptic (1867).",
+    "Public health: cholera, John Snow's Broad Street pump (1854), the Great Stink (1858), Public Health Act (1875)."
+   ]
+  },
+  {
+   "h": "1900s to today",
+   "b": [
+    "Fleming discovered penicillin (1928); Florey and Chain mass-produced it in the Second World War.",
+    "The NHS was founded in 1948.",
+    "Modern developments: DNA, transplants, keyhole surgery, lifestyle diseases and antibiotic resistance."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Four Humours",
+   "The medieval belief that illness was caused by an imbalance of blood, phlegm, yellow bile and black bile."
+  ],
+  [
+   "Miasma",
+   "The belief that disease was spread by bad air."
+  ],
+  [
+   "Germ theory",
+   "The theory that microorganisms cause disease."
+  ],
+  [
+   "Antiseptic",
+   "A substance that kills germs on the skin or in wounds."
+  ],
+  [
+   "Aseptic surgery",
+   "Surgery in a germ-free environment."
+  ],
+  [
+   "Public Health Act 1875",
+   "A law forcing councils to provide clean water, sewers and medical officers."
+  ],
+  [
+   "NHS",
+   "The National Health Service, set up in 1948 to give free healthcare to all."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Who discovered penicillin in 1928?",
+   [
+    "Alexander Fleming."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain the significance of Pasteur's germ theory.",
+   [
+    "It proved microbes cause disease and disproved spontaneous generation / miasma.",
+    "It led Koch to identify specific bacteria.",
+    "It led to vaccines and antiseptics (e.g. Lister).",
+    "It eventually encouraged public health improvements."
+   ]
+  ],
+  [
+   2,
+   8,
+   "Explain why surgery became safer in the 1800s.",
+   [
+    "Anaesthetics (chloroform) reduced pain.",
+    "Antiseptics (Lister's carbolic acid) reduced infection.",
+    "Germ theory explained infection.",
+    "Aseptic methods and better hospitals.",
+    "Developed explanation."
+   ]
+  ],
+  [
+   3,
+   16,
+   "'Individuals have been the most important factor in the development of medicine.' How far do you agree? Refer to examples from across the period.",
+   [
+    "Individuals: Harvey, Jenner, Pasteur, Lister, Fleming.",
+    "Science and technology: microscopes, printing press, X-rays.",
+    "War: speeded up penicillin production, plastic surgery, blood transfusions.",
+    "Government: Public Health Act 1875, NHS 1948.",
+    "Religion slowed progress in the medieval period.",
+    "Chance: Fleming's discovery.",
+    "Examples from at least three periods.",
+    "Sustained judgement on the most important factor."
+   ]
+  ]
+ ]
+}

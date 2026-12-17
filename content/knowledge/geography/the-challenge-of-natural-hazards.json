@@ -1,0 +1,198 @@
+{
+ "summary": "Natural hazards are natural events that threaten people and property. Their risk depends on how often they happen, how strong they are and how vulnerable people are. Tectonic hazards happen at plate margins; weather hazards come from atmospheric circulation; climate change is making some hazards more extreme.",
+ "sections": [
+  {
+   "h": "Tectonic hazards",
+   "b": [
+    "Earthquakes happen at all plate margins; volcanoes mainly at destructive and constructive margins.",
+    "Destructive margin: oceanic plate subducts under continental plate, melts and forms magma; violent eruptions and strong earthquakes.",
+    "Constructive margin: plates move apart, magma rises to fill the gap; gentle eruptions of runny basaltic lava.",
+    "Conservative margin: plates slide past each other; friction builds and is released as earthquakes, with no volcanoes.",
+    "Effects are primary (direct, e.g. buildings collapse) or secondary (later, e.g. fires, disease, tsunamis).",
+    "Responses are immediate (rescue, shelter, food) or long-term (rebuilding, improving building codes)."
+   ]
+  },
+  {
+   "h": "Why people live in danger zones",
+   "b": [
+    "Fertile volcanic soils for farming.",
+    "Geothermal energy and tourism.",
+    "Mineral resources.",
+    "Family ties and lack of money to move.",
+    "Confidence in monitoring and protection."
+   ]
+  },
+  {
+   "h": "Reducing the risk",
+   "b": [
+    "Monitoring: seismometers, tiltmeters and gas sensors around volcanoes.",
+    "Prediction: hard for earthquakes, easier for eruptions.",
+    "Protection: earthquake-resistant buildings with cross-bracing, rubber shock absorbers and deep foundations.",
+    "Planning: hazard maps, land-use zoning, evacuation drills."
+   ]
+  },
+  {
+   "h": "Weather hazards and climate change",
+   "b": [
+    "Global atmospheric circulation creates high pressure (sinking air, dry) and low pressure (rising air, wet) belts.",
+    "Tropical storms form over oceans at least 27°C, between 5° and 30° from the Equator, in late summer and autumn.",
+    "Climate change may make tropical storms more intense and shift where they form.",
+    "Evidence for climate change: ice cores, tree rings, temperature records, sea-level rise and retreating glaciers.",
+    "Natural causes: orbital changes, volcanic activity, solar output. Human causes: burning fossil fuels, farming and deforestation increasing greenhouse gases.",
+    "Mitigation reduces the causes (renewables, carbon capture, planting trees, international agreements). Adaptation responds to the effects (drought-resistant crops, flood defences, managing water supply)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Natural hazard",
+   "A natural process that could cause death, injury or disruption to people, property and the environment."
+  ],
+  [
+   "Hazard risk",
+   "The probability or chance that a natural hazard will take place and affect people."
+  ],
+  [
+   "Plate margin",
+   "The boundary where two tectonic plates meet."
+  ],
+  [
+   "Primary effects",
+   "The immediate effects of a hazard, caused directly by it."
+  ],
+  [
+   "Secondary effects",
+   "Effects that happen later as a result of the primary effects."
+  ],
+  [
+   "Immediate response",
+   "Action taken in the hours and days after a hazard to save lives, such as rescue and emergency shelter."
+  ],
+  [
+   "Long-term response",
+   "Action taken in the months and years after a hazard, such as rebuilding and improving resilience."
+  ],
+  [
+   "Mitigation",
+   "Action taken to reduce the causes of climate change, such as cutting carbon emissions."
+  ],
+  [
+   "Adaptation",
+   "Action taken to cope with the effects of climate change."
+  ],
+  [
+   "Tropical storm",
+   "An intense low-pressure weather system with strong winds and heavy rain that forms over warm oceans."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State one reason why people live close to active volcanoes.",
+   [
+    "Fertile soil for farming / geothermal energy / tourism / minerals / family ties / cannot afford to move."
+   ]
+  ],
+  [
+   1,
+   2,
+   "Describe what happens at a constructive plate margin.",
+   [
+    "Plates move apart.",
+    "Magma rises to fill the gap, forming new crust / gentle eruptions."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Name the type of plate margin where no volcanoes form.",
+   [
+    "Conservative margin."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain why earthquakes happen at conservative plate margins.",
+   [
+    "Plates slide past each other and get stuck because of friction.",
+    "Pressure builds up and is suddenly released as an earthquake."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain how monitoring can reduce the risk from volcanic eruptions.",
+   [
+    "Seismometers detect earthquakes as magma rises.",
+    "Tiltmeters detect the ground bulging.",
+    "Gas sensors detect increased sulphur dioxide.",
+    "Warnings allow people to evacuate in time, reducing deaths."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain the conditions needed for tropical storms to form.",
+   [
+    "Ocean water at least 27°C.",
+    "Between 5° and 30° north or south of the Equator, where the Coriolis effect makes the air spin.",
+    "Low wind shear / rising warm moist air releases heat as it condenses."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Compare the effects of an earthquake in a higher income country with one in a lower income country.",
+   [
+    "Deaths are usually higher in LICs.",
+    "Because buildings are less well built / fewer building codes.",
+    "Economic losses are usually higher in HICs because property is worth more.",
+    "LICs often rely more on international aid for responses."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate how far mitigation is more important than adaptation in responding to climate change.",
+   [
+    "Mitigation tackles the cause by cutting greenhouse gas emissions.",
+    "Examples: renewable energy, carbon capture, planting trees, international agreements.",
+    "Adaptation is needed because some warming is already locked in.",
+    "Examples: flood defences, drought-resistant crops, water management.",
+    "LICs may need adaptation most as they are most vulnerable but emit least.",
+    "A supported conclusion: both are needed; mitigation reduces future risk while adaptation protects people now."
+   ]
+  ],
+  [
+   3,
+   6,
+   "To what extent are the secondary effects of tectonic hazards more serious than the primary effects?",
+   [
+    "Primary effects: buildings and roads destroyed, deaths and injuries at the time.",
+    "Secondary effects: fires, tsunamis, landslides, disease, homelessness and economic loss.",
+    "Secondary effects can kill more people (e.g. a tsunami after an earthquake).",
+    "Secondary effects can last for years, slowing development.",
+    "It depends on the level of development and the speed of the response.",
+    "Supported conclusion using named examples."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe the evidence that the climate is changing.",
+   [
+    "Global temperature records show warming.",
+    "Ice cores / tree rings show past changes in climate.",
+    "Sea levels rising / glaciers and ice sheets retreating."
+   ]
+  ]
+ ],
+ "mistakes": [
+  "Mixing up primary and secondary effects: a tsunami triggered by an earthquake is secondary.",
+  "Saying volcanoes form at conservative margins: they don't.",
+  "Writing 'global warming' when the question asks about the wider idea of climate change."
+ ],
+ "tip": "For 6 and 9-mark questions, use a named case study with specific facts (place, date, numbers) and finish with a clear judgement that answers 'to what extent'."
+}

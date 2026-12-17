@@ -1,0 +1,99 @@
+{
+ "summary": "Waves transfer energy without transferring matter. They can be transverse or longitudinal. The electromagnetic spectrum ranges from radio waves to gamma rays, each with uses and hazards.",
+ "sections": [
+  {
+   "h": "Wave properties",
+   "b": [
+    "Transverse: oscillations perpendicular to energy transfer (light, water). Longitudinal: parallel (sound).",
+    "Amplitude, wavelength, frequency, period; wave speed v = fλ; T = 1/f.",
+    "Reflection, refraction (changes speed and direction at a boundary)."
+   ]
+  },
+  {
+   "h": "Electromagnetic waves",
+   "b": [
+    "Order: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma.",
+    "All travel at 3 × 10⁸ m/s in a vacuum.",
+    "Uses: radio (broadcasting), microwaves (cooking, satellites), infrared (heaters, cameras), visible (fibre optics), UV (tanning, energy-efficient lamps), X-rays and gamma (medical imaging, treatment).",
+    "Hazards: UV causes skin cancer; X-rays and gamma are ionising and damage cells."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Transverse wave",
+   "A wave where the oscillations are perpendicular to the direction of energy transfer."
+  ],
+  [
+   "Longitudinal wave",
+   "A wave where the oscillations are parallel to the direction of energy transfer."
+  ],
+  [
+   "Frequency",
+   "The number of waves passing a point each second."
+  ],
+  [
+   "Wavelength",
+   "The distance from one point on a wave to the same point on the next wave."
+  ],
+  [
+   "Amplitude",
+   "The maximum displacement of a point on a wave from its rest position."
+  ],
+  [
+   "Refraction",
+   "The change in direction of a wave as it changes speed at a boundary."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the EM wave with the longest wavelength.",
+   [
+    "Radio waves."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A wave has a frequency of 50 Hz and a wavelength of 4 m. Calculate its speed.",
+   [
+    "v = 50 × 4.",
+    "200 m/s."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give one difference between transverse and longitudinal waves.",
+   [
+    "Transverse oscillations are perpendicular to energy transfer.",
+    "Longitudinal oscillations are parallel / longitudinal waves have compressions and rarefactions."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why X-rays are useful for imaging broken bones.",
+   [
+    "X-rays pass through soft tissue.",
+    "They are absorbed by bone.",
+    "So bones show up on the detector / film."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Describe how to measure the speed of water waves in a ripple tank.",
+   [
+    "Use a ripple tank with a vibrating bar.",
+    "Use a strobe light to freeze the waves.",
+    "Measure the length across several waves and divide to find wavelength.",
+    "Count waves passing a point in 10 s to find frequency.",
+    "Calculate speed v = fλ.",
+    "Repeat and take means."
+   ]
+  ]
+ ]
+}

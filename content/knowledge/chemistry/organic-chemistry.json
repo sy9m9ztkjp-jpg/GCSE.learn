@@ -1,0 +1,113 @@
+{
+ "summary": "Crude oil is a mixture of hydrocarbons separated by fractional distillation. Alkanes, alkenes, alcohols and carboxylic acids are homologous series. Polymers form from small monomers.",
+ "sections": [
+  {
+   "h": "Crude oil",
+   "b": [
+    "Formed from ancient plankton over millions of years; a finite resource.",
+    "Alkanes: CₙH₂ₙ₊₂, saturated (single bonds).",
+    "Fractional distillation separates fractions by boiling point.",
+    "Longer chains: higher boiling point, more viscous, less flammable.",
+    "Complete combustion makes carbon dioxide and water.",
+    "Cracking breaks long alkanes into shorter alkanes and alkenes."
+   ]
+  },
+  {
+   "h": "Other families",
+   "b": [
+    "Alkenes: CₙH₂ₙ, a C=C double bond; decolourise bromine water.",
+    "Alcohols (–OH): ethanol is made by fermentation; burn, dissolve, react with sodium.",
+    "Carboxylic acids (–COOH): weak acids; react with alcohols to form esters.",
+    "Addition polymers (e.g. poly(ethene)) and condensation polymers (e.g. polyesters); DNA, proteins and starch are natural polymers."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hydrocarbon",
+   "A compound made of hydrogen and carbon only."
+  ],
+  [
+   "Alkane",
+   "A saturated hydrocarbon with the general formula CₙH₂ₙ₊₂."
+  ],
+  [
+   "Alkene",
+   "An unsaturated hydrocarbon with a C=C double bond."
+  ],
+  [
+   "Cracking",
+   "Breaking long-chain hydrocarbons into shorter, more useful ones."
+  ],
+  [
+   "Fractional distillation",
+   "Separating a mixture of liquids by their different boiling points."
+  ],
+  [
+   "Polymer",
+   "A long molecule made by joining many monomers."
+  ],
+  [
+   "Homologous series",
+   "A family of compounds with the same general formula and similar chemical properties."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is the formula of propane?",
+   [
+    "C₃H₈."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Describe the test for an alkene.",
+   [
+    "Bromine water turns from orange to colourless."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why cracking is carried out.",
+   [
+    "There is more demand for short-chain hydrocarbons such as petrol.",
+    "Crude oil contains more long chains than are needed.",
+    "Cracking also produces alkenes for making polymers."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe how fractional distillation separates crude oil.",
+   [
+    "Crude oil is heated and vaporised.",
+    "Vapour rises up a column that is hotter at the bottom.",
+    "Fractions condense at different heights according to their boiling points."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Write a balanced equation for the complete combustion of methane.",
+   [
+    "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "Correct formulae and balancing."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Compare addition and condensation polymerisation.",
+   [
+    "Addition uses monomers with a C=C double bond.",
+    "Condensation uses monomers with two functional groups.",
+    "Addition gives only one product.",
+    "Condensation also produces a small molecule such as water."
+   ]
+  ]
+ ]
+}
