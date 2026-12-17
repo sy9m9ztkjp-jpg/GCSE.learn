@@ -43,7 +43,7 @@ export function Splash() {
         <motion.div
           key="splash"
           aria-hidden="true"
-          className="fixed inset-0 z-[100] overflow-hidden border-b border-black bg-[#dceeff]"
+          className="fixed inset-0 z-[100] overflow-hidden border-b border-line bg-band-sky"
           initial={{ y: 0 }}
           exit={{ y: "-100%", borderBottomLeftRadius: 80, borderBottomRightRadius: 80 }}
           transition={{ duration: 0.55, ease: [0.7, 0, 0.3, 1] }}
@@ -61,14 +61,14 @@ export function Splash() {
             </motion.div>
           ))}
           <div className="absolute inset-0 grid place-items-center">
-            <p className="flex font-display text-[clamp(3.5rem,14vw,10rem)] leading-none text-black">
+            <p className="flex font-display text-[clamp(3.5rem,14vw,10rem)] leading-none text-ink">
               {WORD.map((ch, i) => (
                 <motion.span
                   key={i}
                   initial={{ y: 80, opacity: 0, scale: 0.6 }}
                   animate={{ y: 0, opacity: 1, scale: 1 }}
                   transition={{ type: "spring", stiffness: 500, damping: 18, delay: i * 0.04 }}
-                  className={ch === "." ? "text-[#5c4ade]" : undefined}
+                  className={ch === "." ? "text-violet" : undefined}
                 >
                   {ch}
                 </motion.span>
