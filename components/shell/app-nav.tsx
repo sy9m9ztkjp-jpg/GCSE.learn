@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { House, LibraryBig, Layers, CalendarDays, PenLine, Settings, type LucideIcon } from "lucide-react";
+import { House, LibraryBig, Layers, CalendarDays, PenLine, Settings, Sparkles, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SearchButton } from "@/components/search/search-palette";
 
@@ -34,7 +34,7 @@ export function Sidebar() {
       </Link>
       <SearchButton />
       <nav aria-label="Main" className="flex flex-1 flex-col gap-1">
-        {NAV.map(({ href, label, icon: Icon }) => {
+        {[...NAV, { href: "/tutor", label: "AI tutor", icon: Sparkles }].map(({ href, label, icon: Icon }) => {
           const on = isActive(pathname, href);
           return (
             <Link
@@ -76,6 +76,9 @@ export function MobileHeader() {
       </Link>
       <div className="flex items-center gap-2">
         <SearchButton compact />
+        <Link href="/tutor" aria-label="AI tutor" className="grid size-11 place-items-center rounded-full border border-line hover:bg-surface-2">
+          <Sparkles className="size-5" aria-hidden="true" />
+        </Link>
         <Link href="/settings" aria-label="Settings" className="grid size-11 place-items-center rounded-full border border-line hover:bg-surface-2">
           <Settings className="size-5" aria-hidden="true" />
         </Link>

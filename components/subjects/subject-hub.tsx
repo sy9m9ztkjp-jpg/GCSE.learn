@@ -3,13 +3,14 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import * as Tabs from "@radix-ui/react-tabs";
-import { ChevronRight, ExternalLink, FileText, Layers, ListChecks, TrendingUp, BookOpenCheck } from "lucide-react";
+import { Award, ChevronRight, ExternalLink, FileText, Layers, ListChecks, TrendingUp, BookOpenCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/shell/page-header";
 import { StickerCluster } from "@/components/ui/stickers";
 import { Badge } from "@/components/ui/badge";
 import { EmptyState } from "@/components/ui/states";
 import { PaperList } from "@/components/practice/paper-list";
 import { PmtLinks } from "@/components/subjects/pmt-links";
+import { ModelAnswers } from "@/components/subjects/model-answers";
 import type { PaperEntry } from "@/lib/practice-types";
 import type { Deck, QuizResult } from "@/lib/study-types";
 import type { CardState } from "@/lib/srs";
@@ -36,8 +37,11 @@ const TABS = [
   { id: "flashcards", label: "Flashcards", icon: Layers },
   { id: "quizzes", label: "Quizzes", icon: ListChecks },
   { id: "progress", label: "Progress", icon: TrendingUp },
+  { id: "model-answers", label: "Model answers", icon: Award },
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
+/** Subjects that get the "Model answers" tab (board-published marked essays). */
+const HAS_MODEL_ANSWERS = ["english-literature"];
 
 export function SubjectHub({
   subject,
@@ -157,7 +161,7 @@ export function SubjectHub({
           aria-label={`${subject.name} sections`}
           className="-mx-4 flex gap-1 overflow-x-auto border-b border-hair px-4 sm:mx-0 sm:px-0"
         >
-          {TABS.map(({ id, label, icon: Icon }) => (
+          {TABS.filter((t) => t.id !== "model-answers" || HAS_MODEL_ANSWERS.includes(subject.id)).map(({ id, label, icon: Icon }) => (
             <Tabs.Trigger
               key={id}
               value={id}
@@ -341,6 +345,15 @@ export function SubjectHub({
             </>
           )}
         </Tabs.Content>
+        {HAS_MODEL_ANSWERS.includes(subject.id) && (
+          <Tabs.Content value="model-answers" className="focus-visible:outline-none">
+            <ModelAnswers
+              board={board}
+              myTexts={profile.texts?.[subject.id] ?? []}
+              textTitle={(id) => fullSpec.papers.flatMap((p) => p.topics).find((t) => t.id === id)?.title ?? id.replace(/-/g, " ")}
+            />
+          </Tabs.Content>
+        )}
       </Tabs.Root>
     </div>
   );

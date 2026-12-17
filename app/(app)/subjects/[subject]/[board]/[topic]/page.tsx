@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
-import { ArrowLeft, ArrowRight, ExternalLink, Layers, ListChecks, FileText, PenLine } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Layers, ListChecks, FileText, PenLine, Sparkles } from "lucide-react";
 import { Breadcrumbs } from "@/components/shell/page-header";
 import { TableOfContents } from "@/components/notes/toc";
 import { mdxComponents } from "@/components/notes/mdx-components";
@@ -128,7 +128,14 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
       )}
 
       <section aria-labelledby="practise" className="flex flex-col gap-4 border-t border-hair pt-8">
-        <h2 id="practise" className="text-xl font-bold">Practise this topic</h2>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 id="practise" className="text-xl font-bold">Practise this topic</h2>
+          <Button asChild variant="violet" size="sm">
+            <Link href={`/tutor?subject=${subject.id}&topic=${encodeURIComponent(topic.title)}`}>
+              <Sparkles /> Ask the AI tutor
+            </Link>
+          </Button>
+        </div>
         <div className="grid gap-4 md:grid-cols-3">
           {deck ? (
             <div className="flex flex-col items-start gap-3 rounded-card border border-line bg-band-lavender p-5">
