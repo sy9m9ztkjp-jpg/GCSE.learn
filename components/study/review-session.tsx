@@ -274,7 +274,7 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
 
   const q = filter.trim().toLowerCase();
   const shown = available.filter((d) => !q || d.topicTitle.toLowerCase().includes(q) || subjectName(d.subject).toLowerCase().includes(q));
-  const groups = [...new Set(shown.map((d) => d.subject))].map((sid) => ({ sid, decks: shown.filter((d) => d.subject === sid) }));
+  const groups = Array.from(new Set<string>(shown.map((d) => d.subject))).map((sid: string) => ({ sid, decks: shown.filter((d) => d.subject === sid) }));
 
   const forecast = Array.from({ length: 14 }, (_, i) => {
     const d = new Date();
@@ -355,7 +355,7 @@ export function ReviewSession({ decks, subjects }: { decks: Deck[]; subjects: Su
                   <button
                     type="button"
                     onClick={() =>
-                      setKeys(allOn ? chosenKeys.filter((k) => !list.some((d) => d.key === k)) : [...new Set([...chosenKeys, ...list.map((d) => d.key)])])
+                      setKeys(allOn ? chosenKeys.filter((k) => !list.some((d) => d.key === k)) : Array.from(new Set<string>([...chosenKeys, ...list.map((d) => d.key)])))
                     }
                     className="min-h-11 cursor-pointer px-2 text-sm font-bold underline underline-offset-4"
                   >

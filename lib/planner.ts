@@ -68,6 +68,8 @@ interface TopicLite {
   board: string;
   title: string;
   href: string;
+  topic: string;
+  group?: import("./types").TextGroup;
 }
 
 /**
