@@ -33,15 +33,15 @@ export const PAPER_DATES_YEAR = 2027;
 export const EXAM_SERIES = { ...EXAM_SERIES_BY_YEAR[2027], contingencyDay: "2027-06-23" };
 
 /** Which summer a student sits their GCSEs, from their school year. */
-export function examYearFor(yearGroup: 9 | 10 | 11 | "resit" | undefined, today = new Date()) {
+export function examYearFor(yearGroup: 9 | 10 | 11 | 12 | 13 | "resit" | undefined, today = new Date()) {
   // The school year runs September to July; summer exams end it.
   const summer = today.getMonth() >= 8 ? today.getFullYear() + 1 : today.getFullYear();
-  if (yearGroup === 10) return summer + 1;
+  if (yearGroup === 10 || yearGroup === 12) return summer + 1;
   if (yearGroup === 9) return summer + 2;
   return summer; // Year 11 and resits
 }
 
-export function seriesFor(yearGroup: 9 | 10 | 11 | "resit" | undefined): ExamSeries {
+export function seriesFor(yearGroup: 9 | 10 | 11 | 12 | 13 | "resit" | undefined): ExamSeries {
   const y = examYearFor(yearGroup);
   return (
     EXAM_SERIES_BY_YEAR[y] ?? {

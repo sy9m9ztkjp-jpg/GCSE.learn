@@ -6,13 +6,17 @@ import { Badge } from "@/components/ui/badge";
 import { SubjectIcon } from "@/lib/icons";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
-import { boardLabel, type SubjectSummary } from "@/lib/types";
+import { boardLabel, LEVELS, type Level, type SubjectSummary } from "@/lib/types";
+import { useState } from "react";
 import { subjectStyle } from "@/lib/utils";
 
 /** All subjects, with the student's own listed first and marked with their board. */
-export function SubjectGrid({ subjects }: { subjects: SubjectSummary[] }) {
+export function SubjectGrid({ subjects: all }: { subjects: SubjectSummary[] }) {
   const hydrated = useHydrated();
   const [profile] = useProfile();
+  const [picked, setPicked] = useState<Level | null>(null);
+  const level: Level = picked ?? (hydrated ? (profile.level ?? "gcse") : "gcse");
+  const subjects = all.filter((s) => (s.level ?? "gcse") === level);
   const mineIds = hydrated ? profile.subjects.map((s) => s.id) : [];
   const mine = subjects.filter((s) => mineIds.includes(s.id));
   const others = subjects.filter((s) => !mineIds.includes(s.id));
@@ -42,6 +46,23 @@ export function SubjectGrid({ subjects }: { subjects: SubjectSummary[] }) {
 
   return (
     <div className="flex flex-col gap-10">
+      <div role="radiogroup" aria-label="Level" className="flex gap-2">
+        {(Object.keys(LEVELS) as Level[]).map((l) => (
+          <button
+            key={l}
+            type="button"
+            role="radio"
+            aria-checked={level === l}
+            onClick={() => setPicked(l)}
+            className={
+              "h-11 cursor-pointer rounded-full border border-line px-5 font-bold " + (level === l ? "bg-ink text-paper" : "bg-surface hover:bg-surface-2")
+            }
+          >
+            {LEVELS[l]}
+          </button>
+        ))}
+      </div>
+      {subjects.length === 0 && <p className="text-ink-soft">{LEVELS[level]} subjects are on their way.</p>}
       {mine.length > 0 && (
         <section aria-labelledby="your-subjects" className="flex flex-col gap-4">
           <h2 id="your-subjects" className="text-xl font-bold">Your subjects</h2>

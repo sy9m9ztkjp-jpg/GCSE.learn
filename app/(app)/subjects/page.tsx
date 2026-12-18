@@ -10,7 +10,7 @@ export default function SubjectsPage() {
       <PageHeader
         title="Subjects"
         crumbs={[{ label: "Home", href: "/" }, { label: "Subjects" }]}
-        description="Notes, flashcards, quizzes and past papers for every GCSE subject."
+        description="Notes, questions, flashcards and past papers for GCSE and A-level subjects."
       />
       <SubjectGrid subjects={getSubjectSummaries()} />
     </>

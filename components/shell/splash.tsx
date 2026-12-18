@@ -11,7 +11,7 @@ import { Sticker, type StickerKind } from "@/components/ui/stickers";
  * site. About 1.5 seconds, skipped entirely under reduced motion, and never
  * shown again in the same session.
  */
-const WORD = "GCSE.Learn".split("");
+const WORD = "Dot.Learn".split("");
 const DROPS: { kind: StickerKind; color: "sun" | "blue" | "lavender" | "mint" | "ember" | "violet"; x: string; y: string; size: number; rot: number }[] = [
   { kind: "star", color: "sun", x: "12%", y: "18%", size: 88, rot: -14 },
   { kind: "bolt", color: "blue", x: "78%", y: "14%", size: 72, rot: 12 },

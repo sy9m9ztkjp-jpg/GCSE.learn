@@ -15,8 +15,8 @@ const figtree = Figtree({ subsets: ["latin"], weight: ["500", "700"], variable: 
 const lexend = Lexend({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-lexend", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "GCSE.Learn", template: "%s · GCSE.Learn" },
-  description: "Revision notes, flashcards, quizzes, past papers and a revision planner for your GCSEs.",
+  title: { default: "Dot.Learn", template: "%s · Dot.Learn" },
+  description: "Free GCSE and A-level revision: notes, thousands of exam-style questions, flashcards, past papers, XP and a revision planner.",
 };
 
 export const viewport: Viewport = {
@@ -29,7 +29,9 @@ export const viewport: Viewport = {
 };
 
 // Applies the saved font choice before first paint, so the text never jumps.
-const fontScript = `try{var f=JSON.parse(localStorage.getItem("gcse-learn:v1:font-pref"));if(f==="dyslexic")document.documentElement.dataset.font="dyslexic"}catch(e){}`;
+// Also marks returning students (set up already) so the public landing page
+// never flashes before their dashboard appears.
+const fontScript = `try{var f=JSON.parse(localStorage.getItem("gcse-learn:v1:font-pref"));if(f==="dyslexic")document.documentElement.dataset.font="dyslexic";var p=JSON.parse(localStorage.getItem("gcse-learn:v1:profile"));if(p&&p.onboarded&&p.username&&p.school)document.documentElement.dataset.setup="1"}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

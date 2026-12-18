@@ -30,12 +30,13 @@ export function getSubject(id: string): Subject | undefined {
 
 /** The slimmed-down list client components need (no topic trees). */
 export function getSubjectSummaries(): SubjectSummary[] {
-  return getSubjects().map(({ id, name, icon, group, order, boards }) => ({
+  return getSubjects().map(({ id, name, icon, group, order, boards, level }) => ({
     id,
     name,
     icon,
     group,
     order,
+    level: level ?? "gcse",
     boards: Object.keys(boards) as BoardId[],
     labels: Object.fromEntries(
       (Object.entries(boards) as [BoardId, { label?: string }][]).filter(([, b]) => b.label).map(([k, b]) => [k, b.label!]),

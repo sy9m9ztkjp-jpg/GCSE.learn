@@ -47,7 +47,13 @@ function find({ subject: sid, board, topic: tid }: Params) {
 
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
   const found = find(await params);
-  return { title: found ? `${found.topic.title} · ${found.subject.name}` : "Topic" };
+  if (!found) return { title: "Topic" };
+  const lvl = found.subject.level === "alevel" ? "A-level" : "GCSE";
+  const k = topicKeys(found.subject.id, found.topic).map(getKnowledge).find(Boolean);
+  return {
+    title: `${found.topic.title}: ${lvl} ${found.subject.name} revision`,
+    description: k?.summary.slice(0, 155) ?? `${lvl} ${found.subject.name} notes, questions and flashcards for ${found.topic.title}.`,
+  };
 }
 
 export default async function TopicPage({ params }: { params: Promise<Params> }) {

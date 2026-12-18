@@ -171,7 +171,7 @@ export function QuestionBank({ subjects, counts }: { subjects: SubjectSummary[];
       )}
       <PmtLinks subject={subject} board={profile.subjects.find((s) => s.id === subject)?.board ?? "aqa"} compact />
       <p className="text-sm text-ink-soft">
-        These are original exam-style questions written for GCSE.Learn in the style of each board's papers. Maths and science calculations
+        These are original exam-style questions written for Dot.Learn in the style of each board's papers. Maths and science calculations
         are generated with fresh numbers and checked by the computer. For the boards' real past papers, use the past papers tab.
       </p>
     </div>

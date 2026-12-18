@@ -48,7 +48,7 @@ export function SearchPalette({ items }: { items: SearchItem[] }) {
     <Command.Dialog
       open={open}
       onOpenChange={setOpen}
-      label="Search GCSE.Learn"
+      label="Search Dot.Learn"
       overlayClassName="fixed inset-0 z-50 bg-black/40"
       contentClassName="fixed left-1/2 top-[8vh] z-50 w-[min(640px,calc(100vw-2rem))] -translate-x-1/2 overflow-hidden rounded-card border border-line bg-surface"
     >

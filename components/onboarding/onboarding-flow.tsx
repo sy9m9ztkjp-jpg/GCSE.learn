@@ -10,8 +10,9 @@ import { SetTextPicker } from "@/components/subjects/set-text-picker";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
 import { seriesFor } from "@/config/exams";
-import { TIERED, type BoardId, type Subject, type SubjectSummary, type TierChoice, type YearGroup } from "@/lib/types";
+import { TIERED, LEVELS, type Level, type BoardId, type Subject, type SubjectSummary, type TierChoice, type YearGroup } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { tidySchool, usernameProblem } from "@/lib/username";
 
 /*
  * One-off setup every student completes before using the site: school year
@@ -19,13 +20,20 @@ import { cn } from "@/lib/utils";
  * tiers. Layout follows 21st.dev "Multi-Step Setup Wizard" (@olewandowski1)
  * and "Segmented Progress Questionnaire" (@sean0205).
  */
-const BASE_STEPS = ["Your year", "Your subjects", "Boards and tiers"];
-const YEARS: { v: YearGroup; label: string; sub: string }[] = [
-  { v: 11, label: "Year 11", sub: "Exams this summer" },
-  { v: 10, label: "Year 10", sub: "Exams next summer" },
-  { v: 9, label: "Year 9", sub: "Getting a head start" },
-  { v: "resit", label: "Resitting", sub: "Retaking a GCSE" },
-];
+const BASE_STEPS = ["About you", "Your subjects", "Boards and tiers"];
+const YEARS: Record<Level, { v: YearGroup; label: string; sub: string }[]> = {
+  gcse: [
+    { v: 11, label: "Year 11", sub: "Exams this summer" },
+    { v: 10, label: "Year 10", sub: "Exams next summer" },
+    { v: 9, label: "Year 9", sub: "Getting a head start" },
+    { v: "resit", label: "Resitting", sub: "Retaking a GCSE" },
+  ],
+  alevel: [
+    { v: 13, label: "Year 13", sub: "A-levels this summer" },
+    { v: 12, label: "Year 12", sub: "A-levels next summer" },
+    { v: "resit", label: "Resitting", sub: "Retaking an A-level" },
+  ],
+};
 
 export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSummary[]; litBoards: Subject["boards"] }) {
   const router = useRouter();
@@ -33,6 +41,9 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   const [profile, setProfile] = useProfile();
   const [step, setStep] = useState(0);
   const [name, setName] = useState("");
+  const [level, setLevel] = useState<Level>("gcse");
+  const [username, setUsername] = useState("");
+  const [school, setSchool] = useState("");
   const [year, setYear] = useState<YearGroup | undefined>();
   const [choices, setChoices] = useState<{ id: string; board: BoardId }[]>([]);
   const [tiers, setTiers] = useState<Record<string, TierChoice>>({});
@@ -43,6 +54,9 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   useEffect(() => {
     if (!hydrated) return;
     setName(profile.name);
+    setLevel(profile.level ?? "gcse");
+    setUsername(profile.username ?? "");
+    setSchool(profile.school ?? "");
     setYear(profile.yearGroup);
     setChoices(profile.subjects);
     setTiers(profile.tiers ?? {});
@@ -51,7 +65,7 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   }, [hydrated]);
 
   const lit = choices.find((c) => c.id === "english-literature");
-  const litSpec = lit ? litBoards[lit.board] : undefined;
+  const litSpec = lit && level === "gcse" ? litBoards[lit.board] : undefined;
   const STEPS = litSpec?.papers.some((p) => p.topics.some((t) => t.group)) ? [...BASE_STEPS, "Your set texts"] : BASE_STEPS;
 
   const toggle = (id: string) => {
@@ -63,7 +77,12 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   const choose = (id: string, board: BoardId) => setChoices((prev) => prev.map((c) => (c.id === id ? { ...c, board } : c)));
 
   const next = (skipTexts = false) => {
-    if (step === 0 && !year) return setError("Choose your school year to continue.");
+    if (step === 0) {
+      if (!year) return setError("Choose your school year to continue.");
+      const u = usernameProblem(username);
+      if (u) return setError(u);
+      if (school.trim().length < 3) return setError("Type the name of your school or college.");
+    }
     if (step === 1 && choices.length === 0) return setError("Pick at least one subject to continue.");
     if (step === 3 && texts.length === 0 && !skipTexts) return setError("Tick the texts you study, or choose “I don't know yet”.");
     setError("");
@@ -76,11 +95,21 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
     const litBoard = ordered.find((c) => c.id === "english-literature")?.board;
     // Keep only texts that exist on the chosen board.
     const valid = litBoard && !skipTexts ? texts.filter((t) => litBoards[litBoard]?.papers.some((p) => p.topics.some((x) => x.id === t))) : [];
-    setProfile({ name: name.trim(), yearGroup: year, subjects: ordered, tiers, texts: { ...profile.texts, "english-literature": valid }, onboarded: true });
+    setProfile({
+      name: name.trim(),
+      username: username.trim(),
+      school: tidySchool(school),
+      level,
+      yearGroup: year,
+      subjects: ordered,
+      tiers,
+      texts: { ...profile.texts, "english-literature": valid },
+      onboarded: true,
+    });
     router.push("/");
   };
 
-  const tiered = choices.filter((c) => TIERED.includes(c.id));
+  const tiered = level === "gcse" ? choices.filter((c) => TIERED.includes(c.id)) : [];
   const series = year ? seriesFor(year) : null;
 
   return (
@@ -102,11 +131,44 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
             <h1 className="text-[clamp(2.5rem,9vw,6rem)] lowercase">let's set you up.</h1>
             <StickerCluster stickers={[["star", "sun"], ["pencil", "violet"], ["book", "lavender"]]} />
           </div>
-          <p className="max-w-xl text-lg">A few quick questions, once. Then everything on GCSE.Learn matches your exams.</p>
+          <p className="max-w-xl text-lg">A few quick questions, once. Then everything on Dot.Learn matches your exams.</p>
+          <fieldset className="flex flex-col gap-3">
+            <legend className="mb-3 text-xl font-bold">Which exams are you studying for?</legend>
+            <div className="grid grid-cols-2 gap-3">
+              {(Object.keys(LEVELS) as Level[]).map((l) => {
+                const on = level === l;
+                return (
+                  <label
+                    key={l}
+                    className={cn(
+                      "flex min-h-16 cursor-pointer items-center justify-center rounded-card border border-line px-5 py-3 text-xl font-bold transition-colors",
+                      "has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ring has-[:focus-visible]:outline-offset-2",
+                      on ? "bg-ink text-paper" : "bg-surface hover:bg-band-sky",
+                    )}
+                  >
+                    <input
+                      type="radio"
+                      name="level"
+                      className="sr-only"
+                      checked={on}
+                      onChange={() => {
+                        if (l !== level) {
+                          setLevel(l);
+                          setYear(undefined);
+                          setChoices([]);
+                        }
+                      }}
+                    />
+                    {LEVELS[l]}s
+                  </label>
+                );
+              })}
+            </div>
+          </fieldset>
           <fieldset className="flex flex-col gap-3">
             <legend className="mb-3 text-xl font-bold">What year are you in?</legend>
             <div className="grid gap-3 sm:grid-cols-2">
-              {YEARS.map((y) => {
+              {YEARS[level].map((y) => {
                 const on = year === y.v;
                 return (
                   <label
@@ -136,13 +198,47 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
           </fieldset>
           {series && (
             <p className="rounded-card border border-line bg-band-sky px-5 py-4 font-medium" role="status">
-              Your GCSEs: {series.name}, starting{" "}
+              Your {LEVELS[level]}s: {series.name}, starting{" "}
               {new Date(`${series.firstExam}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
               {series.estimated ? " (estimated until the official timetable is published)" : ""}.
             </p>
           )}
           <label className="flex max-w-sm flex-col gap-2 font-bold">
-            What should we call you? <span className="font-medium text-ink-soft">Optional</span>
+            Choose a username
+            <span className="font-medium text-ink-soft">Shown on leaderboards. Don't use your full real name.</span>
+            <input
+              id="onboarding-username"
+              value={username}
+              onChange={(e) => {
+                setUsername(e.target.value.replace(/\s/g, ""));
+                setError("");
+              }}
+              maxLength={20}
+              autoComplete="off"
+              spellCheck={false}
+              aria-invalid={username.length > 0 && !!usernameProblem(username)}
+              className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
+            />
+            {username.length > 0 && usernameProblem(username) && <span className="text-sm font-medium">{usernameProblem(username)}</span>}
+          </label>
+          <label className="flex max-w-md flex-col gap-2 font-bold">
+            Your school or college
+            <span className="font-medium text-ink-soft">Your XP counts towards your school on the leaderboard.</span>
+            <input
+              id="onboarding-school"
+              value={school}
+              onChange={(e) => {
+                setSchool(e.target.value);
+                setError("");
+              }}
+              maxLength={80}
+              autoComplete="organization"
+              placeholder="e.g. Kingsway Academy"
+              className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
+            />
+          </label>
+          <label className="flex max-w-sm flex-col gap-2 font-bold">
+            First name <span className="font-medium text-ink-soft">Optional. Only you see it.</span>
             <input
               id="onboarding-name"
               value={name}
@@ -158,8 +254,8 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
       {step === 1 && (
         <section className="flex flex-col gap-5">
           <h1 className="text-[clamp(2.25rem,8vw,5.5rem)] lowercase">your subjects.</h1>
-          <p className="text-lg">Tick every GCSE you're taking. {choices.length} chosen.</p>
-          <SubjectPicker subjects={subjects} selected={choices.map((c) => c.id)} onToggle={toggle} />
+          <p className="text-lg">Tick every {LEVELS[level]} you're taking. {choices.length} chosen.</p>
+          <SubjectPicker subjects={subjects.filter((x) => (x.level ?? "gcse") === level)} selected={choices.map((c) => c.id)} onToggle={toggle} />
         </section>
       )}
 

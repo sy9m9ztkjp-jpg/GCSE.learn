@@ -1,4 +1,4 @@
-# GCSE.Learn
+# Dot.Learn
 
 A GCSE revision site for students aged 14–16: notes, 1,000+ exam-style questions, spaced-repetition flashcards, quizzes, past papers, progress tracking, an exam countdown and a revision planner. Built with Next.js (App Router), TypeScript, Tailwind CSS v4, Radix, cmdk, dnd-kit and Framer Motion. It deploys on Vercel with no configuration.
 

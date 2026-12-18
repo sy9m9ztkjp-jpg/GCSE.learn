@@ -85,15 +85,26 @@ export interface Subject {
   icon: string;
   group: "core" | "science" | "humanities" | "languages" | "social" | "creative" | "technical";
   order: number;
+  /** GCSE (default) or A-level. */
+  level?: Level;
   boards: Partial<Record<BoardId, BoardSpec>>;
 }
 
-export type YearGroup = 9 | 10 | 11 | "resit";
+export type Level = "gcse" | "alevel";
+export const LEVELS: Record<Level, string> = { gcse: "GCSE", alevel: "A-level" };
+
+export type YearGroup = 9 | 10 | 11 | 12 | 13 | "resit";
 export type TierChoice = "foundation" | "higher" | "unsure";
 
 /** What the student told us during setup. Saved through lib/storage. */
 export interface Profile {
   name: string;
+  /** Public display name for leaderboards. Never a full real name. */
+  username?: string;
+  /** School name, used for the school XP leaderboard. */
+  school?: string;
+  /** GCSE or A-level. Older profiles without it are GCSE. */
+  level?: Level;
   /** School year, which tells us which summer their exams are in. */
   yearGroup?: YearGroup;
   subjects: { id: string; board: BoardId }[];
@@ -124,11 +135,11 @@ export function inMyCourse(p: Profile, subject: string, topicId: string, group?:
 /** Setup is complete only when every required question has an answer. */
 export function isSetUp(p: Profile) {
   const litAnswered = !p.subjects.some((s) => s.id === "english-literature") || p.texts?.["english-literature"] !== undefined;
-  return p.onboarded && !!p.yearGroup && p.subjects.length > 0 && litAnswered;
+  return p.onboarded && !!p.yearGroup && p.subjects.length > 0 && litAnswered && !!p.username && !!p.school;
 }
 
 /** Lightweight subject info that is safe to pass to client components. */
-export type SubjectSummary = Pick<Subject, "id" | "name" | "icon" | "group" | "order"> & {
+export type SubjectSummary = Pick<Subject, "id" | "name" | "icon" | "group" | "order" | "level"> & {
   boards: BoardId[];
   /** Board labels where a subject has A and B versions. */
   labels?: Partial<Record<BoardId, string>>;

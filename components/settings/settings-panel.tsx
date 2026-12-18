@@ -12,8 +12,9 @@ import { SetTextPicker } from "@/components/subjects/set-text-picker";
 import { useProfile } from "@/lib/profile";
 import { useHydrated } from "@/lib/use-hydrated";
 import { getStorage } from "@/lib/storage";
-import { EMPTY_PROFILE, type BoardId, type Profile, type Subject, type SubjectSummary, type YearGroup } from "@/lib/types";
+import { EMPTY_PROFILE, type BoardId, type Profile, type Subject, type SubjectSummary, type YearGroup, LEVELS } from "@/lib/types";
 import { seriesFor } from "@/config/exams";
+import { tidySchool, usernameProblem } from "@/lib/username";
 
 export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummary[]; litBoards: Subject["boards"] }) {
   const hydrated = useHydrated();
@@ -45,7 +46,8 @@ export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummar
     const ordered = [...draft.subjects].sort(
       (a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id),
     );
-    setProfile({ ...draft, subjects: ordered, onboarded: ordered.length > 0 });
+    if (draft.username && usernameProblem(draft.username)) return;
+    setProfile({ ...draft, school: draft.school ? tidySchool(draft.school) : draft.school, subjects: ordered, onboarded: ordered.length > 0 });
     setSaved(true);
   };
   const reset = () => {
@@ -69,6 +71,42 @@ export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummar
         </Card>
       </section>
 
+      <section aria-labelledby="you-h" className="flex flex-col gap-3">
+        <h2 id="you-h" className="text-xl font-bold">You</h2>
+        <label className="flex max-w-sm flex-col gap-2 font-bold">
+          Username
+          <input
+            value={draft.username ?? ""}
+            onChange={(e) => {
+              setSaved(false);
+              setDraft((d) => ({ ...d!, username: e.target.value.replace(/\s/g, "") }));
+            }}
+            maxLength={20}
+            autoComplete="off"
+            className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
+          />
+          {draft.username && usernameProblem(draft.username) && <span className="text-sm font-medium">{usernameProblem(draft.username)}</span>}
+        </label>
+        <label className="flex max-w-md flex-col gap-2 font-bold">
+          School or college
+          <input
+            value={draft.school ?? ""}
+            onChange={(e) => {
+              setSaved(false);
+              setDraft((d) => ({ ...d!, school: e.target.value }));
+            }}
+            maxLength={80}
+            className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
+          />
+        </label>
+        <p className="text-ink-soft">
+          Studying for {LEVELS[draft.level ?? "gcse"]}s.{" "}
+          <Link href="/onboarding" className="font-bold text-ink underline underline-offset-4">
+            Switch between GCSE and A-level
+          </Link>
+        </p>
+      </section>
+
       <section aria-labelledby="year-h" className="flex flex-col gap-3">
         <h2 id="year-h" className="text-xl font-bold">School year</h2>
         <label className="flex max-w-sm flex-col gap-2 font-bold">
@@ -88,6 +126,8 @@ export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummar
             <option value="11">Year 11</option>
             <option value="10">Year 10</option>
             <option value="9">Year 9</option>
+            <option value="12">Year 12</option>
+            <option value="13">Year 13</option>
             <option value="resit">Resitting</option>
           </select>
         </label>
@@ -101,7 +141,7 @@ export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummar
 
       <section aria-labelledby="subjects-h" className="flex flex-col gap-4">
         <h2 id="subjects-h" className="text-xl font-bold">Subjects</h2>
-        <SubjectPicker subjects={subjects} selected={draft.subjects.map((c) => c.id)} onToggle={toggle} />
+        <SubjectPicker subjects={subjects.filter((x) => (x.level ?? "gcse") === (draft.level ?? "gcse"))} selected={draft.subjects.map((c) => c.id)} onToggle={toggle} />
       </section>
 
       {draft.subjects.length > 0 && (
