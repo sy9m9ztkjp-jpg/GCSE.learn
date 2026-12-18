@@ -1,0 +1,39 @@
+{
+ "summary": "Abstraction, finite state machines, regular expressions, Turing machines, BNF and computability.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Abstraction and decomposition.",
+    "FSMs with and without output.",
+    "Regular expressions and regular languages.",
+    "Backus-Naur form and syntax diagrams.",
+    "Turing machines; the halting problem."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Finite state machine",
+   "A model with states and transitions triggered by inputs."
+  ],
+  [
+   "Halting problem",
+   "The unsolvable problem of deciding whether any program will halt."
+  ],
+  [
+   "Abstraction",
+   "Removing unnecessary detail."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What did Turing show about the halting problem?",
+   [
+    "It is undecidable / no algorithm can solve it for all programs."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "summary": "The water and carbon cycles as systems: stores, flows, feedbacks, human impacts and climate links.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Systems: inputs, outputs, stores, flows; open and closed systems.",
+    "Drainage basins: precipitation, interception, infiltration, evapotranspiration, runoff; storm hydrographs.",
+    "Carbon stores: oceans, atmosphere, biosphere, lithosphere; fast and slow carbon cycles.",
+    "Human impacts: deforestation, fossil fuels, urbanisation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Flux",
+   "The rate of flow between stores."
+  ],
+  [
+   "Lag time",
+   "The time between peak rainfall and peak discharge."
+  ],
+  [
+   "Carbon sequestration",
+   "The capture and storage of carbon."
+  ],
+  [
+   "Positive feedback",
+   "A change that amplifies the original change."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is lag time?",
+   [
+    "The time between peak rainfall and peak discharge."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how deforestation affects a drainage basin.",
+   [
+    "Less interception.",
+    "Faster surface runoff, less infiltration.",
+    "Shorter lag time / higher peak discharge."
+   ]
+  ],
+  [
+   3,
+   20,
+   "Evaluate the extent to which human activity has changed the carbon cycle.",
+   [
+    "Accurate geographical knowledge.",
+    "Use of named examples / case studies.",
+    "Analysis of processes and interrelationships.",
+    "Evaluation weighing different factors.",
+    "Sustained argument.",
+    "Substantiated conclusion."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "summary": "Immigration, racism and integration in Hispanic society.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Los beneficios y problemas de la inmigración.",
+    "El racismo.",
+    "La convivencia."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "la inmigración",
+   "immigration"
+  ],
+  [
+   "la convivencia",
+   "living together"
+  ],
+  [
+   "el racismo",
+   "racism"
+  ],
+  [
+   "la integración",
+   "integration"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: la inmigración",
+   [
+    "immigration"
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

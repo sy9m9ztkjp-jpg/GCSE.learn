@@ -1,0 +1,56 @@
+{
+ "summary": "Surface area to volume ratio, gas exchange in insects, fish, plants and humans, digestion and absorption, mass transport in animals and plants.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Larger organisms have a smaller SA:V ratio, so need specialised exchange surfaces.",
+    "Fish gills use counter-current flow; insects use tracheae and spiracles.",
+    "Haemoglobin and the oxygen dissociation curve; the Bohr shift.",
+    "The cardiac cycle; tissue fluid formation.",
+    "Xylem: cohesion-tension theory. Phloem: mass flow hypothesis."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Counter-current flow",
+   "Blood and water flow in opposite directions, keeping a diffusion gradient along the whole gill."
+  ],
+  [
+   "Bohr effect",
+   "Higher CO₂ shifts the oxygen dissociation curve right, releasing oxygen more readily."
+  ],
+  [
+   "Cohesion-tension",
+   "The theory explaining how water moves up the xylem."
+  ],
+  [
+   "Mass flow",
+   "The bulk movement of substances down a pressure gradient."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Explain how counter-current flow makes gas exchange in fish efficient.",
+   [
+    "Water and blood flow in opposite directions.",
+    "A concentration gradient is maintained along the whole lamella.",
+    "So more oxygen diffuses into the blood."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain the Bohr effect and its advantage during exercise.",
+   [
+    "Respiring muscles release more CO₂.",
+    "This lowers pH and changes haemoglobin's shape.",
+    "Haemoglobin's affinity for oxygen falls, curve shifts right.",
+    "More oxygen is unloaded to respiring muscles."
+   ]
+  ]
+ ]
+}

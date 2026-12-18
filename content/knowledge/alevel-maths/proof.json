@@ -1,0 +1,64 @@
+{
+ "summary": "Proof shows a statement is always true. A-level uses proof by deduction, exhaustion, counter-example and (Year 2) contradiction.",
+ "sections": [
+  {
+   "h": "Methods",
+   "b": [
+    "Deduction: start from known facts and argue logically, e.g. let n be an integer, write odd numbers as 2n + 1.",
+    "Exhaustion: check every possible case.",
+    "Counter-example: one example disproves a statement.",
+    "Contradiction: assume the opposite and reach something impossible, e.g. √2 is irrational; there are infinitely many primes."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Proof by deduction",
+   "Reaching a conclusion by logical steps from known facts."
+  ],
+  [
+   "Proof by exhaustion",
+   "Proving a result by checking every possible case."
+  ],
+  [
+   "Counter-example",
+   "A single example that shows a statement is false."
+  ],
+  [
+   "Proof by contradiction",
+   "Assuming a statement is false and showing this leads to a contradiction."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give a counter-example to show that 'n² + n + 41 is always prime' is false.",
+   [
+    "n = 41 (41² + 41 + 41 = 41 × 43) or n = 40."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Prove that the sum of any three consecutive integers is a multiple of 3.",
+   [
+    "Let the integers be n, n + 1, n + 2.",
+    "Sum = 3n + 3.",
+    "= 3(n + 1), which is a multiple of 3."
+   ]
+  ],
+  [
+   3,
+   5,
+   "Prove by contradiction that √2 is irrational.",
+   [
+    "Assume √2 = a/b in lowest terms.",
+    "2b² = a², so a² is even and a is even.",
+    "Write a = 2c: 2b² = 4c², so b² = 2c² and b is even.",
+    "a and b both even contradicts lowest terms.",
+    "So √2 is irrational."
+   ]
+  ]
+ ]
+}

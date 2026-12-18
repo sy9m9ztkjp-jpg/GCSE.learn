@@ -1,0 +1,89 @@
+{
+ "summary": "Cell structure, microscopy, the cell cycle and mitosis, transport across membranes, and the immune response.",
+ "sections": [
+  {
+   "h": "Cells",
+   "b": [
+    "Eukaryotic organelles: nucleus, mitochondria, chloroplasts, Golgi, RER, SER, lysosomes, ribosomes (80S).",
+    "Prokaryotes: 70S ribosomes, circular DNA, plasmids, murein cell wall.",
+    "Electron microscopes have higher resolution than light microscopes.",
+    "Fluid mosaic model; diffusion, facilitated diffusion, osmosis, active transport, co-transport."
+   ]
+  },
+  {
+   "h": "Immunity",
+   "b": [
+    "Phagocytosis and antigen presentation.",
+    "T cells (cell-mediated) and B cells (humoral) responses; clonal selection.",
+    "Antibodies: quaternary proteins with variable regions.",
+    "Vaccines, herd immunity, HIV, monoclonal antibodies and the ELISA test."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Antigen",
+   "A molecule that triggers an immune response."
+  ],
+  [
+   "Antibody",
+   "A protein made by plasma cells that binds a specific antigen."
+  ],
+  [
+   "Clonal selection",
+   "The activation and division of a lymphocyte with the complementary receptor."
+  ],
+  [
+   "Water potential",
+   "The tendency of water to move out of a solution; pure water is 0 kPa."
+  ],
+  [
+   "Resolution",
+   "The ability to distinguish two points as separate."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which organelle modifies and packages proteins?",
+   [
+    "Golgi apparatus."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Describe the humoral immune response.",
+   [
+    "B cell with complementary receptor binds the antigen.",
+    "Helper T cells stimulate it (clonal selection).",
+    "B cells divide by mitosis into plasma cells and memory cells.",
+    "Plasma cells secrete antibodies."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Explain why the secondary immune response is faster.",
+   [
+    "Memory cells remain.",
+    "They recognise the antigen quickly.",
+    "Divide rapidly into plasma cells producing more antibodies."
+   ]
+  ],
+  [
+   3,
+   25,
+   "The importance of proteins in the functioning of cells.",
+   [
+    "Relevant topic 1 explained in detail.",
+    "Relevant topic 2 explained in detail.",
+    "Relevant topic 3 or more, from different parts of the specification.",
+    "Accurate A-level terminology.",
+    "Clear links back to the essay title.",
+    "Coherent structure with an introduction and conclusion."
+   ]
+  ]
+ ]
+}

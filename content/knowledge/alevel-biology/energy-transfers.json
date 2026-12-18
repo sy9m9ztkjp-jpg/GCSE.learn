@@ -1,0 +1,74 @@
+{
+ "summary": "Photosynthesis, respiration, energy and ecosystems, and nutrient cycles.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Light-dependent reaction: photolysis, ATP and reduced NADP made in the thylakoids.",
+    "Light-independent reaction (Calvin cycle): RuBP fixes CO₂ using rubisco, making GP then TP.",
+    "Respiration: glycolysis, link reaction, Krebs cycle, oxidative phosphorylation.",
+    "Anaerobic respiration regenerates NAD.",
+    "Net primary productivity = GPP − respiratory losses.",
+    "Nitrogen and phosphorus cycles; eutrophication."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Photolysis",
+   "The splitting of water using light energy."
+  ],
+  [
+   "Rubisco",
+   "The enzyme that fixes carbon dioxide to RuBP."
+  ],
+  [
+   "Oxidative phosphorylation",
+   "ATP production using the electron transfer chain and chemiosmosis."
+  ],
+  [
+   "Net primary productivity",
+   "The energy stored in plant biomass after respiratory losses."
+  ],
+  [
+   "Nitrogen fixation",
+   "Converting nitrogen gas into ammonium compounds."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Describe the role of light in the light-dependent reaction.",
+   [
+    "Excites electrons in chlorophyll.",
+    "Electrons pass along the electron transfer chain, making ATP.",
+    "Photolysis of water replaces lost electrons."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain why the Krebs cycle stops if oxygen is unavailable.",
+   [
+    "Oxygen is the final electron acceptor.",
+    "Electron transfer chain stops.",
+    "Reduced NAD and FAD can't be oxidised.",
+    "So NAD and FAD aren't regenerated for the Krebs cycle."
+   ]
+  ],
+  [
+   3,
+   25,
+   "The importance of ATP in living organisms.",
+   [
+    "Relevant topic 1 explained in detail.",
+    "Relevant topic 2 explained in detail.",
+    "Relevant topic 3 or more, from different parts of the specification.",
+    "Accurate A-level terminology.",
+    "Clear links back to the essay title.",
+    "Coherent structure with an introduction and conclusion."
+   ]
+  ]
+ ]
+}

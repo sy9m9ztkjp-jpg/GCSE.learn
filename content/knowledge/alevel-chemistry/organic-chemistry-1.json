@@ -1,0 +1,52 @@
+{
+ "summary": "Nomenclature, isomerism, alkanes, halogenoalkanes, alkenes, alcohols and reaction mechanisms.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Free radical substitution: initiation, propagation, termination.",
+    "Nucleophilic substitution and elimination of halogenoalkanes.",
+    "Electrophilic addition to alkenes; Markovnikov's rule.",
+    "Alcohol oxidation: primary → aldehyde → carboxylic acid; secondary → ketone."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Nucleophile",
+   "An electron pair donor."
+  ],
+  [
+   "Electrophile",
+   "An electron pair acceptor."
+  ],
+  [
+   "Stereoisomers",
+   "Compounds with the same structural formula but different arrangement in space."
+  ],
+  [
+   "Free radical",
+   "A species with an unpaired electron."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Name the mechanism and products when bromine reacts with ethene.",
+   [
+    "Electrophilic addition.",
+    "1,2-dibromoethane.",
+    "Bromine is polarised by the C=C double bond."
+   ]
+  ],
+  [
+   1,
+   1,
+   "What is formed when a secondary alcohol is oxidised?",
+   [
+    "A ketone."
+   ]
+  ]
+ ]
+}

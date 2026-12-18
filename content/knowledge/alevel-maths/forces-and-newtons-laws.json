@@ -1,0 +1,52 @@
+{
+ "summary": "Forces, resolving, equilibrium, Newton's laws, friction (F ≤ μR), connected particles and pulleys.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Newton's second law: resultant force = ma.",
+    "Resolve forces into perpendicular components.",
+    "Friction F ≤ μR; limiting equilibrium when F = μR.",
+    "Connected particles: same acceleration; tension acts on both."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Resultant force",
+   "The single force equivalent to all the forces acting."
+  ],
+  [
+   "Equilibrium",
+   "When the resultant force is zero."
+  ],
+  [
+   "Coefficient of friction",
+   "μ, relating maximum friction to the normal reaction."
+  ],
+  [
+   "Tension",
+   "The pulling force in a string or rope."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "A 4 kg mass has resultant force 12 N. Find its acceleration.",
+   [
+    "3 m/s²."
+   ]
+  ],
+  [
+   2,
+   3,
+   "A 5 kg box is pulled along rough ground (μ = 0.2) by a horizontal 20 N force. Find its acceleration. (g = 9.8)",
+   [
+    "Friction = 0.2 × 49 = 9.8 N.",
+    "Resultant = 10.2 N.",
+    "a = 2.04 m/s²."
+   ]
+  ]
+ ]
+}

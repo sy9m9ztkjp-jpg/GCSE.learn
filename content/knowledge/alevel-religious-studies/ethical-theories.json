@@ -1,0 +1,56 @@
+{
+ "summary": "Normative ethical theories: natural law, situation ethics, utilitarianism, Kantian ethics and virtue ethics.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Natural law (Aquinas): primary and secondary precepts; double effect.",
+    "Situation ethics (Fletcher): agape.",
+    "Utilitarianism: Bentham's hedonic calculus, Mill's higher pleasures, rule and act.",
+    "Kant: categorical imperative, duty.",
+    "Virtue ethics (Aristotle): golden mean, eudaimonia."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Deontological",
+   "Ethics based on duty and rules."
+  ],
+  [
+   "Teleological",
+   "Ethics based on consequences or purpose."
+  ],
+  [
+   "Categorical imperative",
+   "Kant's unconditional moral law."
+  ],
+  [
+   "Agape",
+   "Unconditional love, central to situation ethics."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Is utilitarianism deontological or teleological?",
+   [
+    "Teleological."
+   ]
+  ],
+  [
+   3,
+   25,
+   "Evaluate whether Kantian ethics is helpful in making moral decisions.",
+   [
+    "Accurate knowledge of arguments and scholars.",
+    "Analysis of strengths and weaknesses.",
+    "Use of counter-arguments.",
+    "Evaluation reaching a judgement.",
+    "Clear, sustained line of reasoning.",
+    "Accurate terminology."
+   ]
+  ]
+ ]
+}

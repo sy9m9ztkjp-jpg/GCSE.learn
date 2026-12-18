@@ -1,0 +1,77 @@
+{
+ "summary": "Covers indices and surds, quadratics and the discriminant, inequalities, polynomials and the factor theorem, partial fractions, modulus, composite and inverse functions, and transformations of graphs.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Discriminant b² − 4ac: > 0 two real roots, = 0 one repeated root, < 0 no real roots.",
+    "Factor theorem: if f(a) = 0 then (x − a) is a factor.",
+    "Partial fractions split rational expressions into simpler fractions.",
+    "Composite fg(x) means apply g first; the inverse f⁻¹ reflects the graph in y = x.",
+    "Transformations: y = f(x + a) shifts left a; y = af(x) stretches vertically by factor a; y = f(ax) stretches horizontally by factor 1/a."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Discriminant",
+   "b² − 4ac, which shows how many real roots a quadratic has."
+  ],
+  [
+   "Factor theorem",
+   "If f(a) = 0, then (x − a) is a factor of f(x)."
+  ],
+  [
+   "Domain",
+   "The set of possible inputs of a function."
+  ],
+  [
+   "Range",
+   "The set of possible outputs of a function."
+  ],
+  [
+   "Inverse function",
+   "A function that reverses the effect of another function."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the discriminant of x² + 4x + 7.",
+   [
+    "16 − 28 = −12."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Show that (x − 2) is a factor of x³ − 3x² + 4.",
+   [
+    "f(2) = 8 − 12 + 4",
+    "= 0, so (x − 2) is a factor."
+   ]
+  ],
+  [
+   2,
+   3,
+   "f(x) = 2x + 3 and g(x) = x². Find fg(x) and gf(x).",
+   [
+    "fg(x) = 2x² + 3.",
+    "gf(x) = (2x + 3)².",
+    "= 4x² + 12x + 9."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Find the range of values of k for which x² + kx + 9 = 0 has no real roots.",
+   [
+    "No real roots: b² − 4ac < 0.",
+    "k² − 36 < 0.",
+    "k² < 36.",
+    "−6 < k < 6."
+   ]
+  ]
+ ]
+}

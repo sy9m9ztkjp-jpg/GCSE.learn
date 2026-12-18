@@ -1,0 +1,57 @@
+{
+ "summary": "Nervous and hormonal control, receptors, nerve impulses, synapses, muscle contraction and homeostasis (blood glucose, osmoregulation).",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Resting potential about −70 mV; action potential by Na⁺ influx then K⁺ efflux.",
+    "Saltatory conduction in myelinated neurones.",
+    "Synapses: Ca²⁺ influx, acetylcholine release, summation, inhibition.",
+    "Sliding filament theory: actin, myosin, ATP and Ca²⁺.",
+    "Negative feedback: insulin and glucagon; the second messenger model with adrenaline.",
+    "Kidney: ultrafiltration, selective reabsorption, ADH controls water potential."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Action potential",
+   "A rapid change in membrane potential that passes along a neurone."
+  ],
+  [
+   "Saltatory conduction",
+   "The jumping of an impulse between nodes of Ranvier."
+  ],
+  [
+   "Negative feedback",
+   "A mechanism that reverses a change, returning a factor to its set point."
+  ],
+  [
+   "ADH",
+   "Antidiuretic hormone, which increases water reabsorption in the kidney."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Explain how myelination increases the speed of conduction.",
+   [
+    "Myelin insulates the axon.",
+    "Depolarisation happens only at nodes of Ranvier.",
+    "Impulses jump between nodes (saltatory conduction)."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Describe how ADH controls the water potential of the blood when it falls.",
+   [
+    "Osmoreceptors in the hypothalamus detect lower water potential.",
+    "Posterior pituitary releases more ADH.",
+    "Collecting duct becomes more permeable (aquaporins).",
+    "More water reabsorbed by osmosis; more concentrated urine."
+   ]
+  ]
+ ]
+}

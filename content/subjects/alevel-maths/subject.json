@@ -1,0 +1,556 @@
+{
+  "id": "alevel-maths",
+  "name": "Maths",
+  "icon": "Sigma",
+  "group": "core",
+  "order": 100,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7357",
+      "examNote": "Three 2-hour papers. Pure maths is about two-thirds; statistics and mechanics the rest. Large data set questions in statistics.",
+      "papers": [
+        {
+          "id": "pure-mathematics",
+          "name": "Pure mathematics",
+          "topics": [
+            {
+              "id": "proof",
+              "title": "Proof",
+              "draws": [
+                "proof"
+              ]
+            },
+            {
+              "id": "algebra-and-functions",
+              "title": "Algebra and functions",
+              "draws": [
+                "algebra-and-functions"
+              ]
+            },
+            {
+              "id": "coordinate-geometry",
+              "title": "Coordinate geometry",
+              "draws": [
+                "coordinate-geometry"
+              ]
+            },
+            {
+              "id": "sequences-and-series",
+              "title": "Sequences and series",
+              "draws": [
+                "sequences-and-series"
+              ]
+            },
+            {
+              "id": "trigonometry",
+              "title": "Trigonometry",
+              "draws": [
+                "trigonometry"
+              ]
+            },
+            {
+              "id": "exponentials-and-logarithms",
+              "title": "Exponentials and logarithms",
+              "draws": [
+                "exponentials-and-logarithms"
+              ]
+            },
+            {
+              "id": "differentiation",
+              "title": "Differentiation",
+              "draws": [
+                "differentiation"
+              ]
+            },
+            {
+              "id": "integration",
+              "title": "Integration",
+              "draws": [
+                "integration"
+              ]
+            },
+            {
+              "id": "numerical-methods",
+              "title": "Numerical methods",
+              "draws": [
+                "numerical-methods"
+              ]
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors",
+              "draws": [
+                "vectors"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistical-sampling-and-data",
+              "title": "Statistical sampling and data",
+              "draws": [
+                "statistical-sampling-and-data"
+              ]
+            },
+            {
+              "id": "probability-and-distributions",
+              "title": "Probability and distributions",
+              "draws": [
+                "probability-and-distributions"
+              ]
+            },
+            {
+              "id": "hypothesis-testing",
+              "title": "Hypothesis testing",
+              "draws": [
+                "hypothesis-testing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mechanics",
+          "name": "Mechanics",
+          "topics": [
+            {
+              "id": "kinematics",
+              "title": "Kinematics",
+              "draws": [
+                "kinematics"
+              ]
+            },
+            {
+              "id": "forces-and-newtons-laws",
+              "title": "Forces and Newton's laws",
+              "draws": [
+                "forces-and-newtons-laws"
+              ]
+            },
+            {
+              "id": "moments",
+              "title": "Moments",
+              "draws": [
+                "moments"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9MA0",
+      "examNote": "Three 2-hour papers. Pure maths is about two-thirds; statistics and mechanics the rest. Large data set questions in statistics.",
+      "papers": [
+        {
+          "id": "pure-mathematics",
+          "name": "Pure mathematics",
+          "topics": [
+            {
+              "id": "proof",
+              "title": "Proof",
+              "draws": [
+                "proof"
+              ]
+            },
+            {
+              "id": "algebra-and-functions",
+              "title": "Algebra and functions",
+              "draws": [
+                "algebra-and-functions"
+              ]
+            },
+            {
+              "id": "coordinate-geometry",
+              "title": "Coordinate geometry",
+              "draws": [
+                "coordinate-geometry"
+              ]
+            },
+            {
+              "id": "sequences-and-series",
+              "title": "Sequences and series",
+              "draws": [
+                "sequences-and-series"
+              ]
+            },
+            {
+              "id": "trigonometry",
+              "title": "Trigonometry",
+              "draws": [
+                "trigonometry"
+              ]
+            },
+            {
+              "id": "exponentials-and-logarithms",
+              "title": "Exponentials and logarithms",
+              "draws": [
+                "exponentials-and-logarithms"
+              ]
+            },
+            {
+              "id": "differentiation",
+              "title": "Differentiation",
+              "draws": [
+                "differentiation"
+              ]
+            },
+            {
+              "id": "integration",
+              "title": "Integration",
+              "draws": [
+                "integration"
+              ]
+            },
+            {
+              "id": "numerical-methods",
+              "title": "Numerical methods",
+              "draws": [
+                "numerical-methods"
+              ]
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors",
+              "draws": [
+                "vectors"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistical-sampling-and-data",
+              "title": "Statistical sampling and data",
+              "draws": [
+                "statistical-sampling-and-data"
+              ]
+            },
+            {
+              "id": "probability-and-distributions",
+              "title": "Probability and distributions",
+              "draws": [
+                "probability-and-distributions"
+              ]
+            },
+            {
+              "id": "hypothesis-testing",
+              "title": "Hypothesis testing",
+              "draws": [
+                "hypothesis-testing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mechanics",
+          "name": "Mechanics",
+          "topics": [
+            {
+              "id": "kinematics",
+              "title": "Kinematics",
+              "draws": [
+                "kinematics"
+              ]
+            },
+            {
+              "id": "forces-and-newtons-laws",
+              "title": "Forces and Newton's laws",
+              "draws": [
+                "forces-and-newtons-laws"
+              ]
+            },
+            {
+              "id": "moments",
+              "title": "Moments",
+              "draws": [
+                "moments"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H240",
+      "examNote": "Three 2-hour papers. Pure maths is about two-thirds; statistics and mechanics the rest. Large data set questions in statistics.",
+      "papers": [
+        {
+          "id": "pure-mathematics",
+          "name": "Pure mathematics",
+          "topics": [
+            {
+              "id": "proof",
+              "title": "Proof",
+              "draws": [
+                "proof"
+              ]
+            },
+            {
+              "id": "algebra-and-functions",
+              "title": "Algebra and functions",
+              "draws": [
+                "algebra-and-functions"
+              ]
+            },
+            {
+              "id": "coordinate-geometry",
+              "title": "Coordinate geometry",
+              "draws": [
+                "coordinate-geometry"
+              ]
+            },
+            {
+              "id": "sequences-and-series",
+              "title": "Sequences and series",
+              "draws": [
+                "sequences-and-series"
+              ]
+            },
+            {
+              "id": "trigonometry",
+              "title": "Trigonometry",
+              "draws": [
+                "trigonometry"
+              ]
+            },
+            {
+              "id": "exponentials-and-logarithms",
+              "title": "Exponentials and logarithms",
+              "draws": [
+                "exponentials-and-logarithms"
+              ]
+            },
+            {
+              "id": "differentiation",
+              "title": "Differentiation",
+              "draws": [
+                "differentiation"
+              ]
+            },
+            {
+              "id": "integration",
+              "title": "Integration",
+              "draws": [
+                "integration"
+              ]
+            },
+            {
+              "id": "numerical-methods",
+              "title": "Numerical methods",
+              "draws": [
+                "numerical-methods"
+              ]
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors",
+              "draws": [
+                "vectors"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistical-sampling-and-data",
+              "title": "Statistical sampling and data",
+              "draws": [
+                "statistical-sampling-and-data"
+              ]
+            },
+            {
+              "id": "probability-and-distributions",
+              "title": "Probability and distributions",
+              "draws": [
+                "probability-and-distributions"
+              ]
+            },
+            {
+              "id": "hypothesis-testing",
+              "title": "Hypothesis testing",
+              "draws": [
+                "hypothesis-testing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mechanics",
+          "name": "Mechanics",
+          "topics": [
+            {
+              "id": "kinematics",
+              "title": "Kinematics",
+              "draws": [
+                "kinematics"
+              ]
+            },
+            {
+              "id": "forces-and-newtons-laws",
+              "title": "Forces and Newton's laws",
+              "draws": [
+                "forces-and-newtons-laws"
+              ]
+            },
+            {
+              "id": "moments",
+              "title": "Moments",
+              "draws": [
+                "moments"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR A"
+    },
+    "ocr-b": {
+      "specCode": "H640",
+      "examNote": "Three 2-hour papers. Pure maths is about two-thirds; statistics and mechanics the rest. Large data set questions in statistics.",
+      "papers": [
+        {
+          "id": "pure-mathematics",
+          "name": "Pure mathematics",
+          "topics": [
+            {
+              "id": "proof",
+              "title": "Proof",
+              "draws": [
+                "proof"
+              ]
+            },
+            {
+              "id": "algebra-and-functions",
+              "title": "Algebra and functions",
+              "draws": [
+                "algebra-and-functions"
+              ]
+            },
+            {
+              "id": "coordinate-geometry",
+              "title": "Coordinate geometry",
+              "draws": [
+                "coordinate-geometry"
+              ]
+            },
+            {
+              "id": "sequences-and-series",
+              "title": "Sequences and series",
+              "draws": [
+                "sequences-and-series"
+              ]
+            },
+            {
+              "id": "trigonometry",
+              "title": "Trigonometry",
+              "draws": [
+                "trigonometry"
+              ]
+            },
+            {
+              "id": "exponentials-and-logarithms",
+              "title": "Exponentials and logarithms",
+              "draws": [
+                "exponentials-and-logarithms"
+              ]
+            },
+            {
+              "id": "differentiation",
+              "title": "Differentiation",
+              "draws": [
+                "differentiation"
+              ]
+            },
+            {
+              "id": "integration",
+              "title": "Integration",
+              "draws": [
+                "integration"
+              ]
+            },
+            {
+              "id": "numerical-methods",
+              "title": "Numerical methods",
+              "draws": [
+                "numerical-methods"
+              ]
+            },
+            {
+              "id": "vectors",
+              "title": "Vectors",
+              "draws": [
+                "vectors"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "topics": [
+            {
+              "id": "statistical-sampling-and-data",
+              "title": "Statistical sampling and data",
+              "draws": [
+                "statistical-sampling-and-data"
+              ]
+            },
+            {
+              "id": "probability-and-distributions",
+              "title": "Probability and distributions",
+              "draws": [
+                "probability-and-distributions"
+              ]
+            },
+            {
+              "id": "hypothesis-testing",
+              "title": "Hypothesis testing",
+              "draws": [
+                "hypothesis-testing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mechanics",
+          "name": "Mechanics",
+          "topics": [
+            {
+              "id": "kinematics",
+              "title": "Kinematics",
+              "draws": [
+                "kinematics"
+              ]
+            },
+            {
+              "id": "forces-and-newtons-laws",
+              "title": "Forces and Newton's laws",
+              "draws": [
+                "forces-and-newtons-laws"
+              ]
+            },
+            {
+              "id": "moments",
+              "title": "Moments",
+              "draws": [
+                "moments"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR B (MEI)"
+    }
+  }
+}

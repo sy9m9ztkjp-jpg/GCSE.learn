@@ -1,0 +1,46 @@
+{
+ "summary": "Strategic direction (Ansoff's matrix) and positioning (Porter's generic strategies).",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Ansoff: market penetration, product development, market development, diversification.",
+    "Porter: cost leadership, differentiation, focus.",
+    "Competitive advantage."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ansoff's matrix",
+   "A tool for choosing growth strategies by product and market."
+  ],
+  [
+   "Diversification",
+   "New products in new markets, the riskiest strategy."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which Ansoff strategy is riskiest?",
+   [
+    "Diversification."
+   ]
+  ],
+  [
+   3,
+   20,
+   "Evaluate whether diversification is the best strategy for a business seeking growth.",
+   [
+    "Knowledge of business concepts.",
+    "Application to the case study.",
+    "Analysis: chains of reasoning.",
+    "Evaluation: weighs both sides.",
+    "Justified judgement.",
+    "Uses data from the case."
+   ]
+  ]
+ ]
+}

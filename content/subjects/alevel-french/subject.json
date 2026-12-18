@@ -1,0 +1,144 @@
+{
+  "id": "alevel-french",
+  "name": "French",
+  "icon": "Languages",
+  "group": "languages",
+  "order": 115,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7652",
+      "examNote": "Paper 1: listening, reading and translation. Paper 2: writing about a film and a book. Paper 3: speaking, including an individual research project.",
+      "papers": [
+        {
+          "id": "themes",
+          "name": "Themes",
+          "topics": [
+            {
+              "id": "social-issues-and-trends-aspects-of-society",
+              "title": "Social issues and trends: aspects of society",
+              "draws": [
+                "aspects-of-society"
+              ]
+            },
+            {
+              "id": "artistic-culture",
+              "title": "Artistic culture",
+              "draws": [
+                "artistic-culture"
+              ]
+            },
+            {
+              "id": "multiculturalism-and-diversity",
+              "title": "Multiculturalism and diversity",
+              "draws": [
+                "multiculturalism"
+              ]
+            },
+            {
+              "id": "political-life",
+              "title": "Political life",
+              "draws": [
+                "political-life"
+              ]
+            },
+            {
+              "id": "grammar",
+              "title": "Grammar",
+              "draws": [
+                "grammar"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "works-and-research",
+          "name": "Works and research",
+          "topics": [
+            {
+              "id": "literary-text-and-film",
+              "title": "Literary text and film",
+              "draws": [
+                "literature-and-film"
+              ]
+            },
+            {
+              "id": "individual-research-project",
+              "title": "Individual research project",
+              "draws": [
+                "individual-research-project"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9FR0",
+      "examNote": "Paper 1: listening, reading and translation. Paper 2: written response to works and translation. Paper 3: speaking.",
+      "papers": [
+        {
+          "id": "themes",
+          "name": "Themes",
+          "topics": [
+            {
+              "id": "social-issues-and-trends-aspects-of-society",
+              "title": "Social issues and trends: aspects of society",
+              "draws": [
+                "aspects-of-society"
+              ]
+            },
+            {
+              "id": "artistic-culture",
+              "title": "Artistic culture",
+              "draws": [
+                "artistic-culture"
+              ]
+            },
+            {
+              "id": "multiculturalism-and-diversity",
+              "title": "Multiculturalism and diversity",
+              "draws": [
+                "multiculturalism"
+              ]
+            },
+            {
+              "id": "political-life",
+              "title": "Political life",
+              "draws": [
+                "political-life"
+              ]
+            },
+            {
+              "id": "grammar",
+              "title": "Grammar",
+              "draws": [
+                "grammar"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "works-and-research",
+          "name": "Works and research",
+          "topics": [
+            {
+              "id": "literary-text-and-film",
+              "title": "Literary text and film",
+              "draws": [
+                "literature-and-film"
+              ]
+            },
+            {
+              "id": "independent-research-project",
+              "title": "Independent research project",
+              "draws": [
+                "individual-research-project"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

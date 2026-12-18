@@ -1,0 +1,201 @@
+{
+  "id": "alevel-business",
+  "name": "Business",
+  "icon": "Briefcase",
+  "group": "social",
+  "order": 112,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7132",
+      "examNote": "Three 2-hour papers; Paper 3 is based on a case study.",
+      "papers": [
+        {
+          "id": "topics",
+          "name": "Topics",
+          "topics": [
+            {
+              "id": "what-is-business",
+              "title": "What is business?",
+              "draws": [
+                "what-is-business"
+              ]
+            },
+            {
+              "id": "managers-leadership-and-decision-making",
+              "title": "Managers, leadership and decision making",
+              "draws": [
+                "managers-and-decision-making"
+              ]
+            },
+            {
+              "id": "decision-making-to-improve-marketing-performance",
+              "title": "Decision making to improve marketing performance",
+              "draws": [
+                "marketing"
+              ]
+            },
+            {
+              "id": "decision-making-to-improve-operational-performance",
+              "title": "Decision making to improve operational performance",
+              "draws": [
+                "operations"
+              ]
+            },
+            {
+              "id": "decision-making-to-improve-financial-performance",
+              "title": "Decision making to improve financial performance",
+              "draws": [
+                "finance"
+              ]
+            },
+            {
+              "id": "decision-making-to-improve-human-resource-performance",
+              "title": "Decision making to improve human resource performance",
+              "draws": [
+                "human-resources"
+              ]
+            },
+            {
+              "id": "analysing-the-strategic-position-of-a-business",
+              "title": "Analysing the strategic position of a business",
+              "draws": [
+                "analysing-the-strategic-position"
+              ]
+            },
+            {
+              "id": "choosing-strategic-direction",
+              "title": "Choosing strategic direction",
+              "draws": [
+                "choosing-strategic-direction"
+              ]
+            },
+            {
+              "id": "strategic-methods-how-to-pursue-strategies",
+              "title": "Strategic methods: how to pursue strategies",
+              "draws": [
+                "strategic-methods"
+              ]
+            },
+            {
+              "id": "managing-strategic-change",
+              "title": "Managing strategic change",
+              "draws": [
+                "managing-strategic-change"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9BS0",
+      "examNote": "Three papers on four themes; Paper 3 uses a pre-released context.",
+      "papers": [
+        {
+          "id": "themes",
+          "name": "Themes",
+          "topics": [
+            {
+              "id": "theme-1-marketing-and-people",
+              "title": "Theme 1: Marketing and people",
+              "draws": [
+                "marketing",
+                "human-resources"
+              ]
+            },
+            {
+              "id": "theme-2-managing-business-activities",
+              "title": "Theme 2: Managing business activities",
+              "draws": [
+                "finance",
+                "operations"
+              ]
+            },
+            {
+              "id": "theme-3-business-decisions-and-strategy",
+              "title": "Theme 3: Business decisions and strategy",
+              "draws": [
+                "analysing-the-strategic-position",
+                "choosing-strategic-direction",
+                "strategic-methods"
+              ]
+            },
+            {
+              "id": "theme-4-global-business",
+              "title": "Theme 4: Global business",
+              "draws": [
+                "choosing-strategic-direction",
+                "strategic-methods",
+                "managing-strategic-change"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H431",
+      "examNote": "Operating in a local business environment; The UK business environment; The global business environment.",
+      "papers": [
+        {
+          "id": "topics",
+          "name": "Topics",
+          "topics": [
+            {
+              "id": "businesses-their-objectives-and-environment",
+              "title": "Businesses, their objectives and environment",
+              "draws": [
+                "what-is-business"
+              ]
+            },
+            {
+              "id": "business-decision-making",
+              "title": "Business decision-making",
+              "draws": [
+                "managers-and-decision-making"
+              ]
+            },
+            {
+              "id": "marketing",
+              "title": "Marketing",
+              "draws": [
+                "marketing"
+              ]
+            },
+            {
+              "id": "operations-management",
+              "title": "Operations management",
+              "draws": [
+                "operations"
+              ]
+            },
+            {
+              "id": "finance",
+              "title": "Finance",
+              "draws": [
+                "finance"
+              ]
+            },
+            {
+              "id": "human-resources",
+              "title": "Human resources",
+              "draws": [
+                "human-resources"
+              ]
+            },
+            {
+              "id": "the-global-environment-and-strategy",
+              "title": "The global environment and strategy",
+              "draws": [
+                "analysing-the-strategic-position",
+                "choosing-strategic-direction",
+                "managing-strategic-change"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

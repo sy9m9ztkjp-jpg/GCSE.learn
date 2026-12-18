@@ -1,0 +1,38 @@
+{
+ "summary": "Discrete and continuous random variables, Poisson and geometric distributions, chi-squared tests and confidence intervals.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Poisson Po(λ): mean = variance = λ, for events at a constant average rate.",
+    "E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X).",
+    "Chi-squared tests for goodness of fit and independence: Σ(O − E)²/E."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Poisson distribution",
+   "A distribution for the number of events in a fixed interval at a constant average rate."
+  ],
+  [
+   "Expected value",
+   "The mean of a random variable."
+  ],
+  [
+   "Chi-squared test",
+   "A test comparing observed and expected frequencies."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "X ~ Po(3). Find P(X = 0).",
+   [
+    "e⁻³.",
+    "= 0.0498."
+   ]
+  ]
+ ]
+}

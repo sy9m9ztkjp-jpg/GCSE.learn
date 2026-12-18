@@ -1,0 +1,64 @@
+{
+ "summary": "Straight lines, circles and parametric equations.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "y − y₁ = m(x − x₁); perpendicular gradients multiply to −1.",
+    "Circle: (x − a)² + (y − b)² = r² with centre (a, b) and radius r.",
+    "A tangent is perpendicular to the radius; the perpendicular bisector of a chord passes through the centre.",
+    "Parametric equations x = f(t), y = g(t) can be converted to Cartesian form."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Gradient",
+   "The rate of change of y with respect to x for a line."
+  ],
+  [
+   "Tangent",
+   "A line that touches a curve at one point."
+  ],
+  [
+   "Chord",
+   "A straight line joining two points on a circle."
+  ],
+  [
+   "Parametric equations",
+   "Equations giving x and y in terms of a third variable, the parameter."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "Find the centre and radius of (x − 3)² + (y + 1)² = 25.",
+   [
+    "Centre (3, −1).",
+    "Radius 5."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Find the equation of the line through (2, 5) perpendicular to y = 4x − 1.",
+   [
+    "Gradient −1/4.",
+    "y − 5 = −¼(x − 2).",
+    "y = −¼x + 5.5 (or x + 4y − 22 = 0)."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Write x² + y² − 6x + 4y − 12 = 0 in the form (x − a)² + (y − b)² = r².",
+   [
+    "(x − 3)² − 9 + (y + 2)² − 4 − 12 = 0.",
+    "(x − 3)² + (y + 2)² = 25.",
+    "Centre (3, −2).",
+    "Radius 5."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "alevel-politics",
+  "name": "Politics",
+  "icon": "Scale",
+  "group": "social",
+  "order": 113,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7152",
+      "examNote": "Paper 1: Government and politics of the UK. Paper 2: Government and politics of the USA and comparative politics. Paper 3: Political ideas.",
+      "papers": [
+        {
+          "id": "uk-politics",
+          "name": "UK politics",
+          "topics": [
+            {
+              "id": "the-constitution",
+              "title": "The constitution",
+              "draws": [
+                "the-uk-constitution"
+              ]
+            },
+            {
+              "id": "parliament",
+              "title": "Parliament",
+              "draws": [
+                "parliament"
+              ]
+            },
+            {
+              "id": "the-prime-minister-and-cabinet",
+              "title": "The Prime Minister and cabinet",
+              "draws": [
+                "pm-and-the-executive"
+              ]
+            },
+            {
+              "id": "the-judiciary",
+              "title": "The judiciary",
+              "draws": [
+                "the-supreme-court"
+              ]
+            },
+            {
+              "id": "devolution",
+              "title": "Devolution",
+              "draws": [
+                "the-uk-constitution"
+              ]
+            },
+            {
+              "id": "democracy-and-participation",
+              "title": "Democracy and participation",
+              "draws": [
+                "democracy-and-participation"
+              ]
+            },
+            {
+              "id": "elections-and-referendums",
+              "title": "Elections and referendums",
+              "draws": [
+                "elections-and-voting"
+              ]
+            },
+            {
+              "id": "political-parties",
+              "title": "Political parties",
+              "draws": [
+                "political-parties"
+              ]
+            },
+            {
+              "id": "pressure-groups",
+              "title": "Pressure groups",
+              "draws": [
+                "pressure-groups"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us-politics",
+          "name": "US politics",
+          "topics": [
+            {
+              "id": "the-us-constitution-and-federalism",
+              "title": "The US constitution and federalism",
+              "draws": [
+                "us-constitution-and-federalism"
+              ]
+            },
+            {
+              "id": "congress-the-presidency-and-the-supreme-court",
+              "title": "Congress, the presidency and the Supreme Court",
+              "draws": [
+                "us-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "political-ideas",
+          "name": "Political ideas",
+          "topics": [
+            {
+              "id": "liberalism",
+              "title": "Liberalism",
+              "draws": [
+                "liberalism"
+              ]
+            },
+            {
+              "id": "conservatism",
+              "title": "Conservatism",
+              "draws": [
+                "conservatism"
+              ]
+            },
+            {
+              "id": "socialism",
+              "title": "Socialism",
+              "draws": [
+                "socialism"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9PL0",
+      "examNote": "UK politics and core ideas; UK government and non-core ideas; Comparative politics (USA or global).",
+      "papers": [
+        {
+          "id": "uk-politics",
+          "name": "UK politics",
+          "topics": [
+            {
+              "id": "democracy-and-participation",
+              "title": "Democracy and participation",
+              "draws": [
+                "democracy-and-participation"
+              ]
+            },
+            {
+              "id": "political-parties",
+              "title": "Political parties",
+              "draws": [
+                "political-parties"
+              ]
+            },
+            {
+              "id": "electoral-systems",
+              "title": "Electoral systems",
+              "draws": [
+                "elections-and-voting"
+              ]
+            },
+            {
+              "id": "voting-behaviour-and-the-media",
+              "title": "Voting behaviour and the media",
+              "draws": [
+                "elections-and-voting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uk-government",
+          "name": "UK government",
+          "topics": [
+            {
+              "id": "the-constitution",
+              "title": "The constitution",
+              "draws": [
+                "the-uk-constitution"
+              ]
+            },
+            {
+              "id": "parliament",
+              "title": "Parliament",
+              "draws": [
+                "parliament"
+              ]
+            },
+            {
+              "id": "prime-minister-and-executive",
+              "title": "Prime Minister and executive",
+              "draws": [
+                "pm-and-the-executive"
+              ]
+            },
+            {
+              "id": "relations-between-the-branches",
+              "title": "Relations between the branches",
+              "draws": [
+                "the-supreme-court",
+                "parliament"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ideas-and-comparative-politics",
+          "name": "Ideas and comparative politics",
+          "topics": [
+            {
+              "id": "liberalism-conservatism-and-socialism",
+              "title": "Liberalism, conservatism and socialism",
+              "draws": [
+                "liberalism",
+                "conservatism",
+                "socialism"
+              ]
+            },
+            {
+              "id": "us-politics",
+              "title": "US politics",
+              "draws": [
+                "us-constitution-and-federalism",
+                "us-institutions"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

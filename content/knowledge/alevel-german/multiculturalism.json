@@ -1,0 +1,42 @@
+{
+ "summary": "Immigration, integration and racism in German-speaking society.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Die Gastarbeiter.",
+    "Integration und Sprache.",
+    "Rassismus."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "die Einwanderung",
+   "immigration"
+  ],
+  [
+   "die Integration",
+   "integration"
+  ],
+  [
+   "der Rassismus",
+   "racism"
+  ],
+  [
+   "der Flüchtling",
+   "refugee"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: die Einwanderung",
+   [
+    "immigration"
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

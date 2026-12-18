@@ -1,0 +1,53 @@
+{
+ "summary": "The nervous and endocrine systems, neurons, localisation of function, brain plasticity, ways of studying the brain and biological rhythms.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Central and peripheral nervous systems; fight or flight.",
+    "Neurons and synaptic transmission.",
+    "Localisation: motor, somatosensory, visual, auditory, Broca's and Wernicke's areas.",
+    "Plasticity and functional recovery.",
+    "fMRI, EEG, ERPs, post-mortems.",
+    "Circadian, infradian, ultradian rhythms."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Synaptic transmission",
+   "Chemical communication between neurons."
+  ],
+  [
+   "Plasticity",
+   "The brain's ability to change through experience."
+  ],
+  [
+   "Circadian rhythm",
+   "A roughly 24-hour biological cycle."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which area is responsible for speech production?",
+   [
+    "Broca's area."
+   ]
+  ],
+  [
+   3,
+   16,
+   "Discuss research into localisation of function in the brain.",
+   [
+    "Accurate knowledge of theory / research.",
+    "Research evidence described.",
+    "Evaluation: supporting / contradicting evidence.",
+    "Methodological issues considered.",
+    "Issues and debates / applications.",
+    "Clear, coherent argument."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "summary": "Oxidation states, half-equations, electrochemical cells, standard electrode potentials and redox titrations.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "OIL RIG; oxidation states.",
+    "Standard hydrogen electrode is 0.00 V.",
+    "E°cell = E°(positive) − E°(negative); more positive E° is the better oxidising agent.",
+    "Fuel cells and rechargeable cells."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Oxidising agent",
+   "A species that accepts electrons and is reduced."
+  ],
+  [
+   "Standard electrode potential",
+   "The e.m.f. of a half-cell compared with the standard hydrogen electrode under standard conditions."
+  ],
+  [
+   "Half-equation",
+   "An equation showing the electrons gained or lost by one species."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V. Find E°cell.",
+   [
+    "0.34 − (−0.76).",
+    "1.10 V."
+   ]
+  ],
+  [
+   1,
+   1,
+   "State the oxidation state of Mn in MnO₄⁻.",
+   [
+    "+7."
+   ]
+  ]
+ ]
+}

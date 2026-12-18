@@ -1,0 +1,39 @@
+{
+ "summary": "Telescopes, classifying stars, the Hertzsprung-Russell diagram, Doppler effect, Hubble's law and cosmology.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Wien's law λmax T = 2.9 × 10⁻³ m K; Stefan's law P = σAT⁴.",
+    "Absolute and apparent magnitude; parsecs and light years.",
+    "Hubble's law v = H₀d; red shift z = v/c.",
+    "Evidence for the Big Bang: red shift, CMB, helium abundance."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Absolute magnitude",
+   "The apparent magnitude a star would have at 10 parsecs."
+  ],
+  [
+   "Hubble constant",
+   "The ratio of a galaxy's recession speed to its distance."
+  ],
+  [
+   "Parsec",
+   "The distance at which 1 AU subtends an angle of 1 arcsecond."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A star's peak wavelength is 500 nm. Find its surface temperature.",
+   [
+    "T = 2.9 × 10⁻³ / 5.0 × 10⁻⁷.",
+    "5,800 K."
+   ]
+  ]
+ ]
+}

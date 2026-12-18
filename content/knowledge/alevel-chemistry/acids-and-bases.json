@@ -1,0 +1,49 @@
+{
+ "summary": "Brønsted-Lowry acids and bases, pH of strong and weak acids, Ka, Kw, buffers and titration curves.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "pH = −log[H⁺]; Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 298 K.",
+    "Weak acids: Ka = [H⁺]²/[HA] (approximation).",
+    "Buffers resist pH change; acidic buffer = weak acid + its salt.",
+    "Choose an indicator whose range lies within the steep part of the titration curve."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Brønsted-Lowry acid",
+   "A proton donor."
+  ],
+  [
+   "Ka",
+   "The acid dissociation constant."
+  ],
+  [
+   "Buffer",
+   "A solution that resists changes in pH when small amounts of acid or base are added."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Find the pH of 0.01 mol/dm³ HCl.",
+   [
+    "[H⁺] = 0.01.",
+    "pH = 2."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Find the pH of 0.1 mol/dm³ ethanoic acid. (Ka = 1.7 × 10⁻⁵)",
+   [
+    "[H⁺] = √(1.7 × 10⁻⁵ × 0.1).",
+    "= 1.30 × 10⁻³.",
+    "pH = 2.89."
+   ]
+  ]
+ ]
+}

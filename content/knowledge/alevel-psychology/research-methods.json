@@ -1,0 +1,53 @@
+{
+ "summary": "Experimental and non-experimental methods, design, sampling, ethics, data handling and statistics.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Lab, field, natural and quasi-experiments.",
+    "Independent groups, repeated measures, matched pairs.",
+    "Sampling: random, systematic, stratified, opportunity, volunteer.",
+    "Reliability and validity.",
+    "Statistical tests: sign test, Mann-Whitney, Wilcoxon, Spearman, chi-squared."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Operationalisation",
+   "Defining variables so they can be measured."
+  ],
+  [
+   "Internal validity",
+   "Whether the study measured what it intended."
+  ],
+  [
+   "Demand characteristics",
+   "Cues that let participants guess the aim."
+  ],
+  [
+   "Type I error",
+   "Wrongly rejecting a true null hypothesis (false positive)."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is a type I error?",
+   [
+    "Rejecting a true null hypothesis (a false positive)."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Give one strength and one weakness of repeated measures.",
+   [
+    "Strength: controls participant variables.",
+    "Weakness: order effects.",
+    "Explanation."
+   ]
+  ]
+ ]
+}

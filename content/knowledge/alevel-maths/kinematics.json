@@ -1,0 +1,61 @@
+{
+ "summary": "Motion in a straight line and in two dimensions: displacement, velocity and acceleration, SUVAT equations, graphs, calculus methods and projectiles.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "SUVAT (constant acceleration): v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t.",
+    "Velocity is the gradient of displacement-time; displacement is the area under velocity-time.",
+    "Variable acceleration: v = ds/dt, a = dv/dt; integrate to go the other way.",
+    "Projectiles: horizontal velocity constant, vertical acceleration g downwards."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Displacement",
+   "Distance in a given direction from a fixed point."
+  ],
+  [
+   "Velocity",
+   "Rate of change of displacement."
+  ],
+  [
+   "Acceleration",
+   "Rate of change of velocity."
+  ],
+  [
+   "Projectile",
+   "An object moving under gravity alone after being launched."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "A car accelerates from rest at 2 m/s² for 5 s. Find its final speed.",
+   [
+    "10 m/s."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A stone is dropped from 20 m. How long does it take to hit the ground? (g = 9.8)",
+   [
+    "20 = ½ × 9.8t².",
+    "t = 2.02 s."
+   ]
+  ],
+  [
+   3,
+   3,
+   "A particle has velocity v = 3t² − 4t. Find its displacement between t = 0 and t = 2.",
+   [
+    "s = ∫(3t² − 4t) dt.",
+    "= [t³ − 2t²] from 0 to 2.",
+    "= 0 m."
+   ]
+  ]
+ ]
+}

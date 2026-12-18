@@ -1,0 +1,60 @@
+{
+ "summary": "DNA, genes and chromosomes, protein synthesis, meiosis, mutations, genetic diversity and adaptation, species and taxonomy, and biodiversity.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Genes code for polypeptides; the genetic code is triplet, degenerate, non-overlapping and universal.",
+    "Transcription (mRNA from DNA) and translation (at ribosomes with tRNA).",
+    "Meiosis gives variation via crossing over and independent segregation.",
+    "Natural selection: directional and stabilising.",
+    "Classification hierarchy; Simpson's diversity index."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Codon",
+   "A sequence of three bases on mRNA that codes for an amino acid."
+  ],
+  [
+   "Transcription",
+   "Making mRNA from a DNA template."
+  ],
+  [
+   "Translation",
+   "Making a polypeptide from mRNA at a ribosome."
+  ],
+  [
+   "Crossing over",
+   "Exchange of genetic material between homologous chromosomes in meiosis."
+  ],
+  [
+   "Species",
+   "Organisms that can interbreed to produce fertile offspring."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Explain how meiosis produces genetic variation.",
+   [
+    "Crossing over between homologous chromosomes.",
+    "Independent segregation of chromosomes.",
+    "Produces new combinations of alleles in gametes."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Describe translation.",
+   [
+    "mRNA attaches to a ribosome.",
+    "tRNA anticodons pair with mRNA codons.",
+    "Each tRNA carries a specific amino acid.",
+    "Peptide bonds join amino acids; ATP provides energy."
+   ]
+  ]
+ ]
+}

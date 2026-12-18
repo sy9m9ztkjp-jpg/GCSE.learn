@@ -1,0 +1,40 @@
+{
+ "summary": "Key A-level German grammar: cases, word order, subjunctive and the passive.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Nominativ, Akkusativ, Dativ, Genitiv.",
+    "Verb-final word order after weil, dass, obwohl.",
+    "Konjunktiv II: würde, hätte, wäre.",
+    "Das Passiv: werden + Partizip."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "weil",
+   "because"
+  ],
+  [
+   "obwohl",
+   "although"
+  ],
+  [
+   "dass",
+   "that"
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Join 'Ich lerne Deutsch' and 'es ist nützlich' with 'weil'.",
+   [
+    "Ich lerne Deutsch, weil es",
+    "nützlich ist."
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

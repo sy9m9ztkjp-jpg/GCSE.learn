@@ -1,0 +1,40 @@
+{
+ "summary": "Key A-level French grammar: the subjunctive, tenses, passive and complex structures.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Le subjonctif après il faut que, bien que, pour que.",
+    "Le plus-que-parfait, le futur antérieur, le conditionnel passé.",
+    "La voix passive: être + participe passé.",
+    "Les pronoms relatifs: dont, lequel."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "il faut que",
+   "it is necessary that"
+  ],
+  [
+   "bien que",
+   "although"
+  ],
+  [
+   "dont",
+   "of which / whose"
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Rewrite 'Je fais mes devoirs' after 'Il faut que'.",
+   [
+    "Il faut que je fasse",
+    "mes devoirs."
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

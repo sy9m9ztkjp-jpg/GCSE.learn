@@ -1,0 +1,269 @@
+{
+  "id": "alevel-english-literature",
+  "name": "English Literature",
+  "icon": "BookOpen",
+  "group": "core",
+  "order": 105,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7712",
+      "examNote": "Paper 1: Love through the ages. Paper 2: Texts in shared contexts. Non-exam assessment (20%).",
+      "papers": [
+        {
+          "id": "love-through-the-ages",
+          "name": "Love through the ages",
+          "topics": [
+            {
+              "id": "shakespeare-play",
+              "title": "Shakespeare play",
+              "draws": [
+                "shakespeare-and-tragedy"
+              ]
+            },
+            {
+              "id": "unseen-poetry",
+              "title": "Unseen poetry",
+              "draws": [
+                "unseen-and-close-reading",
+                "poetry"
+              ]
+            },
+            {
+              "id": "comparing-prose-texts",
+              "title": "Comparing prose texts",
+              "draws": [
+                "prose-and-the-novel",
+                "comparative-and-contextual-study"
+              ]
+            },
+            {
+              "id": "poetry-anthology",
+              "title": "Poetry anthology",
+              "draws": [
+                "poetry"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texts-in-shared-contexts",
+          "name": "Texts in shared contexts",
+          "topics": [
+            {
+              "id": "ww1-and-its-aftermath-or-modern-times",
+              "title": "WW1 and its aftermath or Modern times",
+              "draws": [
+                "comparative-and-contextual-study",
+                "prose-and-the-novel",
+                "drama"
+              ]
+            },
+            {
+              "id": "unseen-prose-extract",
+              "title": "Unseen prose extract",
+              "draws": [
+                "unseen-and-close-reading"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "independent-critical-study",
+          "name": "Independent critical study",
+          "topics": [
+            {
+              "id": "coursework",
+              "title": "Coursework",
+              "draws": [
+                "coursework-nea",
+                "critical-theory"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "AQA A"
+    },
+    "aqa-b": {
+      "specCode": "7717",
+      "examNote": "Paper 1: Literary genres (tragedy or comedy). Paper 2: Texts and genres (crime or political and social protest writing). NEA: Theory and independence.",
+      "papers": [
+        {
+          "id": "literary-genres",
+          "name": "Literary genres",
+          "topics": [
+            {
+              "id": "aspects-of-tragedy-or-comedy",
+              "title": "Aspects of tragedy or comedy",
+              "draws": [
+                "shakespeare-and-tragedy",
+                "drama"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "texts-and-genres",
+          "name": "Texts and genres",
+          "topics": [
+            {
+              "id": "elements-of-crime-writing-or-political-and-social-protest-wr",
+              "title": "Elements of crime writing or political and social protest writing",
+              "draws": [
+                "prose-and-the-novel",
+                "poetry",
+                "comparative-and-contextual-study"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theory-and-independence",
+          "name": "Theory and independence",
+          "topics": [
+            {
+              "id": "critical-anthology-and-coursework",
+              "title": "Critical anthology and coursework",
+              "draws": [
+                "critical-theory",
+                "coursework-nea"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "AQA B"
+    },
+    "edexcel": {
+      "specCode": "9ET0",
+      "examNote": "Paper 1: Drama. Paper 2: Prose. Paper 3: Poetry. Coursework (20%).",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "drama-shakespeare-and-another-play",
+              "title": "Drama: Shakespeare and another play",
+              "draws": [
+                "shakespeare-and-tragedy",
+                "drama"
+              ]
+            },
+            {
+              "id": "prose-two-thematically-linked-novels",
+              "title": "Prose: two thematically linked novels",
+              "draws": [
+                "prose-and-the-novel",
+                "comparative-and-contextual-study"
+              ]
+            },
+            {
+              "id": "poetry-anthology-and-a-named-poet",
+              "title": "Poetry: anthology and a named poet",
+              "draws": [
+                "poetry",
+                "unseen-and-close-reading"
+              ]
+            },
+            {
+              "id": "coursework",
+              "title": "Coursework",
+              "draws": [
+                "coursework-nea",
+                "critical-theory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H472",
+      "examNote": "Component 1: Shakespeare and drama and poetry pre-1900. Component 2: Comparative and contextual study. Coursework (20%).",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "shakespeare",
+              "title": "Shakespeare",
+              "draws": [
+                "shakespeare-and-tragedy"
+              ]
+            },
+            {
+              "id": "drama-and-poetry-pre-1900",
+              "title": "Drama and poetry pre-1900",
+              "draws": [
+                "drama",
+                "poetry"
+              ]
+            },
+            {
+              "id": "comparative-and-contextual-study",
+              "title": "Comparative and contextual study",
+              "draws": [
+                "comparative-and-contextual-study",
+                "prose-and-the-novel",
+                "unseen-and-close-reading"
+              ]
+            },
+            {
+              "id": "coursework-close-reading-and-comparative-essay",
+              "title": "Coursework: close reading and comparative essay",
+              "draws": [
+                "coursework-nea",
+                "critical-theory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "eduqas": {
+      "specCode": "A720QS",
+      "examNote": "Poetry, drama, unseen texts and prose study, with a coursework prose study.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "poetry",
+              "title": "Poetry",
+              "draws": [
+                "poetry"
+              ]
+            },
+            {
+              "id": "drama-including-shakespeare",
+              "title": "Drama including Shakespeare",
+              "draws": [
+                "shakespeare-and-tragedy",
+                "drama"
+              ]
+            },
+            {
+              "id": "unseen-texts",
+              "title": "Unseen texts",
+              "draws": [
+                "unseen-and-close-reading"
+              ]
+            },
+            {
+              "id": "prose-study-coursework",
+              "title": "Prose study (coursework)",
+              "draws": [
+                "prose-and-the-novel",
+                "coursework-nea"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

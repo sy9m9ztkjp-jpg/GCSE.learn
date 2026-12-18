@@ -1,0 +1,49 @@
+{
+ "summary": "Particle physics, the photoelectric effect, energy levels and wave-particle duality.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Hadrons (baryons, mesons) and leptons; quarks; conservation laws.",
+    "Photoelectric effect: hf = φ + Ek(max).",
+    "Energy levels: photon energy = difference between levels.",
+    "de Broglie wavelength λ = h/mv."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Work function",
+   "The minimum energy needed to release an electron from a metal surface."
+  ],
+  [
+   "Threshold frequency",
+   "The minimum frequency of light that causes photoemission."
+  ],
+  [
+   "Antiparticle",
+   "A particle with the same mass but opposite charge."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Light of frequency 1.0 × 10¹⁵ Hz hits a metal with work function 3.0 × 10⁻¹⁹ J. Find Ek(max). (h = 6.63 × 10⁻³⁴)",
+   [
+    "hf = 6.63 × 10⁻¹⁹ J.",
+    "Ek = 3.63 × 10⁻¹⁹ J."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Explain why the photoelectric effect supports the particle model of light.",
+   [
+    "Emission is instant.",
+    "Depends on frequency not intensity (threshold frequency).",
+    "One photon gives its energy to one electron."
+   ]
+  ]
+ ]
+}

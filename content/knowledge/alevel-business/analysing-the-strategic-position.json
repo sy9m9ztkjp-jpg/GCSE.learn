@@ -1,0 +1,38 @@
+{
+ "summary": "Mission and objectives, financial ratio analysis, the external environment, competition and investment appraisal.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "SWOT and PESTLE.",
+    "Porter's five forces.",
+    "Ratios: ROCE, current ratio, gearing.",
+    "Investment appraisal: payback, ARR, NPV."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "ROCE",
+   "Return on capital employed: operating profit ÷ capital employed × 100."
+  ],
+  [
+   "Gearing",
+   "The proportion of capital from long-term debt."
+  ],
+  [
+   "Net present value",
+   "Discounted future cash flows minus the investment."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What does gearing measure?",
+   [
+    "The proportion of capital from long-term borrowing."
+   ]
+  ]
+ ]
+}

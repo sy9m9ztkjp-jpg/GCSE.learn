@@ -1,0 +1,34 @@
+{
+ "summary": "Hyperbolic functions sinh, cosh and tanh are defined using exponentials and have identities similar to trig functions.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "sinh x = (eˣ − e⁻ˣ)/2; cosh x = (eˣ + e⁻ˣ)/2.",
+    "cosh²x − sinh²x = 1.",
+    "arsinh x = ln(x + √(x² + 1))."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hyperbolic sine",
+   "sinh x = (eˣ − e⁻ˣ)/2."
+  ],
+  [
+   "Hyperbolic cosine",
+   "cosh x = (eˣ + e⁻ˣ)/2."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Show that cosh²x − sinh²x = 1.",
+   [
+    "Expand using the exponential definitions.",
+    "(e²ˣ + 2 + e⁻²ˣ − e²ˣ + 2 − e⁻²ˣ)/4 = 1."
+   ]
+  ]
+ ]
+}

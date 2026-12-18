@@ -1,0 +1,40 @@
+{
+ "summary": "The IRP: you research a topic linked to the target country, then present and discuss it in the speaking exam.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Choose a topic of personal interest linked to the culture.",
+    "Use at least two sources in the target language.",
+    "Prepare a two-minute presentation.",
+    "Be ready to discuss and defend your findings."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "la recherche",
+   "research"
+  ],
+  [
+   "la source",
+   "source"
+  ],
+  [
+   "la conclusion",
+   "conclusion"
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Give two requirements of the IRP.",
+   [
+    "Linked to a country / community where the language is spoken.",
+    "At least two target-language sources."
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

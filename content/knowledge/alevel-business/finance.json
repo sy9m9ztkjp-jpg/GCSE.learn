@@ -1,0 +1,39 @@
+{
+ "summary": "Financial objectives, budgets, cash flow, break-even, profitability and sources of finance.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Break-even = fixed costs ÷ contribution per unit.",
+    "Cash flow forecasts.",
+    "Budgets and variance analysis.",
+    "Internal and external finance."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Contribution",
+   "Selling price minus variable cost per unit."
+  ],
+  [
+   "Break-even",
+   "The output where total revenue equals total costs."
+  ],
+  [
+   "Cash flow",
+   "Money flowing in and out of a business."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Fixed costs £10,000, price £15, variable cost £5. Calculate break-even.",
+   [
+    "Contribution = £10.",
+    "1,000 units."
+   ]
+  ]
+ ]
+}

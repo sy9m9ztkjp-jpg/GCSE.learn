@@ -1,0 +1,57 @@
+{
+ "summary": "Origins of psychology and the major approaches: behaviourist, social learning, cognitive, biological, psychodynamic and humanistic.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Wundt and introspection.",
+    "Behaviourism: classical and operant conditioning.",
+    "Social learning theory (Bandura): modelling, vicarious reinforcement.",
+    "Cognitive: schema, inference, cognitive neuroscience.",
+    "Biological: genes, neurochemistry, evolution.",
+    "Psychodynamic (Freud) and humanistic (Maslow, Rogers)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Classical conditioning",
+   "Learning by association."
+  ],
+  [
+   "Operant conditioning",
+   "Learning through reinforcement and punishment."
+  ],
+  [
+   "Vicarious reinforcement",
+   "Learning by seeing others rewarded."
+  ],
+  [
+   "Self-actualisation",
+   "Reaching one's full potential (Maslow)."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Who carried out the Bobo doll studies?",
+   [
+    "Albert Bandura."
+   ]
+  ],
+  [
+   3,
+   16,
+   "Compare the behaviourist and humanistic approaches.",
+   [
+    "Accurate knowledge of theory / research.",
+    "Research evidence described.",
+    "Evaluation: supporting / contradicting evidence.",
+    "Methodological issues considered.",
+    "Issues and debates / applications.",
+    "Clear, coherent argument."
+   ]
+  ]
+ ]
+}

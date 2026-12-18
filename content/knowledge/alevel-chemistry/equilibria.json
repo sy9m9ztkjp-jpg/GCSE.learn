@@ -1,0 +1,48 @@
+{
+ "summary": "Dynamic equilibrium, Le Chatelier's principle, Kc and Kp.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Kc = [products]^coefficients / [reactants]^coefficients.",
+    "Kp uses partial pressures: p = mole fraction × total pressure.",
+    "Only temperature changes the value of K."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Dynamic equilibrium",
+   "Forward and reverse rates are equal in a closed system."
+  ],
+  [
+   "Kc",
+   "The equilibrium constant in terms of concentrations."
+  ],
+  [
+   "Partial pressure",
+   "The pressure a gas in a mixture would exert alone."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Write the Kc expression for N₂ + 3H₂ ⇌ 2NH₃.",
+   [
+    "Kc = [NH₃]² / ([N₂][H₂]³).",
+    "Correct powers."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Explain the effect of increasing temperature on Kc for an exothermic reaction.",
+   [
+    "Equilibrium shifts in the endothermic (reverse) direction.",
+    "Less product, more reactant.",
+    "Kc decreases."
+   ]
+  ]
+ ]
+}

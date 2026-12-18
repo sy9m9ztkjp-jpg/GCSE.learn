@@ -1,0 +1,54 @@
+{
+ "summary": "Number systems, binary arithmetic, floating point, character sets, images, sound, compression and encryption.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Binary, denary, hex.",
+    "Two's complement; fixed and floating point; normalisation.",
+    "ASCII and Unicode.",
+    "Bitmaps: resolution, colour depth. Sound: sample rate, bit depth.",
+    "Lossy and lossless compression; RLE; dictionary.",
+    "Caesar and Vernam ciphers."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Two's complement",
+   "A way of representing negative binary integers."
+  ],
+  [
+   "Normalisation",
+   "Adjusting floating point so precision is maximised."
+  ],
+  [
+   "Colour depth",
+   "The number of bits per pixel."
+  ],
+  [
+   "Vernam cipher",
+   "A one-time pad cipher that is theoretically unbreakable."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Convert −5 to 8-bit two's complement.",
+   [
+    "5 = 00000101.",
+    "−5 = 11111011."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Calculate the size of a 100 × 100 image with 8-bit colour depth, in bytes.",
+   [
+    "100 × 100 × 8 bits.",
+    "10,000 bytes."
+   ]
+  ]
+ ]
+}

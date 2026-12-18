@@ -1,0 +1,68 @@
+{
+ "summary": "Data types, programming constructs, subroutines, recursion, object-oriented programming and exception handling.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Data types: integer, real, Boolean, character, string, records, arrays.",
+    "Sequence, selection, iteration.",
+    "Local and global variables; parameters by value and by reference.",
+    "Recursion needs a base case.",
+    "OOP: classes, objects, encapsulation, inheritance, polymorphism, aggregation, composition."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Recursion",
+   "A subroutine that calls itself."
+  ],
+  [
+   "Encapsulation",
+   "Keeping an object's data and methods together and hiding its internal state."
+  ],
+  [
+   "Inheritance",
+   "A class taking on the attributes and methods of a parent class."
+  ],
+  [
+   "Polymorphism",
+   "One method behaving differently depending on the object."
+  ],
+  [
+   "Base case",
+   "The condition that stops recursion."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is a base case?",
+   [
+    "The condition that stops a recursive subroutine."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain the difference between passing by value and by reference.",
+   [
+    "By value passes a copy.",
+    "By reference passes the memory address.",
+    "Changes by reference affect the original."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain three benefits of OOP.",
+   [
+    "Encapsulation protects data.",
+    "Inheritance allows code reuse.",
+    "Polymorphism allows flexible code.",
+    "Easier to maintain / modular."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "alevel-religious-studies",
+  "name": "Religious Studies",
+  "icon": "Sparkles",
+  "group": "humanities",
+  "order": 108,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7062",
+      "examNote": "Paper 1: Philosophy of religion and ethics. Paper 2: Study of religion and dialogues.",
+      "papers": [
+        {
+          "id": "philosophy-of-religion-and-ethics",
+          "name": "Philosophy of religion and ethics",
+          "topics": [
+            {
+              "id": "arguments-for-the-existence-of-god",
+              "title": "Arguments for the existence of God",
+              "draws": [
+                "arguments-for-the-existence-of-god"
+              ]
+            },
+            {
+              "id": "evil-and-suffering",
+              "title": "Evil and suffering",
+              "draws": [
+                "the-problem-of-evil"
+              ]
+            },
+            {
+              "id": "religious-experience",
+              "title": "Religious experience",
+              "draws": [
+                "religious-experience"
+              ]
+            },
+            {
+              "id": "religious-language",
+              "title": "Religious language",
+              "draws": [
+                "religious-language"
+              ]
+            },
+            {
+              "id": "ethical-theories",
+              "title": "Ethical theories",
+              "draws": [
+                "ethical-theories"
+              ]
+            },
+            {
+              "id": "issues-of-human-life-and-death-and-animal-life",
+              "title": "Issues of human life and death, and animal life",
+              "draws": [
+                "applied-ethics"
+              ]
+            },
+            {
+              "id": "meta-ethics-and-conscience",
+              "title": "Meta-ethics and conscience",
+              "draws": [
+                "meta-ethics-and-conscience"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "study-of-religion-and-dialogues",
+          "name": "Study of religion and dialogues",
+          "topics": [
+            {
+              "id": "christianity-beliefs-sources-and-practices",
+              "title": "Christianity: beliefs, sources and practices",
+              "draws": [
+                "christian-thought"
+              ]
+            },
+            {
+              "id": "dialogues-between-religion-philosophy-and-ethics",
+              "title": "Dialogues between religion, philosophy and ethics",
+              "draws": [
+                "arguments-for-the-existence-of-god",
+                "ethical-theories"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H573",
+      "examNote": "Three 2-hour papers: Philosophy of religion, Religion and ethics, Developments in religious thought.",
+      "papers": [
+        {
+          "id": "philosophy-of-religion",
+          "name": "Philosophy of religion",
+          "topics": [
+            {
+              "id": "ancient-philosophical-influences-and-the-soul",
+              "title": "Ancient philosophical influences and the soul",
+              "draws": [
+                "arguments-for-the-existence-of-god"
+              ]
+            },
+            {
+              "id": "arguments-about-the-existence-of-god",
+              "title": "Arguments about the existence of God",
+              "draws": [
+                "arguments-for-the-existence-of-god"
+              ]
+            },
+            {
+              "id": "religious-experience",
+              "title": "Religious experience",
+              "draws": [
+                "religious-experience"
+              ]
+            },
+            {
+              "id": "the-problem-of-evil",
+              "title": "The problem of evil",
+              "draws": [
+                "the-problem-of-evil"
+              ]
+            },
+            {
+              "id": "the-nature-of-god-and-religious-language",
+              "title": "The nature of God and religious language",
+              "draws": [
+                "religious-language"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "religion-and-ethics",
+          "name": "Religion and ethics",
+          "topics": [
+            {
+              "id": "normative-ethical-theories",
+              "title": "Normative ethical theories",
+              "draws": [
+                "ethical-theories"
+              ]
+            },
+            {
+              "id": "applied-ethics-euthanasia-business-ethics-sexual-ethics",
+              "title": "Applied ethics: euthanasia, business ethics, sexual ethics",
+              "draws": [
+                "applied-ethics"
+              ]
+            },
+            {
+              "id": "meta-ethics-and-conscience",
+              "title": "Meta-ethics and conscience",
+              "draws": [
+                "meta-ethics-and-conscience"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "developments-in-christian-thought",
+          "name": "Developments in Christian thought",
+          "topics": [
+            {
+              "id": "christian-thought",
+              "title": "Christian thought",
+              "draws": [
+                "christian-thought"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9RS0",
+      "examNote": "Philosophy of religion, religion and ethics, and the study of a religion, plus optional New Testament studies.",
+      "papers": [
+        {
+          "id": "papers",
+          "name": "Papers",
+          "topics": [
+            {
+              "id": "philosophy-of-religion",
+              "title": "Philosophy of religion",
+              "draws": [
+                "arguments-for-the-existence-of-god",
+                "the-problem-of-evil",
+                "religious-experience",
+                "religious-language"
+              ]
+            },
+            {
+              "id": "religion-and-ethics",
+              "title": "Religion and ethics",
+              "draws": [
+                "ethical-theories",
+                "applied-ethics",
+                "meta-ethics-and-conscience"
+              ]
+            },
+            {
+              "id": "study-of-religion",
+              "title": "Study of religion",
+              "draws": [
+                "christian-thought"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "eduqas": {
+      "specCode": "A120QS",
+      "examNote": "A study of religion, philosophy of religion, and religion and ethics.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "a-study-of-religion",
+              "title": "A study of religion",
+              "draws": [
+                "christian-thought"
+              ]
+            },
+            {
+              "id": "philosophy-of-religion",
+              "title": "Philosophy of religion",
+              "draws": [
+                "arguments-for-the-existence-of-god",
+                "the-problem-of-evil",
+                "religious-experience",
+                "religious-language"
+              ]
+            },
+            {
+              "id": "religion-and-ethics",
+              "title": "Religion and ethics",
+              "draws": [
+                "ethical-theories",
+                "applied-ethics",
+                "meta-ethics-and-conscience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

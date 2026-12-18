@@ -1,0 +1,53 @@
+{
+ "summary": "Collision theory, the Maxwell-Boltzmann distribution, catalysts, rate equations, orders of reaction, rate constants and the Arrhenius equation.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Rate = k[A]ᵐ[B]ⁿ; orders found experimentally.",
+    "Half-life is constant for first-order reactions.",
+    "The rate-determining step is the slowest step.",
+    "Arrhenius: k = Ae^(−Ea/RT)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Activation energy",
+   "The minimum energy for a reaction to occur."
+  ],
+  [
+   "Rate constant",
+   "k, the constant in the rate equation."
+  ],
+  [
+   "Order of reaction",
+   "The power to which a concentration is raised in the rate equation."
+  ],
+  [
+   "Rate-determining step",
+   "The slowest step in a reaction mechanism."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Rate = k[A]²[B]. What happens to the rate if [A] doubles?",
+   [
+    "Rate × 2².",
+    "Rate quadruples."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Use the Maxwell-Boltzmann distribution to explain how a catalyst increases the rate.",
+   [
+    "Provides an alternative route with lower activation energy.",
+    "More particles have energy ≥ Ea.",
+    "More successful collisions per second."
+   ]
+  ]
+ ]
+}

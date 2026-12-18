@@ -1,0 +1,29 @@
+{
+ "summary": "Polar coordinates (r, θ) describe points by distance and angle. You sketch polar curves and find the areas they enclose.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "x = r cos θ, y = r sin θ, r² = x² + y².",
+    "Area = ½∫r² dθ."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Polar coordinates",
+   "Coordinates giving a point's distance r from the pole and angle θ from the initial line."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Convert the Cartesian point (1, 1) to polar coordinates.",
+   [
+    "r = √2.",
+    "θ = π/4."
+   ]
+  ]
+ ]
+}

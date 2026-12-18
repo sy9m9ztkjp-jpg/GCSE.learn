@@ -1,7 +1,7 @@
 import {
   Atom, Calculator, BookOpen, Brain, Briefcase, ChefHat, Clapperboard, Cpu, Drama, Dumbbell, FlaskConical,
   Globe, Landmark, Languages, Leaf, Microscope, Music, Palette, PenLine, Ruler, Sigma, Sparkles, Users,
-  BookMarked, type LucideIcon,
+  BookMarked, TrendingUp, Scale, type LucideIcon,
 } from "lucide-react";
 
 /*
@@ -11,7 +11,7 @@ import {
  */
 const ICONS: Record<string, LucideIcon> = {
   Atom, Calculator, BookOpen, Brain, Briefcase, ChefHat, Clapperboard, Cpu, Drama, Dumbbell, FlaskConical,
-  Globe, Landmark, Languages, Leaf, Microscope, Music, Palette, PenLine, Ruler, Sigma, Sparkles, Users,
+  Globe, Landmark, Languages, Leaf, Microscope, Music, Palette, PenLine, Ruler, Sigma, Sparkles, Users, TrendingUp, Scale,
 };
 
 export function SubjectIcon({ name, className }: { name: string; className?: string }) {

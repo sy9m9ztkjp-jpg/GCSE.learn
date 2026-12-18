@@ -1,0 +1,42 @@
+{
+ "summary": "Artistic culture: festivals and traditions, art and architecture, Berlin's cultural life.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Feste und Traditionen.",
+    "Kunst und Architektur: das Bauhaus.",
+    "Das Berliner Kulturleben."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "das Fest",
+   "festival"
+  ],
+  [
+   "die Kunst",
+   "art"
+  ],
+  [
+   "die Architektur",
+   "architecture"
+  ],
+  [
+   "die Tradition",
+   "tradition"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: das Fest",
+   [
+    "festival"
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

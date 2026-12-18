@@ -1,0 +1,51 @@
+{
+ "summary": "Defining abnormality and explaining and treating phobias, depression and OCD.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Definitions: statistical infrequency, deviation from social norms, failure to function, deviation from ideal mental health.",
+    "Phobias: two-process model; systematic desensitisation and flooding.",
+    "Depression: Beck's negative triad, Ellis' ABC; CBT.",
+    "OCD: genetic and neural explanations; SSRIs."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Systematic desensitisation",
+   "Gradually exposing a person to a feared stimulus while relaxed."
+  ],
+  [
+   "Negative triad",
+   "Beck's negative views of self, world and future."
+  ],
+  [
+   "SSRI",
+   "A selective serotonin reuptake inhibitor, an antidepressant drug."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the treatment based on gradual exposure with relaxation.",
+   [
+    "Systematic desensitisation."
+   ]
+  ],
+  [
+   3,
+   16,
+   "Discuss the cognitive approach to explaining and treating depression.",
+   [
+    "Accurate knowledge of theory / research.",
+    "Research evidence described.",
+    "Evaluation: supporting / contradicting evidence.",
+    "Methodological issues considered.",
+    "Issues and debates / applications.",
+    "Clear, coherent argument."
+   ]
+  ]
+ ]
+}

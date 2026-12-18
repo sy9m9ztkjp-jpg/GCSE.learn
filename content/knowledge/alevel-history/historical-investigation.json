@@ -1,0 +1,40 @@
+{
+ "summary": "The NEA: an independently researched essay (about 3,000-4,500 words) evaluating historians' interpretations and primary sources.",
+ "sections": [
+  {
+   "h": "Advice",
+   "b": [
+    "Choose a focused, debatable question over about 100 years (AQA).",
+    "Evaluate primary sources for provenance and value.",
+    "Analyse historians' interpretations.",
+    "Reach a supported judgement."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Provenance",
+   "Who produced a source, when and why."
+  ],
+  [
+   "Historiography",
+   "The study of how historians have interpreted the past."
+  ],
+  [
+   "Interpretation",
+   "A historian's view of the past."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Give three things to consider when evaluating a source's provenance.",
+   [
+    "Author.",
+    "Date / context.",
+    "Purpose / audience."
+   ]
+  ]
+ ]
+}

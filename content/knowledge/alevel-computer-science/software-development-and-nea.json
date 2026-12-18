@@ -1,0 +1,38 @@
+{
+ "summary": "The software development life cycle, methodologies, testing and the programming project (NEA).",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Analysis, design, implementation, testing, evaluation.",
+    "Waterfall and agile methodologies.",
+    "Testing: normal, boundary, erroneous.",
+    "NEA: documented project solving a real problem."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Agile",
+   "An iterative development approach with frequent feedback."
+  ],
+  [
+   "Boundary data",
+   "Test data at the edge of valid ranges."
+  ],
+  [
+   "Waterfall model",
+   "A linear development model."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is boundary test data?",
+   [
+    "Data at the edge of the valid range."
+   ]
+  ]
+ ]
+}

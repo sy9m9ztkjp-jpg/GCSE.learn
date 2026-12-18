@@ -1,0 +1,46 @@
+{
+ "summary": "UK electoral systems and voting behaviour.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "FPTP, AMS, STV, supplementary vote.",
+    "Referendums.",
+    "Voting behaviour: class, age, region, media, valence."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "First past the post",
+   "A plurality system where the candidate with most votes wins."
+  ],
+  [
+   "Proportional representation",
+   "A system where seats match vote share."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which system elects the House of Commons?",
+   [
+    "First past the post."
+   ]
+  ],
+  [
+   3,
+   30,
+   "Evaluate whether FPTP should be replaced.",
+   [
+    "Accurate knowledge of political concepts and institutions.",
+    "Relevant, recent examples.",
+    "Analysis of arguments.",
+    "Evaluation of competing views.",
+    "Substantiated judgement.",
+    "Coherent structure."
+   ]
+  ]
+ ]
+}

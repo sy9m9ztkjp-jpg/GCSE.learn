@@ -1,0 +1,67 @@
+{
+ "summary": "Coastal processes and landforms, sediment cells, sea level change and coastal management.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Wave types: constructive and destructive.",
+    "Erosion processes: hydraulic action, abrasion, attrition, solution.",
+    "Landforms: cliffs, wave-cut platforms, caves to stacks, spits, bars, tombolos.",
+    "Sediment cells and budgets.",
+    "Eustatic and isostatic sea level change.",
+    "Hard and soft engineering; shoreline management plans."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Sediment cell",
+   "A stretch of coast where sediment movement is largely self-contained."
+  ],
+  [
+   "Longshore drift",
+   "Movement of sediment along a coast by waves."
+  ],
+  [
+   "Eustatic change",
+   "A global change in sea level."
+  ],
+  [
+   "Isostatic change",
+   "A local change in land level relative to the sea."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name a landform of coastal deposition.",
+   [
+    "Spit / bar / tombolo / beach."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain the formation of a wave-cut platform.",
+   [
+    "Erosion at the base of a cliff forms a notch.",
+    "Cliff collapses and retreats.",
+    "Leaves a gently sloping rocky platform."
+   ]
+  ],
+  [
+   3,
+   20,
+   "Assess the costs and benefits of hard engineering approaches to coastal management.",
+   [
+    "Accurate geographical knowledge.",
+    "Use of named examples / case studies.",
+    "Analysis of processes and interrelationships.",
+    "Evaluation weighing different factors.",
+    "Sustained argument.",
+    "Substantiated conclusion."
+   ]
+  ]
+ ]
+}

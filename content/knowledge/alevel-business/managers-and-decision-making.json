@@ -1,0 +1,35 @@
+{
+ "summary": "Management styles, leadership, decision-making models, decision trees and stakeholder mapping.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Autocratic, democratic, paternalistic, laissez-faire.",
+    "Scientific decision-making.",
+    "Decision trees: expected value.",
+    "Stakeholder mapping."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Expected value",
+   "The weighted average outcome of a decision."
+  ],
+  [
+   "Laissez-faire",
+   "A leadership style giving staff freedom."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A decision has a 60% chance of £100k and a 40% chance of −£20k. Calculate its expected value.",
+   [
+    "0.6 × 100 + 0.4 × −20.",
+    "£52k."
+   ]
+  ]
+ ]
+}

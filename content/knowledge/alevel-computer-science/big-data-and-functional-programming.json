@@ -1,0 +1,38 @@
+{
+ "summary": "Big data's volume, velocity and variety, and the functional programming paradigm.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Big data needs distributed processing.",
+    "Functional programming: first-class functions, no side effects.",
+    "Map, filter, fold/reduce.",
+    "Higher-order functions."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Higher-order function",
+   "A function that takes or returns a function."
+  ],
+  [
+   "Map",
+   "Applies a function to every item in a list."
+  ],
+  [
+   "Fold",
+   "Reduces a list to a single value."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the three Vs of big data.",
+   [
+    "Volume, velocity, variety."
+   ]
+  ]
+ ]
+}

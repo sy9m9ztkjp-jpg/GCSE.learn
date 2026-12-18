@@ -1,0 +1,39 @@
+{
+ "summary": "A moment is the turning effect of a force about a point. In equilibrium, the resultant force is zero and clockwise moments equal anticlockwise moments.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Moment = force × perpendicular distance from the pivot.",
+    "Uniform rod: weight acts at the centre.",
+    "On the point of tipping, the reaction at the other support is zero."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Moment",
+   "The turning effect of a force about a point."
+  ],
+  [
+   "Uniform",
+   "Having its mass evenly spread, so its weight acts at the centre."
+  ],
+  [
+   "Centre of mass",
+   "The point where the weight of an object can be taken to act."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "A uniform 4 m rod of weight 60 N rests on supports at its ends. A 40 N load is 1 m from end A. Find the reaction at B.",
+   [
+    "Moments about A: R_B × 4 = 60 × 2 + 40 × 1.",
+    "R_B × 4 = 160.",
+    "R_B = 40 N."
+   ]
+  ]
+ ]
+}

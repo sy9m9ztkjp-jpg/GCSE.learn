@@ -1,0 +1,220 @@
+{
+  "id": "alevel-history",
+  "name": "History",
+  "icon": "Landmark",
+  "group": "humanities",
+  "order": 106,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7042",
+      "examNote": "Component 1: breadth study. Component 2: depth study. Component 3: historical investigation (NEA). Your school picks the options.",
+      "papers": [
+        {
+          "id": "breadth-studies",
+          "name": "Breadth studies",
+          "topics": [
+            {
+              "id": "the-tudors-england-1485-1603",
+              "title": "The Tudors: England, 1485-1603",
+              "draws": [
+                "tudors-england-1485-1603"
+              ]
+            },
+            {
+              "id": "tsarist-and-communist-russia-1855-1964",
+              "title": "Tsarist and Communist Russia, 1855-1964",
+              "draws": [
+                "tsarist-and-communist-russia-1855-1964"
+              ]
+            },
+            {
+              "id": "the-making-of-modern-britain-1951-2007",
+              "title": "The making of modern Britain, 1951-2007",
+              "draws": [
+                "britain-1851-1964"
+              ]
+            },
+            {
+              "id": "the-quest-for-political-stability-germany-1871-1991",
+              "title": "The quest for political stability: Germany, 1871-1991",
+              "draws": [
+                "germany-1871-1991"
+              ]
+            },
+            {
+              "id": "the-making-of-a-superpower-usa-1865-1975",
+              "title": "The making of a superpower: USA, 1865-1975",
+              "draws": [
+                "making-of-modern-america-1865-1975"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "depth-studies",
+          "name": "Depth studies",
+          "topics": [
+            {
+              "id": "the-cold-war-c1945-1991",
+              "title": "The Cold War, c1945-1991",
+              "draws": [
+                "the-cold-war-1945-1991"
+              ]
+            },
+            {
+              "id": "democracy-and-nazism-germany-1918-1945",
+              "title": "Democracy and Nazism: Germany, 1918-1945",
+              "draws": [
+                "germany-1871-1991"
+              ]
+            },
+            {
+              "id": "the-american-dream-reality-and-illusion-1945-1980",
+              "title": "The American Dream: reality and illusion, 1945-1980",
+              "draws": [
+                "making-of-modern-america-1865-1975",
+                "civil-rights-in-the-usa"
+              ]
+            },
+            {
+              "id": "revolution-and-dictatorship-russia-1917-1953",
+              "title": "Revolution and dictatorship: Russia, 1917-1953",
+              "draws": [
+                "tsarist-and-communist-russia-1855-1964"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "historical-investigation",
+          "name": "Historical investigation",
+          "topics": [
+            {
+              "id": "historical-investigation-nea",
+              "title": "Historical investigation (NEA)",
+              "draws": [
+                "historical-investigation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9HI0",
+      "examNote": "Four components following a route your school chooses, including coursework.",
+      "papers": [
+        {
+          "id": "breadth-and-depth",
+          "name": "Breadth and depth",
+          "topics": [
+            {
+              "id": "britain-c1785-c1870-democracy-protest-and-reform",
+              "title": "Britain, c1785-c1870: democracy, protest and reform",
+              "draws": [
+                "britain-1851-1964"
+              ]
+            },
+            {
+              "id": "russia-1917-91-from-lenin-to-yeltsin",
+              "title": "Russia, 1917-91: from Lenin to Yeltsin",
+              "draws": [
+                "tsarist-and-communist-russia-1855-1964"
+              ]
+            },
+            {
+              "id": "germany-1918-89",
+              "title": "Germany, 1918-89",
+              "draws": [
+                "germany-1871-1991"
+              ]
+            },
+            {
+              "id": "the-usa-c1920-55-boom-bust-and-recovery",
+              "title": "The USA, c1920-55: boom, bust and recovery",
+              "draws": [
+                "making-of-modern-america-1865-1975"
+              ]
+            },
+            {
+              "id": "civil-rights-and-race-relations-in-the-usa-1850-2009",
+              "title": "Civil rights and race relations in the USA, 1850-2009",
+              "draws": [
+                "civil-rights-in-the-usa"
+              ]
+            },
+            {
+              "id": "britain-losing-and-gaining-an-empire-1763-1914",
+              "title": "Britain: losing and gaining an empire, 1763-1914",
+              "draws": [
+                "british-empire"
+              ]
+            },
+            {
+              "id": "coursework",
+              "title": "Coursework",
+              "draws": [
+                "historical-investigation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H505",
+      "examNote": "Unit 1: British period study. Unit 2: non-British period study. Unit 3: thematic study and historical interpretations. Unit 4: topic based essay.",
+      "papers": [
+        {
+          "id": "units",
+          "name": "Units",
+          "topics": [
+            {
+              "id": "england-1485-1558-the-early-tudors",
+              "title": "England 1485-1558: the early Tudors",
+              "draws": [
+                "tudors-england-1485-1603"
+              ]
+            },
+            {
+              "id": "russia-1894-1941",
+              "title": "Russia 1894-1941",
+              "draws": [
+                "tsarist-and-communist-russia-1855-1964"
+              ]
+            },
+            {
+              "id": "democracy-and-dictatorships-in-germany-1919-1963",
+              "title": "Democracy and dictatorships in Germany 1919-1963",
+              "draws": [
+                "germany-1871-1991"
+              ]
+            },
+            {
+              "id": "civil-rights-in-the-usa-1865-1992",
+              "title": "Civil rights in the USA 1865-1992",
+              "draws": [
+                "civil-rights-in-the-usa"
+              ]
+            },
+            {
+              "id": "the-british-empire-c1857-1965",
+              "title": "The British Empire c1857-1965",
+              "draws": [
+                "british-empire"
+              ]
+            },
+            {
+              "id": "topic-based-essay",
+              "title": "Topic based essay",
+              "draws": [
+                "historical-investigation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

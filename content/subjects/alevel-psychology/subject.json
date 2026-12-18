@@ -1,0 +1,223 @@
+{
+  "id": "alevel-psychology",
+  "name": "Psychology",
+  "icon": "Brain",
+  "group": "social",
+  "order": 109,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7182",
+      "examNote": "Three 2-hour papers: Introductory topics, Psychology in context, Issues and options.",
+      "papers": [
+        {
+          "id": "introductory-topics",
+          "name": "Introductory topics",
+          "topics": [
+            {
+              "id": "social-influence",
+              "title": "Social influence",
+              "draws": [
+                "social-influence"
+              ]
+            },
+            {
+              "id": "memory",
+              "title": "Memory",
+              "draws": [
+                "memory"
+              ]
+            },
+            {
+              "id": "attachment",
+              "title": "Attachment",
+              "draws": [
+                "attachment"
+              ]
+            },
+            {
+              "id": "psychopathology",
+              "title": "Psychopathology",
+              "draws": [
+                "psychopathology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "psychology-in-context",
+          "name": "Psychology in context",
+          "topics": [
+            {
+              "id": "approaches-in-psychology",
+              "title": "Approaches in psychology",
+              "draws": [
+                "approaches-in-psychology"
+              ]
+            },
+            {
+              "id": "biopsychology",
+              "title": "Biopsychology",
+              "draws": [
+                "biopsychology"
+              ]
+            },
+            {
+              "id": "research-methods",
+              "title": "Research methods",
+              "draws": [
+                "research-methods"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "issues-and-options",
+          "name": "Issues and options",
+          "topics": [
+            {
+              "id": "issues-and-debates",
+              "title": "Issues and debates",
+              "draws": [
+                "issues-and-debates"
+              ]
+            },
+            {
+              "id": "option-relationships",
+              "title": "Option: Relationships",
+              "draws": [
+                "relationships"
+              ]
+            },
+            {
+              "id": "option-schizophrenia",
+              "title": "Option: Schizophrenia",
+              "draws": [
+                "schizophrenia"
+              ]
+            },
+            {
+              "id": "option-aggression",
+              "title": "Option: Aggression",
+              "draws": [
+                "aggression"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9PS0",
+      "examNote": "Three papers: Foundations in psychology, Applications of psychology, Psychological skills.",
+      "papers": [
+        {
+          "id": "topics",
+          "name": "Topics",
+          "topics": [
+            {
+              "id": "social-psychology",
+              "title": "Social psychology",
+              "draws": [
+                "social-influence"
+              ]
+            },
+            {
+              "id": "cognitive-psychology",
+              "title": "Cognitive psychology",
+              "draws": [
+                "memory"
+              ]
+            },
+            {
+              "id": "biological-psychology",
+              "title": "Biological psychology",
+              "draws": [
+                "biopsychology",
+                "aggression"
+              ]
+            },
+            {
+              "id": "learning-theories",
+              "title": "Learning theories",
+              "draws": [
+                "approaches-in-psychology",
+                "attachment"
+              ]
+            },
+            {
+              "id": "clinical-psychology",
+              "title": "Clinical psychology",
+              "draws": [
+                "psychopathology",
+                "schizophrenia"
+              ]
+            },
+            {
+              "id": "criminological-or-child-psychology",
+              "title": "Criminological or child psychology",
+              "draws": [
+                "aggression",
+                "attachment"
+              ]
+            },
+            {
+              "id": "research-methods-and-issues-and-debates",
+              "title": "Research methods and issues and debates",
+              "draws": [
+                "research-methods",
+                "issues-and-debates"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H567",
+      "examNote": "Research methods, Psychological themes through core studies, Applied psychology.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "research-methods",
+              "title": "Research methods",
+              "draws": [
+                "research-methods"
+              ]
+            },
+            {
+              "id": "core-studies-social-cognitive-developmental-biological-indiv",
+              "title": "Core studies: social, cognitive, developmental, biological, individual differences",
+              "draws": [
+                "social-influence",
+                "memory",
+                "attachment",
+                "biopsychology",
+                "psychopathology"
+              ]
+            },
+            {
+              "id": "issues-in-mental-health",
+              "title": "Issues in mental health",
+              "draws": [
+                "psychopathology",
+                "schizophrenia"
+              ]
+            },
+            {
+              "id": "applied-options-child-criminal-environmental-sport-and-exerc",
+              "title": "Applied options: child, criminal, environmental, sport and exercise psychology",
+              "draws": [
+                "aggression",
+                "issues-and-debates"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

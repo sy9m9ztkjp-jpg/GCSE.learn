@@ -1,0 +1,56 @@
+{
+ "summary": "Arrays, stacks, queues, lists, hash tables, graphs, trees, dictionaries and vectors.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Static and dynamic structures.",
+    "Stack (LIFO): push, pop, peek. Queue (FIFO): linear, circular, priority.",
+    "Hash tables: hashing, collisions, rehashing.",
+    "Graphs: adjacency matrix and list. Trees: binary search trees.",
+    "Vectors: addition, scalar multiplication, dot product."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Stack",
+   "A LIFO structure: last in, first out."
+  ],
+  [
+   "Queue",
+   "A FIFO structure: first in, first out."
+  ],
+  [
+   "Hash table",
+   "A structure mapping keys to values using a hash function."
+  ],
+  [
+   "Collision",
+   "When two keys hash to the same location."
+  ],
+  [
+   "Binary search tree",
+   "A tree where left children are smaller and right children larger."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Is a stack LIFO or FIFO?",
+   [
+    "LIFO."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give one advantage of an adjacency list over an adjacency matrix.",
+   [
+    "Uses less memory for sparse graphs.",
+    "Only stores existing edges."
+   ]
+  ]
+ ]
+}

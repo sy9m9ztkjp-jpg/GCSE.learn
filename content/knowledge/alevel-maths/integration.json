@@ -1,0 +1,73 @@
+{
+ "summary": "Integration reverses differentiation and finds areas: standard integrals, definite integrals, substitution, by parts, partial fractions, area between curves, and solving differential equations.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "∫xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1); ∫1/x dx = ln|x| + c; ∫eᵏˣ dx = eᵏˣ/k + c.",
+    "Definite integrals give the area under a curve (areas below the x-axis are negative).",
+    "By parts: ∫u dv/dx dx = uv − ∫v du/dx dx.",
+    "Separable differential equations: separate variables and integrate both sides.",
+    "Trapezium rule estimates definite integrals."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Integral",
+   "The result of integrating: an antiderivative or an area."
+  ],
+  [
+   "Constant of integration",
+   "The arbitrary constant c added to an indefinite integral."
+  ],
+  [
+   "Definite integral",
+   "An integral with limits, giving a number."
+  ],
+  [
+   "Integration by parts",
+   "A method for integrating products of functions."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Integrate 6x² + 4.",
+   [
+    "2x³ + 4x + c."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Evaluate ∫ from 1 to 3 of 2x dx.",
+   [
+    "[x²] from 1 to 3.",
+    "9 − 1 = 8."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Find ∫ x eˣ dx.",
+   [
+    "By parts: u = x, dv/dx = eˣ.",
+    "x eˣ − ∫eˣ dx.",
+    "x eˣ − eˣ + c."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Solve dy/dx = 2xy given y = 3 when x = 0.",
+   [
+    "∫ 1/y dy = ∫ 2x dx.",
+    "ln y = x² + c.",
+    "ln 3 = c.",
+    "y = 3e^(x²)."
+   ]
+  ]
+ ]
+}

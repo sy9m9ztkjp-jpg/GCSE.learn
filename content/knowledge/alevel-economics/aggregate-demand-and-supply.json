@@ -1,0 +1,39 @@
+{
+ "summary": "AD = C + I + G + (X − M), aggregate supply, the multiplier and equilibrium national income.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Components of AD.",
+    "SRAS and LRAS: Keynesian and classical.",
+    "Multiplier = 1 / (1 − MPC) or 1 / MPW.",
+    "Demand-pull and cost-push inflation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Aggregate demand",
+   "Total planned spending in an economy."
+  ],
+  [
+   "Multiplier",
+   "The ratio of the final change in income to the initial change in spending."
+  ],
+  [
+   "LRAS",
+   "The economy's productive capacity."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "MPC = 0.8. Calculate the multiplier.",
+   [
+    "1 / (1 − 0.8).",
+    "5."
+   ]
+  ]
+ ]
+}

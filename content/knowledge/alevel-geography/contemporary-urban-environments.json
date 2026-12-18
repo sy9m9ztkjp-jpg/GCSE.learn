@@ -1,0 +1,61 @@
+{
+ "summary": "Urbanisation, urban forms, social and economic issues, urban climate, drainage, waste and sustainable cities.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Urbanisation, suburbanisation, counter-urbanisation, re-urbanisation.",
+    "Urban heat island and air quality.",
+    "Urban drainage and SUDS.",
+    "Sustainable urban development."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Urban heat island",
+   "A city being warmer than its surrounding rural area."
+  ],
+  [
+   "SUDS",
+   "Sustainable urban drainage systems."
+  ],
+  [
+   "Gentrification",
+   "Wealthier people moving into an area, changing its character."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is the urban heat island effect?",
+   [
+    "A city being warmer than the surrounding countryside."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain two causes of the urban heat island.",
+   [
+    "Dark surfaces absorb heat.",
+    "Heat from vehicles / buildings.",
+    "Less evaporation / vegetation."
+   ]
+  ],
+  [
+   3,
+   20,
+   "Assess the effectiveness of strategies to make cities more sustainable.",
+   [
+    "Accurate geographical knowledge.",
+    "Use of named examples / case studies.",
+    "Analysis of processes and interrelationships.",
+    "Evaluation weighing different factors.",
+    "Sustained argument.",
+    "Substantiated conclusion."
+   ]
+  ]
+ ]
+}

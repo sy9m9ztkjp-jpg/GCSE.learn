@@ -1,0 +1,42 @@
+{
+ "summary": "Political life: young people and politics, monarchies and dictatorships, popular movements.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Jóvenes de hoy, ciudadanos del mañana.",
+    "Monarquías y dictaduras: Franco y la transición.",
+    "Movimientos populares: manifestaciones y huelgas."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "la dictadura",
+   "dictatorship"
+  ],
+  [
+   "la monarquía",
+   "monarchy"
+  ],
+  [
+   "la huelga",
+   "strike"
+  ],
+  [
+   "la manifestación",
+   "demonstration"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: la dictadura",
+   [
+    "dictatorship"
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

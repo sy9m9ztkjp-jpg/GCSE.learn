@@ -1,0 +1,39 @@
+{
+ "summary": "Vectors, moments, motion, Newton's laws, momentum, work, energy and power, and materials (Hooke's law, stress, strain, Young modulus).",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Projectiles: independent horizontal and vertical motion.",
+    "Momentum conserved; impulse = FΔt.",
+    "Stress = F/A; strain = ΔL/L; Young modulus = stress/strain.",
+    "Elastic strain energy = ½Fx (area under force-extension graph)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Young modulus",
+   "Stress divided by strain, a measure of stiffness."
+  ],
+  [
+   "Elastic limit",
+   "The point beyond which a material won't return to its original length."
+  ],
+  [
+   "Impulse",
+   "Change in momentum, equal to force × time."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A wire of area 1.0 × 10⁻⁶ m² carries 50 N and extends 1 mm from 2 m. Find the Young modulus.",
+   [
+    "Stress = 5.0 × 10⁷ Pa, strain = 5.0 × 10⁻⁴.",
+    "E = 1.0 × 10¹¹ Pa."
+   ]
+  ]
+ ]
+}

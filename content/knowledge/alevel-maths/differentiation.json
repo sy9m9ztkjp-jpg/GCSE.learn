@@ -1,0 +1,71 @@
+{
+ "summary": "Differentiation finds rates of change and gradients: from first principles, standard derivatives, the chain, product and quotient rules, stationary points, implicit and parametric differentiation, and connected rates of change.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "d/dx(xⁿ) = nxⁿ⁻¹; d/dx(eᵏˣ) = keᵏˣ; d/dx(ln x) = 1/x; d/dx(sin x) = cos x; d/dx(cos x) = −sin x.",
+    "Chain rule: dy/dx = dy/du × du/dx. Product rule: (uv)' = u'v + uv'. Quotient rule: (u/v)' = (u'v − uv')/v².",
+    "Stationary points: dy/dx = 0; second derivative < 0 maximum, > 0 minimum.",
+    "Points of inflection: the second derivative changes sign."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Derivative",
+   "The rate of change of a function; the gradient of its graph."
+  ],
+  [
+   "Stationary point",
+   "A point where the gradient is zero."
+  ],
+  [
+   "Chain rule",
+   "The rule for differentiating a function of a function."
+  ],
+  [
+   "Point of inflection",
+   "A point where the curve changes from concave to convex."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Differentiate y = 4x³ − 2x.",
+   [
+    "dy/dx = 12x² − 2."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Differentiate y = (3x + 1)⁵.",
+   [
+    "Chain rule: 5(3x + 1)⁴ × 3.",
+    "15(3x + 1)⁴."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Find the stationary point of y = x² − 6x + 2 and state its nature.",
+   [
+    "dy/dx = 2x − 6 = 0, x = 3.",
+    "y = −7, so (3, −7).",
+    "d²y/dx² = 2 > 0, so a minimum."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Differentiate y = x²eˣ.",
+   [
+    "Product rule: u = x², v = eˣ.",
+    "dy/dx = 2xeˣ + x²eˣ.",
+    "= xeˣ(2 + x)."
+   ]
+  ]
+ ]
+}

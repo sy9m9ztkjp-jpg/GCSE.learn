@@ -1,0 +1,47 @@
+{
+ "summary": "Measuring economic performance: growth, inflation, unemployment and the balance of payments.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "GDP and real versus nominal.",
+    "CPI inflation.",
+    "Unemployment: ILO measure, claimant count; types.",
+    "Current account."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Real GDP",
+   "GDP adjusted for inflation."
+  ],
+  [
+   "Inflation",
+   "A sustained rise in the general price level."
+  ],
+  [
+   "Structural unemployment",
+   "Unemployment caused by changes in the economy's structure."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What does CPI measure?",
+   [
+    "The change in average prices of a basket of goods and services."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain the difference between real and nominal GDP.",
+   [
+    "Nominal: current prices.",
+    "Real: adjusted for inflation."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "summary": "Current, potential difference, resistance, resistivity, circuits, potential dividers, EMF and internal resistance.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "R = ρL/A.",
+    "Series and parallel resistor rules.",
+    "ε = I(R + r); terminal pd = ε − Ir.",
+    "Potential dividers with LDRs and thermistors as sensors."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Resistivity",
+   "A property of a material: ρ = RA/L."
+  ],
+  [
+   "EMF",
+   "The energy transferred per unit charge by a source."
+  ],
+  [
+   "Internal resistance",
+   "The resistance inside a power source."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A cell of EMF 6.0 V and internal resistance 0.5 Ω drives 2.0 A. Find the terminal pd.",
+   [
+    "V = 6.0 − 2.0 × 0.5.",
+    "5.0 V."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "summary": "First-order equations using integrating factors, and second-order linear equations with constant coefficients, used to model motion and growth, including simple harmonic motion.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "dy/dx + P(x)y = Q(x): integrating factor e^(∫P dx).",
+    "ay'' + by' + cy = 0: auxiliary equation am² + bm + c = 0.",
+    "Complementary function plus particular integral gives the general solution.",
+    "SHM: ẍ = −ω²x."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Integrating factor",
+   "A function used to solve first-order linear differential equations."
+  ],
+  [
+   "Auxiliary equation",
+   "The quadratic used to solve second-order linear differential equations."
+  ],
+  [
+   "Simple harmonic motion",
+   "Motion where acceleration is proportional to displacement and directed towards the centre."
+  ]
+ ],
+ "qs": [
+  [
+   3,
+   3,
+   "Solve y'' − 5y' + 6y = 0.",
+   [
+    "m² − 5m + 6 = 0.",
+    "m = 2 or 3.",
+    "y = Ae²ˣ + Be³ˣ."
+   ]
+  ]
+ ]
+}

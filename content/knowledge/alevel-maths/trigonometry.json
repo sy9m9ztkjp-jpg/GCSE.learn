@@ -1,0 +1,74 @@
+{
+ "summary": "Sine and cosine rules, radians, arc length and sector area, identities, small angle approximations, reciprocal and inverse functions, compound and double angle formulae, R cos(θ − α).",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Radians: π = 180°; arc length s = rθ; sector area = ½r²θ.",
+    "sin²θ + cos²θ = 1; tanθ = sinθ/cosθ; 1 + tan²θ = sec²θ.",
+    "sin 2A = 2 sinA cosA; cos 2A = cos²A − sin²A.",
+    "Small angles: sinθ ≈ θ, cosθ ≈ 1 − θ²/2, tanθ ≈ θ.",
+    "a sinθ + b cosθ = R sin(θ + α) with R = √(a² + b²)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Radian",
+   "The angle subtended at the centre of a circle by an arc equal in length to the radius."
+  ],
+  [
+   "Identity",
+   "An equation true for all values of the variable."
+  ],
+  [
+   "Secant",
+   "sec θ = 1/cos θ."
+  ],
+  [
+   "Principal value",
+   "The value an inverse trig function returns, within its restricted range."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Convert 60° to radians.",
+   [
+    "π/3."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the arc length of a sector with radius 5 cm and angle 1.2 radians.",
+   [
+    "s = 5 × 1.2.",
+    "6 cm."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Solve 2sin²x − sin x − 1 = 0 for 0 ≤ x < 360°.",
+   [
+    "(2 sin x + 1)(sin x − 1) = 0.",
+    "sin x = 1 gives x = 90°.",
+    "sin x = −½ gives x = 210°.",
+    "x = 330°."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Express 3 sin θ + 4 cos θ in the form R sin(θ + α), 0 < α < 90°.",
+   [
+    "R = √(9 + 16) = 5.",
+    "R cos α = 3, R sin α = 4.",
+    "tan α = 4/3.",
+    "α = 53.1°, so 5 sin(θ + 53.1°)."
+   ]
+  ]
+ ]
+}

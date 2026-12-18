@@ -1,0 +1,302 @@
+{
+  "id": "alevel-biology",
+  "name": "Biology",
+  "icon": "Microscope",
+  "group": "science",
+  "order": 102,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7402",
+      "examNote": "Three 2-hour papers. Paper 3 includes an essay. 12 required practicals.",
+      "papers": [
+        {
+          "id": "year-1-as-content",
+          "name": "Year 1 (AS) content",
+          "topics": [
+            {
+              "id": "biological-molecules",
+              "title": "Biological molecules",
+              "draws": [
+                "biological-molecules"
+              ]
+            },
+            {
+              "id": "cells",
+              "title": "Cells",
+              "draws": [
+                "cells-and-immunity"
+              ]
+            },
+            {
+              "id": "organisms-exchange-substances-with-their-environment",
+              "title": "Organisms exchange substances with their environment",
+              "draws": [
+                "exchange-and-transport"
+              ]
+            },
+            {
+              "id": "genetic-information-variation-and-relationships-between-orga",
+              "title": "Genetic information, variation and relationships between organisms",
+              "draws": [
+                "genetic-information-and-biodiversity"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "year-2-content",
+          "name": "Year 2 content",
+          "topics": [
+            {
+              "id": "energy-transfers-in-and-between-organisms",
+              "title": "Energy transfers in and between organisms",
+              "draws": [
+                "energy-transfers"
+              ]
+            },
+            {
+              "id": "organisms-respond-to-changes-in-their-internal-and-external-",
+              "title": "Organisms respond to changes in their internal and external environments",
+              "draws": [
+                "responding-to-change"
+              ]
+            },
+            {
+              "id": "genetics-populations-evolution-and-ecosystems",
+              "title": "Genetics, populations, evolution and ecosystems",
+              "draws": [
+                "genetics-populations-evolution-ecosystems"
+              ]
+            },
+            {
+              "id": "the-control-of-gene-expression",
+              "title": "The control of gene expression",
+              "draws": [
+                "control-of-gene-expression"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9BN0",
+      "examNote": "Three papers; topics taught through real-life contexts.",
+      "papers": [
+        {
+          "id": "topics-1-4",
+          "name": "Topics 1-4",
+          "topics": [
+            {
+              "id": "lifestyle-health-and-risk",
+              "title": "Lifestyle, health and risk",
+              "draws": [
+                "exchange-and-transport",
+                "biological-molecules"
+              ]
+            },
+            {
+              "id": "genes-and-health",
+              "title": "Genes and health",
+              "draws": [
+                "biological-molecules",
+                "exchange-and-transport",
+                "genetic-information-and-biodiversity"
+              ]
+            },
+            {
+              "id": "voice-of-the-genome",
+              "title": "Voice of the genome",
+              "draws": [
+                "cells-and-immunity",
+                "genetic-information-and-biodiversity"
+              ]
+            },
+            {
+              "id": "biodiversity-and-natural-resources",
+              "title": "Biodiversity and natural resources",
+              "draws": [
+                "genetic-information-and-biodiversity"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topics-5-8",
+          "name": "Topics 5-8",
+          "topics": [
+            {
+              "id": "on-the-wild-side",
+              "title": "On the wild side",
+              "draws": [
+                "energy-transfers",
+                "genetics-populations-evolution-ecosystems"
+              ]
+            },
+            {
+              "id": "immunity-infection-and-forensics",
+              "title": "Immunity, infection and forensics",
+              "draws": [
+                "cells-and-immunity",
+                "control-of-gene-expression"
+              ]
+            },
+            {
+              "id": "run-for-your-life",
+              "title": "Run for your life",
+              "draws": [
+                "energy-transfers",
+                "responding-to-change"
+              ]
+            },
+            {
+              "id": "grey-matter",
+              "title": "Grey matter",
+              "draws": [
+                "responding-to-change"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "Edexcel A (Salters-Nuffield)"
+    },
+    "edexcel-b": {
+      "specCode": "9BI0",
+      "examNote": "Three papers covering ten topics.",
+      "papers": [
+        {
+          "id": "topics",
+          "name": "Topics",
+          "topics": [
+            {
+              "id": "biological-molecules",
+              "title": "Biological molecules",
+              "draws": [
+                "biological-molecules"
+              ]
+            },
+            {
+              "id": "cells-viruses-and-reproduction",
+              "title": "Cells, viruses and reproduction",
+              "draws": [
+                "cells-and-immunity"
+              ]
+            },
+            {
+              "id": "classification-and-biodiversity",
+              "title": "Classification and biodiversity",
+              "draws": [
+                "genetic-information-and-biodiversity"
+              ]
+            },
+            {
+              "id": "exchange-and-transport",
+              "title": "Exchange and transport",
+              "draws": [
+                "exchange-and-transport"
+              ]
+            },
+            {
+              "id": "energy-for-biological-processes",
+              "title": "Energy for biological processes",
+              "draws": [
+                "energy-transfers"
+              ]
+            },
+            {
+              "id": "microbiology-and-pathogens",
+              "title": "Microbiology and pathogens",
+              "draws": [
+                "cells-and-immunity"
+              ]
+            },
+            {
+              "id": "modern-genetics",
+              "title": "Modern genetics",
+              "draws": [
+                "control-of-gene-expression"
+              ]
+            },
+            {
+              "id": "origins-of-genetic-variation",
+              "title": "Origins of genetic variation",
+              "draws": [
+                "genetic-information-and-biodiversity",
+                "genetics-populations-evolution-ecosystems"
+              ]
+            },
+            {
+              "id": "control-systems",
+              "title": "Control systems",
+              "draws": [
+                "responding-to-change"
+              ]
+            },
+            {
+              "id": "ecosystems",
+              "title": "Ecosystems",
+              "draws": [
+                "genetics-populations-evolution-ecosystems"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "Edexcel B"
+    },
+    "ocr": {
+      "specCode": "H420",
+      "examNote": "Three papers: Biological processes, Biological diversity, Unified biology.",
+      "papers": [
+        {
+          "id": "modules",
+          "name": "Modules",
+          "topics": [
+            {
+              "id": "foundations-in-biology",
+              "title": "Foundations in biology",
+              "draws": [
+                "biological-molecules",
+                "cells-and-immunity"
+              ]
+            },
+            {
+              "id": "exchange-and-transport",
+              "title": "Exchange and transport",
+              "draws": [
+                "exchange-and-transport"
+              ]
+            },
+            {
+              "id": "biodiversity-evolution-and-disease",
+              "title": "Biodiversity, evolution and disease",
+              "draws": [
+                "genetic-information-and-biodiversity",
+                "cells-and-immunity"
+              ]
+            },
+            {
+              "id": "communication-homeostasis-and-energy",
+              "title": "Communication, homeostasis and energy",
+              "draws": [
+                "responding-to-change",
+                "energy-transfers"
+              ]
+            },
+            {
+              "id": "genetics-evolution-and-ecosystems",
+              "title": "Genetics, evolution and ecosystems",
+              "draws": [
+                "genetics-populations-evolution-ecosystems",
+                "control-of-gene-expression"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR A"
+    }
+  }
+}

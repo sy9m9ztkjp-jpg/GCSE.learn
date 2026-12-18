@@ -1,0 +1,261 @@
+{
+  "id": "alevel-geography",
+  "name": "Geography",
+  "icon": "Globe",
+  "group": "humanities",
+  "order": 107,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7037",
+      "examNote": "Paper 1: Physical geography. Paper 2: Human geography. Independent investigation (NEA, 20%).",
+      "papers": [
+        {
+          "id": "physical-geography",
+          "name": "Physical geography",
+          "topics": [
+            {
+              "id": "water-and-carbon-cycles",
+              "title": "Water and carbon cycles",
+              "draws": [
+                "water-and-carbon-cycles"
+              ]
+            },
+            {
+              "id": "coastal-systems-and-landscapes",
+              "title": "Coastal systems and landscapes",
+              "draws": [
+                "coastal-systems-and-landscapes"
+              ]
+            },
+            {
+              "id": "glacial-or-hot-desert-systems-and-landscapes",
+              "title": "Glacial or hot desert systems and landscapes",
+              "draws": [
+                "glacial-and-desert-landscapes"
+              ]
+            },
+            {
+              "id": "hazards",
+              "title": "Hazards",
+              "draws": [
+                "hazards"
+              ]
+            },
+            {
+              "id": "ecosystems-under-stress",
+              "title": "Ecosystems under stress",
+              "draws": [
+                "ecosystems-under-stress"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "human-geography",
+          "name": "Human geography",
+          "topics": [
+            {
+              "id": "global-systems-and-global-governance",
+              "title": "Global systems and global governance",
+              "draws": [
+                "global-systems-and-governance"
+              ]
+            },
+            {
+              "id": "changing-places",
+              "title": "Changing places",
+              "draws": [
+                "changing-places"
+              ]
+            },
+            {
+              "id": "contemporary-urban-environments",
+              "title": "Contemporary urban environments",
+              "draws": [
+                "contemporary-urban-environments"
+              ]
+            },
+            {
+              "id": "population-and-the-environment",
+              "title": "Population and the environment",
+              "draws": [
+                "population-and-the-environment"
+              ]
+            },
+            {
+              "id": "resource-security",
+              "title": "Resource security",
+              "draws": [
+                "resource-security"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geography-fieldwork-investigation",
+          "name": "Geography fieldwork investigation",
+          "topics": [
+            {
+              "id": "independent-investigation-nea",
+              "title": "Independent investigation (NEA)",
+              "draws": [
+                "independent-investigation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9GE0",
+      "examNote": "Paper 1 physical, Paper 2 human, Paper 3 synoptic. Independent investigation.",
+      "papers": [
+        {
+          "id": "physical",
+          "name": "Physical",
+          "topics": [
+            {
+              "id": "tectonic-processes-and-hazards",
+              "title": "Tectonic processes and hazards",
+              "draws": [
+                "hazards"
+              ]
+            },
+            {
+              "id": "glaciated-or-coastal-landscapes-and-change",
+              "title": "Glaciated or coastal landscapes and change",
+              "draws": [
+                "coastal-systems-and-landscapes",
+                "glacial-and-desert-landscapes"
+              ]
+            },
+            {
+              "id": "the-water-cycle-and-water-insecurity",
+              "title": "The water cycle and water insecurity",
+              "draws": [
+                "water-and-carbon-cycles",
+                "resource-security"
+              ]
+            },
+            {
+              "id": "the-carbon-cycle-and-energy-security",
+              "title": "The carbon cycle and energy security",
+              "draws": [
+                "water-and-carbon-cycles",
+                "resource-security"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "human",
+          "name": "Human",
+          "topics": [
+            {
+              "id": "globalisation",
+              "title": "Globalisation",
+              "draws": [
+                "global-systems-and-governance"
+              ]
+            },
+            {
+              "id": "regenerating-or-diverse-places",
+              "title": "Regenerating or diverse places",
+              "draws": [
+                "changing-places",
+                "contemporary-urban-environments"
+              ]
+            },
+            {
+              "id": "superpowers",
+              "title": "Superpowers",
+              "draws": [
+                "superpowers"
+              ]
+            },
+            {
+              "id": "health-human-rights-and-intervention-or-migration-identity-a",
+              "title": "Health, human rights and intervention or migration, identity and sovereignty",
+              "draws": [
+                "global-systems-and-governance",
+                "population-and-the-environment"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "investigation",
+          "name": "Investigation",
+          "topics": [
+            {
+              "id": "independent-investigation",
+              "title": "Independent investigation",
+              "draws": [
+                "independent-investigation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H481",
+      "examNote": "Physical systems, Human interactions, Geographical debates, and an independent investigation.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "landscape-systems",
+              "title": "Landscape systems",
+              "draws": [
+                "coastal-systems-and-landscapes",
+                "glacial-and-desert-landscapes"
+              ]
+            },
+            {
+              "id": "earths-life-support-systems",
+              "title": "Earth's life support systems",
+              "draws": [
+                "water-and-carbon-cycles"
+              ]
+            },
+            {
+              "id": "changing-spaces-making-places",
+              "title": "Changing spaces, making places",
+              "draws": [
+                "changing-places",
+                "contemporary-urban-environments"
+              ]
+            },
+            {
+              "id": "global-connections",
+              "title": "Global connections",
+              "draws": [
+                "global-systems-and-governance"
+              ]
+            },
+            {
+              "id": "geographical-debates-hazardous-earth-climate-change-and-more",
+              "title": "Geographical debates: hazardous Earth, climate change and more",
+              "draws": [
+                "hazards",
+                "ecosystems-under-stress",
+                "population-and-the-environment"
+              ]
+            },
+            {
+              "id": "independent-investigation",
+              "title": "Independent investigation",
+              "draws": [
+                "independent-investigation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "summary": "Circular motion, simple harmonic motion, resonance, thermal energy, ideal gases and kinetic theory.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Centripetal force F = mv²/r.",
+    "SHM: a = −ω²x; period of spring T = 2π√(m/k); pendulum T = 2π√(l/g).",
+    "Specific heat and latent heat.",
+    "pV = nRT = NkT; mean kinetic energy = (3/2)kT."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Simple harmonic motion",
+   "Motion where acceleration is proportional to and opposite to displacement."
+  ],
+  [
+   "Resonance",
+   "Large amplitude oscillations when the driving frequency equals the natural frequency."
+  ],
+  [
+   "Absolute zero",
+   "The temperature at which particles have minimum kinetic energy, 0 K."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Find the period of a 1.0 m pendulum. (g = 9.81)",
+   [
+    "T = 2π√(1.0/9.81).",
+    "2.0 s."
+   ]
+  ]
+ ]
+}

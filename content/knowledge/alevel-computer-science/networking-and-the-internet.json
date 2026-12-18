@@ -1,0 +1,49 @@
+{
+ "summary": "Communication, networking, TCP/IP, protocols, security and the internet.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Serial and parallel; bit rate, bandwidth.",
+    "LANs, WANs, topologies; client-server and peer-to-peer.",
+    "TCP/IP stack: application, transport, network, link.",
+    "Packet switching, routers, DNS.",
+    "Firewalls, encryption, digital certificates."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Packet switching",
+   "Splitting data into packets that travel separately."
+  ],
+  [
+   "DNS",
+   "The domain name system, which translates domain names into IP addresses."
+  ],
+  [
+   "Firewall",
+   "Hardware or software that monitors and controls traffic."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What does DNS do?",
+   [
+    "Translates domain names into IP addresses."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how packet switching works.",
+   [
+    "Data split into packets with headers.",
+    "Packets take different routes.",
+    "Reassembled in order at the destination."
+   ]
+  ]
+ ]
+}

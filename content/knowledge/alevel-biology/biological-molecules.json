@@ -1,0 +1,105 @@
+{
+ "summary": "Carbohydrates, lipids, proteins, nucleic acids, ATP, water and inorganic ions. Enzymes are proteins whose shape determines their function.",
+ "sections": [
+  {
+   "h": "Molecules",
+   "b": [
+    "Monosaccharides join by condensation to form glycosidic bonds; hydrolysis breaks them.",
+    "Starch and glycogen store energy; cellulose (β-glucose) gives strength.",
+    "Triglycerides: glycerol + 3 fatty acids (ester bonds); phospholipids form bilayers.",
+    "Proteins: amino acids joined by peptide bonds; primary to quaternary structure.",
+    "DNA: double helix of nucleotides; semi-conservative replication by DNA helicase and DNA polymerase.",
+    "ATP is hydrolysed to ADP + Pi, releasing energy."
+   ]
+  },
+  {
+   "h": "Enzymes",
+   "b": [
+    "Induced fit model: the active site changes shape slightly as the substrate binds.",
+    "Rate affected by temperature, pH, substrate and enzyme concentration.",
+    "Competitive inhibitors bind the active site; non-competitive bind elsewhere and change its shape."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Condensation reaction",
+   "A reaction joining two molecules with the removal of water."
+  ],
+  [
+   "Hydrolysis",
+   "Breaking a chemical bond using water."
+  ],
+  [
+   "Glycosidic bond",
+   "The bond between two monosaccharides."
+  ],
+  [
+   "Peptide bond",
+   "The bond between two amino acids."
+  ],
+  [
+   "Induced fit model",
+   "The model in which the active site changes shape to fit the substrate as it binds."
+  ],
+  [
+   "Semi-conservative replication",
+   "DNA replication in which each new molecule has one original and one new strand."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the bond formed between two amino acids.",
+   [
+    "Peptide bond."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how the structure of cellulose relates to its function.",
+   [
+    "β-glucose monomers form long straight chains.",
+    "Hydrogen bonds link parallel chains into microfibrils.",
+    "This gives strength to plant cell walls."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Describe semi-conservative DNA replication.",
+   [
+    "DNA helicase breaks hydrogen bonds, unwinding the helix.",
+    "Each strand acts as a template.",
+    "Free nucleotides pair by complementary base pairing.",
+    "DNA polymerase joins nucleotides by condensation; each new molecule has one old strand."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain how a non-competitive inhibitor reduces the rate of an enzyme reaction.",
+   [
+    "Binds at a site other than the active site.",
+    "Changes the tertiary structure / active site shape.",
+    "Substrate can no longer bind; fewer enzyme-substrate complexes.",
+    "Increasing substrate concentration doesn't overcome it."
+   ]
+  ],
+  [
+   3,
+   25,
+   "The importance of hydrogen bonds in living organisms.",
+   [
+    "Relevant topic 1 explained in detail.",
+    "Relevant topic 2 explained in detail.",
+    "Relevant topic 3 or more, from different parts of the specification.",
+    "Accurate A-level terminology.",
+    "Clear links back to the essay title.",
+    "Coherent structure with an introduction and conclusion."
+   ]
+  ]
+ ]
+}

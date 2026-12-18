@@ -1,0 +1,250 @@
+{
+  "id": "alevel-physics",
+  "name": "Physics",
+  "icon": "Atom",
+  "group": "science",
+  "order": 104,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7408",
+      "examNote": "Three 2-hour papers. Paper 3 covers practical skills and an option topic.",
+      "papers": [
+        {
+          "id": "year-1-content",
+          "name": "Year 1 content",
+          "topics": [
+            {
+              "id": "measurements-and-their-errors",
+              "title": "Measurements and their errors",
+              "draws": [
+                "measurements-and-errors"
+              ]
+            },
+            {
+              "id": "particles-and-radiation",
+              "title": "Particles and radiation",
+              "draws": [
+                "particles-and-radiation"
+              ]
+            },
+            {
+              "id": "waves",
+              "title": "Waves",
+              "draws": [
+                "waves-and-optics"
+              ]
+            },
+            {
+              "id": "mechanics-and-materials",
+              "title": "Mechanics and materials",
+              "draws": [
+                "mechanics-and-materials"
+              ]
+            },
+            {
+              "id": "electricity",
+              "title": "Electricity",
+              "draws": [
+                "electricity"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "year-2-content",
+          "name": "Year 2 content",
+          "topics": [
+            {
+              "id": "further-mechanics-and-thermal-physics",
+              "title": "Further mechanics and thermal physics",
+              "draws": [
+                "further-mechanics-and-thermal-physics"
+              ]
+            },
+            {
+              "id": "fields-and-their-consequences",
+              "title": "Fields and their consequences",
+              "draws": [
+                "fields"
+              ]
+            },
+            {
+              "id": "nuclear-physics",
+              "title": "Nuclear physics",
+              "draws": [
+                "nuclear-physics"
+              ]
+            },
+            {
+              "id": "option-astrophysics",
+              "title": "Option: Astrophysics",
+              "draws": [
+                "astrophysics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9PH0",
+      "examNote": "Three papers: Advanced physics I and II, and General and practical principles.",
+      "papers": [
+        {
+          "id": "topics",
+          "name": "Topics",
+          "topics": [
+            {
+              "id": "working-as-a-physicist",
+              "title": "Working as a physicist",
+              "draws": [
+                "measurements-and-errors"
+              ]
+            },
+            {
+              "id": "mechanics",
+              "title": "Mechanics",
+              "draws": [
+                "mechanics-and-materials"
+              ]
+            },
+            {
+              "id": "electric-circuits",
+              "title": "Electric circuits",
+              "draws": [
+                "electricity"
+              ]
+            },
+            {
+              "id": "materials",
+              "title": "Materials",
+              "draws": [
+                "mechanics-and-materials"
+              ]
+            },
+            {
+              "id": "waves-and-the-particle-nature-of-light",
+              "title": "Waves and the particle nature of light",
+              "draws": [
+                "waves-and-optics",
+                "particles-and-radiation"
+              ]
+            },
+            {
+              "id": "further-mechanics",
+              "title": "Further mechanics",
+              "draws": [
+                "further-mechanics-and-thermal-physics"
+              ]
+            },
+            {
+              "id": "electric-and-magnetic-fields",
+              "title": "Electric and magnetic fields",
+              "draws": [
+                "fields"
+              ]
+            },
+            {
+              "id": "nuclear-and-particle-physics",
+              "title": "Nuclear and particle physics",
+              "draws": [
+                "particles-and-radiation",
+                "nuclear-physics"
+              ]
+            },
+            {
+              "id": "thermodynamics",
+              "title": "Thermodynamics",
+              "draws": [
+                "further-mechanics-and-thermal-physics"
+              ]
+            },
+            {
+              "id": "space",
+              "title": "Space",
+              "draws": [
+                "astrophysics"
+              ]
+            },
+            {
+              "id": "nuclear-radiation",
+              "title": "Nuclear radiation",
+              "draws": [
+                "nuclear-physics"
+              ]
+            },
+            {
+              "id": "gravitational-fields",
+              "title": "Gravitational fields",
+              "draws": [
+                "fields"
+              ]
+            },
+            {
+              "id": "oscillations",
+              "title": "Oscillations",
+              "draws": [
+                "further-mechanics-and-thermal-physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H556",
+      "examNote": "Three papers: Modelling physics, Exploring physics, Unified physics.",
+      "papers": [
+        {
+          "id": "modules",
+          "name": "Modules",
+          "topics": [
+            {
+              "id": "foundations-of-physics",
+              "title": "Foundations of physics",
+              "draws": [
+                "measurements-and-errors"
+              ]
+            },
+            {
+              "id": "forces-and-motion",
+              "title": "Forces and motion",
+              "draws": [
+                "mechanics-and-materials"
+              ]
+            },
+            {
+              "id": "electrons-waves-and-photons",
+              "title": "Electrons, waves and photons",
+              "draws": [
+                "electricity",
+                "waves-and-optics",
+                "particles-and-radiation"
+              ]
+            },
+            {
+              "id": "newtonian-world-and-astrophysics",
+              "title": "Newtonian world and astrophysics",
+              "draws": [
+                "further-mechanics-and-thermal-physics",
+                "fields",
+                "astrophysics"
+              ]
+            },
+            {
+              "id": "particles-and-medical-physics",
+              "title": "Particles and medical physics",
+              "draws": [
+                "fields",
+                "nuclear-physics",
+                "particles-and-radiation"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR A"
+    }
+  }
+}

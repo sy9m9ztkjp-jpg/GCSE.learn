@@ -1,0 +1,392 @@
+{
+  "id": "alevel-further-maths",
+  "name": "Further Maths",
+  "icon": "Sigma",
+  "group": "core",
+  "order": 101,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7367",
+      "examNote": "Core pure papers plus optional papers (further mechanics, further statistics, decision maths and others).",
+      "papers": [
+        {
+          "id": "core-pure",
+          "name": "Core pure",
+          "topics": [
+            {
+              "id": "complex-numbers",
+              "title": "Complex numbers",
+              "draws": [
+                "complex-numbers"
+              ]
+            },
+            {
+              "id": "matrices",
+              "title": "Matrices",
+              "draws": [
+                "matrices"
+              ]
+            },
+            {
+              "id": "proof-by-induction",
+              "title": "Proof by induction",
+              "draws": [
+                "proof-by-induction"
+              ]
+            },
+            {
+              "id": "further-algebra-and-series",
+              "title": "Further algebra and series",
+              "draws": [
+                "further-algebra-and-series"
+              ]
+            },
+            {
+              "id": "further-calculus",
+              "title": "Further calculus",
+              "draws": [
+                "further-calculus"
+              ]
+            },
+            {
+              "id": "polar-coordinates",
+              "title": "Polar coordinates",
+              "draws": [
+                "polar-coordinates"
+              ]
+            },
+            {
+              "id": "hyperbolic-functions",
+              "title": "Hyperbolic functions",
+              "draws": [
+                "hyperbolic-functions"
+              ]
+            },
+            {
+              "id": "differential-equations",
+              "title": "Differential equations",
+              "draws": [
+                "differential-equations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "options",
+          "name": "Options",
+          "topics": [
+            {
+              "id": "further-mechanics",
+              "title": "Further mechanics",
+              "draws": [
+                "further-mechanics"
+              ]
+            },
+            {
+              "id": "further-statistics",
+              "title": "Further statistics",
+              "draws": [
+                "further-statistics"
+              ]
+            },
+            {
+              "id": "decision-maths",
+              "title": "Decision maths",
+              "draws": [
+                "decision-maths"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9FM0",
+      "examNote": "Core pure papers plus optional papers (further mechanics, further statistics, decision maths and others).",
+      "papers": [
+        {
+          "id": "core-pure",
+          "name": "Core pure",
+          "topics": [
+            {
+              "id": "complex-numbers",
+              "title": "Complex numbers",
+              "draws": [
+                "complex-numbers"
+              ]
+            },
+            {
+              "id": "matrices",
+              "title": "Matrices",
+              "draws": [
+                "matrices"
+              ]
+            },
+            {
+              "id": "proof-by-induction",
+              "title": "Proof by induction",
+              "draws": [
+                "proof-by-induction"
+              ]
+            },
+            {
+              "id": "further-algebra-and-series",
+              "title": "Further algebra and series",
+              "draws": [
+                "further-algebra-and-series"
+              ]
+            },
+            {
+              "id": "further-calculus",
+              "title": "Further calculus",
+              "draws": [
+                "further-calculus"
+              ]
+            },
+            {
+              "id": "polar-coordinates",
+              "title": "Polar coordinates",
+              "draws": [
+                "polar-coordinates"
+              ]
+            },
+            {
+              "id": "hyperbolic-functions",
+              "title": "Hyperbolic functions",
+              "draws": [
+                "hyperbolic-functions"
+              ]
+            },
+            {
+              "id": "differential-equations",
+              "title": "Differential equations",
+              "draws": [
+                "differential-equations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "options",
+          "name": "Options",
+          "topics": [
+            {
+              "id": "further-mechanics",
+              "title": "Further mechanics",
+              "draws": [
+                "further-mechanics"
+              ]
+            },
+            {
+              "id": "further-statistics",
+              "title": "Further statistics",
+              "draws": [
+                "further-statistics"
+              ]
+            },
+            {
+              "id": "decision-maths",
+              "title": "Decision maths",
+              "draws": [
+                "decision-maths"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H245",
+      "examNote": "Core pure papers plus optional papers (further mechanics, further statistics, decision maths and others).",
+      "papers": [
+        {
+          "id": "core-pure",
+          "name": "Core pure",
+          "topics": [
+            {
+              "id": "complex-numbers",
+              "title": "Complex numbers",
+              "draws": [
+                "complex-numbers"
+              ]
+            },
+            {
+              "id": "matrices",
+              "title": "Matrices",
+              "draws": [
+                "matrices"
+              ]
+            },
+            {
+              "id": "proof-by-induction",
+              "title": "Proof by induction",
+              "draws": [
+                "proof-by-induction"
+              ]
+            },
+            {
+              "id": "further-algebra-and-series",
+              "title": "Further algebra and series",
+              "draws": [
+                "further-algebra-and-series"
+              ]
+            },
+            {
+              "id": "further-calculus",
+              "title": "Further calculus",
+              "draws": [
+                "further-calculus"
+              ]
+            },
+            {
+              "id": "polar-coordinates",
+              "title": "Polar coordinates",
+              "draws": [
+                "polar-coordinates"
+              ]
+            },
+            {
+              "id": "hyperbolic-functions",
+              "title": "Hyperbolic functions",
+              "draws": [
+                "hyperbolic-functions"
+              ]
+            },
+            {
+              "id": "differential-equations",
+              "title": "Differential equations",
+              "draws": [
+                "differential-equations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "options",
+          "name": "Options",
+          "topics": [
+            {
+              "id": "further-mechanics",
+              "title": "Further mechanics",
+              "draws": [
+                "further-mechanics"
+              ]
+            },
+            {
+              "id": "further-statistics",
+              "title": "Further statistics",
+              "draws": [
+                "further-statistics"
+              ]
+            },
+            {
+              "id": "decision-maths",
+              "title": "Decision maths",
+              "draws": [
+                "decision-maths"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR A"
+    },
+    "ocr-b": {
+      "specCode": "H645",
+      "examNote": "Core pure papers plus optional papers (further mechanics, further statistics, decision maths and others).",
+      "papers": [
+        {
+          "id": "core-pure",
+          "name": "Core pure",
+          "topics": [
+            {
+              "id": "complex-numbers",
+              "title": "Complex numbers",
+              "draws": [
+                "complex-numbers"
+              ]
+            },
+            {
+              "id": "matrices",
+              "title": "Matrices",
+              "draws": [
+                "matrices"
+              ]
+            },
+            {
+              "id": "proof-by-induction",
+              "title": "Proof by induction",
+              "draws": [
+                "proof-by-induction"
+              ]
+            },
+            {
+              "id": "further-algebra-and-series",
+              "title": "Further algebra and series",
+              "draws": [
+                "further-algebra-and-series"
+              ]
+            },
+            {
+              "id": "further-calculus",
+              "title": "Further calculus",
+              "draws": [
+                "further-calculus"
+              ]
+            },
+            {
+              "id": "polar-coordinates",
+              "title": "Polar coordinates",
+              "draws": [
+                "polar-coordinates"
+              ]
+            },
+            {
+              "id": "hyperbolic-functions",
+              "title": "Hyperbolic functions",
+              "draws": [
+                "hyperbolic-functions"
+              ]
+            },
+            {
+              "id": "differential-equations",
+              "title": "Differential equations",
+              "draws": [
+                "differential-equations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "options",
+          "name": "Options",
+          "topics": [
+            {
+              "id": "further-mechanics",
+              "title": "Further mechanics",
+              "draws": [
+                "further-mechanics"
+              ]
+            },
+            {
+              "id": "further-statistics",
+              "title": "Further statistics",
+              "draws": [
+                "further-statistics"
+              ]
+            },
+            {
+              "id": "decision-maths",
+              "title": "Decision maths",
+              "draws": [
+                "decision-maths"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR B (MEI)"
+    }
+  }
+}

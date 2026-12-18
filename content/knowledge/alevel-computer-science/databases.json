@@ -1,0 +1,40 @@
+{
+ "summary": "Relational databases, normalisation, SQL and client-server databases.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Entities, attributes, relationships.",
+    "Primary, foreign and composite keys.",
+    "Normalisation to third normal form.",
+    "SQL: SELECT, INSERT, UPDATE, DELETE, JOIN.",
+    "Concurrent access: record locking."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Primary key",
+   "A field uniquely identifying each record."
+  ],
+  [
+   "Foreign key",
+   "A field linking to a primary key in another table."
+  ],
+  [
+   "Normalisation",
+   "Organising data to reduce redundancy."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Write SQL to select all names from Students where age > 16.",
+   [
+    "SELECT Name FROM Students",
+    "WHERE Age > 16;"
+   ]
+  ]
+ ]
+}

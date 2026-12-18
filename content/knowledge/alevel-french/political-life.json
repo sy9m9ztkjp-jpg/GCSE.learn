@@ -1,0 +1,42 @@
+{
+ "summary": "Political life: teenagers and politics, demonstrations and strikes, politics and immigration.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Les ados et le droit de vote.",
+    "Les manifestations et les grèves.",
+    "La politique et l'immigration."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "la grève",
+   "strike"
+  ],
+  [
+   "la manifestation",
+   "demonstration"
+  ],
+  [
+   "le droit de vote",
+   "right to vote"
+  ],
+  [
+   "le gouvernement",
+   "government"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: la grève",
+   [
+    "strike"
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

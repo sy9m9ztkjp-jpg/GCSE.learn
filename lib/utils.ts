@@ -9,7 +9,9 @@ export function cn(...inputs: ClassValue[]) {
 
 /** CSS custom property that scopes `bg-subject` / `text-subject` to one subject. */
 export function subjectStyle(subjectId: string): CSSProperties {
-  return { ["--subject" as string]: `var(--subject-${subjectId})` };
+  // A-level subjects share their GCSE colour; new subjects fall back to sky blue.
+  const base = subjectId.replace(/^alevel-/, "").replace(/^further-maths$/, "maths");
+  return { ["--subject" as string]: `var(--subject-${base}, var(--band-sky))` };
 }
 
 /** Today's date as YYYY-MM-DD in the student's local time zone (never UTC). */

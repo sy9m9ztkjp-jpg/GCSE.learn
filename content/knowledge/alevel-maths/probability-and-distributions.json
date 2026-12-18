@@ -1,0 +1,62 @@
+{
+ "summary": "Probability, Venn and tree diagrams, conditional probability, and the binomial and normal distributions.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "P(A ∪ B) = P(A) + P(B) − P(A ∩ B); P(A | B) = P(A ∩ B)/P(B).",
+    "Independent: P(A ∩ B) = P(A)P(B).",
+    "Binomial B(n, p): fixed trials, two outcomes, constant p, independent.",
+    "Normal N(μ, σ²): symmetrical bell curve; standardise with Z = (X − μ)/σ.",
+    "Normal approximation to the binomial when np and n(1 − p) are large (with continuity correction)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Conditional probability",
+   "The probability of an event given that another has happened."
+  ],
+  [
+   "Binomial distribution",
+   "The distribution of the number of successes in a fixed number of independent trials."
+  ],
+  [
+   "Normal distribution",
+   "A continuous, symmetrical, bell-shaped distribution."
+  ],
+  [
+   "Mutually exclusive",
+   "Events that can't happen together."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "X ~ B(10, 0.5). Find E(X).",
+   [
+    "5."
+   ]
+  ],
+  [
+   2,
+   2,
+   "P(A) = 0.4, P(B) = 0.5, P(A ∩ B) = 0.2. Are A and B independent?",
+   [
+    "P(A)P(B) = 0.2.",
+    "Equals P(A ∩ B), so independent."
+   ]
+  ],
+  [
+   3,
+   3,
+   "X ~ N(50, 16). Find P(X > 58).",
+   [
+    "Z = (58 − 50)/4 = 2.",
+    "P(Z > 2) = 1 − 0.9772.",
+    "= 0.0228."
+   ]
+  ]
+ ]
+}

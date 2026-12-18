@@ -1,0 +1,38 @@
+{
+ "summary": "Proof by induction proves results for all positive integers: show the base case, assume true for n = k, prove true for n = k + 1, then conclude.",
+ "sections": [
+  {
+   "h": "Method",
+   "b": [
+    "Basis: show true for n = 1.",
+    "Assumption: assume true for n = k.",
+    "Inductive step: show it follows for n = k + 1.",
+    "Conclusion: true for n = 1, and if true for k then true for k + 1, so true for all positive integers."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Proof by induction",
+   "A method of proving a statement for all positive integers using a base case and an inductive step."
+  ],
+  [
+   "Inductive step",
+   "Showing that if the statement is true for k, it is true for k + 1."
+  ]
+ ],
+ "qs": [
+  [
+   3,
+   5,
+   "Prove by induction that Σ r (r = 1 to n) = n(n + 1)/2.",
+   [
+    "n = 1: 1 = 1.",
+    "Assume true for n = k.",
+    "Sum to k + 1 = k(k + 1)/2 + (k + 1).",
+    "= (k + 1)(k + 2)/2.",
+    "Conclusion stated."
+   ]
+  ]
+ ]
+}

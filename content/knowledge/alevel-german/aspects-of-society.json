@@ -1,0 +1,57 @@
+{
+ "summary": "How German-speaking society is changing: family, the digital world and youth culture.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Familie im Wandel: Ehe, Partnerschaft, Patchworkfamilien.",
+    "Die digitale Welt: soziale Netzwerke, Datenschutz.",
+    "Jugendkultur: Mode, Musik, Fernsehen."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "die Familie",
+   "family"
+  ],
+  [
+   "die Ehe",
+   "marriage"
+  ],
+  [
+   "der Datenschutz",
+   "data protection"
+  ],
+  [
+   "die sozialen Netzwerke",
+   "social networks"
+  ],
+  [
+   "die Jugendkultur",
+   "youth culture"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: die Familie",
+   [
+    "family"
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain in German two benefits of digital technology.",
+   [
+    "Clear point 1.",
+    "Supporting detail.",
+    "Clear point 2.",
+    "Accurate target-language expression."
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

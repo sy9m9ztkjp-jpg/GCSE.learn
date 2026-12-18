@@ -1,0 +1,39 @@
+{
+ "summary": "Mass spectrometry, infrared spectroscopy, NMR (¹³C and ¹H), chromatography and multi-step synthesis.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "IR: broad O–H at 2500-3300 (acids) or 3230-3550 (alcohols); C=O around 1680-1750 cm⁻¹.",
+    "¹H NMR: chemical shift, integration, splitting (n + 1 rule).",
+    "TMS is the reference; deuterated solvents are used.",
+    "TLC, column and gas chromatography separate mixtures."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Chemical shift",
+   "The position of an NMR signal, showing the environment of the atom."
+  ],
+  [
+   "n + 1 rule",
+   "A proton signal splits into n + 1 peaks, where n is the number of neighbouring H atoms."
+  ],
+  [
+   "Fingerprint region",
+   "The IR region below 1500 cm⁻¹, unique to each compound."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A ¹H NMR signal is a quartet. How many hydrogens are on the adjacent carbon?",
+   [
+    "n + 1 = 4.",
+    "3."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "summary": "Progressive and stationary waves, polarisation, interference, diffraction, refraction and total internal reflection.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Stationary waves form from superposition of two waves travelling in opposite directions.",
+    "Young's double slit: w = λD/s.",
+    "Diffraction grating: d sin θ = nλ.",
+    "Snell's law: n₁ sin θ₁ = n₂ sin θ₂; critical angle sin C = n₂/n₁."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Coherent",
+   "Waves with the same frequency and a constant phase difference."
+  ],
+  [
+   "Node",
+   "A point of zero amplitude on a stationary wave."
+  ],
+  [
+   "Critical angle",
+   "The angle of incidence above which total internal reflection happens."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A grating has 300 lines per mm. Find the angle of the first order for 600 nm light.",
+   [
+    "d = 3.33 × 10⁻⁶ m.",
+    "sin θ = 0.18, θ = 10.4°."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "summary": "Inheritance, populations and the Hardy-Weinberg principle, evolution and speciation, and ecosystems and succession.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Monohybrid and dihybrid crosses, codominance, multiple alleles, sex linkage, autosomal linkage, epistasis.",
+    "Chi-squared test compares observed and expected ratios.",
+    "Hardy-Weinberg: p + q = 1; p² + 2pq + q² = 1.",
+    "Allopatric and sympatric speciation; genetic drift.",
+    "Succession from pioneer species to climax community; conservation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hardy-Weinberg principle",
+   "Allele frequencies stay constant in a large population with no selection, mutation or migration."
+  ],
+  [
+   "Speciation",
+   "The formation of new species."
+  ],
+  [
+   "Epistasis",
+   "When one gene affects the expression of another."
+  ],
+  [
+   "Succession",
+   "The change in a community over time."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "The frequency of a recessive allele is 0.3. Find the frequency of heterozygotes.",
+   [
+    "p = 0.7.",
+    "2pq = 2 × 0.7 × 0.3 = 0.42."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Explain how allopatric speciation happens.",
+   [
+    "Populations are geographically isolated.",
+    "Different selection pressures / mutations / genetic drift.",
+    "Allele frequencies change in each population.",
+    "Reproductive isolation: they can no longer interbreed to produce fertile offspring."
+   ]
+  ]
+ ]
+}

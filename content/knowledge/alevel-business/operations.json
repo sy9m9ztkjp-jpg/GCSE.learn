@@ -1,0 +1,39 @@
+{
+ "summary": "Operational objectives, efficiency, capacity, quality, inventory and supply chain.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Productivity and capacity utilisation.",
+    "Lean production; just-in-time.",
+    "Quality control and assurance; TQM; kaizen.",
+    "Supplier management."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Capacity utilisation",
+   "Actual output as a percentage of maximum output."
+  ],
+  [
+   "Just-in-time",
+   "Receiving stock only when needed."
+  ],
+  [
+   "Kaizen",
+   "Continuous improvement."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Output is 800 and capacity is 1,000. Calculate capacity utilisation.",
+   [
+    "800 / 1,000 × 100.",
+    "80%."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Hypothesis tests decide whether data give evidence against a null hypothesis: binomial tests, tests for the mean of a normal distribution, and tests for correlation.",
+ "sections": [
+  {
+   "h": "Method",
+   "b": [
+    "State H₀ and H₁ (one- or two-tailed) with the parameter.",
+    "Choose the significance level.",
+    "Find the probability of the observed result or worse (p-value), or the critical region.",
+    "Compare and conclude in context, never 'prove'."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Null hypothesis",
+   "The assumption that nothing has changed, tested against the data."
+  ],
+  [
+   "Significance level",
+   "The probability of rejecting H₀ when it is true."
+  ],
+  [
+   "Critical region",
+   "The values of the test statistic that lead to rejecting H₀."
+  ],
+  [
+   "p-value",
+   "The probability of a result at least as extreme as the one observed, if H₀ is true."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A coin is thought to be biased towards heads. Write suitable hypotheses for p, the probability of heads.",
+   [
+    "H₀: p = 0.5.",
+    "H₁: p > 0.5."
+   ]
+  ],
+  [
+   3,
+   4,
+   "In 20 throws there are 15 heads. P(X ≥ 15 | p = 0.5) = 0.0207. Test at the 5% level.",
+   [
+    "0.0207 < 0.05.",
+    "Reject H₀.",
+    "Significant evidence at the 5% level",
+    "that the coin is biased towards heads."
+   ]
+  ]
+ ]
+}

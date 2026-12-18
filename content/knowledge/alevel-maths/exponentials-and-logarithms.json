@@ -1,0 +1,68 @@
+{
+ "summary": "Exponential functions, the natural logarithm, laws of logs, solving equations and modelling growth and decay, including using logs to linearise data.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "log a + log b = log ab; log a − log b = log(a/b); n log a = log aⁿ.",
+    "y = eˣ has gradient eˣ; ln is the inverse of eˣ.",
+    "Exponential growth and decay models: N = N₀e^(kt).",
+    "If y = axⁿ then log y = log a + n log x (straight line). If y = abˣ then log y = log a + x log b."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Logarithm",
+   "The power to which a base must be raised to give a number."
+  ],
+  [
+   "Natural logarithm",
+   "The logarithm to base e, written ln."
+  ],
+  [
+   "Exponential growth",
+   "Growth where the rate of increase is proportional to the current amount."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Write log₂ 8 as a number.",
+   [
+    "3."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Solve 3ˣ = 20, giving x to 3 significant figures.",
+   [
+    "x = log 20 / log 3.",
+    "x = 2.73."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Solve ln(x + 3) − ln x = ln 4.",
+   [
+    "ln((x + 3)/x) = ln 4.",
+    "x + 3 = 4x.",
+    "x = 1."
+   ]
+  ],
+  [
+   3,
+   4,
+   "A population is modelled by P = 200e^(0.03t). Find when it first exceeds 500.",
+   [
+    "500 = 200e^(0.03t).",
+    "e^(0.03t) = 2.5.",
+    "0.03t = ln 2.5.",
+    "t = 30.5, so after 31 years."
+   ]
+  ]
+ ]
+}

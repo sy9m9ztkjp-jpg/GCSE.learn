@@ -1,0 +1,53 @@
+{
+ "summary": "Demand, supply, elasticity and market equilibrium.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Shifts versus movements along curves.",
+    "Equilibrium price where demand equals supply.",
+    "PED, YED, XED and PES.",
+    "Consumer and producer surplus.",
+    "Indirect taxes and subsidies."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Price elasticity of demand",
+   "The responsiveness of quantity demanded to a change in price."
+  ],
+  [
+   "Equilibrium",
+   "Where demand equals supply."
+  ],
+  [
+   "Consumer surplus",
+   "The difference between what consumers are willing to pay and what they pay."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Price rises 10% and quantity demanded falls 5%. Calculate PED.",
+   [
+    "−5 / 10.",
+    "−0.5 (inelastic)."
+   ]
+  ],
+  [
+   3,
+   15,
+   "Evaluate the impact of an indirect tax on a market with inelastic demand.",
+   [
+    "Accurate knowledge of economic concepts.",
+    "Application to the context / data.",
+    "Analysis using diagrams and chains of reasoning.",
+    "Evaluation: weighing / depends on.",
+    "Supported judgement.",
+    "Clear structure."
+   ]
+  ]
+ ]
+}

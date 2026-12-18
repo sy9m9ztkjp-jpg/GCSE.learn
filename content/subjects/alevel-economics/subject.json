@@ -1,0 +1,188 @@
+{
+  "id": "alevel-economics",
+  "name": "Economics",
+  "icon": "TrendingUp",
+  "group": "social",
+  "order": 111,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7136",
+      "examNote": "Paper 1: Markets and market failure. Paper 2: National and international economy. Paper 3: Economic principles and issues.",
+      "papers": [
+        {
+          "id": "individuals-firms-markets-and-market-fai",
+          "name": "Individuals, firms, markets and market failure",
+          "topics": [
+            {
+              "id": "economic-methodology-and-the-economic-problem",
+              "title": "Economic methodology and the economic problem",
+              "draws": [
+                "the-economic-problem"
+              ]
+            },
+            {
+              "id": "price-determination-in-a-competitive-market",
+              "title": "Price determination in a competitive market",
+              "draws": [
+                "price-determination-in-markets"
+              ]
+            },
+            {
+              "id": "production-costs-and-revenue",
+              "title": "Production, costs and revenue",
+              "draws": [
+                "production-costs-and-revenue"
+              ]
+            },
+            {
+              "id": "perfect-competition-imperfectly-competitive-markets-and-mono",
+              "title": "Perfect competition, imperfectly competitive markets and monopoly",
+              "draws": [
+                "market-structures"
+              ]
+            },
+            {
+              "id": "the-labour-market",
+              "title": "The labour market",
+              "draws": [
+                "the-labour-market"
+              ]
+            },
+            {
+              "id": "market-failure-and-government-intervention",
+              "title": "Market failure and government intervention",
+              "draws": [
+                "market-failure-and-government-intervention"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-national-and-international-economy",
+          "name": "The national and international economy",
+          "topics": [
+            {
+              "id": "measuring-macroeconomic-performance",
+              "title": "Measuring macroeconomic performance",
+              "draws": [
+                "macroeconomic-indicators"
+              ]
+            },
+            {
+              "id": "how-the-macroeconomy-works",
+              "title": "How the macroeconomy works",
+              "draws": [
+                "aggregate-demand-and-supply"
+              ]
+            },
+            {
+              "id": "economic-performance-and-macroeconomic-policy",
+              "title": "Economic performance and macroeconomic policy",
+              "draws": [
+                "macroeconomic-policy"
+              ]
+            },
+            {
+              "id": "financial-markets-and-monetary-policy",
+              "title": "Financial markets and monetary policy",
+              "draws": [
+                "financial-markets"
+              ]
+            },
+            {
+              "id": "the-international-economy",
+              "title": "The international economy",
+              "draws": [
+                "international-economics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9EC0",
+      "examNote": "Three papers on four themes.",
+      "papers": [
+        {
+          "id": "themes",
+          "name": "Themes",
+          "topics": [
+            {
+              "id": "theme-1-introduction-to-markets-and-market-failure",
+              "title": "Theme 1: Introduction to markets and market failure",
+              "draws": [
+                "the-economic-problem",
+                "price-determination-in-markets",
+                "market-failure-and-government-intervention"
+              ]
+            },
+            {
+              "id": "theme-2-the-uk-economy-performance-and-policies",
+              "title": "Theme 2: The UK economy, performance and policies",
+              "draws": [
+                "macroeconomic-indicators",
+                "aggregate-demand-and-supply",
+                "macroeconomic-policy"
+              ]
+            },
+            {
+              "id": "theme-3-business-behaviour-and-the-labour-market",
+              "title": "Theme 3: Business behaviour and the labour market",
+              "draws": [
+                "production-costs-and-revenue",
+                "market-structures",
+                "the-labour-market"
+              ]
+            },
+            {
+              "id": "theme-4-a-global-perspective",
+              "title": "Theme 4: A global perspective",
+              "draws": [
+                "international-economics",
+                "financial-markets"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "Edexcel A"
+    },
+    "ocr": {
+      "specCode": "H460",
+      "examNote": "Microeconomics, Macroeconomics and Themes in economics.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "microeconomics",
+              "title": "Microeconomics",
+              "draws": [
+                "the-economic-problem",
+                "price-determination-in-markets",
+                "production-costs-and-revenue",
+                "market-structures",
+                "the-labour-market",
+                "market-failure-and-government-intervention"
+              ]
+            },
+            {
+              "id": "macroeconomics",
+              "title": "Macroeconomics",
+              "draws": [
+                "macroeconomic-indicators",
+                "aggregate-demand-and-supply",
+                "macroeconomic-policy",
+                "financial-markets",
+                "international-economics"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

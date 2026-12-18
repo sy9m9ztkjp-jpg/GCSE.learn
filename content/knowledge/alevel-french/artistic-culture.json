@@ -1,0 +1,42 @@
+{
+ "summary": "Artistic culture in France: heritage, contemporary music and cinema.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Le patrimoine: les monuments, les fêtes.",
+    "La musique francophone contemporaine.",
+    "Le septième art: le cinéma français."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "le patrimoine",
+   "heritage"
+  ],
+  [
+   "le septième art",
+   "cinema"
+  ],
+  [
+   "le chanteur",
+   "singer"
+  ],
+  [
+   "le réalisateur",
+   "film director"
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Translate: le patrimoine",
+   [
+    "heritage"
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

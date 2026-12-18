@@ -1,0 +1,38 @@
+{
+ "summary": "HR objectives, organisational design, workforce planning, motivation and employee relations.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Labour turnover and productivity.",
+    "Organisational structure: hierarchy, span of control.",
+    "Motivation: Taylor, Mayo, Maslow, Herzberg.",
+    "Employee representation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Labour turnover",
+   "The percentage of staff leaving in a period."
+  ],
+  [
+   "Span of control",
+   "The number of subordinates a manager supervises."
+  ],
+  [
+   "Hygiene factors",
+   "Herzberg's factors that prevent dissatisfaction."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Who proposed motivators and hygiene factors?",
+   [
+    "Herzberg."
+   ]
+  ]
+ ]
+}

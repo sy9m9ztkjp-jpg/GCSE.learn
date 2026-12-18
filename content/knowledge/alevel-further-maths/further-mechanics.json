@@ -1,0 +1,39 @@
+{
+ "summary": "Work, energy and power, impulse and momentum, elastic collisions, circular motion and centres of mass.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Work done = force × distance; power = force × velocity.",
+    "Impulse = change in momentum; Newton's law of restitution e = speed of separation ÷ speed of approach.",
+    "Circular motion: a = v²/r = rω².",
+    "Hooke's law: T = λx/l; elastic potential energy λx²/(2l)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Impulse",
+   "Force × time, equal to the change in momentum."
+  ],
+  [
+   "Coefficient of restitution",
+   "The ratio of separation speed to approach speed in a collision."
+  ],
+  [
+   "Angular speed",
+   "The rate of change of angle, ω."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A 2 kg ball moving at 3 m/s hits a wall and rebounds at 2 m/s. Find the impulse.",
+   [
+    "Change in momentum = 2(2 − (−3)).",
+    "10 Ns."
+   ]
+  ]
+ ]
+}

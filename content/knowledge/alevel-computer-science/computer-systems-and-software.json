@@ -1,0 +1,47 @@
+{
+ "summary": "Hardware and software, operating systems, translators, logic gates and Boolean algebra.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "System and application software.",
+    "Assemblers, compilers, interpreters.",
+    "Logic gates: AND, OR, NOT, XOR, NAND, NOR.",
+    "Boolean algebra and De Morgan's laws."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Compiler",
+   "Translates the whole high-level program into machine code before running."
+  ],
+  [
+   "Interpreter",
+   "Translates and runs a program line by line."
+  ],
+  [
+   "De Morgan's law",
+   "NOT(A AND B) = NOT A OR NOT B."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which translator converts assembly code to machine code?",
+   [
+    "An assembler."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Simplify NOT(A OR B) using De Morgan's law.",
+   [
+    "One correct point, e.g. nOT A AND NOT B.",
+    "A second, different correct point."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "summary": "Numerical methods find approximate solutions when exact ones are hard: locating roots by change of sign, iteration, Newton-Raphson and the trapezium rule.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "A change of sign in f(x) over an interval shows a root (if f is continuous).",
+    "Iteration xₙ₊₁ = g(xₙ) converges in a staircase or cobweb pattern, or diverges.",
+    "Newton-Raphson: xₙ₊₁ = xₙ − f(xₙ)/f'(xₙ); fails if f'(xₙ) is near 0.",
+    "Trapezium rule: h/2 [y₀ + yₙ + 2(y₁ + … + yₙ₋₁)]."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Iteration",
+   "Repeatedly applying a formula to get closer to a solution."
+  ],
+  [
+   "Newton-Raphson method",
+   "A method using tangents to find successively better approximations to a root."
+  ],
+  [
+   "Change of sign",
+   "When f(a) and f(b) have opposite signs, suggesting a root between a and b."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   2,
+   "Show that x³ − x − 1 = 0 has a root between 1 and 2.",
+   [
+    "f(1) = −1 and f(2) = 5.",
+    "Change of sign and f is continuous, so a root lies between 1 and 2."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Use Newton-Raphson once with x₀ = 1.5 on f(x) = x² − 2.",
+   [
+    "f'(x) = 2x.",
+    "x₁ = 1.5 − (0.25 ÷ 3).",
+    "x₁ = 1.4167."
+   ]
+  ]
+ ]
+}

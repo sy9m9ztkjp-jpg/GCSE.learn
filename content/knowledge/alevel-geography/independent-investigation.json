@@ -1,0 +1,60 @@
+{
+ "summary": "The NEA: a 3,000-4,000 word geographical investigation using primary and secondary data.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Question linked to the specification.",
+    "Primary data collection with risk assessment and sampling.",
+    "Presentation and statistical analysis.",
+    "Conclusions and evaluation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Primary data",
+   "Data you collect yourself."
+  ],
+  [
+   "Secondary data",
+   "Data collected by others."
+  ],
+  [
+   "Spearman's rank",
+   "A test of correlation between two ranked variables."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is primary data?",
+   [
+    "Data you collect yourself."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give two sampling methods.",
+   [
+    "Random.",
+    "Systematic / stratified."
+   ]
+  ],
+  [
+   3,
+   20,
+   "Evaluate the reliability of your investigation's methods.",
+   [
+    "Accurate geographical knowledge.",
+    "Use of named examples / case studies.",
+    "Analysis of processes and interrelationships.",
+    "Evaluation weighing different factors.",
+    "Sustained argument.",
+    "Substantiated conclusion."
+   ]
+  ]
+ ]
+}

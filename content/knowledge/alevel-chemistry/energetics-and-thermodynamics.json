@@ -1,0 +1,53 @@
+{
+ "summary": "Enthalpy changes, calorimetry, Hess's law, bond enthalpies, Born-Haber cycles, entropy and Gibbs free energy.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "q = mcΔT; ΔH = −q/n.",
+    "Hess's law: the enthalpy change is independent of route.",
+    "Born-Haber cycles find lattice enthalpies.",
+    "ΔG = ΔH − TΔS; a reaction is feasible when ΔG ≤ 0."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Standard enthalpy of formation",
+   "The enthalpy change when one mole of a compound forms from its elements in their standard states."
+  ],
+  [
+   "Lattice enthalpy",
+   "The enthalpy change when one mole of an ionic solid forms from its gaseous ions (or the reverse)."
+  ],
+  [
+   "Entropy",
+   "A measure of disorder, S."
+  ],
+  [
+   "Gibbs free energy",
+   "ΔG = ΔH − TΔS, which shows if a reaction is feasible."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "50 g of water rises by 6.0 K. Calculate the energy transferred. (c = 4.18 J/g/K)",
+   [
+    "q = 50 × 4.18 × 6.0.",
+    "1,254 J."
+   ]
+  ],
+  [
+   3,
+   3,
+   "A reaction has ΔH = +50 kJ/mol and ΔS = +200 J/K/mol. Find the temperature above which it is feasible.",
+   [
+    "ΔG = 0 when T = ΔH/ΔS.",
+    "50,000 / 200.",
+    "250 K."
+   ]
+  ]
+ ]
+}

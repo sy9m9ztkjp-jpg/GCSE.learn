@@ -1,0 +1,34 @@
+{
+ "summary": "Roots of polynomials, summing series using standard formulae and the method of differences, and Maclaurin series.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "For ax² + bx + c: α + β = −b/a, αβ = c/a.",
+    "Σr = n(n + 1)/2; Σr² = n(n + 1)(2n + 1)/6; Σr³ = n²(n + 1)²/4.",
+    "Maclaurin: f(x) = f(0) + f'(0)x + f''(0)x²/2! + …"
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Maclaurin series",
+   "An expansion of a function as an infinite series in powers of x."
+  ],
+  [
+   "Method of differences",
+   "Summing a series by writing terms as differences that cancel."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "The roots of x² − 5x + 3 = 0 are α and β. Find α² + β².",
+   [
+    "(α + β)² − 2αβ.",
+    "25 − 6 = 19."
+   ]
+  ]
+ ]
+}

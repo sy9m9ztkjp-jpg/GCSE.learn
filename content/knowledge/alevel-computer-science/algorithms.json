@@ -1,0 +1,49 @@
+{
+ "summary": "Graph traversal, tree traversal, reverse Polish, searching and sorting algorithms, Dijkstra and complexity.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Depth-first (stack) and breadth-first (queue) traversal.",
+    "Pre-order, in-order, post-order tree traversal.",
+    "Linear search O(n), binary search O(log n).",
+    "Bubble sort O(n²), merge sort O(n log n).",
+    "Dijkstra's shortest path algorithm."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Big O notation",
+   "A measure of an algorithm's time or space complexity as input grows."
+  ],
+  [
+   "Binary search",
+   "Repeatedly halving a sorted list to find an item."
+  ],
+  [
+   "Merge sort",
+   "A divide-and-conquer sort that merges sorted sublists."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is the time complexity of binary search?",
+   [
+    "O(log n)."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain why binary search needs a sorted list.",
+   [
+    "Compares with the middle item.",
+    "Discards the half that can't contain the item.",
+    "Only works if order is known."
+   ]
+  ]
+ ]
+}

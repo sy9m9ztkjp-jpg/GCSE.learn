@@ -1,0 +1,56 @@
+{
+ "summary": "Sampling methods, the large data set, measures of location and spread, data presentation, correlation and regression, and cleaning data.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Sampling: simple random, systematic, stratified, quota, opportunity.",
+    "Mean, median, mode; variance and standard deviation; interquartile range.",
+    "Outliers: more than 1.5 × IQR beyond the quartiles (or 2 SDs from the mean).",
+    "Box plots, histograms (area ∝ frequency), cumulative frequency graphs.",
+    "Correlation is not causation; interpolation is more reliable than extrapolation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Population",
+   "The whole set of items of interest."
+  ],
+  [
+   "Sample",
+   "A subset of the population."
+  ],
+  [
+   "Standard deviation",
+   "A measure of spread: the square root of the variance."
+  ],
+  [
+   "Outlier",
+   "A value that is very different from the rest of the data."
+  ],
+  [
+   "Stratified sampling",
+   "Sampling each group in proportion to its size in the population."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give one advantage of stratified sampling.",
+   [
+    "It reflects the population structure / is representative of each group."
+   ]
+  ],
+  [
+   2,
+   2,
+   "For data with Σx = 50, Σx² = 290 and n = 10, find the mean and standard deviation.",
+   [
+    "Mean = 5.",
+    "SD = √(290/10 − 25) = 2."
+   ]
+  ]
+ ]
+}

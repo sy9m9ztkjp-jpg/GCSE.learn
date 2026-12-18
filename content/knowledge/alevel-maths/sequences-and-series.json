@@ -1,0 +1,71 @@
+{
+ "summary": "Binomial expansion, arithmetic and geometric sequences and series, sigma notation and recurrence relations.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Arithmetic: uₙ = a + (n − 1)d; Sₙ = n/2 (2a + (n − 1)d).",
+    "Geometric: uₙ = arⁿ⁻¹; Sₙ = a(1 − rⁿ)/(1 − r); S∞ = a/(1 − r) for |r| < 1.",
+    "Binomial: (a + b)ⁿ uses nCr coefficients; (1 + x)ⁿ for any rational n is valid for |x| < 1."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Arithmetic sequence",
+   "A sequence with a common difference."
+  ],
+  [
+   "Geometric sequence",
+   "A sequence with a common ratio."
+  ],
+  [
+   "Sum to infinity",
+   "The limit of the sum of a convergent geometric series, a/(1 − r)."
+  ],
+  [
+   "Convergent",
+   "A series whose sum approaches a finite limit."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the 10th term of 3, 7, 11, …",
+   [
+    "39."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the sum to infinity of 8 + 4 + 2 + …",
+   [
+    "a = 8, r = ½.",
+    "S∞ = 8 ÷ ½ = 16."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Find the first three terms of (1 + 2x)⁵ in ascending powers of x.",
+   [
+    "1",
+    "+ 10x",
+    "+ 40x²"
+   ]
+  ],
+  [
+   3,
+   4,
+   "An arithmetic series has first term 5 and sum of the first 20 terms 1,050. Find the common difference.",
+   [
+    "1,050 = 10(10 + 19d).",
+    "105 = 10 + 19d.",
+    "19d = 95.",
+    "d = 5."
+   ]
+  ]
+ ]
+}

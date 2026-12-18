@@ -1,0 +1,41 @@
+{
+ "summary": "Optical isomerism, aldehydes and ketones, carboxylic acids and derivatives, aromatic chemistry, amines, polymers and biological molecules.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Chiral carbons give optical isomers (enantiomers) that rotate plane-polarised light.",
+    "Nucleophilic addition to carbonyls (e.g. with KCN).",
+    "Benzene: delocalised electrons; electrophilic substitution (nitration, Friedel-Crafts).",
+    "Condensation polymers: polyesters and polyamides.",
+    "Amino acids, proteins and DNA."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Chiral centre",
+   "A carbon atom bonded to four different groups."
+  ],
+  [
+   "Racemic mixture",
+   "An equal mixture of two enantiomers."
+  ],
+  [
+   "Electrophilic substitution",
+   "A reaction where an electrophile replaces a hydrogen atom on a benzene ring."
+  ]
+ ],
+ "qs": [
+  [
+   3,
+   3,
+   "Explain why benzene undergoes substitution rather than addition.",
+   [
+    "Benzene has a delocalised ring of electrons.",
+    "Addition would destroy the delocalisation.",
+    "Substitution keeps the stable ring."
+   ]
+  ]
+ ]
+}

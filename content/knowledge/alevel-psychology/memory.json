@@ -1,0 +1,56 @@
+{
+ "summary": "Models of memory, types of long-term memory, explanations of forgetting and eyewitness testimony.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Multi-store model (Atkinson and Shiffrin).",
+    "Working memory model (Baddeley and Hitch).",
+    "Episodic, semantic and procedural LTM.",
+    "Forgetting: interference and retrieval failure.",
+    "Eyewitness testimony: leading questions (Loftus and Palmer), anxiety, the cognitive interview."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Capacity",
+   "How much a memory store holds."
+  ],
+  [
+   "Duration",
+   "How long a memory store holds information."
+  ],
+  [
+   "Coding",
+   "The form in which information is stored."
+  ],
+  [
+   "Interference",
+   "Forgetting because one memory disrupts another."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the four components of the working memory model.",
+   [
+    "Central executive, phonological loop, visuo-spatial sketchpad, episodic buffer."
+   ]
+  ],
+  [
+   3,
+   16,
+   "Evaluate the multi-store model of memory.",
+   [
+    "Accurate knowledge of theory / research.",
+    "Research evidence described.",
+    "Evaluation: supporting / contradicting evidence.",
+    "Methodological issues considered.",
+    "Issues and debates / applications.",
+    "Clear, coherent argument."
+   ]
+  ]
+ ]
+}

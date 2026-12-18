@@ -1,0 +1,211 @@
+{
+  "id": "alevel-computer-science",
+  "name": "Computer Science",
+  "icon": "Cpu",
+  "group": "technical",
+  "order": 114,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7517",
+      "examNote": "Paper 1: on-screen programming. Paper 2: written theory. NEA: a programming project (20%).",
+      "papers": [
+        {
+          "id": "paper-1",
+          "name": "Paper 1",
+          "topics": [
+            {
+              "id": "fundamentals-of-programming",
+              "title": "Fundamentals of programming",
+              "draws": [
+                "programming-fundamentals"
+              ]
+            },
+            {
+              "id": "fundamentals-of-data-structures",
+              "title": "Fundamentals of data structures",
+              "draws": [
+                "data-structures"
+              ]
+            },
+            {
+              "id": "fundamentals-of-algorithms",
+              "title": "Fundamentals of algorithms",
+              "draws": [
+                "algorithms"
+              ]
+            },
+            {
+              "id": "theory-of-computation",
+              "title": "Theory of computation",
+              "draws": [
+                "theory-of-computation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2",
+          "name": "Paper 2",
+          "topics": [
+            {
+              "id": "fundamentals-of-data-representation",
+              "title": "Fundamentals of data representation",
+              "draws": [
+                "data-representation"
+              ]
+            },
+            {
+              "id": "fundamentals-of-computer-systems",
+              "title": "Fundamentals of computer systems",
+              "draws": [
+                "computer-systems-and-software"
+              ]
+            },
+            {
+              "id": "computer-organisation-and-architecture",
+              "title": "Computer organisation and architecture",
+              "draws": [
+                "processors-and-architecture"
+              ]
+            },
+            {
+              "id": "communication-and-networking",
+              "title": "Communication and networking",
+              "draws": [
+                "networking-and-the-internet"
+              ]
+            },
+            {
+              "id": "fundamentals-of-databases",
+              "title": "Fundamentals of databases",
+              "draws": [
+                "databases"
+              ]
+            },
+            {
+              "id": "big-data-and-functional-programming",
+              "title": "Big data and functional programming",
+              "draws": [
+                "big-data-and-functional-programming"
+              ]
+            },
+            {
+              "id": "consequences-of-uses-of-computing",
+              "title": "Consequences of uses of computing",
+              "draws": [
+                "computer-systems-and-software"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nea",
+          "name": "NEA",
+          "topics": [
+            {
+              "id": "programming-project",
+              "title": "Programming project",
+              "draws": [
+                "software-development-and-nea"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H446",
+      "examNote": "Computer systems; Algorithms and programming; Programming project.",
+      "papers": [
+        {
+          "id": "computer-systems",
+          "name": "Computer systems",
+          "topics": [
+            {
+              "id": "processors-input-output-and-storage",
+              "title": "Processors, input, output and storage",
+              "draws": [
+                "processors-and-architecture"
+              ]
+            },
+            {
+              "id": "software-and-software-development",
+              "title": "Software and software development",
+              "draws": [
+                "computer-systems-and-software",
+                "software-development-and-nea"
+              ]
+            },
+            {
+              "id": "exchanging-data-compression-databases-networks",
+              "title": "Exchanging data: compression, databases, networks",
+              "draws": [
+                "networking-and-the-internet",
+                "databases",
+                "data-representation"
+              ]
+            },
+            {
+              "id": "data-types-data-structures-and-algorithms",
+              "title": "Data types, data structures and algorithms",
+              "draws": [
+                "data-representation",
+                "data-structures"
+              ]
+            },
+            {
+              "id": "legal-moral-cultural-and-ethical-issues",
+              "title": "Legal, moral, cultural and ethical issues",
+              "draws": [
+                "computer-systems-and-software"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "algorithms-and-programming",
+          "name": "Algorithms and programming",
+          "topics": [
+            {
+              "id": "elements-of-computational-thinking",
+              "title": "Elements of computational thinking",
+              "draws": [
+                "algorithms",
+                "theory-of-computation"
+              ]
+            },
+            {
+              "id": "problem-solving-and-programming",
+              "title": "Problem solving and programming",
+              "draws": [
+                "programming-fundamentals"
+              ]
+            },
+            {
+              "id": "algorithms",
+              "title": "Algorithms",
+              "draws": [
+                "algorithms",
+                "data-structures"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "programming-project",
+          "name": "Programming project",
+          "topics": [
+            {
+              "id": "programming-project",
+              "title": "Programming project",
+              "draws": [
+                "software-development-and-nea"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

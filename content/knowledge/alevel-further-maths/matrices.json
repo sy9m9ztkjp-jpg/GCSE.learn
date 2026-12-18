@@ -1,0 +1,47 @@
+{
+ "summary": "Matrices represent linear transformations. You need to multiply matrices, find determinants and inverses, and use matrices to solve simultaneous equations and describe transformations.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Matrix multiplication is not commutative.",
+    "det of (a b; c d) = ad − bc; it gives the area scale factor.",
+    "Inverse of a 2 × 2: (1/det)(d −b; −c a).",
+    "Invariant points and lines; (AB)⁻¹ = B⁻¹A⁻¹."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Determinant",
+   "A number from a square matrix that gives the scale factor of area or volume."
+  ],
+  [
+   "Singular matrix",
+   "A matrix with determinant zero, which has no inverse."
+  ],
+  [
+   "Identity matrix",
+   "The matrix that leaves other matrices unchanged when multiplied."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the determinant of (3 1; 2 4).",
+   [
+    "10."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the inverse of (2 1; 5 3).",
+   [
+    "det = 1.",
+    "(3 −1; −5 2)."
+   ]
+  ]
+ ]
+}

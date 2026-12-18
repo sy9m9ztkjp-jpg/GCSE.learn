@@ -1,0 +1,48 @@
+{
+ "summary": "Ionic, covalent and metallic bonding, shapes of molecules (VSEPR), electronegativity and polarity, and intermolecular forces.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Shapes: linear 180°, trigonal planar 120°, tetrahedral 109.5°, pyramidal 107°, bent 104.5°, octahedral 90°.",
+    "Lone pairs repel more than bonding pairs.",
+    "Intermolecular forces: induced dipole-dipole, permanent dipole-dipole, hydrogen bonding.",
+    "Hydrogen bonds form between H and N, O or F with a lone pair."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Electronegativity",
+   "The power of an atom to attract the pair of electrons in a covalent bond."
+  ],
+  [
+   "Dative covalent bond",
+   "A covalent bond where both electrons come from one atom."
+  ],
+  [
+   "Hydrogen bond",
+   "A strong intermolecular attraction between a δ+ H bonded to N, O or F and a lone pair on N, O or F."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "State the bond angle in NH₃.",
+   [
+    "107°."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Explain why water has a higher boiling point than hydrogen sulfide.",
+   [
+    "Water forms hydrogen bonds between molecules.",
+    "H₂S has only weaker dipole-dipole / induced dipole forces.",
+    "More energy is needed to overcome hydrogen bonds."
+   ]
+  ]
+ ]
+}

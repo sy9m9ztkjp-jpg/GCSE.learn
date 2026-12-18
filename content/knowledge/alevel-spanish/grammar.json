@@ -1,0 +1,40 @@
+{
+ "summary": "Key A-level Spanish grammar: subjunctive, compound tenses, passive and ser/estar.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "El subjuntivo después de cuando, para que, es importante que.",
+    "El pluscuamperfecto y el condicional perfecto.",
+    "La voz pasiva y se impersonal.",
+    "Ser y estar."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "para que",
+   "so that"
+  ],
+  [
+   "aunque",
+   "although"
+  ],
+  [
+   "es importante que",
+   "it is important that"
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Rewrite 'Estudias más' after 'Es importante que'.",
+   [
+    "Es importante que",
+    "estudies más."
+   ]
+  ]
+ ],
+ "termStyle": "translate"
+}

@@ -1,0 +1,276 @@
+{
+  "id": "alevel-chemistry",
+  "name": "Chemistry",
+  "icon": "FlaskConical",
+  "group": "science",
+  "order": 103,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7405",
+      "examNote": "Three 2-hour papers: physical and inorganic, physical and organic, and a synoptic paper.",
+      "papers": [
+        {
+          "id": "physical-chemistry",
+          "name": "Physical chemistry",
+          "topics": [
+            {
+              "id": "atomic-structure-and-amount-of-substance",
+              "title": "Atomic structure and amount of substance",
+              "draws": [
+                "atomic-structure-and-amount-of-substance"
+              ]
+            },
+            {
+              "id": "bonding",
+              "title": "Bonding",
+              "draws": [
+                "bonding-and-structure"
+              ]
+            },
+            {
+              "id": "energetics-and-thermodynamics",
+              "title": "Energetics and thermodynamics",
+              "draws": [
+                "energetics-and-thermodynamics"
+              ]
+            },
+            {
+              "id": "kinetics-and-rate-equations",
+              "title": "Kinetics and rate equations",
+              "draws": [
+                "kinetics-and-rate-equations"
+              ]
+            },
+            {
+              "id": "chemical-equilibria-kc-and-kp",
+              "title": "Chemical equilibria, Kc and Kp",
+              "draws": [
+                "equilibria"
+              ]
+            },
+            {
+              "id": "redox-and-electrode-potentials",
+              "title": "Redox and electrode potentials",
+              "draws": [
+                "redox-and-electrode-potentials"
+              ]
+            },
+            {
+              "id": "acids-and-bases",
+              "title": "Acids and bases",
+              "draws": [
+                "acids-and-bases"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inorganic-chemistry",
+          "name": "Inorganic chemistry",
+          "topics": [
+            {
+              "id": "periodicity-group-2-and-group-7",
+              "title": "Periodicity, Group 2 and Group 7",
+              "draws": [
+                "periodicity-and-groups"
+              ]
+            },
+            {
+              "id": "transition-metals-and-aqueous-ions",
+              "title": "Transition metals and aqueous ions",
+              "draws": [
+                "transition-metals"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "organic-chemistry",
+          "name": "Organic chemistry",
+          "topics": [
+            {
+              "id": "alkanes-halogenoalkanes-alkenes-and-alcohols",
+              "title": "Alkanes, halogenoalkanes, alkenes and alcohols",
+              "draws": [
+                "organic-chemistry-1"
+              ]
+            },
+            {
+              "id": "carbonyls-aromatics-amines-and-polymers",
+              "title": "Carbonyls, aromatics, amines and polymers",
+              "draws": [
+                "organic-chemistry-2"
+              ]
+            },
+            {
+              "id": "organic-analysis-synthesis-nmr-and-chromatography",
+              "title": "Organic analysis, synthesis, NMR and chromatography",
+              "draws": [
+                "analysis-and-synthesis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "edexcel": {
+      "specCode": "9CH0",
+      "examNote": "Three papers: advanced inorganic and physical, advanced organic and physical, general and practical principles.",
+      "papers": [
+        {
+          "id": "topics",
+          "name": "Topics",
+          "topics": [
+            {
+              "id": "atomic-structure-formulae-and-amounts",
+              "title": "Atomic structure, formulae and amounts",
+              "draws": [
+                "atomic-structure-and-amount-of-substance"
+              ]
+            },
+            {
+              "id": "bonding-and-structure",
+              "title": "Bonding and structure",
+              "draws": [
+                "bonding-and-structure"
+              ]
+            },
+            {
+              "id": "redox",
+              "title": "Redox",
+              "draws": [
+                "redox-and-electrode-potentials"
+              ]
+            },
+            {
+              "id": "inorganic-chemistry-and-the-periodic-table",
+              "title": "Inorganic chemistry and the periodic table",
+              "draws": [
+                "periodicity-and-groups"
+              ]
+            },
+            {
+              "id": "organic-chemistry-i",
+              "title": "Organic chemistry I",
+              "draws": [
+                "organic-chemistry-1"
+              ]
+            },
+            {
+              "id": "modern-analytical-techniques",
+              "title": "Modern analytical techniques",
+              "draws": [
+                "analysis-and-synthesis"
+              ]
+            },
+            {
+              "id": "energetics",
+              "title": "Energetics",
+              "draws": [
+                "energetics-and-thermodynamics"
+              ]
+            },
+            {
+              "id": "kinetics",
+              "title": "Kinetics",
+              "draws": [
+                "kinetics-and-rate-equations"
+              ]
+            },
+            {
+              "id": "equilibrium",
+              "title": "Equilibrium",
+              "draws": [
+                "equilibria"
+              ]
+            },
+            {
+              "id": "acid-base-equilibria",
+              "title": "Acid-base equilibria",
+              "draws": [
+                "acids-and-bases"
+              ]
+            },
+            {
+              "id": "transition-metals",
+              "title": "Transition metals",
+              "draws": [
+                "transition-metals"
+              ]
+            },
+            {
+              "id": "organic-chemistry-ii-and-iii",
+              "title": "Organic chemistry II and III",
+              "draws": [
+                "organic-chemistry-2",
+                "analysis-and-synthesis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H432",
+      "examNote": "Three papers: Periodic table, elements and physical chemistry; Synthesis and analytical techniques; Unified chemistry.",
+      "papers": [
+        {
+          "id": "modules",
+          "name": "Modules",
+          "topics": [
+            {
+              "id": "foundations-in-chemistry",
+              "title": "Foundations in chemistry",
+              "draws": [
+                "atomic-structure-and-amount-of-substance",
+                "bonding-and-structure",
+                "acids-and-bases",
+                "redox-and-electrode-potentials"
+              ]
+            },
+            {
+              "id": "periodic-table-and-energy",
+              "title": "Periodic table and energy",
+              "draws": [
+                "periodicity-and-groups",
+                "energetics-and-thermodynamics",
+                "kinetics-and-rate-equations",
+                "equilibria"
+              ]
+            },
+            {
+              "id": "core-organic-chemistry",
+              "title": "Core organic chemistry",
+              "draws": [
+                "organic-chemistry-1",
+                "analysis-and-synthesis"
+              ]
+            },
+            {
+              "id": "physical-chemistry-and-transition-elements",
+              "title": "Physical chemistry and transition elements",
+              "draws": [
+                "kinetics-and-rate-equations",
+                "equilibria",
+                "acids-and-bases",
+                "energetics-and-thermodynamics",
+                "redox-and-electrode-potentials",
+                "transition-metals"
+              ]
+            },
+            {
+              "id": "organic-chemistry-and-analysis",
+              "title": "Organic chemistry and analysis",
+              "draws": [
+                "organic-chemistry-2",
+                "analysis-and-synthesis"
+              ]
+            }
+          ]
+        }
+      ],
+      "label": "OCR A"
+    }
+  }
+}

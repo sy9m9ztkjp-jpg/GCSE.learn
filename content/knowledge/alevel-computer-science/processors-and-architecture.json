@@ -1,0 +1,50 @@
+{
+ "summary": "Internal components, the fetch-execute cycle, processor performance, instruction sets and addressing modes.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Von Neumann and Harvard architecture.",
+    "Registers: PC, MAR, MDR, CIR, ACC.",
+    "Fetch-decode-execute cycle; interrupts.",
+    "Performance: cores, cache, clock speed, word length.",
+    "Immediate and direct addressing."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Program counter",
+   "Holds the address of the next instruction."
+  ],
+  [
+   "Cache",
+   "Small fast memory close to the CPU."
+  ],
+  [
+   "Interrupt",
+   "A signal requesting the processor's attention."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which register holds the address of the next instruction?",
+   [
+    "The program counter."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Describe the fetch stage of the fetch-execute cycle.",
+   [
+    "Address in PC copied to MAR.",
+    "Instruction fetched from memory into MDR.",
+    "Copied to CIR.",
+    "PC incremented."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "summary": "Mutations, stem cells, transcription factors, epigenetics, cancer, genome projects and gene technologies.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Gene mutations: substitution, addition, deletion, inversion, duplication, translocation.",
+    "Totipotent, pluripotent, multipotent and unipotent stem cells.",
+    "Transcription factors, oestrogen, siRNA; epigenetics (methylation, acetylation).",
+    "Tumour suppressor genes and oncogenes.",
+    "Recombinant DNA, PCR, gene probes, genetic fingerprinting."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Transcription factor",
+   "A protein that controls whether a gene is transcribed."
+  ],
+  [
+   "Epigenetics",
+   "Heritable changes in gene function without changes to the DNA base sequence."
+  ],
+  [
+   "Oncogene",
+   "A mutated gene that causes uncontrolled cell division."
+  ],
+  [
+   "PCR",
+   "The polymerase chain reaction, which copies DNA fragments."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Explain how increased methylation of a tumour suppressor gene can lead to cancer.",
+   [
+    "Methylation prevents transcription of the gene.",
+    "Less tumour suppressor protein is made.",
+    "Cell division is no longer controlled."
+   ]
+  ],
+  [
+   3,
+   4,
+   "Describe the stages of PCR.",
+   [
+    "Heat to 95°C to separate the strands.",
+    "Cool to about 55°C so primers anneal.",
+    "Heat to 72°C; DNA polymerase extends the strands.",
+    "Repeat many cycles."
+   ]
+  ]
+ ]
+}

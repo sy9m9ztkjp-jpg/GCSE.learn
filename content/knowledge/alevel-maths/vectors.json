@@ -1,0 +1,47 @@
+{
+ "summary": "Vectors in two and three dimensions: magnitude, direction, position vectors, and using vectors to solve geometric problems.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "Magnitude of ai + bj + ck is √(a² + b² + c²).",
+    "Unit vector = vector ÷ its magnitude.",
+    "AB = OB − OA.",
+    "Parallel vectors are scalar multiples."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Position vector",
+   "A vector giving the position of a point relative to the origin."
+  ],
+  [
+   "Unit vector",
+   "A vector with magnitude 1."
+  ],
+  [
+   "Magnitude",
+   "The length of a vector."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Find the magnitude of 3i − 4j.",
+   [
+    "5."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A = (1, 2, 3) and B = (4, 6, 3). Find the distance AB.",
+   [
+    "AB = 3i + 4j + 0k.",
+    "|AB| = 5."
+   ]
+  ]
+ ]
+}

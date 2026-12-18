@@ -1,0 +1,38 @@
+{
+ "summary": "SI units, prefixes, uncertainties, significant figures, estimation and graphs.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Random errors reduce precision; systematic errors affect accuracy.",
+    "Percentage uncertainty = uncertainty ÷ value × 100.",
+    "Adding quantities: add absolute uncertainties. Multiplying: add percentage uncertainties. Powers: multiply percentage uncertainty by the power."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Accuracy",
+   "How close a measurement is to the true value."
+  ],
+  [
+   "Precision",
+   "How close repeated measurements are to each other."
+  ],
+  [
+   "Systematic error",
+   "An error that shifts all readings by the same amount."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A length is 2.50 ± 0.05 m. Find the percentage uncertainty.",
+   [
+    "0.05 ÷ 2.50 × 100.",
+    "2%."
+   ]
+  ]
+ ]
+}

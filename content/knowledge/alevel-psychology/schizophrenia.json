@@ -1,0 +1,52 @@
+{
+ "summary": "Classification, diagnosis, biological and psychological explanations and treatments of schizophrenia.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Positive symptoms (hallucinations, delusions) and negative symptoms (avolition, speech poverty).",
+    "Reliability and validity of diagnosis.",
+    "Genetic and dopamine hypotheses.",
+    "Family dysfunction and cognitive explanations.",
+    "Antipsychotics, CBT, family therapy, token economies; diathesis-stress."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Positive symptom",
+   "An addition to normal experience, such as hallucinations."
+  ],
+  [
+   "Negative symptom",
+   "A loss of usual abilities, such as avolition."
+  ],
+  [
+   "Diathesis-stress model",
+   "Illness results from a vulnerability plus a trigger."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give one positive symptom of schizophrenia.",
+   [
+    "Hallucinations / delusions."
+   ]
+  ],
+  [
+   3,
+   16,
+   "Discuss the dopamine hypothesis of schizophrenia.",
+   [
+    "Accurate knowledge of theory / research.",
+    "Research evidence described.",
+    "Evaluation: supporting / contradicting evidence.",
+    "Methodological issues considered.",
+    "Issues and debates / applications.",
+    "Clear, coherent argument."
+   ]
+  ]
+ ]
+}

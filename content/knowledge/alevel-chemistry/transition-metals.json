@@ -1,0 +1,39 @@
+{
+ "summary": "Transition metal properties: complex ions, ligands, shapes, colour, variable oxidation states, catalysts and reactions of aqueous ions.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Transition metals have an incomplete d sub-shell in at least one ion.",
+    "Complexes: coordinate bonds from ligands; octahedral, tetrahedral, square planar, linear.",
+    "Colour from d-electron transitions absorbing visible light.",
+    "Heterogeneous and homogeneous catalysis."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ligand",
+   "A molecule or ion that donates a lone pair to a metal ion."
+  ],
+  [
+   "Coordination number",
+   "The number of coordinate bonds to the central metal ion."
+  ],
+  [
+   "Chelate effect",
+   "Multidentate ligands form more stable complexes due to an increase in entropy."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Explain why [Cu(H₂O)₆]²⁺ is coloured.",
+   [
+    "Ligands split the d orbitals.",
+    "Electrons absorb visible light to move to higher levels; the remaining light is seen."
+   ]
+  ]
+ ]
+}

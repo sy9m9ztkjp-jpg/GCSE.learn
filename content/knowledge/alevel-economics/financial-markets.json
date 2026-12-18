@@ -1,0 +1,39 @@
+{
+ "summary": "Money, financial markets, banks, the central bank and the 2008 financial crisis.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Functions of money.",
+    "Money, capital and foreign exchange markets.",
+    "Commercial banks and liquidity versus profitability.",
+    "Central bank role and regulation.",
+    "Moral hazard and systemic risk."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Moral hazard",
+   "Taking more risk because someone else bears the cost."
+  ],
+  [
+   "Liquidity",
+   "How easily an asset turns into cash."
+  ],
+  [
+   "Systemic risk",
+   "The risk that one failure causes the whole system to fail."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is moral hazard?",
+   [
+    "Taking more risk because someone else bears the cost."
+   ]
+  ]
+ ]
+}

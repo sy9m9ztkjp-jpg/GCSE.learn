@@ -1,0 +1,61 @@
+{
+ "summary": "Complex numbers extend the real numbers using i, where i² = −1. They can be written in Cartesian, modulus-argument and exponential forms, and shown on an Argand diagram.",
+ "sections": [
+  {
+   "h": "Key results",
+   "b": [
+    "z = x + iy; conjugate z* = x − iy; roots of real polynomials come in conjugate pairs.",
+    "Modulus |z| = √(x² + y²); argument arg z is the angle with the positive real axis.",
+    "z = r(cos θ + i sin θ) = re^(iθ); multiply by multiplying moduli and adding arguments.",
+    "De Moivre: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ; nth roots of unity."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Complex conjugate",
+   "x − iy for z = x + iy."
+  ],
+  [
+   "Modulus",
+   "The distance of z from the origin on an Argand diagram."
+  ],
+  [
+   "Argument",
+   "The angle z makes with the positive real axis."
+  ],
+  [
+   "Argand diagram",
+   "A plane representing complex numbers as points."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Simplify (2 + 3i)(1 − i).",
+   [
+    "5 + i."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Find the modulus and argument of 1 + i√3.",
+   [
+    "Modulus 2.",
+    "Argument π/3."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Solve z³ = 1.",
+   [
+    "z = 1.",
+    "z = e^(2πi/3).",
+    "z = e^(−2πi/3)."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "alevel-sociology",
+  "name": "Sociology",
+  "icon": "Users",
+  "group": "social",
+  "order": 110,
+  "level": "alevel",
+  "boards": {
+    "aqa": {
+      "specCode": "7192",
+      "examNote": "Three 2-hour papers: Education with theory and methods; Topics in sociology; Crime and deviance with theory and methods.",
+      "papers": [
+        {
+          "id": "education-with-theory-and-methods",
+          "name": "Education with theory and methods",
+          "topics": [
+            {
+              "id": "education",
+              "title": "Education",
+              "draws": [
+                "education"
+              ]
+            },
+            {
+              "id": "methods-in-context",
+              "title": "Methods in context",
+              "draws": [
+                "research-methods",
+                "education"
+              ]
+            },
+            {
+              "id": "theory-and-methods",
+              "title": "Theory and methods",
+              "draws": [
+                "research-methods",
+                "sociological-theory"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topics-in-sociology",
+          "name": "Topics in sociology",
+          "topics": [
+            {
+              "id": "families-and-households",
+              "title": "Families and households",
+              "draws": [
+                "families-and-households"
+              ]
+            },
+            {
+              "id": "beliefs-in-society",
+              "title": "Beliefs in society",
+              "draws": [
+                "beliefs-in-society"
+              ]
+            },
+            {
+              "id": "the-media",
+              "title": "The media",
+              "draws": [
+                "the-media"
+              ]
+            },
+            {
+              "id": "global-development",
+              "title": "Global development",
+              "draws": [
+                "global-development"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "crime-and-deviance-with-theory-and-metho",
+          "name": "Crime and deviance with theory and methods",
+          "topics": [
+            {
+              "id": "crime-and-deviance",
+              "title": "Crime and deviance",
+              "draws": [
+                "crime-and-deviance"
+              ]
+            },
+            {
+              "id": "sociological-theory",
+              "title": "Sociological theory",
+              "draws": [
+                "sociological-theory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ocr": {
+      "specCode": "H580",
+      "examNote": "Socialisation, culture and identity; Researching and understanding social inequalities; Debates in contemporary society.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "socialisation-culture-and-identity",
+              "title": "Socialisation, culture and identity",
+              "draws": [
+                "families-and-households",
+                "sociological-theory"
+              ]
+            },
+            {
+              "id": "researching-and-understanding-social-inequalities",
+              "title": "Researching and understanding social inequalities",
+              "draws": [
+                "research-methods"
+              ]
+            },
+            {
+              "id": "globalisation-and-the-digital-social-world",
+              "title": "Globalisation and the digital social world",
+              "draws": [
+                "the-media",
+                "global-development"
+              ]
+            },
+            {
+              "id": "crime-and-deviance-or-education-or-religion",
+              "title": "Crime and deviance or education or religion",
+              "draws": [
+                "crime-and-deviance",
+                "education",
+                "beliefs-in-society"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "eduqas": {
+      "specCode": "A200QS",
+      "examNote": "Socialisation and culture; Methods of sociological enquiry; Power and stratification.",
+      "papers": [
+        {
+          "id": "components",
+          "name": "Components",
+          "topics": [
+            {
+              "id": "socialisation-and-culture-families-and-households",
+              "title": "Socialisation and culture: families and households",
+              "draws": [
+                "families-and-households"
+              ]
+            },
+            {
+              "id": "methods-of-sociological-enquiry",
+              "title": "Methods of sociological enquiry",
+              "draws": [
+                "research-methods"
+              ]
+            },
+            {
+              "id": "power-and-stratification-crime-and-deviance",
+              "title": "Power and stratification: crime and deviance",
+              "draws": [
+                "crime-and-deviance",
+                "sociological-theory"
+              ]
+            },
+            {
+              "id": "education-and-religion-options",
+              "title": "Education and religion options",
+              "draws": [
+                "education",
+                "beliefs-in-society"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

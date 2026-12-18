@@ -1,0 +1,35 @@
+{
+ "summary": "Trends across Period 3, Group 2 (alkaline earth metals) and Group 7 (halogens), and Period 3 oxides.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Atomic radius decreases across a period; melting points depend on structure.",
+    "Group 2: reactivity increases down; hydroxides more soluble down; sulfates less soluble down.",
+    "Group 7: oxidising power decreases down; halide reducing power increases down.",
+    "Tests: silver nitrate for halides; chlorine in water treatment."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Periodicity",
+   "Repeating trends in properties across periods."
+  ],
+  [
+   "Disproportionation",
+   "A reaction where the same element is both oxidised and reduced."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Explain why the reactivity of Group 2 metals increases down the group.",
+   [
+    "Outer electrons are further from the nucleus / more shielding.",
+    "Ionisation energy decreases, so electrons are lost more easily."
+   ]
+  ]
+ ]
+}

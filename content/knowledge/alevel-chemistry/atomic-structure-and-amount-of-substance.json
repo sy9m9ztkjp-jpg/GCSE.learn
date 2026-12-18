@@ -1,0 +1,61 @@
+{
+ "summary": "Atomic structure, mass spectrometry, electron configuration, ionisation energies, and amounts: moles, the ideal gas equation, empirical formulae, yields and atom economy.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Time of flight mass spectrometry: ionisation, acceleration, flight, detection.",
+    "Electron configurations using s, p, d sub-shells (Cr and Cu exceptions).",
+    "Ionisation energy trends across periods and down groups.",
+    "n = m/M; pV = nRT; concentration = n/V."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ionisation energy",
+   "The energy needed to remove one mole of electrons from one mole of gaseous atoms."
+  ],
+  [
+   "Empirical formula",
+   "The simplest whole-number ratio of atoms in a compound."
+  ],
+  [
+   "Avogadro constant",
+   "6.022 × 10²³ particles per mole."
+  ],
+  [
+   "Relative atomic mass",
+   "The weighted mean mass of an atom compared with 1/12 of carbon-12."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Write the electron configuration of Fe.",
+   [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Calculate the moles of gas in 0.024 m³ at 101,000 Pa and 298 K. (R = 8.31)",
+   [
+    "n = pV/RT = 101,000 × 0.024 / (8.31 × 298).",
+    "0.979 mol."
+   ]
+  ],
+  [
+   3,
+   3,
+   "Explain why the first ionisation energy of aluminium is lower than that of magnesium.",
+   [
+    "Al's outer electron is in a 3p sub-shell.",
+    "3p is higher in energy and further from the nucleus / more shielded.",
+    "So less energy is needed to remove it."
+   ]
+  ]
+ ]
+}
