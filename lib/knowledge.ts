@@ -76,24 +76,57 @@ export function questionsFromKnowledge(key: string): BankQuestion[] {
       },
     ],
   }));
-  // Every key term becomes a 2-mark definition question.
-  k.terms.forEach(([term, def], i) =>
+  // Every key term becomes a multiple-choice question: the right meaning plus
+  // three others from the same topic (or, for short lists, the same subject).
+  const own = k.terms.map(([, d]) => d);
+  const pool = own.length >= 4 ? own : [...own, ...siblingDefs(subject, topic)];
+  k.terms.forEach(([term, def], i) => {
+    const id = `k-${subject}-${topic}-t${i}`;
+    const others = shuffle(Array.from(new Set(pool.filter((d) => d !== def))), id).slice(0, 3);
+    const choices = others.length === 3 ? shuffle([def, ...others], id + "c") : undefined;
     out.push({
       ...base,
-      id: `k-${subject}-${topic}-t${i}`,
+      id,
       tier: "both",
       difficulty: 1,
       parts: [
         {
-          text: k.termStyle === "translate" ? `Translate "${term}" into English.` : `Define the term "${term}".`,
+          text:
+            k.termStyle === "translate"
+              ? `What does "${term}" mean in English?`
+              : choices
+                ? `Which of these is the meaning of "${term}"?`
+                : `Define the term "${term}".`,
           marks: 1,
           answer: def,
           markScheme: [def],
+          choices,
         },
       ],
-    }),
-  );
+    });
+  });
   return out;
+}
+
+/** Deterministic shuffle so options stay in the same order between builds. */
+function shuffle<T>(xs: T[], seed: string): T[] {
+  let h = 2166136261;
+  for (let i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619);
+  const out = [...xs];
+  for (let i = out.length - 1; i > 0; i--) {
+    h = Math.imul(h ^ (h >>> 13), 1274126177) >>> 0;
+    const j = h % (i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/** Definitions from the subject's other topics, used to pad short term lists. */
+function siblingDefs(subject: string, topic: string): string[] {
+  return knowledgeKeys()
+    .filter((key) => key.startsWith(`${subject}/`) && key !== `${subject}/${topic}`)
+    .sort()
+    .flatMap((key) => getKnowledge(key)?.terms.map(([, d]) => d) ?? []);
 }
 
 /** All knowledge questions for a subject (including Combined Science draws handled by callers). */

@@ -14,6 +14,8 @@ export interface QuestionPart {
   marks: number;
   answer: string;
   markScheme: string[]; // one line per mark, e.g. "M1 …", "A1 …"
+  /** Multiple choice: the options, one of which equals `answer`. Marked instantly. */
+  choices?: string[];
 }
 
 export interface Question {
