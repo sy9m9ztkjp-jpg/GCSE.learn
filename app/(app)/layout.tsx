@@ -2,6 +2,7 @@ import { Sidebar, MobileHeader, BottomTabs } from "@/components/shell/app-nav";
 import { SearchPalette } from "@/components/search/search-palette";
 import { SetupGate } from "@/components/shell/setup-gate";
 import { XpToast } from "@/components/xp/xp-toast";
+import { CloudSync } from "@/components/shell/cloud-sync";
 import { getSearchIndex } from "@/lib/search-index";
 
 /** Shell for every main page: sidebar on desktop, header + bottom tabs on mobile. */
@@ -19,6 +20,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <SearchPalette items={getSearchIndex()} />
       <SetupGate />
       <XpToast />
+      <CloudSync />
     </div>
   );
 }

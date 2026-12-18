@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { House, LibraryBig, Layers, CalendarDays, PenLine, Settings, type LucideIcon } from "lucide-react";
+import { House, LibraryBig, Layers, CalendarDays, PenLine, Settings, Trophy, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SearchButton } from "@/components/search/search-palette";
 import { XpPill } from "@/components/xp/xp-pill";
@@ -36,7 +36,7 @@ export function Sidebar() {
       <SearchButton />
       <XpPill />
       <nav aria-label="Main" className="flex flex-1 flex-col gap-1">
-        {NAV.map(({ href, label, icon: Icon }) => {
+        {[...NAV, { href: "/leaderboard", label: "Leaderboard", icon: Trophy }].map(({ href, label, icon: Icon }) => {
           const on = isActive(pathname, href);
           return (
             <Link

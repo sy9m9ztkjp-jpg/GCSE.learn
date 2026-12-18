@@ -75,3 +75,25 @@ export function getStorage(): StorageAdapter {
   if (!instance) instance = new LocalStorageAdapter();
   return instance;
 }
+
+/** Every saved value, for syncing to an account. */
+export function exportAll(): Record<string, unknown> {
+  const out: Record<string, unknown> = {};
+  if (typeof window === "undefined") return out;
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (!k?.startsWith(PREFIX)) continue;
+    try {
+      out[k.slice(PREFIX.length)] = JSON.parse(localStorage.getItem(k) ?? "null");
+    } catch {
+      /* skip unreadable values */
+    }
+  }
+  return out;
+}
+
+/** Replace saved values with ones from an account. */
+export function importAll(data: Record<string, unknown>) {
+  const s = getStorage();
+  for (const [k, v] of Object.entries(data)) s.set(k, v);
+}

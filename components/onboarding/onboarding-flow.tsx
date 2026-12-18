@@ -13,6 +13,8 @@ import { seriesFor } from "@/config/exams";
 import { TIERED, LEVELS, type Level, type BoardId, type Subject, type SubjectSummary, type TierChoice, type YearGroup } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { tidySchool, usernameProblem } from "@/lib/username";
+import { cloudEnabled, currentSession, knownSchools, signUp, usernameAvailable } from "@/lib/cloud";
+import { SignInForm } from "@/components/account/sign-in-form";
 
 /*
  * One-off setup every student completes before using the site: school year
@@ -44,6 +46,11 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   const [level, setLevel] = useState<Level>("gcse");
   const [username, setUsername] = useState("");
   const [school, setSchool] = useState("");
+  const [password, setPassword] = useState("");
+  const [signingIn, setSigningIn] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [suggest, setSuggest] = useState<string[]>([]);
+  const needsAccount = cloudEnabled() && hydrated && !currentSession();
   const [year, setYear] = useState<YearGroup | undefined>();
   const [choices, setChoices] = useState<{ id: string; board: BoardId }[]>([]);
   const [tiers, setTiers] = useState<Record<string, TierChoice>>({});
@@ -76,12 +83,27 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
   };
   const choose = (id: string, board: BoardId) => setChoices((prev) => prev.map((c) => (c.id === id ? { ...c, board } : c)));
 
-  const next = (skipTexts = false) => {
+  // Suggest schools other students have already typed, so spellings match.
+  useEffect(() => {
+    if (!cloudEnabled() || school.trim().length < 3) return setSuggest([]);
+    const t = setTimeout(() => knownSchools(school.trim()).then((r) => setSuggest(r.map((x) => x.school))).catch(() => {}), 300);
+    return () => clearTimeout(t);
+  }, [school]);
+
+  const next = async (skipTexts = false) => {
     if (step === 0) {
       if (!year) return setError("Choose your school year to continue.");
       const u = usernameProblem(username);
       if (u) return setError(u);
       if (school.trim().length < 3) return setError("Type the name of your school or college.");
+      if (needsAccount) {
+        if (password.length < 8) return setError("Choose a password with at least 8 characters.");
+        try {
+          if (!(await usernameAvailable(username.trim()))) return setError("That username is taken. Try another.");
+        } catch {
+          return setError("Couldn't check your username. Check your connection and try again.");
+        }
+      }
     }
     if (step === 1 && choices.length === 0) return setError("Pick at least one subject to continue.");
     if (step === 3 && texts.length === 0 && !skipTexts) return setError("Tick the texts you study, or choose “I don't know yet”.");
@@ -92,6 +114,16 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
       return;
     }
     const ordered = [...choices].sort((a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id));
+    if (needsAccount) {
+      setBusy(true);
+      try {
+        await signUp(username.trim(), password, { school: tidySchool(school), level });
+      } catch (e) {
+        setBusy(false);
+        return setError((e as Error).message);
+      }
+      setBusy(false);
+    }
     const litBoard = ordered.find((c) => c.id === "english-literature")?.board;
     // Keep only texts that exist on the chosen board.
     const valid = litBoard && !skipTexts ? texts.filter((t) => litBoards[litBoard]?.papers.some((p) => p.topics.some((x) => x.id === t))) : [];
@@ -132,6 +164,26 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
             <StickerCluster stickers={[["star", "sun"], ["pencil", "violet"], ["book", "lavender"]]} />
           </div>
           <p className="max-w-xl text-lg">A few quick questions, once. Then everything on Dot.Learn matches your exams.</p>
+          {cloudEnabled() && hydrated && !currentSession() && (
+            <div className="flex flex-col gap-3 rounded-card border border-line bg-band-lavender p-5">
+              {signingIn ? (
+                <>
+                  <p className="font-bold">Sign in to your account</p>
+                  <SignInForm onDone={() => router.push("/")} />
+                  <button type="button" onClick={() => setSigningIn(false)} className="min-h-11 self-start font-bold underline underline-offset-4">
+                    I'm new: set up an account
+                  </button>
+                </>
+              ) : (
+                <p className="font-bold">
+                  Already have an account?{" "}
+                  <button type="button" onClick={() => setSigningIn(true)} className="min-h-11 underline underline-offset-4">
+                    Sign in
+                  </button>
+                </p>
+              )}
+            </div>
+          )}
           <fieldset className="flex flex-col gap-3">
             <legend className="mb-3 text-xl font-bold">Which exams are you studying for?</legend>
             <div className="grid grid-cols-2 gap-3">
@@ -233,10 +285,32 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
               }}
               maxLength={80}
               autoComplete="organization"
+              list="school-suggestions"
               placeholder="e.g. Kingsway Academy"
               className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
             />
           </label>
+          <datalist id="school-suggestions">
+            {suggest.map((x) => (
+              <option key={x} value={x} />
+            ))}
+          </datalist>
+          {needsAccount && (
+            <label className="flex max-w-sm flex-col gap-2 font-bold">
+              Choose a password
+              <span className="font-medium text-ink-soft">At least 8 characters. It saves your progress to your account.</span>
+              <input
+                type="password"
+                value={password}
+                onChange={(e) => {
+                  setPassword(e.target.value);
+                  setError("");
+                }}
+                autoComplete="new-password"
+                className="h-12 rounded-input border border-line bg-surface px-4 text-base font-medium"
+              />
+            </label>
+          )}
           <label className="flex max-w-sm flex-col gap-2 font-bold">
             First name <span className="font-medium text-ink-soft">Optional. Only you see it.</span>
             <input
@@ -333,7 +407,7 @@ export function OnboardingFlow({ subjects, litBoards }: { subjects: SubjectSumma
               I don't know yet
             </Button>
           )}
-          <Button size="lg" onClick={() => next()}>
+          <Button size="lg" disabled={busy} onClick={() => next()}>
             {step === STEPS.length - 1 ? "Start revising" : "Continue"} <ArrowRight />
           </Button>
         </div>

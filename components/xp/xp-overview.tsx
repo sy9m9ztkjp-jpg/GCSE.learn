@@ -115,9 +115,14 @@ export function XpOverview({ compact = false }: { compact?: boolean }) {
         </>
       ) : (
         <div className="md:col-span-2">
-          <Button asChild variant="secondary" size="sm">
-            <Link href="/xp">See your XP</Link>
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button asChild variant="secondary" size="sm">
+              <Link href="/xp">See your XP</Link>
+            </Button>
+            <Button asChild variant="secondary" size="sm">
+              <Link href="/leaderboard">School leaderboard</Link>
+            </Button>
+          </div>
         </div>
       )}
     </div>

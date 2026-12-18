@@ -15,6 +15,8 @@ import { getStorage } from "@/lib/storage";
 import { EMPTY_PROFILE, type BoardId, type Profile, type Subject, type SubjectSummary, type YearGroup, LEVELS } from "@/lib/types";
 import { seriesFor } from "@/config/exams";
 import { tidySchool, usernameProblem } from "@/lib/username";
+import { AccountPanel } from "@/components/account/account-panel";
+import { currentSession, updateProfile } from "@/lib/cloud";
 
 export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummary[]; litBoards: Subject["boards"] }) {
   const hydrated = useHydrated();
@@ -47,7 +49,9 @@ export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummar
       (a, b) => subjects.findIndex((s) => s.id === a.id) - subjects.findIndex((s) => s.id === b.id),
     );
     if (draft.username && usernameProblem(draft.username)) return;
-    setProfile({ ...draft, school: draft.school ? tidySchool(draft.school) : draft.school, subjects: ordered, onboarded: ordered.length > 0 });
+    const school = draft.school ? tidySchool(draft.school) : draft.school;
+    setProfile({ ...draft, school, subjects: ordered, onboarded: ordered.length > 0 });
+    if (currentSession()) updateProfile({ username: draft.username, school, level: draft.level ?? "gcse" }).catch(() => {});
     setSaved(true);
   };
   const reset = () => {
@@ -70,6 +74,8 @@ export function SettingsPanel({ subjects, litBoards }: { subjects: SubjectSummar
           <FontSwitch />
         </Card>
       </section>
+
+      <AccountPanel />
 
       <section aria-labelledby="you-h" className="flex flex-col gap-3">
         <h2 id="you-h" className="text-xl font-bold">You</h2>
