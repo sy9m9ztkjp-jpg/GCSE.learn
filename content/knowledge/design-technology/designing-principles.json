@@ -1,0 +1,41 @@
+{
+ "summary": "How designers investigate, generate, develop and communicate ideas.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Primary and secondary research; user-centred design.",
+    "Design specification.",
+    "Iterative design: design, make, test, evaluate.",
+    "Communication: sketches, CAD, orthographic and isometric drawing, models.",
+    "Work of other designers (e.g. Dyson, Alessi)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Iterative design",
+   "Repeatedly designing, testing and improving."
+  ],
+  [
+   "Design specification",
+   "A list of requirements the product must meet."
+  ],
+  [
+   "Orthographic drawing",
+   "A drawing showing an object from front, side and top views."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Explain the iterative design process.",
+   [
+    "Design and make a prototype.",
+    "Test and evaluate it.",
+    "Improve it and repeat."
+   ]
+  ]
+ ]
+}

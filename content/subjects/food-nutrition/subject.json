@@ -6,13 +6,430 @@
   "order": 24,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8585",
+      "examNote": "One 1 hour 45 minute written exam (50%) and two non-exam tasks (50%): a food investigation and a food preparation assessment.",
+      "papers": [
+        {
+          "id": "food-nutrition-and-health",
+          "name": "Food, nutrition and health",
+          "topics": [
+            {
+              "id": "food-nutrition-and-health",
+              "title": "Food, nutrition and health",
+              "draws": [
+                "food-nutrition-and-health"
+              ]
+            },
+            {
+              "id": "macronutrients",
+              "title": "Macronutrients",
+              "draws": [
+                "macronutrients"
+              ]
+            },
+            {
+              "id": "micronutrients",
+              "title": "Micronutrients",
+              "draws": [
+                "micronutrients"
+              ]
+            },
+            {
+              "id": "energy-requirements",
+              "title": "Energy requirements",
+              "draws": [
+                "energy-requirements"
+              ]
+            },
+            {
+              "id": "plan-balanced-diets",
+              "title": "Plan balanced diets",
+              "draws": [
+                "diet-plans"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-science",
+          "name": "Food science",
+          "topics": [
+            {
+              "id": "cooking-of-food-and-heat-transfer",
+              "title": "Cooking of food and heat transfer",
+              "draws": [
+                "food-science"
+              ]
+            },
+            {
+              "id": "functional-and-chemical-properties-of-food",
+              "title": "Functional and chemical properties of food",
+              "draws": [
+                "food-science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-safety",
+          "name": "Food safety",
+          "topics": [
+            {
+              "id": "food-spoilage-and-contamination",
+              "title": "Food spoilage and contamination",
+              "draws": [
+                "food-safety"
+              ]
+            },
+            {
+              "id": "principles-of-food-safety",
+              "title": "Principles of food safety",
+              "draws": [
+                "food-safety"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-choice-and-provenance",
+          "name": "Food choice and provenance",
+          "topics": [
+            {
+              "id": "factors-affecting-food-choice",
+              "title": "Factors affecting food choice",
+              "draws": [
+                "food-choice"
+              ]
+            },
+            {
+              "id": "british-and-international-cuisines",
+              "title": "British and international cuisines",
+              "draws": [
+                "food-choice"
+              ]
+            },
+            {
+              "id": "food-provenance-and-sustainability",
+              "title": "Food provenance and sustainability",
+              "draws": [
+                "food-provenance"
+              ]
+            },
+            {
+              "id": "food-processing-and-production",
+              "title": "Food processing and production",
+              "draws": [
+                "food-provenance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "food-investigation-task",
+              "title": "Food investigation task",
+              "draws": [
+                "nea-tasks",
+                "food-science"
+              ]
+            },
+            {
+              "id": "food-preparation-task",
+              "title": "Food preparation task",
+              "draws": [
+                "nea-tasks"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J309",
+      "examNote": "One 1 hour 45 minute written exam (50%) and two non-exam tasks (50%): a food investigation and a food preparation assessment.",
+      "papers": [
+        {
+          "id": "food-nutrition-and-health",
+          "name": "Food, nutrition and health",
+          "topics": [
+            {
+              "id": "food-nutrition-and-health",
+              "title": "Food, nutrition and health",
+              "draws": [
+                "food-nutrition-and-health"
+              ]
+            },
+            {
+              "id": "macronutrients",
+              "title": "Macronutrients",
+              "draws": [
+                "macronutrients"
+              ]
+            },
+            {
+              "id": "micronutrients",
+              "title": "Micronutrients",
+              "draws": [
+                "micronutrients"
+              ]
+            },
+            {
+              "id": "energy-requirements",
+              "title": "Energy requirements",
+              "draws": [
+                "energy-requirements"
+              ]
+            },
+            {
+              "id": "plan-balanced-diets",
+              "title": "Plan balanced diets",
+              "draws": [
+                "diet-plans"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-science",
+          "name": "Food science",
+          "topics": [
+            {
+              "id": "cooking-of-food-and-heat-transfer",
+              "title": "Cooking of food and heat transfer",
+              "draws": [
+                "food-science"
+              ]
+            },
+            {
+              "id": "functional-and-chemical-properties-of-food",
+              "title": "Functional and chemical properties of food",
+              "draws": [
+                "food-science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-safety",
+          "name": "Food safety",
+          "topics": [
+            {
+              "id": "food-spoilage-and-contamination",
+              "title": "Food spoilage and contamination",
+              "draws": [
+                "food-safety"
+              ]
+            },
+            {
+              "id": "principles-of-food-safety",
+              "title": "Principles of food safety",
+              "draws": [
+                "food-safety"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-choice-and-provenance",
+          "name": "Food choice and provenance",
+          "topics": [
+            {
+              "id": "factors-affecting-food-choice",
+              "title": "Factors affecting food choice",
+              "draws": [
+                "food-choice"
+              ]
+            },
+            {
+              "id": "british-and-international-cuisines",
+              "title": "British and international cuisines",
+              "draws": [
+                "food-choice"
+              ]
+            },
+            {
+              "id": "food-provenance-and-sustainability",
+              "title": "Food provenance and sustainability",
+              "draws": [
+                "food-provenance"
+              ]
+            },
+            {
+              "id": "food-processing-and-production",
+              "title": "Food processing and production",
+              "draws": [
+                "food-provenance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "food-investigation-task",
+              "title": "Food investigation task",
+              "draws": [
+                "nea-tasks",
+                "food-science"
+              ]
+            },
+            {
+              "id": "food-preparation-task",
+              "title": "Food preparation task",
+              "draws": [
+                "nea-tasks"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C560",
+      "examNote": "One 1 hour 45 minute written exam (50%) and two non-exam tasks (50%): a food investigation and a food preparation assessment.",
+      "papers": [
+        {
+          "id": "food-nutrition-and-health",
+          "name": "Food, nutrition and health",
+          "topics": [
+            {
+              "id": "food-nutrition-and-health",
+              "title": "Food, nutrition and health",
+              "draws": [
+                "food-nutrition-and-health"
+              ]
+            },
+            {
+              "id": "macronutrients",
+              "title": "Macronutrients",
+              "draws": [
+                "macronutrients"
+              ]
+            },
+            {
+              "id": "micronutrients",
+              "title": "Micronutrients",
+              "draws": [
+                "micronutrients"
+              ]
+            },
+            {
+              "id": "energy-requirements",
+              "title": "Energy requirements",
+              "draws": [
+                "energy-requirements"
+              ]
+            },
+            {
+              "id": "plan-balanced-diets",
+              "title": "Plan balanced diets",
+              "draws": [
+                "diet-plans"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-science",
+          "name": "Food science",
+          "topics": [
+            {
+              "id": "cooking-of-food-and-heat-transfer",
+              "title": "Cooking of food and heat transfer",
+              "draws": [
+                "food-science"
+              ]
+            },
+            {
+              "id": "functional-and-chemical-properties-of-food",
+              "title": "Functional and chemical properties of food",
+              "draws": [
+                "food-science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-safety",
+          "name": "Food safety",
+          "topics": [
+            {
+              "id": "food-spoilage-and-contamination",
+              "title": "Food spoilage and contamination",
+              "draws": [
+                "food-safety"
+              ]
+            },
+            {
+              "id": "principles-of-food-safety",
+              "title": "Principles of food safety",
+              "draws": [
+                "food-safety"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "food-choice-and-provenance",
+          "name": "Food choice and provenance",
+          "topics": [
+            {
+              "id": "factors-affecting-food-choice",
+              "title": "Factors affecting food choice",
+              "draws": [
+                "food-choice"
+              ]
+            },
+            {
+              "id": "british-and-international-cuisines",
+              "title": "British and international cuisines",
+              "draws": [
+                "food-choice"
+              ]
+            },
+            {
+              "id": "food-provenance-and-sustainability",
+              "title": "Food provenance and sustainability",
+              "draws": [
+                "food-provenance"
+              ]
+            },
+            {
+              "id": "food-processing-and-production",
+              "title": "Food processing and production",
+              "draws": [
+                "food-provenance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "food-investigation-task",
+              "title": "Food investigation task",
+              "draws": [
+                "nea-tasks",
+                "food-science"
+              ]
+            },
+            {
+              "id": "food-preparation-task",
+              "title": "Food preparation task",
+              "draws": [
+                "nea-tasks"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

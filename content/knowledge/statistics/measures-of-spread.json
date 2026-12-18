@@ -1,0 +1,40 @@
+{
+ "summary": "Range, interquartile range, standard deviation, outliers and skew.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Range = largest − smallest.",
+    "IQR = upper quartile − lower quartile.",
+    "Standard deviation measures spread about the mean.",
+    "Outliers: below LQ − 1.5 × IQR or above UQ + 1.5 × IQR.",
+    "Skew: positive (tail to the right) and negative."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Interquartile range",
+   "The difference between the upper and lower quartiles."
+  ],
+  [
+   "Outlier",
+   "A value very different from the rest."
+  ],
+  [
+   "Positive skew",
+   "Data with a long tail to the right; mean > median."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "LQ = 12 and UQ = 20. Find the upper limit for outliers.",
+   [
+    "IQR = 8; 20 + 1.5 × 8.",
+    "32."
+   ]
+  ]
+ ]
+}

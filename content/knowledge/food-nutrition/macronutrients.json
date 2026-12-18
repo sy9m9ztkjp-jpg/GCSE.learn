@@ -1,0 +1,50 @@
+{
+ "summary": "Protein, fat and carbohydrate: functions, sources and effects of deficiency and excess.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Protein: growth, repair, energy. HBV (all essential amino acids) and LBV; protein complementation.",
+    "Fat: energy, insulation, fat-soluble vitamins. Saturated and unsaturated.",
+    "Carbohydrate: main energy source. Sugars and starches; dietary fibre aids digestion."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "HBV protein",
+   "High biological value protein, containing all essential amino acids."
+  ],
+  [
+   "Protein complementation",
+   "Combining LBV proteins to provide all essential amino acids."
+  ],
+  [
+   "Saturated fat",
+   "Fat mostly from animal sources, solid at room temperature."
+  ],
+  [
+   "Dietary fibre",
+   "Carbohydrate that can't be digested, which helps prevent constipation."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give the main function of carbohydrate.",
+   [
+    "To provide energy."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give an example of protein complementation.",
+   [
+    "Beans on toast / rice and dal.",
+    "Combining LBV proteins to give all essential amino acids."
+   ]
+  ]
+ ]
+}

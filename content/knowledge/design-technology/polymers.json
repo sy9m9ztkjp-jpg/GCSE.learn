@@ -1,0 +1,38 @@
+{
+ "summary": "Thermoforming and thermosetting polymers: sources, properties and processes.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Most polymers come from crude oil.",
+    "Thermoforming: acrylic, HIPS, PVC, PET, polypropylene.",
+    "Thermosetting: epoxy resin, melamine formaldehyde, polyester resin.",
+    "Processes: injection moulding, vacuum forming, extrusion, blow moulding, line bending, laser cutting."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Injection moulding",
+   "Forcing molten plastic into a mould."
+  ],
+  [
+   "Vacuum forming",
+   "Heating a plastic sheet and sucking it over a mould."
+  ],
+  [
+   "Acrylic",
+   "A rigid, hard thermoforming polymer."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name a process for making hollow plastic bottles.",
+   [
+    "Blow moulding."
+   ]
+  ]
+ ]
+}

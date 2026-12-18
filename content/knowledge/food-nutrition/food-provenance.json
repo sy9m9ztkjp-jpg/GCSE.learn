@@ -1,0 +1,38 @@
+{
+ "summary": "Where food comes from, environmental impact, sustainability, and food processing.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Food miles and seasonal food.",
+    "Organic, free-range and intensive farming.",
+    "Food waste and packaging.",
+    "Primary and secondary processing; fortification."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Food miles",
+   "The distance food travels from producer to consumer."
+  ],
+  [
+   "Primary processing",
+   "Turning raw food into food that can be eaten or used, e.g. milling wheat."
+  ],
+  [
+   "Fortification",
+   "Adding nutrients to food."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What are food miles?",
+   [
+    "The distance food travels from producer to consumer."
+   ]
+  ]
+ ]
+}

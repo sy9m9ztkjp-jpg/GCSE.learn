@@ -1,0 +1,38 @@
+{
+ "summary": "The exam (40%): the board releases a paper of starting points in January. You prepare, then make your final outcome in 10 hours of supervised time.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Choose one starting point and research it fully in the preparatory period.",
+    "Cover all four AOs in your preparation.",
+    "Plan materials and timing for the 10 hours.",
+    "Work in the 10 hours must be your own and unaided."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Externally set assignment",
+   "The exam component with a board-set starting point."
+  ],
+  [
+   "Preparatory period",
+   "The weeks before the supervised time, used for research and development."
+  ],
+  [
+   "Supervised time",
+   "The 10 hours in which you make your final piece under exam conditions."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "How many hours of supervised time are there in the externally set assignment?",
+   [
+    "10 hours."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "summary": "Index numbers compare values to a base year: simple, chain base and weighted indices, CPI and RPI.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Simple index = (value ÷ base value) × 100.",
+    "Chain base index compares to the previous period.",
+    "Weighted index numbers.",
+    "CPI and RPI measure inflation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Index number",
+   "A value showing change relative to a base of 100."
+  ],
+  [
+   "Base year",
+   "The year used for comparison, set at 100."
+  ],
+  [
+   "CPI",
+   "Consumer price index, a measure of inflation."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A price was £40 in the base year and is now £50. Find the index number.",
+   [
+    "50 ÷ 40 × 100.",
+    "125."
+   ]
+  ]
+ ]
+}

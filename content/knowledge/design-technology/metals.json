@@ -1,0 +1,39 @@
+{
+ "summary": "Ferrous, non-ferrous metals and alloys: properties and processes.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Ferrous metals contain iron and rust: mild steel, cast iron, stainless steel.",
+    "Non-ferrous: aluminium, copper, tin, zinc.",
+    "Alloys: brass (copper and zinc), stainless steel.",
+    "Processes: casting, forging, bending, welding, brazing.",
+    "Finishes: galvanising, powder coating, painting."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Ferrous metal",
+   "A metal containing iron."
+  ],
+  [
+   "Alloy",
+   "A mixture of a metal with other elements."
+  ],
+  [
+   "Galvanising",
+   "Coating steel in zinc to prevent rust."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which metals make brass?",
+   [
+    "Copper and zinc."
+   ]
+  ]
+ ]
+}

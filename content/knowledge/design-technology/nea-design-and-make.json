@@ -1,0 +1,40 @@
+{
+ "summary": "The NEA (50%): a substantial design-and-make project responding to a board-set context, with a portfolio of about 20 A3 pages.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Investigate the context and client.",
+    "Write a specification.",
+    "Generate and develop ideas, including modelling.",
+    "Make a high-quality prototype.",
+    "Test and evaluate against the specification."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Prototype",
+   "A working model of a product."
+  ],
+  [
+   "Client",
+   "The person the product is designed for."
+  ],
+  [
+   "Context",
+   "The situation or problem the design responds to."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Give two ways to evaluate a prototype.",
+   [
+    "Test against the specification.",
+    "Get feedback from the client / user."
+   ]
+  ]
+ ]
+}

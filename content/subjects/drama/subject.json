@@ -6,16 +6,280 @@
   "order": 21,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8261",
+      "examNote": "A written exam on a set text and live theatre (40%), plus devised (40%) and scripted (20%) practical work.",
+      "papers": [
+        {
+          "id": "written-exam-understanding-drama",
+          "name": "Written exam: Understanding drama",
+          "topics": [
+            {
+              "id": "theatre-roles-and-terminology",
+              "title": "Theatre roles and terminology",
+              "draws": [
+                "theatre-roles-and-terminology"
+              ]
+            },
+            {
+              "id": "staging-and-design",
+              "title": "Staging and design",
+              "draws": [
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "studying-a-set-text",
+              "title": "Studying a set text",
+              "draws": [
+                "studying-a-set-text",
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "live-theatre-evaluation",
+              "title": "Live theatre evaluation",
+              "draws": [
+                "live-theatre-evaluation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practical-components",
+          "name": "Practical components",
+          "topics": [
+            {
+              "id": "devising-drama",
+              "title": "Devising drama",
+              "draws": [
+                "devising",
+                "practitioners"
+              ]
+            },
+            {
+              "id": "performing-from-a-text",
+              "title": "Performing from a text",
+              "draws": [
+                "performing-texts"
+              ]
+            },
+            {
+              "id": "theatre-practitioners",
+              "title": "Theatre practitioners",
+              "draws": [
+                "practitioners"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1DR0",
+      "examNote": "Devising (40%), performance from text (20%) and a written exam on a set text and live theatre (40%).",
+      "papers": [
+        {
+          "id": "written-exam-theatre-makers-in-practice",
+          "name": "Written exam: Theatre makers in practice",
+          "topics": [
+            {
+              "id": "theatre-roles-and-terminology",
+              "title": "Theatre roles and terminology",
+              "draws": [
+                "theatre-roles-and-terminology"
+              ]
+            },
+            {
+              "id": "staging-and-design",
+              "title": "Staging and design",
+              "draws": [
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "studying-a-set-text",
+              "title": "Studying a set text",
+              "draws": [
+                "studying-a-set-text",
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "live-theatre-evaluation",
+              "title": "Live theatre evaluation",
+              "draws": [
+                "live-theatre-evaluation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practical-components",
+          "name": "Practical components",
+          "topics": [
+            {
+              "id": "devising-drama",
+              "title": "Devising drama",
+              "draws": [
+                "devising",
+                "practitioners"
+              ]
+            },
+            {
+              "id": "performing-from-a-text",
+              "title": "Performing from a text",
+              "draws": [
+                "performing-texts"
+              ]
+            },
+            {
+              "id": "theatre-practitioners",
+              "title": "Theatre practitioners",
+              "draws": [
+                "practitioners"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J316",
+      "examNote": "Devising, presenting and performing texts, and a written exam on performance and response.",
+      "papers": [
+        {
+          "id": "written-exam-performance-and-response",
+          "name": "Written exam: Performance and response",
+          "topics": [
+            {
+              "id": "theatre-roles-and-terminology",
+              "title": "Theatre roles and terminology",
+              "draws": [
+                "theatre-roles-and-terminology"
+              ]
+            },
+            {
+              "id": "staging-and-design",
+              "title": "Staging and design",
+              "draws": [
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "studying-a-set-text",
+              "title": "Studying a set text",
+              "draws": [
+                "studying-a-set-text",
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "live-theatre-evaluation",
+              "title": "Live theatre evaluation",
+              "draws": [
+                "live-theatre-evaluation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practical-components",
+          "name": "Practical components",
+          "topics": [
+            {
+              "id": "devising-drama",
+              "title": "Devising drama",
+              "draws": [
+                "devising",
+                "practitioners"
+              ]
+            },
+            {
+              "id": "performing-from-a-text",
+              "title": "Performing from a text",
+              "draws": [
+                "performing-texts"
+              ]
+            },
+            {
+              "id": "theatre-practitioners",
+              "title": "Theatre practitioners",
+              "draws": [
+                "practitioners"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C690QS",
+      "examNote": "Devising theatre, performing from a text, and a written exam on interpreting theatre.",
+      "papers": [
+        {
+          "id": "written-exam-interpreting-theatre",
+          "name": "Written exam: Interpreting theatre",
+          "topics": [
+            {
+              "id": "theatre-roles-and-terminology",
+              "title": "Theatre roles and terminology",
+              "draws": [
+                "theatre-roles-and-terminology"
+              ]
+            },
+            {
+              "id": "staging-and-design",
+              "title": "Staging and design",
+              "draws": [
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "studying-a-set-text",
+              "title": "Studying a set text",
+              "draws": [
+                "studying-a-set-text",
+                "staging-and-design"
+              ]
+            },
+            {
+              "id": "live-theatre-evaluation",
+              "title": "Live theatre evaluation",
+              "draws": [
+                "live-theatre-evaluation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practical-components",
+          "name": "Practical components",
+          "topics": [
+            {
+              "id": "devising-drama",
+              "title": "Devising drama",
+              "draws": [
+                "devising",
+                "practitioners"
+              ]
+            },
+            {
+              "id": "performing-from-a-text",
+              "title": "Performing from a text",
+              "draws": [
+                "performing-texts"
+              ]
+            },
+            {
+              "id": "theatre-practitioners",
+              "title": "Theatre practitioners",
+              "draws": [
+                "practitioners"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

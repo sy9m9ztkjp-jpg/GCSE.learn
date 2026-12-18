@@ -1,0 +1,52 @@
+{
+ "summary": "Components of fitness, fitness tests, principles and methods of training.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Components: cardiovascular endurance, strength, muscular endurance, flexibility, body composition, agility, balance, coordination, power, reaction time, speed.",
+    "Tests: multi-stage fitness test, sit and reach, 30 m sprint, Illinois agility.",
+    "SPORT principles and FITT (frequency, intensity, time, type).",
+    "Training methods: continuous, fartlek, interval, circuit, weight, plyometric.",
+    "Training zones: aerobic 60-80% and anaerobic 80-90% of maximum heart rate (220 − age)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Fartlek training",
+   "Speed play: varying pace and terrain in continuous exercise."
+  ],
+  [
+   "Plyometrics",
+   "Explosive jumping exercises to develop power."
+  ],
+  [
+   "Progressive overload",
+   "Gradually increasing training demands."
+  ],
+  [
+   "Reversibility",
+   "Losing fitness when training stops."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Calculate the maximum heart rate of a 16-year-old.",
+   [
+    "220 − 16.",
+    "204 bpm."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Which fitness test measures flexibility?",
+   [
+    "Sit and reach test."
+   ]
+  ]
+ ]
+}

@@ -6,10 +6,192 @@
   "order": 23,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8382",
+      "examNote": "Two written papers, foundation or higher tier. A calculator is allowed in both.",
+      "papers": [
+        {
+          "id": "planning-and-collecting-data",
+          "name": "Planning and collecting data",
+          "topics": [
+            {
+              "id": "the-data-handling-cycle",
+              "title": "The data handling cycle",
+              "draws": [
+                "the-data-handling-cycle"
+              ]
+            },
+            {
+              "id": "data-collection-and-sampling",
+              "title": "Data collection and sampling",
+              "draws": [
+                "data-collection-and-sampling"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "processing-representing-and-analysing",
+          "name": "Processing, representing and analysing",
+          "topics": [
+            {
+              "id": "processing-and-presenting-data",
+              "title": "Processing and presenting data",
+              "draws": [
+                "processing-and-presenting-data"
+              ]
+            },
+            {
+              "id": "measures-of-central-tendency",
+              "title": "Measures of central tendency",
+              "draws": [
+                "measures-of-central-tendency"
+              ]
+            },
+            {
+              "id": "measures-of-spread",
+              "title": "Measures of spread",
+              "draws": [
+                "measures-of-spread"
+              ]
+            },
+            {
+              "id": "correlation-and-regression",
+              "title": "Correlation and regression",
+              "draws": [
+                "correlation-and-regression"
+              ]
+            },
+            {
+              "id": "time-series",
+              "title": "Time series",
+              "draws": [
+                "time-series"
+              ]
+            },
+            {
+              "id": "index-numbers",
+              "title": "Index numbers",
+              "draws": [
+                "index-numbers"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "topics": [
+            {
+              "id": "probability",
+              "title": "Probability",
+              "draws": [
+                "probability"
+              ]
+            },
+            {
+              "id": "probability-distributions",
+              "title": "Probability distributions",
+              "draws": [
+                "probability-distributions"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1ST0",
+      "examNote": "Two written papers, foundation or higher tier. A calculator is allowed in both.",
+      "papers": [
+        {
+          "id": "planning-and-collecting-data",
+          "name": "Planning and collecting data",
+          "topics": [
+            {
+              "id": "the-data-handling-cycle",
+              "title": "The data handling cycle",
+              "draws": [
+                "the-data-handling-cycle"
+              ]
+            },
+            {
+              "id": "data-collection-and-sampling",
+              "title": "Data collection and sampling",
+              "draws": [
+                "data-collection-and-sampling"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "processing-representing-and-analysing",
+          "name": "Processing, representing and analysing",
+          "topics": [
+            {
+              "id": "processing-and-presenting-data",
+              "title": "Processing and presenting data",
+              "draws": [
+                "processing-and-presenting-data"
+              ]
+            },
+            {
+              "id": "measures-of-central-tendency",
+              "title": "Measures of central tendency",
+              "draws": [
+                "measures-of-central-tendency"
+              ]
+            },
+            {
+              "id": "measures-of-spread",
+              "title": "Measures of spread",
+              "draws": [
+                "measures-of-spread"
+              ]
+            },
+            {
+              "id": "correlation-and-regression",
+              "title": "Correlation and regression",
+              "draws": [
+                "correlation-and-regression"
+              ]
+            },
+            {
+              "id": "time-series",
+              "title": "Time series",
+              "draws": [
+                "time-series"
+              ]
+            },
+            {
+              "id": "index-numbers",
+              "title": "Index numbers",
+              "draws": [
+                "index-numbers"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "topics": [
+            {
+              "id": "probability",
+              "title": "Probability",
+              "draws": [
+                "probability"
+              ]
+            },
+            {
+              "id": "probability-distributions",
+              "title": "Probability distributions",
+              "draws": [
+                "probability-distributions"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

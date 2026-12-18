@@ -1,0 +1,57 @@
+{
+ "summary": "Knowing who does what in theatre and the vocabulary of staging.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Roles: playwright, director, actor, designer (set, costume, lighting, sound), stage manager, technician.",
+    "Stage types: proscenium arch, thrust, in the round, traverse, end on, promenade.",
+    "Stage positions: upstage, downstage, stage left and right (from the actor's view).",
+    "Other terms: apron, wings, flies, fourth wall."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Proscenium arch",
+   "A stage framed by an arch, with the audience facing it."
+  ],
+  [
+   "Theatre in the round",
+   "Audience on all sides of the stage."
+  ],
+  [
+   "Thrust stage",
+   "A stage with the audience on three sides."
+  ],
+  [
+   "Traverse",
+   "A stage with the audience on two facing sides."
+  ],
+  [
+   "Downstage",
+   "The part of the stage nearest the audience."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "On which stage type is the audience on three sides?",
+   [
+    "Thrust stage."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Give one advantage and one disadvantage of theatre in the round.",
+   [
+    "Advantage: intimate / everyone close to the action.",
+    "Explained.",
+    "Disadvantage: actors' backs to some of the audience / limited set.",
+    "Explained."
+   ]
+  ]
+ ]
+}

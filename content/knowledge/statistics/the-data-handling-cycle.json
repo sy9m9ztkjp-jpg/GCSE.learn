@@ -1,0 +1,47 @@
+{
+ "summary": "The cycle of a statistical investigation: plan, collect, process and represent, interpret and discuss.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Plan: hypothesis and the data needed.",
+    "Collect: primary or secondary data.",
+    "Process and represent: calculations, charts.",
+    "Interpret and discuss: conclusions, limitations, next steps."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hypothesis",
+   "A statement that can be tested with data."
+  ],
+  [
+   "Primary data",
+   "Data collected by you."
+  ],
+  [
+   "Secondary data",
+   "Data collected by someone else."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the four stages of the data handling cycle.",
+   [
+    "Plan, collect, process and represent, interpret and discuss."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give one advantage and one disadvantage of secondary data.",
+   [
+    "Advantage: quick / cheap / large datasets.",
+    "Disadvantage: may be unreliable / not exactly what is needed."
+   ]
+  ]
+ ]
+}

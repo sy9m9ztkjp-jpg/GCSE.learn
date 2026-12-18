@@ -1,0 +1,52 @@
+{
+ "summary": "Natural and manufactured timbers: sources, properties, stock forms and processes.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Hardwoods (deciduous): oak, beech, ash, mahogany, balsa.",
+    "Softwoods (coniferous): pine, spruce, larch, cedar.",
+    "Manufactured boards: MDF, plywood, chipboard.",
+    "Seasoning reduces moisture.",
+    "Joints: dowel, mortise and tenon, finger, dovetail; finishes: oil, varnish, wax, paint."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hardwood",
+   "Timber from deciduous trees."
+  ],
+  [
+   "Softwood",
+   "Timber from coniferous trees."
+  ],
+  [
+   "MDF",
+   "Medium-density fibreboard, made from wood fibres and resin."
+  ],
+  [
+   "Seasoning",
+   "Drying timber to reduce its moisture content."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Is pine a hardwood or a softwood?",
+   [
+    "Softwood."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give two advantages of MDF.",
+   [
+    "Smooth surface / easy to finish.",
+    "Cheap / stable / available in large sheets."
+   ]
+  ]
+ ]
+}

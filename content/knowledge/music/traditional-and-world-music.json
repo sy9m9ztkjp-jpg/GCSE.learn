@@ -1,0 +1,42 @@
+{
+ "summary": "Traditional and world music: African drumming, Indian classical music, Latin American, Celtic and fusion styles.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "African drumming: polyrhythms, call and response, djembe.",
+    "Indian classical music: raga, tala, sitar, tabla, drone.",
+    "Samba: batucada, surdo, call and response.",
+    "Fusion combines styles."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Raga",
+   "A set of notes forming the basis of an Indian melody."
+  ],
+  [
+   "Tala",
+   "A rhythmic cycle in Indian music."
+  ],
+  [
+   "Call and response",
+   "A phrase answered by another phrase."
+  ],
+  [
+   "Polyrhythm",
+   "Several different rhythms played at once."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is a tala?",
+   [
+    "A rhythmic cycle in Indian classical music."
+   ]
+  ]
+ ]
+}

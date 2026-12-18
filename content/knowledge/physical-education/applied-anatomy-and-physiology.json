@@ -1,0 +1,72 @@
+{
+ "summary": "The skeletal, muscular, cardiovascular and respiratory systems and how they respond to exercise.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Skeleton functions: support, protection, movement, blood cell production, mineral storage.",
+    "Joints: ball and socket, hinge; movements: flexion, extension, abduction, adduction, rotation, circumduction.",
+    "Antagonistic muscle pairs: biceps and triceps.",
+    "Cardiac output = stroke volume × heart rate.",
+    "Aerobic and anaerobic respiration; oxygen debt (EPOC).",
+    "Short-term effects of exercise: increased heart rate, breathing rate, lactic acid."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Cardiac output",
+   "The volume of blood pumped by the heart per minute."
+  ],
+  [
+   "Stroke volume",
+   "The volume of blood pumped per beat."
+  ],
+  [
+   "Antagonistic pair",
+   "Muscles working together, one contracting while the other relaxes."
+  ],
+  [
+   "EPOC",
+   "Excess post-exercise oxygen consumption, or oxygen debt."
+  ],
+  [
+   "Tidal volume",
+   "The volume of air breathed in or out in a normal breath."
+  ],
+  [
+   "Anaerobic respiration",
+   "Releasing energy without oxygen, producing lactic acid."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Give the equation for cardiac output.",
+   [
+    "Stroke volume × heart rate."
+   ]
+  ],
+  [
+   2,
+   2,
+   "A performer has stroke volume 80 ml and heart rate 150 bpm. Calculate cardiac output.",
+   [
+    "80 × 150.",
+    "12,000 ml/min (12 l/min)."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain two short-term effects of exercise on the cardiovascular system.",
+   [
+    "Heart rate increases.",
+    "To deliver more oxygen to muscles.",
+    "Stroke volume / cardiac output increases.",
+    "Explained."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "summary": "Music from the Baroque, Classical and Romantic periods.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Baroque (1600-1750): harpsichord, basso continuo, terraced dynamics, ornamentation (Bach, Handel, Vivaldi).",
+    "Classical (1750-1820): balanced phrases, Alberti bass, sonata form, the orchestra grows (Haydn, Mozart, Beethoven).",
+    "Romantic (1820-1900): expressive, larger orchestras, chromatic harmony, programme music."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Basso continuo",
+   "A continuous bass line with harmony, typical of Baroque music."
+  ],
+  [
+   "Alberti bass",
+   "A broken-chord accompaniment pattern."
+  ],
+  [
+   "Sonata form",
+   "Exposition, development and recapitulation."
+  ],
+  [
+   "Terraced dynamics",
+   "Sudden changes between loud and soft."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which period used basso continuo?",
+   [
+    "Baroque."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Describe three features of Classical-period music.",
+   [
+    "Balanced, regular phrases.",
+    "Alberti bass / clear melody and accompaniment.",
+    "Sonata form / growing orchestra."
+   ]
+  ]
+ ]
+}

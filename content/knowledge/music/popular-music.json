@@ -1,0 +1,42 @@
+{
+ "summary": "Popular music styles from blues and rock 'n' roll to musicals, pop and electronic music.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Blues: 12-bar structure, blue notes.",
+    "Rock: power chords, distorted guitar, riffs.",
+    "Musicals: solo songs, ensemble numbers, recitative-like dialogue.",
+    "Production: sampling, loops, effects (reverb, delay, auto-tune)."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "12-bar blues",
+   "A chord pattern of 12 bars using chords I, IV and V."
+  ],
+  [
+   "Riff",
+   "A short repeated melodic idea in popular music."
+  ],
+  [
+   "Sampling",
+   "Reusing a recording in a new piece."
+  ],
+  [
+   "Hook",
+   "A catchy musical phrase."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which three chords are used in a 12-bar blues?",
+   [
+    "I, IV and V."
+   ]
+  ]
+ ]
+}

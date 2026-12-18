@@ -1,0 +1,52 @@
+{
+ "summary": "How diet affects health, and current healthy-eating guidelines such as the Eatwell Guide.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "The Eatwell Guide shows the proportions of food groups for a healthy diet.",
+    "Eight tips for healthy eating, e.g. base meals on starchy carbohydrates, eat at least 5 portions of fruit and vegetables.",
+    "Diet-related problems: obesity, cardiovascular disease, type 2 diabetes, tooth decay, iron-deficiency anaemia, bone health."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Eatwell Guide",
+   "The UK guide showing the proportions of food groups in a healthy diet."
+  ],
+  [
+   "Obesity",
+   "Having excess body fat that may harm health."
+  ],
+  [
+   "Cardiovascular disease",
+   "Disease of the heart and blood vessels."
+  ],
+  [
+   "Type 2 diabetes",
+   "A condition where the body can't control blood glucose properly."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "How many portions of fruit and vegetables does the Eatwell Guide recommend a day?",
+   [
+    "At least 5."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain two ways to reduce the risk of cardiovascular disease through diet.",
+   [
+    "Reduce saturated fat.",
+    "Explained.",
+    "Reduce salt / increase fibre.",
+    "Explained."
+   ]
+  ]
+ ]
+}

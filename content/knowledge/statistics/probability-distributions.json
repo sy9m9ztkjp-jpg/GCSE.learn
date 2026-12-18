@@ -1,0 +1,39 @@
+{
+ "summary": "Binomial and normal distributions (higher tier) and quality assurance.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Binomial: fixed trials, two outcomes, constant probability.",
+    "Normal distribution: symmetrical; about 95% within 2 standard deviations of the mean.",
+    "Standardised scores = (value − mean) ÷ SD.",
+    "Quality assurance charts with action and warning limits."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Normal distribution",
+   "A symmetrical, bell-shaped distribution."
+  ],
+  [
+   "Standardised score",
+   "How many standard deviations a value is from the mean."
+  ],
+  [
+   "Binomial distribution",
+   "The number of successes in a fixed number of trials."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Mean 50, SD 5. Find the standardised score for 60.",
+   [
+    "(60 − 50) ÷ 5.",
+    "2."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "summary": "The musical elements (DR SMITH): dynamics, rhythm, structure, melody, instrumentation, texture, harmony, plus tempo and tonality.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Dynamics: pp, p, mp, mf, f, ff, crescendo, diminuendo.",
+    "Rhythm and metre: syncopation, dotted rhythms, simple and compound time.",
+    "Structure: binary (AB), ternary (ABA), rondo, verse-chorus, theme and variations.",
+    "Melody: conjunct, disjunct, sequence, ostinato.",
+    "Texture: monophonic, homophonic, polyphonic.",
+    "Harmony and tonality: major, minor, modal; perfect and imperfect cadences."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Syncopation",
+   "Accenting off-beats."
+  ],
+  [
+   "Ostinato",
+   "A short repeated pattern."
+  ],
+  [
+   "Homophonic",
+   "A melody with chordal accompaniment."
+  ],
+  [
+   "Polyphonic",
+   "Several independent melodic lines together."
+  ],
+  [
+   "Perfect cadence",
+   "Chord V to chord I, sounding finished."
+  ],
+  [
+   "Ternary form",
+   "A three-part structure, ABA."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is an ostinato?",
+   [
+    "A short repeated musical pattern."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Name the chords in a perfect cadence.",
+   [
+    "V",
+    "to I."
+   ]
+  ]
+ ]
+}

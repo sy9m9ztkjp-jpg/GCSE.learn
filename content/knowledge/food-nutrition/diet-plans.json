@@ -1,0 +1,39 @@
+{
+ "summary": "Planning balanced diets for different life stages and needs, and calculating nutritional values.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Life stages: children, teenagers, adults, older people.",
+    "Special needs: pregnancy, vegetarians and vegans, allergies, coeliac disease, lactose intolerance.",
+    "Use nutritional analysis software to check meals."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Coeliac disease",
+   "An autoimmune condition where gluten damages the gut."
+  ],
+  [
+   "Lactose intolerance",
+   "Being unable to digest lactose, the sugar in milk."
+  ],
+  [
+   "Vegan",
+   "A person who eats no animal products."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   3,
+   "Explain how to adapt a recipe for a vegan.",
+   [
+    "Replace meat with plant protein, e.g. tofu or beans.",
+    "Replace dairy with plant alternatives.",
+    "Ensure B12 / iron / calcium sources."
+   ]
+  ]
+ ]
+}

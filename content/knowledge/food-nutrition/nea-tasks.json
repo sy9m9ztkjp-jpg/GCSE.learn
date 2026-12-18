@@ -1,0 +1,34 @@
+{
+ "summary": "Two non-exam tasks: a food investigation (15%) and a food preparation assessment (35%) where you plan and cook three dishes in three hours.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Investigation: research, hypothesis, experiment, analyse, evaluate.",
+    "Preparation task: research, trial dishes, plan, cook three dishes in 3 hours, evaluate.",
+    "Show a range of technical skills."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Hypothesis",
+   "A prediction you test in an investigation."
+  ],
+  [
+   "Time plan",
+   "A schedule showing the order of tasks, with safety points."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Give two things to include in a time plan.",
+   [
+    "Sequenced tasks with timings.",
+    "Food safety / hygiene points."
+   ]
+  ]
+ ]
+}

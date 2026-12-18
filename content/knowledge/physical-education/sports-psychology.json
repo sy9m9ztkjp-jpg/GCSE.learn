@@ -1,0 +1,54 @@
+{
+ "summary": "Skill and ability, goal setting, information processing, guidance, feedback, arousal and motivation.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Skills: basic or complex, open or closed, self-paced or externally paced.",
+    "SMART goals.",
+    "Information processing: input, decision making, output, feedback.",
+    "Guidance: visual, verbal, manual, mechanical.",
+    "Inverted-U theory of arousal.",
+    "Intrinsic and extrinsic motivation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Open skill",
+   "A skill affected by the environment, such as a football pass."
+  ],
+  [
+   "Closed skill",
+   "A skill not affected by the environment, such as a free throw."
+  ],
+  [
+   "Inverted-U theory",
+   "Performance is best at moderate arousal."
+  ],
+  [
+   "Intrinsic motivation",
+   "Motivation from within, such as enjoyment."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Is a tennis serve self-paced or externally paced?",
+   [
+    "Self-paced."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain the inverted-U theory.",
+   [
+    "Performance improves as arousal increases.",
+    "Up to an optimum level.",
+    "Too much arousal makes performance decline."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "summary": "Physical, emotional and social health; sedentary lifestyles; diet and nutrition for sport.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Physical, emotional and social wellbeing.",
+    "Sedentary lifestyle risks: obesity, heart disease, diabetes.",
+    "Somatotypes: endomorph, mesomorph, ectomorph.",
+    "Balanced diet, hydration and energy use."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Sedentary lifestyle",
+   "A lifestyle with little physical activity."
+  ],
+  [
+   "Mesomorph",
+   "A muscular body type."
+  ],
+  [
+   "Hydration",
+   "Having enough water in the body."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which somatotype is muscular?",
+   [
+    "Mesomorph."
+   ]
+  ]
+ ]
+}

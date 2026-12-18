@@ -1,0 +1,44 @@
+{
+ "summary": "Mean, median, mode and when to use each, including weighted means and grouped data.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Mean = sum ÷ number of values; affected by outliers.",
+    "Median: the middle value; good for skewed data.",
+    "Mode: most common value; used for qualitative data.",
+    "Estimating the mean from grouped data using midpoints.",
+    "Weighted mean."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Mean",
+   "The sum of values divided by the number of values."
+  ],
+  [
+   "Median",
+   "The middle value when data is in order."
+  ],
+  [
+   "Mode",
+   "The most common value."
+  ],
+  [
+   "Weighted mean",
+   "A mean where values have different importance."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Find the mean of 4, 7, 8, 9, 12.",
+   [
+    "40 ÷ 5.",
+    "8."
+   ]
+  ]
+ ]
+}

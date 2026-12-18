@@ -1,0 +1,43 @@
+{
+ "summary": "Scatter diagrams, correlation, Spearman's rank and lines of best fit.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Positive, negative and no correlation.",
+    "Correlation does not imply causation.",
+    "Line of best fit passes through the mean point; y = a + bx.",
+    "Interpolation is reliable; extrapolation is not.",
+    "Spearman's rank correlation coefficient from −1 to +1."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Correlation",
+   "A relationship between two variables."
+  ],
+  [
+   "Causation",
+   "When one variable directly causes changes in another."
+  ],
+  [
+   "Extrapolation",
+   "Predicting outside the range of the data."
+  ],
+  [
+   "Spearman's rank",
+   "A coefficient measuring how well two rankings agree."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What does a Spearman's rank coefficient of −1 show?",
+   [
+    "Perfect negative correlation."
+   ]
+  ]
+ ]
+}

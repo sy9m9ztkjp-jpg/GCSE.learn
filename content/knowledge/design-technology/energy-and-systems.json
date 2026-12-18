@@ -1,0 +1,40 @@
+{
+ "summary": "Energy generation and storage: fossil fuels, nuclear, renewables, and batteries.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Fossil fuels: coal, gas, oil; reliable but polluting and finite.",
+    "Nuclear: low carbon, but radioactive waste.",
+    "Renewables: wind, solar, tidal, hydroelectric, biomass.",
+    "Kinetic pumped storage.",
+    "Batteries: alkaline and rechargeable."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Renewable energy",
+   "Energy from sources that won't run out."
+  ],
+  [
+   "Fossil fuel",
+   "A fuel formed from ancient organisms, such as coal."
+  ],
+  [
+   "Pumped storage",
+   "Storing energy by pumping water uphill."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Give one advantage and one disadvantage of wind power.",
+   [
+    "Advantage: renewable / no emissions in use.",
+    "Disadvantage: unreliable / visual impact / noise."
+   ]
+  ]
+ ]
+}

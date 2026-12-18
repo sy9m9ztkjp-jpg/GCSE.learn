@@ -1,0 +1,40 @@
+{
+ "summary": "Tabulating and representing data with charts and diagrams.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Tally and frequency tables; two-way tables.",
+    "Bar charts, pie charts, stem-and-leaf diagrams.",
+    "Histograms: frequency density = frequency ÷ class width.",
+    "Cumulative frequency graphs and box plots.",
+    "Choropleth maps; population pyramids."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Frequency density",
+   "Frequency divided by class width, used in histograms."
+  ],
+  [
+   "Box plot",
+   "A diagram showing median, quartiles and range."
+  ],
+  [
+   "Choropleth map",
+   "A map shaded to show data values."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A class 10 ≤ x < 30 has frequency 40. Find its frequency density.",
+   [
+    "40 ÷ 20.",
+    "2."
+   ]
+  ]
+ ]
+}

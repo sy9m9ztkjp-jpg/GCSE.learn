@@ -1,0 +1,33 @@
+{
+ "summary": "Collecting, presenting and analysing quantitative and qualitative data in sport.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Quantitative data: numbers. Qualitative: descriptions and opinions.",
+    "Tables, bar charts, line graphs.",
+    "Analyse trends and evaluate data."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Quantitative data",
+   "Data that can be measured in numbers."
+  ],
+  [
+   "Qualitative data",
+   "Descriptive data based on opinions or observations."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Is a heart rate reading quantitative or qualitative data?",
+   [
+    "Quantitative."
+   ]
+  ]
+ ]
+}

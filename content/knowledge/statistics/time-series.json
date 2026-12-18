@@ -1,0 +1,38 @@
+{
+ "summary": "Data recorded over time: trends, seasonal variation and moving averages.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Plot time series graphs.",
+    "Moving averages smooth seasonal variation to show the trend.",
+    "Seasonal variation and mean seasonal variation."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Moving average",
+   "The mean of a set number of consecutive values, used to show trend."
+  ],
+  [
+   "Seasonal variation",
+   "A regular pattern that repeats over time."
+  ],
+  [
+   "Trend",
+   "The general direction of a time series."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "Find the first 3-point moving average of 6, 9, 12, 8.",
+   [
+    "(6 + 9 + 12) ÷ 3.",
+    "9."
+   ]
+  ]
+ ]
+}

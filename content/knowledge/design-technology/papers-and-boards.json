@@ -1,0 +1,42 @@
+{
+ "summary": "Specialist knowledge of papers and boards: sources, types, properties, stock forms and processes.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "From wood pulp (cellulose fibres); paper weight in gsm.",
+    "Types: bleed-proof, cartridge, layout, tracing; corrugated card, duplex board, foam board, solid white board.",
+    "Processes: die cutting, scoring, laminating, offset lithography printing.",
+    "Finishes: varnishing, embossing, foil blocking."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "gsm",
+   "Grams per square metre, the measure of paper weight."
+  ],
+  [
+   "Die cutting",
+   "Cutting card to shape with a sharp metal die."
+  ],
+  [
+   "Offset lithography",
+   "A high-volume printing process."
+  ],
+  [
+   "Foam board",
+   "Lightweight board with a foam core, used for models."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What does gsm measure?",
+   [
+    "Paper weight (grams per square metre)."
+   ]
+  ]
+ ]
+}

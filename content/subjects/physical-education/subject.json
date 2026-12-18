@@ -6,16 +6,324 @@
   "order": 19,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8582",
+      "examNote": "Two written exams (60-70%) and practical performance in three activities with a written analysis (30-40%).",
+      "papers": [
+        {
+          "id": "paper-1-the-human-body-and-movement",
+          "name": "Paper 1: The human body and movement",
+          "topics": [
+            {
+              "id": "applied-anatomy-and-physiology",
+              "title": "Applied anatomy and physiology",
+              "draws": [
+                "applied-anatomy-and-physiology"
+              ]
+            },
+            {
+              "id": "movement-analysis",
+              "title": "Movement analysis",
+              "draws": [
+                "movement-analysis"
+              ]
+            },
+            {
+              "id": "physical-training",
+              "title": "Physical training",
+              "draws": [
+                "physical-training"
+              ]
+            },
+            {
+              "id": "use-of-data",
+              "title": "Use of data",
+              "draws": [
+                "use-of-data"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-socio-cultural-influences-and-we",
+          "name": "Paper 2: Socio-cultural influences and wellbeing",
+          "topics": [
+            {
+              "id": "sports-psychology",
+              "title": "Sports psychology",
+              "draws": [
+                "sports-psychology"
+              ]
+            },
+            {
+              "id": "socio-cultural-influences",
+              "title": "Socio-cultural influences",
+              "draws": [
+                "socio-cultural-influences"
+              ]
+            },
+            {
+              "id": "health-fitness-and-wellbeing",
+              "title": "Health, fitness and wellbeing",
+              "draws": [
+                "health-fitness-and-wellbeing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30-40",
+          "name": "Non-exam assessment (30-40%)",
+          "topics": [
+            {
+              "id": "practical-performance-and-analysis",
+              "title": "Practical performance and analysis",
+              "draws": [
+                "nea-practical-performance"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1PE0",
+      "examNote": "Two written exams (60-70%) and practical performance in three activities with a written analysis (30-40%).",
+      "papers": [
+        {
+          "id": "paper-1-the-human-body-and-movement",
+          "name": "Paper 1: The human body and movement",
+          "topics": [
+            {
+              "id": "applied-anatomy-and-physiology",
+              "title": "Applied anatomy and physiology",
+              "draws": [
+                "applied-anatomy-and-physiology"
+              ]
+            },
+            {
+              "id": "movement-analysis",
+              "title": "Movement analysis",
+              "draws": [
+                "movement-analysis"
+              ]
+            },
+            {
+              "id": "physical-training",
+              "title": "Physical training",
+              "draws": [
+                "physical-training"
+              ]
+            },
+            {
+              "id": "use-of-data",
+              "title": "Use of data",
+              "draws": [
+                "use-of-data"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-socio-cultural-influences-and-we",
+          "name": "Paper 2: Socio-cultural influences and wellbeing",
+          "topics": [
+            {
+              "id": "sports-psychology",
+              "title": "Sports psychology",
+              "draws": [
+                "sports-psychology"
+              ]
+            },
+            {
+              "id": "socio-cultural-influences",
+              "title": "Socio-cultural influences",
+              "draws": [
+                "socio-cultural-influences"
+              ]
+            },
+            {
+              "id": "health-fitness-and-wellbeing",
+              "title": "Health, fitness and wellbeing",
+              "draws": [
+                "health-fitness-and-wellbeing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30-40",
+          "name": "Non-exam assessment (30-40%)",
+          "topics": [
+            {
+              "id": "practical-performance-and-analysis",
+              "title": "Practical performance and analysis",
+              "draws": [
+                "nea-practical-performance"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J587",
+      "examNote": "Two written exams (60-70%) and practical performance in three activities with a written analysis (30-40%).",
+      "papers": [
+        {
+          "id": "paper-1-the-human-body-and-movement",
+          "name": "Paper 1: The human body and movement",
+          "topics": [
+            {
+              "id": "applied-anatomy-and-physiology",
+              "title": "Applied anatomy and physiology",
+              "draws": [
+                "applied-anatomy-and-physiology"
+              ]
+            },
+            {
+              "id": "movement-analysis",
+              "title": "Movement analysis",
+              "draws": [
+                "movement-analysis"
+              ]
+            },
+            {
+              "id": "physical-training",
+              "title": "Physical training",
+              "draws": [
+                "physical-training"
+              ]
+            },
+            {
+              "id": "use-of-data",
+              "title": "Use of data",
+              "draws": [
+                "use-of-data"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-socio-cultural-influences-and-we",
+          "name": "Paper 2: Socio-cultural influences and wellbeing",
+          "topics": [
+            {
+              "id": "sports-psychology",
+              "title": "Sports psychology",
+              "draws": [
+                "sports-psychology"
+              ]
+            },
+            {
+              "id": "socio-cultural-influences",
+              "title": "Socio-cultural influences",
+              "draws": [
+                "socio-cultural-influences"
+              ]
+            },
+            {
+              "id": "health-fitness-and-wellbeing",
+              "title": "Health, fitness and wellbeing",
+              "draws": [
+                "health-fitness-and-wellbeing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30-40",
+          "name": "Non-exam assessment (30-40%)",
+          "topics": [
+            {
+              "id": "practical-performance-and-analysis",
+              "title": "Practical performance and analysis",
+              "draws": [
+                "nea-practical-performance"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C550QS",
+      "examNote": "Two written exams (60-70%) and practical performance in three activities with a written analysis (30-40%).",
+      "papers": [
+        {
+          "id": "paper-1-the-human-body-and-movement",
+          "name": "Paper 1: The human body and movement",
+          "topics": [
+            {
+              "id": "applied-anatomy-and-physiology",
+              "title": "Applied anatomy and physiology",
+              "draws": [
+                "applied-anatomy-and-physiology"
+              ]
+            },
+            {
+              "id": "movement-analysis",
+              "title": "Movement analysis",
+              "draws": [
+                "movement-analysis"
+              ]
+            },
+            {
+              "id": "physical-training",
+              "title": "Physical training",
+              "draws": [
+                "physical-training"
+              ]
+            },
+            {
+              "id": "use-of-data",
+              "title": "Use of data",
+              "draws": [
+                "use-of-data"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-2-socio-cultural-influences-and-we",
+          "name": "Paper 2: Socio-cultural influences and wellbeing",
+          "topics": [
+            {
+              "id": "sports-psychology",
+              "title": "Sports psychology",
+              "draws": [
+                "sports-psychology"
+              ]
+            },
+            {
+              "id": "socio-cultural-influences",
+              "title": "Socio-cultural influences",
+              "draws": [
+                "socio-cultural-influences"
+              ]
+            },
+            {
+              "id": "health-fitness-and-wellbeing",
+              "title": "Health, fitness and wellbeing",
+              "draws": [
+                "health-fitness-and-wellbeing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30-40",
+          "name": "Non-exam assessment (30-40%)",
+          "topics": [
+            {
+              "id": "practical-performance-and-analysis",
+              "title": "Practical performance and analysis",
+              "draws": [
+                "nea-practical-performance"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

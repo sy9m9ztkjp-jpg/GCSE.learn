@@ -1,0 +1,44 @@
+{
+ "summary": "Types of data, sampling methods, questionnaires and experimental design.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Qualitative and quantitative; discrete and continuous.",
+    "Population and sample; sampling frame.",
+    "Random, systematic, stratified, quota, cluster, convenience sampling.",
+    "Stratified sample size = (group size ÷ population) × sample size.",
+    "Good questionnaire design; pilot studies; control groups."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Sampling frame",
+   "A list of the population from which a sample is taken."
+  ],
+  [
+   "Stratified sample",
+   "A sample with each group represented in proportion."
+  ],
+  [
+   "Pilot study",
+   "A small trial to test a survey or experiment."
+  ],
+  [
+   "Continuous data",
+   "Data that can take any value in a range."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A school has 300 Year 10 and 200 Year 11 students. How many Year 10 students should be in a stratified sample of 50?",
+   [
+    "300 ÷ 500 × 50.",
+    "30."
+   ]
+  ]
+ ]
+}

@@ -6,13 +6,229 @@
   "order": 22,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8572",
+      "examNote": "Two written exams (70%) and a media production (30%). Set products cover nine forms, from film and TV to video games and online media.",
+      "papers": [
+        {
+          "id": "the-theoretical-framework",
+          "name": "The theoretical framework",
+          "topics": [
+            {
+              "id": "media-language",
+              "title": "Media language",
+              "draws": [
+                "media-language"
+              ]
+            },
+            {
+              "id": "media-representations",
+              "title": "Media representations",
+              "draws": [
+                "media-representations"
+              ]
+            },
+            {
+              "id": "media-industries",
+              "title": "Media industries",
+              "draws": [
+                "media-industries"
+              ]
+            },
+            {
+              "id": "media-audiences",
+              "title": "Media audiences",
+              "draws": [
+                "media-audiences"
+              ]
+            },
+            {
+              "id": "media-contexts",
+              "title": "Media contexts",
+              "draws": [
+                "media-contexts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "media-forms-and-products",
+          "name": "Media forms and products",
+          "topics": [
+            {
+              "id": "close-study-products",
+              "title": "Close study products",
+              "draws": [
+                "close-study-products",
+                "media-language",
+                "media-representations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30",
+          "name": "Non-exam assessment (30%)",
+          "topics": [
+            {
+              "id": "creating-a-media-production",
+              "title": "Creating a media production",
+              "draws": [
+                "nea-production"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J200",
+      "examNote": "Two written exams (70%) and a media production (30%). Set products cover nine forms, from film and TV to video games and online media.",
+      "papers": [
+        {
+          "id": "the-theoretical-framework",
+          "name": "The theoretical framework",
+          "topics": [
+            {
+              "id": "media-language",
+              "title": "Media language",
+              "draws": [
+                "media-language"
+              ]
+            },
+            {
+              "id": "media-representations",
+              "title": "Media representations",
+              "draws": [
+                "media-representations"
+              ]
+            },
+            {
+              "id": "media-industries",
+              "title": "Media industries",
+              "draws": [
+                "media-industries"
+              ]
+            },
+            {
+              "id": "media-audiences",
+              "title": "Media audiences",
+              "draws": [
+                "media-audiences"
+              ]
+            },
+            {
+              "id": "media-contexts",
+              "title": "Media contexts",
+              "draws": [
+                "media-contexts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "media-forms-and-products",
+          "name": "Media forms and products",
+          "topics": [
+            {
+              "id": "close-study-products",
+              "title": "Close study products",
+              "draws": [
+                "close-study-products",
+                "media-language",
+                "media-representations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30",
+          "name": "Non-exam assessment (30%)",
+          "topics": [
+            {
+              "id": "creating-a-media-production",
+              "title": "Creating a media production",
+              "draws": [
+                "nea-production"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C680QS",
+      "examNote": "Two written exams (70%) and a media production (30%). Set products cover nine forms, from film and TV to video games and online media.",
+      "papers": [
+        {
+          "id": "the-theoretical-framework",
+          "name": "The theoretical framework",
+          "topics": [
+            {
+              "id": "media-language",
+              "title": "Media language",
+              "draws": [
+                "media-language"
+              ]
+            },
+            {
+              "id": "media-representations",
+              "title": "Media representations",
+              "draws": [
+                "media-representations"
+              ]
+            },
+            {
+              "id": "media-industries",
+              "title": "Media industries",
+              "draws": [
+                "media-industries"
+              ]
+            },
+            {
+              "id": "media-audiences",
+              "title": "Media audiences",
+              "draws": [
+                "media-audiences"
+              ]
+            },
+            {
+              "id": "media-contexts",
+              "title": "Media contexts",
+              "draws": [
+                "media-contexts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "media-forms-and-products",
+          "name": "Media forms and products",
+          "topics": [
+            {
+              "id": "close-study-products",
+              "title": "Close study products",
+              "draws": [
+                "close-study-products",
+                "media-language",
+                "media-representations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-30",
+          "name": "Non-exam assessment (30%)",
+          "topics": [
+            {
+              "id": "creating-a-media-production",
+              "title": "Creating a media production",
+              "draws": [
+                "nea-production"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

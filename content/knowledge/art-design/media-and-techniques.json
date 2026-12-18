@@ -1,0 +1,44 @@
+{
+ "summary": "Confident, skilful use of a range of media and processes, from paint and print to photography and digital work.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Drawing: graphite, charcoal, ink, pastel.",
+    "Painting: watercolour, acrylic, gouache.",
+    "Printmaking: lino, monoprint, collagraph, screen print.",
+    "3D: clay, wire, card, casting.",
+    "Photography and digital editing.",
+    "Mixed media and collage."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Monoprint",
+   "A print process producing one unique image."
+  ],
+  [
+   "Lino print",
+   "A relief print made by carving into linoleum."
+  ],
+  [
+   "Collage",
+   "Artwork made by sticking materials onto a surface."
+  ],
+  [
+   "Mixed media",
+   "Combining different materials in one artwork."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which printmaking process produces a single unique print?",
+   [
+    "Monoprinting."
+   ]
+  ]
+ ]
+}

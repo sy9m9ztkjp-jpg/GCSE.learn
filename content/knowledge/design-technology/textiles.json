@@ -1,0 +1,38 @@
+{
+ "summary": "Natural, synthetic, blended and mixed fibres; fabrics and processes.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Natural fibres: cotton, wool, silk. Synthetic: polyester, polyamide (nylon), elastane.",
+    "Woven, knitted and non-woven fabrics.",
+    "Blending fibres combines properties.",
+    "Processes: cutting, seams, printing, dyeing."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Blended fibre",
+   "A yarn made by mixing two or more fibres."
+  ],
+  [
+   "Non-woven fabric",
+   "Fabric made by bonding fibres, such as felt."
+  ],
+  [
+   "Elastane",
+   "A stretchy synthetic fibre."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name a natural fibre from an animal.",
+   [
+    "Wool / silk."
+   ]
+  ]
+ ]
+}

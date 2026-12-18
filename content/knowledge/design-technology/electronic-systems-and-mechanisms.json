@@ -1,0 +1,51 @@
+{
+ "summary": "Systems (input, process, output) and mechanical devices: levers, linkages, cams, gears and pulleys.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Inputs: sensors such as LDRs and thermistors. Processes: microcontrollers. Outputs: buzzers, LEDs, motors.",
+    "Motion types: linear, rotary, reciprocating, oscillating.",
+    "Levers: first, second and third class; mechanical advantage = load ÷ effort.",
+    "Gears: velocity ratio; cams and followers; pulleys and belts."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Mechanical advantage",
+   "Load divided by effort."
+  ],
+  [
+   "Reciprocating motion",
+   "Backwards and forwards in a straight line."
+  ],
+  [
+   "Oscillating motion",
+   "Swinging backwards and forwards in an arc."
+  ],
+  [
+   "Microcontroller",
+   "A small programmable computer that processes inputs."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "A lever lifts a 200 N load with a 50 N effort. Calculate the mechanical advantage.",
+   [
+    "200 ÷ 50.",
+    "4."
+   ]
+  ],
+  [
+   1,
+   1,
+   "Name the motion of a pendulum.",
+   [
+    "Oscillating."
+   ]
+  ]
+ ]
+}

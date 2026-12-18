@@ -1,0 +1,61 @@
+{
+ "summary": "The formal elements are the building blocks of art: line, tone, colour, shape, form, pattern and texture. Using their vocabulary makes annotation precise.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Line: outline, contour, hatching and cross-hatching, mark-making.",
+    "Tone: the lightness or darkness of a colour; creates form and mood.",
+    "Colour: primary, secondary, tertiary; complementary and harmonious colours; warm and cool.",
+    "Shape (2D) and form (3D).",
+    "Pattern: repeated elements. Texture: actual or implied surface quality.",
+    "Composition: how elements are arranged, including the rule of thirds and focal point."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Tone",
+   "The lightness or darkness of something."
+  ],
+  [
+   "Complementary colours",
+   "Colours opposite each other on the colour wheel, such as red and green."
+  ],
+  [
+   "Composition",
+   "The arrangement of elements in an artwork."
+  ],
+  [
+   "Texture",
+   "The surface quality of a work, real or implied."
+  ],
+  [
+   "Form",
+   "A three-dimensional shape, or the illusion of one."
+  ],
+  [
+   "Focal point",
+   "The area that draws the viewer's eye first."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name the complementary colour of blue.",
+   [
+    "Orange."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give two ways to show tone in a pencil drawing.",
+   [
+    "Hatching / cross-hatching.",
+    "Blending / stippling / varying pressure."
+   ]
+  ]
+ ]
+}

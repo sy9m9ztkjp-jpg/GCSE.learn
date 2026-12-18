@@ -1,0 +1,76 @@
+{
+ "summary": "How technology changes industry, enterprise, people and the environment: automation, CAD/CAM, sustainability and production methods.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Automation and robotics improve speed and consistency but can replace jobs.",
+    "CAD/CAM: computer-aided design and manufacture.",
+    "Lean manufacturing and just-in-time reduce waste.",
+    "Sustainability: finite and non-finite resources; the 6 Rs (reduce, reuse, recycle, refuse, rethink, repair).",
+    "Planned obsolescence; ethical and cultural issues.",
+    "Scales of production: one-off, batch, mass, continuous."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "CAD",
+   "Computer-aided design."
+  ],
+  [
+   "CAM",
+   "Computer-aided manufacture."
+  ],
+  [
+   "Planned obsolescence",
+   "Designing products to have a limited lifespan."
+  ],
+  [
+   "Batch production",
+   "Making a set number of identical products."
+  ],
+  [
+   "Finite resource",
+   "A resource that will run out, such as oil."
+  ],
+  [
+   "Just-in-time",
+   "Ordering materials only as they are needed."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What does CAM stand for?",
+   [
+    "Computer-aided manufacture."
+   ]
+  ],
+  [
+   2,
+   4,
+   "Explain two advantages of using CAD.",
+   [
+    "Designs can be changed quickly.",
+    "Explained.",
+    "Accurate / can test virtually / share designs easily.",
+    "Explained."
+   ]
+  ],
+  [
+   3,
+   6,
+   "Evaluate the impact of automation on manufacturing.",
+   [
+    "Faster production.",
+    "Greater consistency / accuracy.",
+    "Lower long-term costs.",
+    "Job losses / need for new skills.",
+    "High initial investment.",
+    "Balanced judgement."
+   ]
+  ]
+ ]
+}

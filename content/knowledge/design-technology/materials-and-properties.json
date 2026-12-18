@@ -1,0 +1,55 @@
+{
+ "summary": "Material categories and their working properties.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Categories: papers and boards, natural and manufactured timbers, metals (ferrous, non-ferrous, alloys), polymers (thermoforming, thermosetting), textiles, smart and composite materials.",
+    "Properties: strength, hardness, toughness, malleability, ductility, elasticity, conductivity.",
+    "Smart materials respond to a stimulus: shape memory alloy, thermochromic pigment, photochromic.",
+    "Composites: carbon fibre, glass-reinforced plastic."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Malleability",
+   "The ability to be shaped without breaking."
+  ],
+  [
+   "Ductility",
+   "The ability to be drawn into a wire."
+  ],
+  [
+   "Smart material",
+   "A material that changes in response to a stimulus."
+  ],
+  [
+   "Composite",
+   "A material made by combining two or more materials."
+  ],
+  [
+   "Thermoforming polymer",
+   "A plastic that can be reheated and reshaped."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Name a smart material.",
+   [
+    "Shape memory alloy / thermochromic pigment / photochromic pigment."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Explain the difference between thermoforming and thermosetting polymers.",
+   [
+    "Thermoforming can be reheated and reshaped.",
+    "Thermosetting can't be reshaped once set."
+   ]
+  ]
+ ]
+}

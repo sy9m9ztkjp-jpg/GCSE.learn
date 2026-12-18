@@ -6,16 +6,276 @@
   "order": 17,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8201-8206",
+      "examNote": "Two components: a portfolio (60%) and an externally set assignment with 10 hours of supervised time (40%). No written exam.",
+      "papers": [
+        {
+          "id": "component-1-portfolio-60",
+          "name": "Component 1: Portfolio (60%)",
+          "topics": [
+            {
+              "id": "assessment-objectives",
+              "title": "Assessment objectives",
+              "draws": [
+                "assessment-objectives"
+              ]
+            },
+            {
+              "id": "the-formal-elements",
+              "title": "The formal elements",
+              "draws": [
+                "formal-elements"
+              ]
+            },
+            {
+              "id": "artists-and-contextual-sources",
+              "title": "Artists and contextual sources",
+              "draws": [
+                "artists-and-contextual-sources"
+              ]
+            },
+            {
+              "id": "recording-ideas-and-drawing",
+              "title": "Recording ideas and drawing",
+              "draws": [
+                "recording-and-drawing"
+              ]
+            },
+            {
+              "id": "developing-ideas-and-experimenting",
+              "title": "Developing ideas and experimenting",
+              "draws": [
+                "developing-ideas-and-experimenting",
+                "media-and-techniques"
+              ]
+            },
+            {
+              "id": "final-outcomes",
+              "title": "Final outcomes",
+              "draws": [
+                "final-outcomes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2-externally-set-assignment-40",
+          "name": "Component 2: Externally set assignment (40%)",
+          "topics": [
+            {
+              "id": "externally-set-assignment",
+              "title": "Externally set assignment",
+              "draws": [
+                "externally-set-assignment"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1AD0-1PY0",
+      "examNote": "Two components: a portfolio (60%) and an externally set assignment with 10 hours of supervised time (40%). No written exam.",
+      "papers": [
+        {
+          "id": "component-1-portfolio-60",
+          "name": "Component 1: Portfolio (60%)",
+          "topics": [
+            {
+              "id": "assessment-objectives",
+              "title": "Assessment objectives",
+              "draws": [
+                "assessment-objectives"
+              ]
+            },
+            {
+              "id": "the-formal-elements",
+              "title": "The formal elements",
+              "draws": [
+                "formal-elements"
+              ]
+            },
+            {
+              "id": "artists-and-contextual-sources",
+              "title": "Artists and contextual sources",
+              "draws": [
+                "artists-and-contextual-sources"
+              ]
+            },
+            {
+              "id": "recording-ideas-and-drawing",
+              "title": "Recording ideas and drawing",
+              "draws": [
+                "recording-and-drawing"
+              ]
+            },
+            {
+              "id": "developing-ideas-and-experimenting",
+              "title": "Developing ideas and experimenting",
+              "draws": [
+                "developing-ideas-and-experimenting",
+                "media-and-techniques"
+              ]
+            },
+            {
+              "id": "final-outcomes",
+              "title": "Final outcomes",
+              "draws": [
+                "final-outcomes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2-externally-set-assignment-40",
+          "name": "Component 2: Externally set assignment (40%)",
+          "topics": [
+            {
+              "id": "externally-set-assignment",
+              "title": "Externally set assignment",
+              "draws": [
+                "externally-set-assignment"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J170-J176",
+      "examNote": "Two components: a portfolio (60%) and an externally set assignment with 10 hours of supervised time (40%). No written exam.",
+      "papers": [
+        {
+          "id": "component-1-portfolio-60",
+          "name": "Component 1: Portfolio (60%)",
+          "topics": [
+            {
+              "id": "assessment-objectives",
+              "title": "Assessment objectives",
+              "draws": [
+                "assessment-objectives"
+              ]
+            },
+            {
+              "id": "the-formal-elements",
+              "title": "The formal elements",
+              "draws": [
+                "formal-elements"
+              ]
+            },
+            {
+              "id": "artists-and-contextual-sources",
+              "title": "Artists and contextual sources",
+              "draws": [
+                "artists-and-contextual-sources"
+              ]
+            },
+            {
+              "id": "recording-ideas-and-drawing",
+              "title": "Recording ideas and drawing",
+              "draws": [
+                "recording-and-drawing"
+              ]
+            },
+            {
+              "id": "developing-ideas-and-experimenting",
+              "title": "Developing ideas and experimenting",
+              "draws": [
+                "developing-ideas-and-experimenting",
+                "media-and-techniques"
+              ]
+            },
+            {
+              "id": "final-outcomes",
+              "title": "Final outcomes",
+              "draws": [
+                "final-outcomes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2-externally-set-assignment-40",
+          "name": "Component 2: Externally set assignment (40%)",
+          "topics": [
+            {
+              "id": "externally-set-assignment",
+              "title": "Externally set assignment",
+              "draws": [
+                "externally-set-assignment"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C650QS",
+      "examNote": "Two components: a portfolio (60%) and an externally set assignment with 10 hours of supervised time (40%). No written exam.",
+      "papers": [
+        {
+          "id": "component-1-portfolio-60",
+          "name": "Component 1: Portfolio (60%)",
+          "topics": [
+            {
+              "id": "assessment-objectives",
+              "title": "Assessment objectives",
+              "draws": [
+                "assessment-objectives"
+              ]
+            },
+            {
+              "id": "the-formal-elements",
+              "title": "The formal elements",
+              "draws": [
+                "formal-elements"
+              ]
+            },
+            {
+              "id": "artists-and-contextual-sources",
+              "title": "Artists and contextual sources",
+              "draws": [
+                "artists-and-contextual-sources"
+              ]
+            },
+            {
+              "id": "recording-ideas-and-drawing",
+              "title": "Recording ideas and drawing",
+              "draws": [
+                "recording-and-drawing"
+              ]
+            },
+            {
+              "id": "developing-ideas-and-experimenting",
+              "title": "Developing ideas and experimenting",
+              "draws": [
+                "developing-ideas-and-experimenting",
+                "media-and-techniques"
+              ]
+            },
+            {
+              "id": "final-outcomes",
+              "title": "Final outcomes",
+              "draws": [
+                "final-outcomes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "component-2-externally-set-assignment-40",
+          "name": "Component 2: Externally set assignment (40%)",
+          "topics": [
+            {
+              "id": "externally-set-assignment",
+              "title": "Externally set assignment",
+              "draws": [
+                "externally-set-assignment"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

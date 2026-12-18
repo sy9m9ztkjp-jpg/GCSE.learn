@@ -1,0 +1,51 @@
+{
+ "summary": "How media organisations work: ownership, funding, production, distribution, regulation and technology.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Conglomerates, vertical and horizontal integration.",
+    "Public service broadcasting (BBC licence fee) versus commercial funding.",
+    "Regulators: Ofcom, IPSO, BBFC, PEGI.",
+    "Convergence and digital distribution."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Conglomerate",
+   "A large company owning many media businesses."
+  ],
+  [
+   "Convergence",
+   "Media technologies and industries merging, such as watching TV on phones."
+  ],
+  [
+   "Regulation",
+   "Rules controlling media content."
+  ],
+  [
+   "Public service broadcasting",
+   "Broadcasting for the public good, such as the BBC."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which body regulates UK television?",
+   [
+    "Ofcom."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give two ways a media product can be funded.",
+   [
+    "Advertising.",
+    "Subscription / licence fee / sales."
+   ]
+  ]
+ ]
+}

@@ -6,16 +6,308 @@
   "order": 20,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8271",
+      "examNote": "Performing (30%), composing (30%) and a listening exam (40%) on areas of study and set or unfamiliar works.",
+      "papers": [
+        {
+          "id": "listening-and-appraising-40",
+          "name": "Listening and appraising (40%)",
+          "topics": [
+            {
+              "id": "elements-of-music",
+              "title": "Elements of music",
+              "draws": [
+                "elements-of-music"
+              ]
+            },
+            {
+              "id": "western-classical-tradition",
+              "title": "Western classical tradition",
+              "draws": [
+                "western-classical-tradition"
+              ]
+            },
+            {
+              "id": "popular-music",
+              "title": "Popular music",
+              "draws": [
+                "popular-music"
+              ]
+            },
+            {
+              "id": "traditional-and-world-music",
+              "title": "Traditional and world music",
+              "draws": [
+                "traditional-and-world-music"
+              ]
+            },
+            {
+              "id": "film-and-video-game-music",
+              "title": "Film and video game music",
+              "draws": [
+                "film-and-game-music"
+              ]
+            },
+            {
+              "id": "listening-and-appraising-skills",
+              "title": "Listening and appraising skills",
+              "draws": [
+                "listening-and-appraising",
+                "elements-of-music"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-60",
+          "name": "Non-exam assessment (60%)",
+          "topics": [
+            {
+              "id": "performing",
+              "title": "Performing",
+              "draws": [
+                "performing"
+              ]
+            },
+            {
+              "id": "composing",
+              "title": "Composing",
+              "draws": [
+                "composing",
+                "elements-of-music"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1MU0",
+      "examNote": "Performing (30%), composing (30%) and a listening exam (40%) on areas of study and set or unfamiliar works.",
+      "papers": [
+        {
+          "id": "listening-and-appraising-40",
+          "name": "Listening and appraising (40%)",
+          "topics": [
+            {
+              "id": "elements-of-music",
+              "title": "Elements of music",
+              "draws": [
+                "elements-of-music"
+              ]
+            },
+            {
+              "id": "western-classical-tradition",
+              "title": "Western classical tradition",
+              "draws": [
+                "western-classical-tradition"
+              ]
+            },
+            {
+              "id": "popular-music",
+              "title": "Popular music",
+              "draws": [
+                "popular-music"
+              ]
+            },
+            {
+              "id": "traditional-and-world-music",
+              "title": "Traditional and world music",
+              "draws": [
+                "traditional-and-world-music"
+              ]
+            },
+            {
+              "id": "film-and-video-game-music",
+              "title": "Film and video game music",
+              "draws": [
+                "film-and-game-music"
+              ]
+            },
+            {
+              "id": "listening-and-appraising-skills",
+              "title": "Listening and appraising skills",
+              "draws": [
+                "listening-and-appraising",
+                "elements-of-music"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-60",
+          "name": "Non-exam assessment (60%)",
+          "topics": [
+            {
+              "id": "performing",
+              "title": "Performing",
+              "draws": [
+                "performing"
+              ]
+            },
+            {
+              "id": "composing",
+              "title": "Composing",
+              "draws": [
+                "composing",
+                "elements-of-music"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J536",
+      "examNote": "Performing (30%), composing (30%) and a listening exam (40%) on areas of study and set or unfamiliar works.",
+      "papers": [
+        {
+          "id": "listening-and-appraising-40",
+          "name": "Listening and appraising (40%)",
+          "topics": [
+            {
+              "id": "elements-of-music",
+              "title": "Elements of music",
+              "draws": [
+                "elements-of-music"
+              ]
+            },
+            {
+              "id": "western-classical-tradition",
+              "title": "Western classical tradition",
+              "draws": [
+                "western-classical-tradition"
+              ]
+            },
+            {
+              "id": "popular-music",
+              "title": "Popular music",
+              "draws": [
+                "popular-music"
+              ]
+            },
+            {
+              "id": "traditional-and-world-music",
+              "title": "Traditional and world music",
+              "draws": [
+                "traditional-and-world-music"
+              ]
+            },
+            {
+              "id": "film-and-video-game-music",
+              "title": "Film and video game music",
+              "draws": [
+                "film-and-game-music"
+              ]
+            },
+            {
+              "id": "listening-and-appraising-skills",
+              "title": "Listening and appraising skills",
+              "draws": [
+                "listening-and-appraising",
+                "elements-of-music"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-60",
+          "name": "Non-exam assessment (60%)",
+          "topics": [
+            {
+              "id": "performing",
+              "title": "Performing",
+              "draws": [
+                "performing"
+              ]
+            },
+            {
+              "id": "composing",
+              "title": "Composing",
+              "draws": [
+                "composing",
+                "elements-of-music"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C660QS",
+      "examNote": "Performing (30%), composing (30%) and a listening exam (40%) on areas of study and set or unfamiliar works.",
+      "papers": [
+        {
+          "id": "listening-and-appraising-40",
+          "name": "Listening and appraising (40%)",
+          "topics": [
+            {
+              "id": "elements-of-music",
+              "title": "Elements of music",
+              "draws": [
+                "elements-of-music"
+              ]
+            },
+            {
+              "id": "western-classical-tradition",
+              "title": "Western classical tradition",
+              "draws": [
+                "western-classical-tradition"
+              ]
+            },
+            {
+              "id": "popular-music",
+              "title": "Popular music",
+              "draws": [
+                "popular-music"
+              ]
+            },
+            {
+              "id": "traditional-and-world-music",
+              "title": "Traditional and world music",
+              "draws": [
+                "traditional-and-world-music"
+              ]
+            },
+            {
+              "id": "film-and-video-game-music",
+              "title": "Film and video game music",
+              "draws": [
+                "film-and-game-music"
+              ]
+            },
+            {
+              "id": "listening-and-appraising-skills",
+              "title": "Listening and appraising skills",
+              "draws": [
+                "listening-and-appraising",
+                "elements-of-music"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-60",
+          "name": "Non-exam assessment (60%)",
+          "topics": [
+            {
+              "id": "performing",
+              "title": "Performing",
+              "draws": [
+                "performing"
+              ]
+            },
+            {
+              "id": "composing",
+              "title": "Composing",
+              "draws": [
+                "composing",
+                "elements-of-music"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

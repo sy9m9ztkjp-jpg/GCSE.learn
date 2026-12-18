@@ -1,0 +1,58 @@
+{
+ "summary": "How food changes during preparation and cooking: heat transfer and the functional properties of ingredients.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Heat transfer: conduction, convection, radiation.",
+    "Protein denaturation and coagulation (e.g. eggs setting).",
+    "Gelatinisation of starch in sauces.",
+    "Dextrinisation (browning of starch) and caramelisation (sugar).",
+    "Raising agents: chemical (baking powder), mechanical (air), biological (yeast).",
+    "Shortening, aeration and plasticity in fats."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Coagulation",
+   "Proteins setting when heated."
+  ],
+  [
+   "Gelatinisation",
+   "Starch granules absorbing liquid and swelling when heated, thickening a sauce."
+  ],
+  [
+   "Dextrinisation",
+   "Starch breaking down to dextrin and browning with dry heat."
+  ],
+  [
+   "Caramelisation",
+   "Sugar browning when heated."
+  ],
+  [
+   "Raising agent",
+   "Something that makes a mixture rise by adding gas."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What process thickens a white sauce?",
+   [
+    "Gelatinisation."
+   ]
+  ],
+  [
+   2,
+   3,
+   "Explain how yeast makes bread rise.",
+   [
+    "Yeast ferments sugar.",
+    "Produces carbon dioxide gas.",
+    "Gas is trapped by gluten, making dough rise."
+   ]
+  ]
+ ]
+}

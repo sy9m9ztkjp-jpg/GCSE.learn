@@ -1,0 +1,40 @@
+{
+ "summary": "Probability scales, sample spaces, Venn and tree diagrams, conditional probability and risk.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "P(not A) = 1 − P(A).",
+    "Mutually exclusive: P(A or B) = P(A) + P(B).",
+    "Independent: P(A and B) = P(A) × P(B).",
+    "Conditional probability from tree diagrams and two-way tables.",
+    "Expected frequency = probability × number of trials."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Mutually exclusive",
+   "Events that can't happen together."
+  ],
+  [
+   "Independent events",
+   "Events where one doesn't affect the other."
+  ],
+  [
+   "Expected frequency",
+   "Probability multiplied by the number of trials."
+  ]
+ ],
+ "qs": [
+  [
+   2,
+   2,
+   "P(rain) = 0.3. Find the expected number of rainy days in 30 days.",
+   [
+    "0.3 × 30.",
+    "9."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "summary": "Food spoilage, contamination by microorganisms and safe food handling.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Microorganisms need warmth, moisture, food, time; the danger zone is 5-63°C.",
+    "Fridge 0-5°C; freezer −18°C; cook to a core temperature of 75°C; reheat once.",
+    "High-risk foods: cooked meat, dairy, eggs, cooked rice.",
+    "Cross-contamination: colour-coded boards, hand washing.",
+    "Use-by and best-before dates."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Danger zone",
+   "5-63°C, where bacteria grow fastest."
+  ],
+  [
+   "Cross-contamination",
+   "Transfer of bacteria from one food or surface to another."
+  ],
+  [
+   "Use-by date",
+   "The date after which food may not be safe to eat."
+  ],
+  [
+   "High-risk food",
+   "Moist, protein-rich food in which bacteria grow easily."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What core temperature should food be cooked to?",
+   [
+    "75°C."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Give two ways to prevent cross-contamination.",
+   [
+    "Use separate colour-coded boards.",
+    "Wash hands / store raw meat below cooked food."
+   ]
+  ]
+ ]
+}

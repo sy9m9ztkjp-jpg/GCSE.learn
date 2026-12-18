@@ -1,0 +1,46 @@
+{
+ "summary": "Levers, planes and axes of movement.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "First, second and third class levers; most body levers are third class.",
+    "Mechanical advantage of second-class levers.",
+    "Planes: sagittal, frontal, transverse. Axes: frontal, sagittal, longitudinal."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Fulcrum",
+   "The pivot point of a lever."
+  ],
+  [
+   "Sagittal plane",
+   "The plane dividing the body into left and right; flexion and extension happen here."
+  ],
+  [
+   "Third-class lever",
+   "A lever with the effort between the fulcrum and the load."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which class of lever is at the elbow during a bicep curl?",
+   [
+    "Third class."
+   ]
+  ],
+  [
+   2,
+   2,
+   "Name the plane and axis for a somersault.",
+   [
+    "Sagittal plane.",
+    "Frontal axis."
+   ]
+  ]
+ ]
+}

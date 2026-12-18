@@ -6,16 +6,460 @@
   "order": 18,
   "boards": {
     "aqa": {
-      "papers": []
+      "specCode": "8552",
+      "examNote": "One 2-hour written exam (50%) and a design-and-make non-exam assessment (50%). At least 15% of the exam tests maths.",
+      "papers": [
+        {
+          "id": "core-technical-principles",
+          "name": "Core technical principles",
+          "topics": [
+            {
+              "id": "new-and-emerging-technologies",
+              "title": "New and emerging technologies",
+              "draws": [
+                "new-and-emerging-technologies"
+              ]
+            },
+            {
+              "id": "energy-generation-and-storage",
+              "title": "Energy generation and storage",
+              "draws": [
+                "energy-and-systems"
+              ]
+            },
+            {
+              "id": "materials-and-their-working-properties",
+              "title": "Materials and their working properties",
+              "draws": [
+                "materials-and-properties"
+              ]
+            },
+            {
+              "id": "mechanical-devices-and-electronic-systems",
+              "title": "Mechanical devices and electronic systems",
+              "draws": [
+                "electronic-systems-and-mechanisms"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "specialist-technical-principles",
+          "name": "Specialist technical principles",
+          "topics": [
+            {
+              "id": "papers-and-boards",
+              "title": "Papers and boards",
+              "draws": [
+                "papers-and-boards"
+              ]
+            },
+            {
+              "id": "timbers",
+              "title": "Timbers",
+              "draws": [
+                "timbers"
+              ]
+            },
+            {
+              "id": "metals-and-alloys",
+              "title": "Metals and alloys",
+              "draws": [
+                "metals"
+              ]
+            },
+            {
+              "id": "polymers",
+              "title": "Polymers",
+              "draws": [
+                "polymers"
+              ]
+            },
+            {
+              "id": "textiles",
+              "title": "Textiles",
+              "draws": [
+                "textiles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "designing-and-making-principles",
+          "name": "Designing and making principles",
+          "topics": [
+            {
+              "id": "designing-principles",
+              "title": "Designing principles",
+              "draws": [
+                "designing-principles"
+              ]
+            },
+            {
+              "id": "making-principles",
+              "title": "Making principles",
+              "draws": [
+                "making-principles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "design-and-make-project",
+              "title": "Design and make project",
+              "draws": [
+                "nea-design-and-make"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "edexcel": {
-      "papers": []
+      "specCode": "1DT0",
+      "examNote": "One 2-hour written exam (50%) and a design-and-make non-exam assessment (50%). At least 15% of the exam tests maths.",
+      "papers": [
+        {
+          "id": "core-technical-principles",
+          "name": "Core technical principles",
+          "topics": [
+            {
+              "id": "new-and-emerging-technologies",
+              "title": "New and emerging technologies",
+              "draws": [
+                "new-and-emerging-technologies"
+              ]
+            },
+            {
+              "id": "energy-generation-and-storage",
+              "title": "Energy generation and storage",
+              "draws": [
+                "energy-and-systems"
+              ]
+            },
+            {
+              "id": "materials-and-their-working-properties",
+              "title": "Materials and their working properties",
+              "draws": [
+                "materials-and-properties"
+              ]
+            },
+            {
+              "id": "mechanical-devices-and-electronic-systems",
+              "title": "Mechanical devices and electronic systems",
+              "draws": [
+                "electronic-systems-and-mechanisms"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "specialist-technical-principles",
+          "name": "Specialist technical principles",
+          "topics": [
+            {
+              "id": "papers-and-boards",
+              "title": "Papers and boards",
+              "draws": [
+                "papers-and-boards"
+              ]
+            },
+            {
+              "id": "timbers",
+              "title": "Timbers",
+              "draws": [
+                "timbers"
+              ]
+            },
+            {
+              "id": "metals-and-alloys",
+              "title": "Metals and alloys",
+              "draws": [
+                "metals"
+              ]
+            },
+            {
+              "id": "polymers",
+              "title": "Polymers",
+              "draws": [
+                "polymers"
+              ]
+            },
+            {
+              "id": "textiles",
+              "title": "Textiles",
+              "draws": [
+                "textiles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "designing-and-making-principles",
+          "name": "Designing and making principles",
+          "topics": [
+            {
+              "id": "designing-principles",
+              "title": "Designing principles",
+              "draws": [
+                "designing-principles"
+              ]
+            },
+            {
+              "id": "making-principles",
+              "title": "Making principles",
+              "draws": [
+                "making-principles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "design-and-make-project",
+              "title": "Design and make project",
+              "draws": [
+                "nea-design-and-make"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "ocr": {
-      "papers": []
+      "specCode": "J310",
+      "examNote": "One 2-hour written exam (50%) and a design-and-make non-exam assessment (50%). At least 15% of the exam tests maths.",
+      "papers": [
+        {
+          "id": "core-technical-principles",
+          "name": "Core technical principles",
+          "topics": [
+            {
+              "id": "new-and-emerging-technologies",
+              "title": "New and emerging technologies",
+              "draws": [
+                "new-and-emerging-technologies"
+              ]
+            },
+            {
+              "id": "energy-generation-and-storage",
+              "title": "Energy generation and storage",
+              "draws": [
+                "energy-and-systems"
+              ]
+            },
+            {
+              "id": "materials-and-their-working-properties",
+              "title": "Materials and their working properties",
+              "draws": [
+                "materials-and-properties"
+              ]
+            },
+            {
+              "id": "mechanical-devices-and-electronic-systems",
+              "title": "Mechanical devices and electronic systems",
+              "draws": [
+                "electronic-systems-and-mechanisms"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "specialist-technical-principles",
+          "name": "Specialist technical principles",
+          "topics": [
+            {
+              "id": "papers-and-boards",
+              "title": "Papers and boards",
+              "draws": [
+                "papers-and-boards"
+              ]
+            },
+            {
+              "id": "timbers",
+              "title": "Timbers",
+              "draws": [
+                "timbers"
+              ]
+            },
+            {
+              "id": "metals-and-alloys",
+              "title": "Metals and alloys",
+              "draws": [
+                "metals"
+              ]
+            },
+            {
+              "id": "polymers",
+              "title": "Polymers",
+              "draws": [
+                "polymers"
+              ]
+            },
+            {
+              "id": "textiles",
+              "title": "Textiles",
+              "draws": [
+                "textiles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "designing-and-making-principles",
+          "name": "Designing and making principles",
+          "topics": [
+            {
+              "id": "designing-principles",
+              "title": "Designing principles",
+              "draws": [
+                "designing-principles"
+              ]
+            },
+            {
+              "id": "making-principles",
+              "title": "Making principles",
+              "draws": [
+                "making-principles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "design-and-make-project",
+              "title": "Design and make project",
+              "draws": [
+                "nea-design-and-make"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "eduqas": {
-      "papers": []
+      "specCode": "C600QS",
+      "examNote": "One 2-hour written exam (50%) and a design-and-make non-exam assessment (50%). At least 15% of the exam tests maths.",
+      "papers": [
+        {
+          "id": "core-technical-principles",
+          "name": "Core technical principles",
+          "topics": [
+            {
+              "id": "new-and-emerging-technologies",
+              "title": "New and emerging technologies",
+              "draws": [
+                "new-and-emerging-technologies"
+              ]
+            },
+            {
+              "id": "energy-generation-and-storage",
+              "title": "Energy generation and storage",
+              "draws": [
+                "energy-and-systems"
+              ]
+            },
+            {
+              "id": "materials-and-their-working-properties",
+              "title": "Materials and their working properties",
+              "draws": [
+                "materials-and-properties"
+              ]
+            },
+            {
+              "id": "mechanical-devices-and-electronic-systems",
+              "title": "Mechanical devices and electronic systems",
+              "draws": [
+                "electronic-systems-and-mechanisms"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "specialist-technical-principles",
+          "name": "Specialist technical principles",
+          "topics": [
+            {
+              "id": "papers-and-boards",
+              "title": "Papers and boards",
+              "draws": [
+                "papers-and-boards"
+              ]
+            },
+            {
+              "id": "timbers",
+              "title": "Timbers",
+              "draws": [
+                "timbers"
+              ]
+            },
+            {
+              "id": "metals-and-alloys",
+              "title": "Metals and alloys",
+              "draws": [
+                "metals"
+              ]
+            },
+            {
+              "id": "polymers",
+              "title": "Polymers",
+              "draws": [
+                "polymers"
+              ]
+            },
+            {
+              "id": "textiles",
+              "title": "Textiles",
+              "draws": [
+                "textiles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "designing-and-making-principles",
+          "name": "Designing and making principles",
+          "topics": [
+            {
+              "id": "designing-principles",
+              "title": "Designing principles",
+              "draws": [
+                "designing-principles"
+              ]
+            },
+            {
+              "id": "making-principles",
+              "title": "Making principles",
+              "draws": [
+                "making-principles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "non-exam-assessment-50",
+          "name": "Non-exam assessment (50%)",
+          "topics": [
+            {
+              "id": "design-and-make-project",
+              "title": "Design and make project",
+              "draws": [
+                "nea-design-and-make"
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

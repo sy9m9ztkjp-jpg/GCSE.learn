@@ -1,0 +1,38 @@
+{
+ "summary": "Selecting materials, accurate making, tolerances, quality control and safe working.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Select materials by function, aesthetics, cost, availability, environment.",
+    "Tolerances and accuracy; jigs, templates, patterns.",
+    "Quality control and assurance.",
+    "Health and safety: PPE, risk assessment."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Tolerance",
+   "The allowable variation in a measurement."
+  ],
+  [
+   "Jig",
+   "A device that guides a tool for repeated accurate making."
+  ],
+  [
+   "Quality control",
+   "Checking products against a standard."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "What is a tolerance?",
+   [
+    "The allowable variation in a measurement."
+   ]
+  ]
+ ]
+}

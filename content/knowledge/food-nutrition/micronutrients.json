@@ -1,0 +1,39 @@
+{
+ "summary": "Vitamins and minerals: functions, sources and deficiencies.",
+ "sections": [
+  {
+   "h": "Key ideas",
+   "b": [
+    "Fat-soluble vitamins: A, D, E, K. Water-soluble: B group, C.",
+    "Vitamin C helps iron absorption; deficiency causes scurvy.",
+    "Vitamin D and calcium for bones; deficiency causes rickets.",
+    "Iron for red blood cells; deficiency causes anaemia.",
+    "Water is essential for hydration."
+   ]
+  }
+ ],
+ "terms": [
+  [
+   "Anaemia",
+   "A lack of red blood cells or haemoglobin, often due to iron deficiency."
+  ],
+  [
+   "Rickets",
+   "Soft, weak bones in children caused by lack of vitamin D or calcium."
+  ],
+  [
+   "Water-soluble vitamin",
+   "A vitamin that dissolves in water and isn't stored, such as vitamin C."
+  ]
+ ],
+ "qs": [
+  [
+   1,
+   1,
+   "Which vitamin helps the body absorb iron?",
+   [
+    "Vitamin C."
+   ]
+  ]
+ ]
+}
